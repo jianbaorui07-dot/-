@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 4,247 |
+| 去重后的文件 | 4,254 |
 | 去重后的位图文件 | 1,655 |
 | 矢量文件 | 146 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 0 |
 | 已合并的重复引用 | 0 |
-| 实际资料体积 | 2544.38 MiB |
+| 实际资料体积 | 2544.50 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -28,7 +28,7 @@
 | aesthetics/designer-preferences | [TASTE 职业设计师审美偏好](catalog/aesthetics/designer-preferences/taste.jsonl) | complete | 644 | 0 | 651 |
 | illustration/hand-drawn | [Open Doodles 手绘插画](catalog/illustration/hand-drawn/open-doodles.jsonl) | complete | 0 | 33 | 33 |
 | illustration/characters | [Open Peeps 人物插画](catalog/illustration/characters/open-peeps.jsonl) | complete | 0 | 113 | 113 |
-| color-design/interface-palettes | Radix 明暗配色系统 | queued | 0 | 0 | 0 |
+| color-design/interface-palettes | [Radix 明暗配色系统](catalog/color-design/interface-palettes/radix-colors.jsonl) | complete | 0 | 0 | 7 |
 | graphic-design/layout-templates | Crello 排版与设计结构 | queued | 0 | 0 | 0 |
 | production-assets/models-materials-hdri | Poly Haven 三维材质与照明 | queued | 0 | 0 | 0 |
 | typography/font-families | Google Fonts 字体与设计者资料 | queued | 0 | 0 | 0 |
