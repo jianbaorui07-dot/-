@@ -1,0 +1,57 @@
+{
+  "rankings": {
+    "rows": 14460,
+    "columns": [
+      "eval_round_stage_id",
+      "dimension",
+      "track",
+      "prompt_id",
+      "asset_id",
+      "evaluator_id",
+      "rank"
+    ]
+  },
+  "assets": {
+    "rows": 644,
+    "columns": [
+      "asset_id",
+      "model",
+      "image_url",
+      "track",
+      "image_path"
+    ]
+  },
+  "prompts": {
+    "rows": 721,
+    "columns": [
+      "prompt_id",
+      "track",
+      "dimension",
+      "prompt_id_src",
+      "prompt_text"
+    ]
+  },
+  "hallucinations": {
+    "rows": 3200,
+    "columns": [
+      "track",
+      "prompt_id_src",
+      "asset_id",
+      "evaluator_id",
+      "hallucination_value",
+      "hallucination_flag"
+    ]
+  },
+  "evaluators": {
+    "rows": 10,
+    "columns": [
+      "evaluator_id",
+      "tracks",
+      "n_ranking_rows",
+      "n_halluc_rows"
+    ]
+  },
+  "source": "purvanshi/TASTE",
+  "archived_images": 644,
+  "scope": "Counts from verified original tables; ranking rows are not independent images."
+}

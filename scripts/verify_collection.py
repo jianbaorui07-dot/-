@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Validate catalog/checkpoint consistency and optionally every archived byte."""
+import argparse
+import collections
+import hashlib
+import json
+import sqlite3
+import subprocess
+import tarfile
+import tempfile
+from pathlib import Path
+
+import collect
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify-bytes", action="store_true")
+    args = parser.parse_args()
+    db = sqlite3.connect(collect.STATE / "dedup.sqlite")
+    assets = {r[0]: r[1:] for r in db.execute("SELECT sha,archive,member,bytes,role,properties FROM assets")}
+    wanted = collections.defaultdict(dict)
+    for sha, (archive, member, size, role, properties) in assets.items():
+        wanted[archive][member] = (sha, size)
+        if role == "image" and not json.loads(properties).get("width"):
+            raise ValueError("Bitmap did not decode: " + sha)
+    records = refs = duplicates = 0
+    source_counts = collections.Counter()
+    for source, identity, data in db.execute("SELECT source,identity,data FROM records"):
+        record = json.loads(data)
+        source_counts[source] += 1
+        records += 1
+        for asset in record["assets"]:
+            canonical = assets[asset["sha256"]]
+            if (asset["archive"], asset["member"], asset["bytes"]) != canonical[:3]:
+                raise ValueError("Inconsistent asset reference: " + source + "/" + identity)
+            refs += 1
+            duplicates += asset["dedup"] in ("exact", "same_pixels")
+    sources = {s["id"]: s for s in json.loads((collect.ROOT / "intake/sources.json").read_text())}
+    for source, count in source_counts.items():
+        state = json.loads((collect.STATE / (source + ".json")).read_text())
+        path = collect.CAT / sources[source]["category"] / (source + ".jsonl")
+        rows = [json.loads(line) for line in path.read_text().splitlines()]
+        if state["records"] != count or len(rows) != count or len({r["source_record_id"] for r in rows}) != count:
+            raise ValueError("Checkpoint/export mismatch: " + source)
+    remote_tree = subprocess.check_output(["git", "ls-tree", "-r", "refs/remotes/origin/corpus-data"], cwd=collect.ROOT, text=True)
+    remote_blobs = {line.partition("\t")[2]: line.partition("\t")[0].split()[2] for line in remote_tree.splitlines()}
+    verified = 0
+    for archive, members in wanted.items():
+        manifest_path = collect.CAT / "packages" / (archive + ".json")
+        if manifest_path.exists():
+            manifest = json.loads(manifest_path.read_text())
+            for part in manifest["chunks"]:
+                if remote_blobs.get(part["path"]) != part["git_blob"]:
+                    raise ValueError("Package part missing from data branch: " + part["path"])
+        else:
+            manifest = None
+            if not (collect.WORK / "recovery" / archive).exists():
+                raise ValueError("Original release package unavailable for verification: " + archive)
+        if not args.verify_bytes:
+            continue
+        with tempfile.TemporaryFile() as assembled:
+            if manifest:
+                full, total = hashlib.sha256(), 0
+                for part in manifest["chunks"]:
+                    with tempfile.TemporaryFile() as chunk:
+                        subprocess.run(["git", "cat-file", "blob", part["git_blob"]], cwd=collect.ROOT, stdout=chunk, check=True)
+                        chunk.seek(0)
+                        digest, size = hashlib.sha256(), 0
+                        for block in iter(lambda: chunk.read(1024 * 1024), b""):
+                            digest.update(block)
+                            full.update(block)
+                            size += len(block)
+                            assembled.write(block)
+                        if digest.hexdigest() != part["sha256"] or size != part["bytes"]:
+                            raise ValueError("Part checksum mismatch: " + part["path"])
+                        total += size
+                if full.hexdigest() != manifest["sha256"] or total != manifest["bytes"]:
+                    raise ValueError("Archive checksum mismatch: " + archive)
+                assembled.seek(0)
+                handle = tarfile.open(fileobj=assembled, mode="r|")
+            else:
+                handle = tarfile.open(collect.WORK / "recovery" / archive, mode="r|")
+            found = set()
+            with handle:
+                for member in handle:
+                    if member.name not in members:
+                        continue
+                    expected, size = members[member.name]
+                    digest = hashlib.sha256()
+                    with handle.extractfile(member) as payload:
+                        for block in iter(lambda: payload.read(1024 * 1024), b""):
+                            digest.update(block)
+                    if digest.hexdigest() != expected or member.size != size:
+                        raise ValueError("File checksum mismatch: " + member.name)
+                    found.add(member.name)
+                    verified += 1
+            if found != set(members):
+                raise ValueError("Archive lacks indexed members: " + archive)
+    result = {"verified_at": collect.now(), "sources": len(source_counts), "source_records": records,
+              "unique_files": len(assets), "asset_references": refs, "duplicate_references": duplicates,
+              "referenced_packages": len(wanted), "file_checksums_verified": verified,
+              "source_record_counts": dict(source_counts), "full_byte_verification": args.verify_bytes, "errors": []}
+    collect.jwrite(collect.CAT / "verification.json", result)
+    print(json.dumps(result))
+    db.close()
+
+
+if __name__ == "__main__":
+    main()

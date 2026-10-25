@@ -2,6 +2,9 @@ import json
 import sys
 import tempfile
 import unittest
+import io
+import tarfile
+import hashlib
 from pathlib import Path
 from unittest.mock import patch
 
@@ -15,6 +18,7 @@ class RecoveryTests(unittest.TestCase):
         root = Path(self.temp.name)
         self.patches = [patch.object(collect, name, root / sub) for name, sub in
                         (("ROOT", ""), ("WORK", "work"), ("STATE", "state"), ("CAT", "catalog"))]
+        self.patches.append(patch.object(collect, "RECOVERY_INDEX", None))
         for p in self.patches:
             p.start()
         for directory in (collect.WORK, collect.STATE, collect.CAT):
@@ -72,6 +76,24 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual([r["source_record_id"] for r in rows], ["0", "1"])
         self.assertEqual(self.state()["records"], 2)
         self.assertNotIn("last_error", self.state())
+
+    def test_recovery_cache_is_available_while_main_transaction_holds_database_lock(self):
+        data = b"recovered payload"
+        sha = hashlib.sha256(data).hexdigest()
+        path = collect.WORK / "recovery.tar"
+        member = "files/" + sha[:2] + "/" + sha + ".txt"
+        with tarfile.open(path, "w") as archive:
+            entry = tarfile.TarInfo(member)
+            entry.size = len(data)
+            archive.addfile(entry, io.BytesIO(data))
+        self.collector.db.execute("INSERT INTO recovered_assets(sha,archive,member,bytes,local_path) VALUES(?,?,?,?,?)",
+                                  (sha, path.name, member, len(data), str(path)))
+        self.collector.db.commit()
+        self.assertEqual(collect.recovered_bytes(sha=sha), data)
+        self.collector.db.execute("PRAGMA cache_size=1")
+        self.collector.db.execute("INSERT INTO source_state VALUES(?,?)", ("large", "x" * 100000))
+        self.assertEqual(collect.recovered_bytes(sha=sha), data)
+        self.collector.db.rollback()
 
 
 if __name__ == "__main__":

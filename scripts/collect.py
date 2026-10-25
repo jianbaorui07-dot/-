@@ -18,6 +18,7 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "Jianbaorui-Design-Archive/1.0 (+https://github.com/" + REPO + ")"})
 HF_FILE_INFO = {}
 RECOVERY_TARS = collections.OrderedDict()
+RECOVERY_INDEX = None
 for directory in (WORK, STATE, CAT):
     directory.mkdir(parents=True, exist_ok=True)
 
@@ -141,13 +142,20 @@ def file_item(identity, path, data, metadata=None, cursor=None, role=None):
             "cursor": cursor}
 
 def recovered_bytes(*, sha=None, size=None, crc32=None):
+    global RECOVERY_INDEX
     database = STATE / "dedup.sqlite"
     if not database.exists(): return None
-    with sqlite3.connect(database) as db:
-        if sha:
-            row = db.execute("SELECT member,local_path FROM recovered_assets WHERE sha=?", (sha,)).fetchone()
-        else:
-            row = db.execute("SELECT member,local_path FROM recovered_assets WHERE bytes=? AND crc32=?", (size, crc32)).fetchone()
+    if RECOVERY_INDEX is None:
+        db = sqlite3.connect(database)
+        try:
+            rows = db.execute("SELECT sha,bytes,crc32,member,local_path FROM recovered_assets").fetchall()
+        finally:
+            db.close()
+        RECOVERY_INDEX = {}
+        for digest, length, crc, member, local in rows:
+            RECOVERY_INDEX[digest] = (member, local)
+            RECOVERY_INDEX[(length, crc)] = (member, local)
+    row = RECOVERY_INDEX.get(sha if sha else (size, crc32))
     if not row or not row[1] or not Path(row[1]).exists(): return None
     member, local = row
     if local not in RECOVERY_TARS:
@@ -564,6 +572,13 @@ def publish():
              "GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Releases 大文件上传入口返回 HTTP 401，因此新增资料分为不超过 32 MiB 的块，保存在同仓库独立的 corpus-data 分支；catalog/packages 保存分块顺序、字节数和 SHA-256。未增加其他存储服务或凭据。", "",
              "图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。", "",
              "原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。", ""]
+    derived = CAT / "derived/lica-summary.json"
+    if derived.exists():
+        detail = json.loads(derived.read_text())
+        rows += ["## 设计结构整理", "",
+                 "已按同一设计关联 %s 套 LICA 的成图／视频、布局和注释，覆盖 %s 个用途分类。" % (format(detail["linked_designs"], ","), len(detail["categories"])), "",
+                 "[逐设计结构化记录](catalog/derived/lica-designs.jsonl) · [实际关联统计](catalog/derived/lica-summary.json)", "",
+                 "保留设计意图、审美说明、字体、颜色、文字位置和元素数量。说明来自上游发布者，布局参数从原文件提取；本轮完成素材和结构整理，尚未训练模型。", ""]
     (ROOT / "README.md").write_text("\n".join(rows), encoding="utf-8")
     command(["git", "config", "user.name", "Design Archive"])
     command(["git", "config", "user.email", "design-archive@users.noreply.github.com"])
