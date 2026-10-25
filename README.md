@@ -8,15 +8,15 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 28,007 |
+| 去重后的文件 | 28,003 |
 | 去重后的位图文件 | 6,461 |
-| 矢量文件 | 12,708 |
+| 矢量文件 | 12,704 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 651 |
 | 已合并的重复引用 | 765 |
-| 实际资料体积 | 3566.27 MiB |
+| 实际资料体积 | 3566.26 MiB |
 
-[实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
+[实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [图片预览](previews/) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
 文件数不等于独立设计项目数；不同来源的图像、布局、标注与变体保持关联。模板样本、生产素材、技术质量数据和精选审美案例分别标明用途。
 
@@ -27,7 +27,7 @@
 | graphic-design/layered-layouts | [LICA 分层设计与审美说明](catalog/graphic-design/layered-layouts/lica.jsonl) | complete | 1011 | 0 | 3446 |
 | aesthetics/designer-preferences | [TASTE 职业设计师审美偏好](catalog/aesthetics/designer-preferences/taste.jsonl) | complete | 644 | 0 | 651 |
 | illustration/hand-drawn | [Open Doodles 手绘插画](catalog/illustration/hand-drawn/open-doodles.jsonl) | complete | 0 | 33 | 33 |
-| illustration/characters | [Open Peeps 人物插画](catalog/illustration/characters/open-peeps.jsonl) | complete | 0 | 113 | 113 |
+| illustration/characters | [Open Peeps 人物插画](catalog/illustration/characters/open-peeps.jsonl) | complete | 0 | 109 | 109 |
 | color-design/interface-palettes | [Radix 明暗配色系统](catalog/color-design/interface-palettes/radix-colors.jsonl) | complete | 0 | 0 | 7 |
 | graphic-design/layout-templates | [Crello 排版与设计结构](catalog/graphic-design/layout-templates/crello.jsonl) | in_progress | 596 | 0 | 55 |
 | production-assets/models-materials-hdri | [Poly Haven 三维材质与照明](catalog/production-assets/models-materials-hdri/polyhaven.jsonl) | in_progress | 169 | 0 | 169 |
@@ -68,7 +68,7 @@
 ```sh
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
-COLLECTION_SOURCES=lica,taste .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 12
+COLLECTION_SOURCES=all .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 3
 ```
 
 GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Releases 大文件上传入口返回 HTTP 401，因此新增资料分为不超过 32 MiB 的块，保存在同仓库独立的 corpus-data 分支；catalog/packages 保存分块顺序、字节数和 SHA-256。未增加其他存储服务或凭据。
@@ -84,3 +84,11 @@ GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Rel
 [逐设计结构化记录](catalog/derived/lica-designs.jsonl) · [实际关联统计](catalog/derived/lica-summary.json)
 
 保留设计意图、审美说明、字体、颜色、文字位置和元素数量。说明来自上游发布者，布局参数从原文件提取；本轮完成素材和结构整理，尚未训练模型。
+
+## 最近完成的完整校验
+
+已校验快照：28,003 个去重文件，32 个资料包，0 个错误。时间：2026-10-25T10:09:31.642282+00:00。后续新增内容不计入这次校验快照。
+
+[逐文件与分包校验报告](catalog/verification.json)
+
+来源状态 complete 表示该来源当前选定范围已收完；in_progress 表示保留游标、可继续分批获取，不表示存在常驻采集进程。
