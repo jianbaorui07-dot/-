@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 6,984 |
+| 去重后的文件 | 14,687 |
 | 去重后的位图文件 | 2,420 |
-| 矢量文件 | 146 |
+| 矢量文件 | 5,193 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 651 |
-| 已合并的重复引用 | 181 |
-| 实际资料体积 | 2817.57 MiB |
+| 已合并的重复引用 | 414 |
+| 实际资料体积 | 2824.84 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -32,7 +32,7 @@
 | graphic-design/layout-templates | [Crello 排版与设计结构](catalog/graphic-design/layout-templates/crello.jsonl) | in_progress | 596 | 0 | 55 |
 | production-assets/models-materials-hdri | [Poly Haven 三维材质与照明](catalog/production-assets/models-materials-hdri/polyhaven.jsonl) | in_progress | 169 | 0 | 169 |
 | typography/font-families | [Google Fonts 字体与设计者资料](catalog/typography/font-families/google-fonts.jsonl) | in_progress | 0 | 651 | 1742 |
-| interface-design/icons | Fluent 界面图标设计 | queued | 0 | 0 | 0 |
+| interface-design/icons | [Fluent 界面图标设计](catalog/interface-design/icons/fluent-icons.jsonl) | complete | 0 | 5047 | 7936 |
 | illustration/editorial-icons | OpenMoji 编辑插画图标 | queued | 0 | 0 | 0 |
 | illustration/emoji-character-style | Fluent 彩色与三维角色风格 | queued | 0 | 0 | 0 |
 | aesthetics/personalized-ratings | PAMELA 个人审美评分 | queued | 0 | 0 | 0 |
