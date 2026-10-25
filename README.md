@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 37,412 |
-| 去重后的位图文件 | 13,790 |
+| 去重后的文件 | 41,627 |
+| 去重后的位图文件 | 15,195 |
 | 矢量文件 | 12,704 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 651 |
 | 已合并的重复引用 | 1,067 |
-| 实际资料体积 | 4362.63 MiB |
+| 实际资料体积 | 4407.70 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [图片预览](previews/) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -30,7 +30,7 @@
 | illustration/characters | [Open Peeps 人物插画](catalog/illustration/characters/open-peeps.jsonl) | complete | 0 | 109 | 109 |
 | color-design/interface-palettes | [Radix 明暗配色系统](catalog/color-design/interface-palettes/radix-colors.jsonl) | complete | 0 | 0 | 7 |
 | graphic-design/layout-templates | [Crello 排版与设计结构](catalog/graphic-design/layout-templates/crello.jsonl) | in_progress | 5317 | 0 | 494 |
-| production-assets/models-materials-hdri | [Poly Haven 三维材质与照明](catalog/production-assets/models-materials-hdri/polyhaven.jsonl) | in_progress | 982 | 0 | 982 |
+| production-assets/models-materials-hdri | [Poly Haven 三维材质与照明](catalog/production-assets/models-materials-hdri/polyhaven.jsonl) | complete | 2387 | 0 | 2387 |
 | typography/font-families | [Google Fonts 字体与设计者资料](catalog/typography/font-families/google-fonts.jsonl) | in_progress | 0 | 651 | 1742 |
 | interface-design/icons | [Fluent 界面图标设计](catalog/interface-design/icons/fluent-icons.jsonl) | complete | 0 | 5047 | 7936 |
 | illustration/editorial-icons | [OpenMoji 编辑插画图标](catalog/illustration/editorial-icons/openmoji.jsonl) | complete | 0 | 4370 | 4568 |
@@ -87,7 +87,7 @@ GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Rel
 
 ## 最近完成的完整校验
 
-已校验快照：28,003 个去重文件，32 个资料包，0 个错误。时间：2026-10-25T10:09:31.642282+00:00。后续新增内容不计入这次校验快照。
+已校验快照：37,412 个去重文件，39 个资料包，0 个错误。时间：2026-10-25T10:35:34.809775+00:00。后续新增内容不计入这次校验快照。
 
 [逐文件与分包校验报告](catalog/verification.json)
 
