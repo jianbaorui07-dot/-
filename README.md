@@ -25,7 +25,7 @@
 | 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |
 |---|---|---|---:|---:|---:|
 | graphic-design/layered-layouts | LICA 分层设计与审美说明 | retry_pending | 0 | 0 | 0 |
-| aesthetics/designer-preferences | TASTE 职业设计师审美偏好 | queued | 0 | 0 | 0 |
+| aesthetics/designer-preferences | TASTE 职业设计师审美偏好 | retry_pending | 0 | 0 | 0 |
 | illustration/hand-drawn | Open Doodles 手绘插画 | queued | 0 | 0 | 0 |
 | illustration/characters | Open Peeps 人物插画 | queued | 0 | 0 | 0 |
 | color-design/interface-palettes | Radix 明暗配色系统 | queued | 0 | 0 | 0 |
