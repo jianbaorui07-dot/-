@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 4,097 |
+| 去重后的文件 | 4,101 |
 | 去重后的位图文件 | 1,655 |
 | 矢量文件 | 0 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 0 |
 | 已合并的重复引用 | 0 |
-| 实际资料体积 | 2515.56 MiB |
+| 实际资料体积 | 2532.33 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -41,7 +41,7 @@
 | aesthetics/curated-generated-style | Lunara 筛选风格图与描述 | queued | 0 | 0 | 0 |
 | aesthetics/style-variation-studies | Lunara 风格变化关系 | queued | 0 | 0 | 0 |
 | art-design-reference/open-museum | Cleveland 公版艺术与装饰设计 | queued | 0 | 0 | 0 |
-| graphic-design/intent-annotations | OpenCOLE 设计意图与描述 | retry_pending | 0 | 0 | 0 |
+| graphic-design/intent-annotations | [OpenCOLE 设计意图与描述](catalog/graphic-design/intent-annotations/opencole.jsonl) | complete | 0 | 0 | 4 |
 | graphic-design/chinese-commercial-posters | PKU 中文商业海报 | application_required | 0 | 0 | 0 |
 | graphic-design/chinese-ecommerce | CGL 中文电商海报 | license_review | 0 | 0 | 0 |
 | aesthetics/photographic-composition | CADB 摄影构图标注 | license_review | 0 | 0 | 0 |

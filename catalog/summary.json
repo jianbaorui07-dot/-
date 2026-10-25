@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-10-25T09:55:33.426275+00:00",
+  "updated_at": "2026-10-25T09:55:35.343448+00:00",
   "scope": "ongoing_multi_domain_collection",
   "overall_complete": false,
   "totals": {
-    "records": 4097,
-    "unique_files": 4097,
+    "records": 4101,
+    "unique_files": 4101,
     "images": 1655,
     "vectors": 0,
     "native_files": 0,
     "videos": 137,
     "duplicate_references": 0,
-    "bytes": 2637752200
+    "bytes": 2655341910
   },
   "sources": {
     "lica": {
@@ -29,18 +29,20 @@
     },
     "opencole": {
       "id": "opencole",
-      "status": "retry_pending",
-      "cursor": null,
-      "records": 0,
-      "unique_files": 0,
+      "status": "complete",
+      "cursor": {
+        "file": 4,
+        "entry": 0
+      },
+      "records": 4,
+      "unique_files": 4,
       "duplicate_references": 0,
       "images": 0,
       "vectors": 0,
       "native_files": 0,
       "videos": 0,
-      "bytes": 0,
-      "last_error": "Upload failed; checkpoint unchanged: command failed: gh release upload: HTTP 401: Bad credentials (https://uploads.github.com/repos/jianbaorui07-dot/-/releases/423284915/assets?label=&name=opencole-20261025093832-001.tar)\nTry authenticating with:  gh auth login\n",
-      "updated_at": "2026-10-25T09:48:49.583582+00:00"
+      "bytes": 17589710,
+      "updated_at": "2026-10-25T09:55:35.330457+00:00"
     },
     "taste": {
       "id": "taste",
