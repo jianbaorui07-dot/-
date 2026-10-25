@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 36,895 |
-| 去重后的位图文件 | 13,288 |
+| 去重后的文件 | 37,382 |
+| 去重后的位图文件 | 13,775 |
 | 矢量文件 | 12,704 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 651 |
-| 已合并的重复引用 | 1,050 |
-| 实际资料体积 | 4151.74 MiB |
+| 已合并的重复引用 | 1,052 |
+| 实际资料体积 | 4359.71 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [图片预览](previews/) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -37,7 +37,7 @@
 | illustration/emoji-character-style | [Fluent 彩色与三维角色风格](catalog/illustration/emoji-character-style/fluent-emoji.jsonl) | complete | 3144 | 3145 | 7887 |
 | aesthetics/personalized-ratings | [PAMELA 个人审美评分](catalog/aesthetics/personalized-ratings/pamela.jsonl) | in_progress | 201 | 0 | 207 |
 | aesthetics/human-critique | [AesMMIT 人类审美评论](catalog/aesthetics/human-critique/aesmmit.jsonl) | in_progress | 1385 | 0 | 1388 |
-| aesthetics/text-image-preferences | [ImageReward 人类图文偏好](catalog/aesthetics/text-image-preferences/imagereward.jsonl) | in_progress | 279 | 0 | 281 |
+| aesthetics/text-image-preferences | [ImageReward 人类图文偏好](catalog/aesthetics/text-image-preferences/imagereward.jsonl) | in_progress | 766 | 0 | 770 |
 | aesthetics/curated-generated-style | [Lunara 筛选风格图与描述](catalog/aesthetics/curated-generated-style/lunara.jsonl) | in_progress | 1 | 0 | 1 |
 | aesthetics/style-variation-studies | [Lunara 风格变化关系](catalog/aesthetics/style-variation-studies/lunara-variations.jsonl) | in_progress | 154 | 0 | 154 |
 | art-design-reference/open-museum | [Cleveland 公版艺术与装饰设计](catalog/art-design-reference/open-museum/cleveland.jsonl) | in_progress | 170 | 0 | 170 |
