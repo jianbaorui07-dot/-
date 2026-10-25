@@ -1,6 +1,6 @@
 # 审美与设计资料库
 
-实际资料在远端采集、分类和去重后导入本仓库。原始图片、矢量、原生文件和标注分包保存在同一仓库的 Releases；分类目录保存逐文件索引、来源和许可，previews 提供实际图片预览。
+实际资料在独立 Codex 云环境采集、分类和去重后导入本仓库。原始图片、矢量、原生文件和标注分包保存在同一仓库的 corpus-data 资料分支；原有 Releases 包继续保留。分类目录保存逐文件索引、来源和许可，previews 提供实际图片预览。
 
 **范围：持续覆盖平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。当前仍在采集，不将来源清单或论文规模当成已入库数量。**
 
@@ -8,15 +8,15 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 0 |
-| 去重后的位图文件 | 0 |
+| 去重后的文件 | 848 |
+| 去重后的位图文件 | 728 |
 | 矢量文件 | 0 |
-| 视频文件 | 0 |
+| 视频文件 | 118 |
 | 三维／字体等原生文件 | 0 |
 | 已合并的重复引用 | 0 |
-| 实际资料体积 | 0.00 MiB |
+| 实际资料体积 | 764.61 MiB |
 
-[实际资料包](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
+[实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
 文件数不等于独立设计项目数；不同来源的图像、布局、标注与变体保持关联。模板样本、生产素材、技术质量数据和精选审美案例分别标明用途。
 
@@ -24,7 +24,7 @@
 
 | 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |
 |---|---|---|---:|---:|---:|
-| graphic-design/layered-layouts | LICA 分层设计与审美说明 | retry_pending | 0 | 0 | 0 |
+| graphic-design/layered-layouts | [LICA 分层设计与审美说明](catalog/graphic-design/layered-layouts/lica.jsonl) | retry_pending | 728 | 0 | 848 |
 | aesthetics/designer-preferences | TASTE 职业设计师审美偏好 | retry_pending | 0 | 0 | 0 |
 | illustration/hand-drawn | Open Doodles 手绘插画 | queued | 0 | 0 | 0 |
 | illustration/characters | Open Peeps 人物插画 | queued | 0 | 0 | 0 |
@@ -53,7 +53,7 @@
 ## 使用与还原
 
 1. 从分类 JSONL 找到目标记录及 assets。
-2. 下载对应 archive，按 member 路径取出实际文件；source_path 保留原来源的文件关系。
+2. 用 `.venv/bin/python scripts/restore_archive.py ARCHIVE.tar` 还原对应 archive，再按 member 路径取出实际文件；source_path 保留原来源的文件关系。还原脚本会核对每个分块和整包的 SHA-256。
 3. metadata 和原始标注保留设计意图、字体、坐标、作者或评分信息，实际包含字段以各来源为准。
 4. 查看来源自己的许可。仓库内容保留上游不同许可，未用一个统一许可证覆盖所有作品。
 
@@ -71,6 +71,8 @@ python -m venv .venv
 COLLECTION_SOURCES=lica,taste .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 12
 ```
 
-GitHub 读写沿用环境提供的凭据。图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。
+GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Releases 大文件上传入口返回 HTTP 401，因此新增资料分为不超过 32 MiB 的块，保存在同仓库独立的 corpus-data 分支；catalog/packages 保存分块顺序、字节数和 SHA-256。未增加其他存储服务或凭据。
+
+图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。
 
 原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。

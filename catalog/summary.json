@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-10-25T09:48:50.679953+00:00",
+  "updated_at": "2026-10-25T09:50:26.539750+00:00",
   "scope": "ongoing_multi_domain_collection",
   "overall_complete": false,
   "totals": {
-    "records": 0,
-    "unique_files": 0,
-    "images": 0,
+    "records": 848,
+    "unique_files": 848,
+    "images": 728,
     "vectors": 0,
     "native_files": 0,
-    "videos": 0,
+    "videos": 118,
     "duplicate_references": 0,
-    "bytes": 0
+    "bytes": 801751800
   },
   "sources": {
     "lica": {
       "id": "lica",
       "status": "retry_pending",
-      "cursor": null,
-      "records": 0,
-      "unique_files": 0,
+      "cursor": 848,
+      "records": 848,
+      "unique_files": 848,
       "duplicate_references": 0,
-      "images": 0,
+      "images": 728,
       "vectors": 0,
       "native_files": 0,
-      "videos": 0,
-      "bytes": 0,
-      "last_error": "Upload failed; checkpoint unchanged: command failed: gh release upload: HTTP 401: Bad credentials (https://uploads.github.com/repos/jianbaorui07-dot/-/releases/423284915/assets?label=&name=lica-20261025093832-001.tar)\nTry authenticating with:  gh auth login\n",
-      "updated_at": "2026-10-25T09:40:39.476849+00:00"
+      "videos": 118,
+      "bytes": 801751800,
+      "last_error": "OperationalError: database is locked",
+      "updated_at": "2026-10-25T09:50:26.528381+00:00"
     },
     "opencole": {
       "id": "opencole",
@@ -59,5 +59,6 @@
       "updated_at": "2026-10-25T09:48:42.151743+00:00"
     }
   },
-  "release_url": "https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1"
+  "release_url": "https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1",
+  "data_branch_url": "https://github.com/jianbaorui07-dot/-/tree/corpus-data"
 }
