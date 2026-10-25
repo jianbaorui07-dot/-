@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 5,412 |
+| 去重后的文件 | 6,984 |
 | 去重后的位图文件 | 2,420 |
 | 矢量文件 | 146 |
 | 视频文件 | 137 |
-| 三维／字体等原生文件 | 0 |
-| 已合并的重复引用 | 11 |
-| 实际资料体积 | 2588.00 MiB |
+| 三维／字体等原生文件 | 651 |
+| 已合并的重复引用 | 181 |
+| 实际资料体积 | 2817.57 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -31,7 +31,7 @@
 | color-design/interface-palettes | [Radix 明暗配色系统](catalog/color-design/interface-palettes/radix-colors.jsonl) | complete | 0 | 0 | 7 |
 | graphic-design/layout-templates | [Crello 排版与设计结构](catalog/graphic-design/layout-templates/crello.jsonl) | in_progress | 596 | 0 | 55 |
 | production-assets/models-materials-hdri | [Poly Haven 三维材质与照明](catalog/production-assets/models-materials-hdri/polyhaven.jsonl) | in_progress | 169 | 0 | 169 |
-| typography/font-families | Google Fonts 字体与设计者资料 | queued | 0 | 0 | 0 |
+| typography/font-families | [Google Fonts 字体与设计者资料](catalog/typography/font-families/google-fonts.jsonl) | in_progress | 0 | 651 | 1742 |
 | interface-design/icons | Fluent 界面图标设计 | queued | 0 | 0 | 0 |
 | illustration/editorial-icons | OpenMoji 编辑插画图标 | queued | 0 | 0 | 0 |
 | illustration/emoji-character-style | Fluent 彩色与三维角色风格 | queued | 0 | 0 | 0 |
