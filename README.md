@@ -1,7 +1,76 @@
 # 审美与设计资料库
 
-面向平面设计、字体排版、品牌包装、界面、摄影、三维产品、建筑空间、动效与审美评价的持续收集库。
+实际资料在远端采集、分类和去重后导入本仓库。原始图片、矢量、原生文件和标注分包保存在同一仓库的 Releases；分类目录保存逐文件索引、来源和许可，previews 提供实际图片预览。
 
-资料按用途分类，保留来源、作者、许可与设计结构；图片进行内容与视觉近似去重。分类索引和浏览预览保存在主分支，较大的实际资料包保存在本仓库 Releases。
+**范围：持续覆盖平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。当前仍在采集，不将来源清单或论文规模当成已入库数量。**
 
-采集在远端运行。实际导入数量以生成后的目录和运行结果为准。
+## 实际入库
+
+| 指标 | 数量 |
+|---|---:|
+| 去重后的文件 | 0 |
+| 去重后的位图文件 | 0 |
+| 矢量文件 | 0 |
+| 视频文件 | 0 |
+| 三维／字体等原生文件 | 0 |
+| 已合并的重复引用 | 0 |
+| 实际资料体积 | 0.00 MiB |
+
+[实际资料包](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
+
+文件数不等于独立设计项目数；不同来源的图像、布局、标注与变体保持关联。模板样本、生产素材、技术质量数据和精选审美案例分别标明用途。
+
+## 分类与进度
+
+| 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |
+|---|---|---|---:|---:|---:|
+| graphic-design/layered-layouts | LICA 分层设计与审美说明 | retry_pending | 0 | 0 | 0 |
+| aesthetics/designer-preferences | TASTE 职业设计师审美偏好 | queued | 0 | 0 | 0 |
+| illustration/hand-drawn | Open Doodles 手绘插画 | queued | 0 | 0 | 0 |
+| illustration/characters | Open Peeps 人物插画 | queued | 0 | 0 | 0 |
+| color-design/interface-palettes | Radix 明暗配色系统 | queued | 0 | 0 | 0 |
+| graphic-design/layout-templates | Crello 排版与设计结构 | queued | 0 | 0 | 0 |
+| production-assets/models-materials-hdri | Poly Haven 三维材质与照明 | queued | 0 | 0 | 0 |
+| typography/font-families | Google Fonts 字体与设计者资料 | queued | 0 | 0 | 0 |
+| interface-design/icons | Fluent 界面图标设计 | queued | 0 | 0 | 0 |
+| illustration/editorial-icons | OpenMoji 编辑插画图标 | queued | 0 | 0 | 0 |
+| illustration/emoji-character-style | Fluent 彩色与三维角色风格 | queued | 0 | 0 | 0 |
+| aesthetics/personalized-ratings | PAMELA 个人审美评分 | queued | 0 | 0 | 0 |
+| aesthetics/human-critique | AesMMIT 人类审美评论 | queued | 0 | 0 | 0 |
+| aesthetics/text-image-preferences | ImageReward 人类图文偏好 | queued | 0 | 0 | 0 |
+| aesthetics/curated-generated-style | Lunara 筛选风格图与描述 | queued | 0 | 0 | 0 |
+| aesthetics/style-variation-studies | Lunara 风格变化关系 | queued | 0 | 0 | 0 |
+| art-design-reference/open-museum | Cleveland 公版艺术与装饰设计 | queued | 0 | 0 | 0 |
+| graphic-design/intent-annotations | OpenCOLE 设计意图与描述 | queued | 0 | 0 | 0 |
+| graphic-design/chinese-commercial-posters | PKU 中文商业海报 | application_required | 0 | 0 | 0 |
+| graphic-design/chinese-ecommerce | CGL 中文电商海报 | license_review | 0 | 0 | 0 |
+| aesthetics/photographic-composition | CADB 摄影构图标注 | license_review | 0 | 0 | 0 |
+| aesthetics/localized-feedback | RichHF 问题区域与人类反馈 | license_review | 0 | 0 | 0 |
+| aesthetics/text-image-preferences | Pick-a-Pic 图像偏好 | access_pending | 0 | 0 | 0 |
+| aesthetics/art-personalization | LAPIS 艺术品个人审美 | reference_only | 0 | 0 | 0 |
+| editorial-design/magazines | Magazine 杂志版式 | license_review | 0 | 0 | 0 |
+
+## 使用与还原
+
+1. 从分类 JSONL 找到目标记录及 assets。
+2. 下载对应 archive，按 member 路径取出实际文件；source_path 保留原来源的文件关系。
+3. metadata 和原始标注保留设计意图、字体、坐标、作者或评分信息，实际包含字段以各来源为准。
+4. 查看来源自己的许可。仓库内容保留上游不同许可，未用一个统一许可证覆盖所有作品。
+
+## 去重方式
+
+按文件内容与解码后的规范化像素合并完全重复，所有引用指向同一份实际文件。保留感知哈希供相似设计聚类；不同题材、配色、语义或设计语言不会仅因缩略图相似而被删除。
+
+## 远端接续
+
+当前采集在本任务的独立 Codex 云环境 `/workspace/-` 运行，不关联其他服务器，不占用用户本机。state 中的游标和 SQLite 保存已上传资料的进度。
+
+```sh
+python -m venv .venv
+.venv/bin/pip install -r requirements.txt
+COLLECTION_SOURCES=lica,taste .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 12
+```
+
+GitHub 读写沿用环境提供的凭据。图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。
+
+原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。
