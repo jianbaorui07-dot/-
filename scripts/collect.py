@@ -626,6 +626,7 @@ def publish():
              "```sh", "python -m venv .venv", ".venv/bin/pip install -r requirements.txt", "COLLECTION_SOURCES=all .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 3", "```", "",
              "GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Releases 大文件上传入口返回 HTTP 401，因此新增资料分为不超过 32 MiB 的块，保存在同仓库独立的 corpus-data 分支；catalog/packages 保存分块顺序、字节数和 SHA-256。未增加其他存储服务或凭据。", "",
              "图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。", "",
+             "恢复数据库以压缩快照分块保存，state/checkpoint.json 指向可校验的远端副本；新云环境会自动恢复。分类索引达到 16 MiB 后拆成 JSONL 分片，index.json 保存每片记录数、字节数和校验值。", "",
              "原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。", ""]
     derived = CAT / "derived/lica-summary.json"
     if derived.exists():
@@ -648,6 +649,12 @@ def publish():
                  "已校验快照：%s 个去重文件，%s 个资料包，%s 个错误。时间：%s。后续新增内容不计入这次校验快照。" % (format(checked["unique_files"], ","), checked["referenced_packages"], len(checked["errors"]), checked["verified_at"]), "",
                  "[逐文件与分包校验报告](catalog/verification.json)", "",
                  "来源状态 complete 表示该来源当前选定范围已收完；in_progress 表示保留游标、可继续分批获取，不表示存在常驻采集进程。", ""]
+    continuation = CAT / "continuation.json"
+    if continuation.exists():
+        rows += ["## 全量接续与归档方式", "",
+                 "[当前验收、未收全来源和归档问题](catalog/continuation.json)", "",
+                 "同库 Git 资料分支的写入已验证可用；原计划的 Releases 大文件上传返回 HTTP 401。五个尚未收全数据源的发布文件合计约 58.8 GB，包含已收集部分与打包开销。后续全量原文件需要明确选择继续放入 Git 资料分支，或修复同库 Releases 上传授权。", "",
+                 "GitHub 官方建议仓库 .git 体积保持在 10 GB 内；这是推荐值。当前 100 MB 单对象限制由分块处理规避。", ""]
     (ROOT / "README.md").write_text("\n".join(rows), encoding="utf-8")
     command(["git", "config", "user.name", "Design Archive"])
     command(["git", "config", "user.email", "design-archive@users.noreply.github.com"])

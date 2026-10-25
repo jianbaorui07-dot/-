@@ -1,0 +1,196 @@
+{
+  "updated_at": "2026-10-25T11:13:40.683171+00:00",
+  "phase": "verified_checkpoint_ready",
+  "active_collection_processes": 0,
+  "completed_source_scopes": [
+    "openmoji",
+    "open-peeps",
+    "fluent-emoji",
+    "lica",
+    "pamela",
+    "opencole",
+    "radix-colors",
+    "fluent-icons",
+    "polyhaven",
+    "taste",
+    "open-doodles"
+  ],
+  "partially_imported_sources": [
+    {
+      "id": "cleveland",
+      "records": 170,
+      "cursor": 170
+    },
+    {
+      "id": "lunara-variations",
+      "records": 169,
+      "cursor": {
+        "file": 1,
+        "row": 1
+      }
+    },
+    {
+      "id": "google-fonts",
+      "records": 1742,
+      "cursor": 1742
+    },
+    {
+      "id": "aesmmit",
+      "records": 1388,
+      "cursor": {
+        "file": 2,
+        "entry": 1386
+      }
+    },
+    {
+      "id": "crello",
+      "records": 494,
+      "cursor": {
+        "file": 1,
+        "row": 1
+      }
+    },
+    {
+      "id": "imagereward",
+      "records": 770,
+      "cursor": {
+        "file": 1,
+        "entry": 769
+      }
+    },
+    {
+      "id": "lunara",
+      "records": 1,
+      "cursor": {
+        "file": 0,
+        "row": 1
+      }
+    }
+  ],
+  "restricted_sources": [
+    {
+      "id": "pku-posterlayout",
+      "status": "application_required",
+      "license": "Release Agreement required",
+      "source_url": "https://github.com/PKU-ICST-MIPL/PosterLayout-CVPR2023"
+    },
+    {
+      "id": "cgl",
+      "status": "license_review",
+      "license": "Publisher terms not yet verified",
+      "source_url": "https://github.com/minzhouGithub/CGL-GAN"
+    },
+    {
+      "id": "cadb",
+      "status": "license_review",
+      "license": "Code MIT; upstream AADB image scope research-only",
+      "source_url": "https://github.com/bcmi/Image-Composition-Assessment-Dataset-CADB"
+    },
+    {
+      "id": "richhf",
+      "status": "license_review",
+      "license": "Data license not found in checked repository",
+      "source_url": "https://github.com/google-research-datasets/richhf-18k"
+    },
+    {
+      "id": "pickapic",
+      "status": "access_pending",
+      "license": "Data scope requires current publisher access",
+      "source_url": "https://github.com/yuvalkirstain/PickScore"
+    },
+    {
+      "id": "lapis",
+      "status": "reference_only",
+      "license": "CC-BY-NC",
+      "source_url": "https://github.com/Anne-SofieMaerten/LAPIS"
+    },
+    {
+      "id": "magazine",
+      "status": "license_review",
+      "license": "Noncommercial research terms in loader; underlying rights need verification",
+      "source_url": "https://xtqiao.com/projects/content_aware_layout/"
+    }
+  ],
+  "verified_materials": {
+    "packages": 50,
+    "unique_files": 46503,
+    "bytes": 6767486902,
+    "errors": []
+  },
+  "linked_designs": {
+    "lica": 1148,
+    "crello": 494,
+    "crello_with_intent_and_description": 493,
+    "human_visual_review": "not_performed",
+    "model_training": "not_performed"
+  },
+  "checkpoint_recovery": {
+    "remote_restore_verified": true,
+    "assets": 46503,
+    "records": 36845
+  },
+  "storage": {
+    "release_upload": {
+      "state": "authentication_failed",
+      "observed_http_status": 401,
+      "host": "uploads.github.com",
+      "repository": "jianbaorui07-dot/-",
+      "review_needed": "Cloud environment credential forwarding or a separately configured release-upload credential"
+    },
+    "git_database_api": {
+      "state": "verified_working",
+      "tested_blob_bytes": 33554432,
+      "temporary_material_branch": "corpus-data"
+    },
+    "repository_size_observation_kib": 5896098,
+    "github_guidance": {
+      "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits",
+      "recommended_on_disk_gb": 10,
+      "enforced_single_object_mb": 100,
+      "repository_10gb_is_recommendation": true
+    },
+    "five_incomplete_dataset_published_file_bytes": 58816880803,
+    "size_scope": "Published source-file sizes, including already imported portions and packaging; not a deduplicated remaining-byte estimate.",
+    "datasets": [
+      {
+        "id": "crello",
+        "revision": "7997e2f434ee4aa73cf4cdf22c5954cb175872e1",
+        "source_files": 38,
+        "source_bytes": 18207073052,
+        "state": "in_progress"
+      },
+      {
+        "id": "aesmmit",
+        "revision": "0851a2959be65870257d9ddb1a653e0d1ab621dc",
+        "source_files": 3,
+        "source_bytes": 11700509939,
+        "state": "in_progress"
+      },
+      {
+        "id": "imagereward",
+        "revision": "c493721e19e296eb615420036f2a2eed08412bb4",
+        "source_files": 40,
+        "source_bytes": 23711707200,
+        "state": "in_progress"
+      },
+      {
+        "id": "lunara",
+        "revision": "851305085843a2b2d96ea0d44904bc54a670c5f4",
+        "source_files": 6,
+        "source_bytes": 2970387971,
+        "state": "in_progress"
+      },
+      {
+        "id": "lunara-variations",
+        "revision": "a56b15cdd5ef3cf236f3afd7badacfdc15d41003",
+        "source_files": 17,
+        "source_bytes": 2227202641,
+        "state": "in_progress"
+      }
+    ],
+    "continuation_options": [
+      "Restore uploads to the existing repository Releases for bulk original files",
+      "Explicitly continue storing the full originals as Git objects in corpus-data"
+    ]
+  }
+}
