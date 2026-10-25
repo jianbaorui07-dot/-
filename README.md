@@ -1,8 +1,8 @@
 # 审美与设计资料库
 
-实际资料在独立 Codex 云环境采集、分类和去重后导入本仓库。原始图片、矢量、原生文件和标注分包保存在同一仓库的 corpus-data 资料分支；原有 Releases 包继续保留。分类目录保存逐文件索引、来源和许可，previews 提供实际图片预览。
+实际资料在独立 Codex 云环境采集、分类和去重后导入本仓库。存量原始文件分包位于同库 corpus-data 资料分支及 Releases；各包位置以分类索引和 catalog/packages 为准。后续原文件已选择同库 Releases，上传认证状态见修复计划。分类目录保留来源与许可，previews 提供实际图片预览。
 
-**范围：持续覆盖平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。当前仍在采集，不将来源清单或论文规模当成已入库数量。**
+**范围：平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。来源清单或论文规模不作为已入库数量；来源状态不作为后台进程正在执行的证据。**
 
 ## 实际入库
 
@@ -65,13 +65,15 @@
 
 当前采集在本任务的独立 Codex 云环境 `/workspace/-` 运行，不关联其他服务器，不占用用户本机。state 中的游标和 SQLite 保存已上传资料的进度。
 
+先完成云环境上传身份配置审阅和真实小包的上传／读回 SHA-256 验证，再启用接续。release_upload_enabled=false 时，采集命令会在读取新资料前停止。
+
 ```sh
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
-COLLECTION_SOURCES=all .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 3
+COLLECTION_STORAGE=releases COLLECTION_SOURCES=all .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 3
 ```
 
-GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Releases 大文件上传入口返回 HTTP 401，因此新增资料分为不超过 32 MiB 的块，保存在同仓库独立的 corpus-data 分支；catalog/packages 保存分块顺序、字节数和 SHA-256。未增加其他存储服务或凭据。
+GitHub 普通 API 与资料分支写入已验证可用，Releases 上传主机曾返回 HTTP 401 Bad credentials；不能据此认定仓库权限不足。现有 Git 分块包保留，不迁移或重复上传。
 
 图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。
 
@@ -107,6 +109,10 @@ GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Rel
 
 [当前验收、未收全来源和归档问题](catalog/continuation.json)
 
-同库 Git 资料分支的写入已验证可用；原计划的 Releases 大文件上传返回 HTTP 401。五个尚未收全数据源的发布文件合计约 58.8 GB，包含已收集部分与打包开销。后续全量原文件需要明确选择继续放入 Git 资料分支，或修复同库 Releases 上传授权。
+用户已选择修复同库 Releases 上传授权。普通 GitHub API 可用；上传主机的认证与实测进度见修复计划。五个未收全来源的发布文件总量约 58.8 GB，包含已收集部分与打包开销。
+
+[最小配置审阅与恢复计划](intake/release-upload-review.json) · [历史 Release 资产盘点](catalog/legacy-release-inventory.json)
+
+历史 Release 有五个 LICA 包，仅一个被当前正式清单引用。另四个只核对了元数据，未纳入已验收包数，保持原样。
 
 GitHub 官方建议仓库 .git 体积保持在 10 GB 内；这是推荐值。当前 100 MB 单对象限制由分块处理规避。
