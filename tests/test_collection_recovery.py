@@ -5,6 +5,7 @@ import unittest
 import io
 import tarfile
 import hashlib
+import threading
 from pathlib import Path
 from unittest.mock import patch
 
@@ -94,6 +95,33 @@ class RecoveryTests(unittest.TestCase):
         self.collector.db.execute("INSERT INTO source_state VALUES(?,?)", ("large", "x" * 100000))
         self.assertEqual(collect.recovered_bytes(sha=sha), data)
         self.collector.db.rollback()
+
+    def test_parallel_fetch_preserves_cursor_order_and_reuses_prefetched_bytes(self):
+        source = {"id": "parallel", "hf_repo": "fixture/images", "include": r"\.png$", "download_workers": 3}
+        paths = ["images/0.png", "images/1.png", "images/2.png"]
+        payloads = {path: (path + " payload").encode() for path in paths}
+        metadata = {path: {"lfs": {"sha256": hashlib.sha256(data).hexdigest()}} for path, data in payloads.items()}
+        calls = []
+        later_started = threading.Event()
+
+        def fetch(url):
+            path = next(path for path in paths if url.endswith(path))
+            calls.append(path)
+            if path == paths[0]:
+                self.assertTrue(later_started.wait(2))
+            else:
+                later_started.set()
+            return payloads[path]
+
+        with patch.dict(collect.HF_FILE_INFO, {source["hf_repo"]: metadata}), patch.object(collect, "hf_files", return_value=paths), patch.object(collect, "get_bytes", side_effect=fetch):
+            first_run = collect.hf_asset_items(source, None)
+            first = next(first_run)
+            first_run.close()
+            self.assertEqual(first["id"], paths[0])
+            resumed = [item for item in collect.hf_asset_items(source, first["cursor"]) if "id" in item]
+        self.assertEqual([item["id"] for item in resumed], paths[1:])
+        self.assertEqual([item["assets"][0]["data"] for item in resumed], [payloads[p] for p in paths[1:]])
+        self.assertEqual(sorted(calls), paths)
 
 
 if __name__ == "__main__":

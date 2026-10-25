@@ -3,6 +3,7 @@
 from __future__ import annotations
 import argparse, collections, copy, csv, datetime as dt, gzip, hashlib, io, json, os
 import re, sqlite3, subprocess, sys, tarfile, time, urllib.parse, zipfile
+import concurrent.futures, threading
 from pathlib import Path
 import requests
 from PIL import Image, ImageOps, ImageStat
@@ -19,6 +20,7 @@ SESSION.headers.update({"User-Agent": "Jianbaorui-Design-Archive/1.0 (+https://g
 HF_FILE_INFO = {}
 RECOVERY_TARS = collections.OrderedDict()
 RECOVERY_INDEX = None
+HTTP_THREADS = threading.local()
 for directory in (WORK, STATE, CAT):
     directory.mkdir(parents=True, exist_ok=True)
 
@@ -31,7 +33,13 @@ def request(url, *, stream=False, headers=None, method="GET"):
         hdr["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
     for attempt in range(3):
         try:
-            response = SESSION.request(method, url, headers=hdr, stream=stream, timeout=(20, 75))
+            session = SESSION
+            if threading.current_thread() is not threading.main_thread():
+                if not hasattr(HTTP_THREADS, "session"):
+                    HTTP_THREADS.session = requests.Session()
+                    HTTP_THREADS.session.headers.update(SESSION.headers)
+                session = HTTP_THREADS.session
+            response = session.request(method, url, headers=hdr, stream=stream, timeout=(20, 75))
             if response.status_code in (429, 500, 502, 503, 504) and attempt < 2:
                 response.close()
                 time.sleep(min(8, 2 ** attempt))
@@ -210,24 +218,57 @@ def hf_files(repo):
 def hf_url(repo, path):
     return "https://huggingface.co/datasets/" + repo + "/resolve/main/" + urllib.parse.quote(path, safe="/")
 
+def hf_asset_bytes(source, path):
+    info = HF_FILE_INFO[source["hf_repo"]][path]
+    digest = info.get("lfs", {}).get("sha256")
+    cache = WORK / "hf-cache" / digest if digest else None
+    if cache and cache.exists():
+        data = cache.read_bytes()
+        if hashlib.sha256(data).hexdigest() == digest:
+            return data
+        cache.unlink(missing_ok=True)
+    data = recovered_bytes(sha=digest) if digest else None
+    if data is None:
+        data = get_bytes(hf_url(source["hf_repo"], path))
+    if digest and hashlib.sha256(data).hexdigest() != digest:
+        raise ValueError("Source checksum mismatch: " + source["id"] + "/" + path)
+    if cache and re.search(r"\.(png|jpg|jpeg|webp)$", path, re.I):
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        partial = cache.with_name(digest + ".part-" + str(threading.get_ident()))
+        partial.write_bytes(data)
+        partial.replace(cache)
+    return data
+
 def hf_asset_items(source, cursor):
     paths = [x for x in hf_files(source["hf_repo"]) if re.search(source["include"], x, re.I)]
     position = cursor or {"file": 0, "entry": 0}
-    for index in range(position["file"], len(paths)):
-        path = paths[index]
-        url = hf_url(source["hf_repo"], path)
-        if path.lower().endswith(".zip"):
-            entry_cursor = position.get("entry", 0) if index == position["file"] else 0
-            for item in zip_items(url, {**source, "include": source.get("archive_include", r".*")}, entry_cursor, Path(path).stem + "/"):
-                item["cursor"] = {"file": index, "entry": item["cursor"]}
-                yield item
-        else:
-            digest = HF_FILE_INFO[source["hf_repo"]][path].get("lfs", {}).get("sha256")
-            data = recovered_bytes(sha=digest) if digest else None
-            if data is None: data = get_bytes(url)
-            yield file_item(path, path, data, {"url": url}, {"file": index + 1, "entry": 0})
-        position = {"file": index + 1, "entry": 0}
-        yield {"checkpoint": position}
+    workers = max(1, min(8, int(source.get("download_workers", 1))))
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=workers) if workers > 1 else None
+    pending = {}
+    if pool:
+        # Load immutable recovery references before the writer transaction grows.
+        recovered_bytes(sha="0" * 64)
+    try:
+        for index in range(position["file"], len(paths)):
+            if pool:
+                for ahead in range(index, min(len(paths), index + workers)):
+                    if ahead not in pending and re.search(r"\.(png|jpg|jpeg|webp)$", paths[ahead], re.I):
+                        pending[ahead] = pool.submit(hf_asset_bytes, source, paths[ahead])
+            path = paths[index]
+            url = hf_url(source["hf_repo"], path)
+            if path.lower().endswith(".zip"):
+                entry_cursor = position.get("entry", 0) if index == position["file"] else 0
+                for item in zip_items(url, {**source, "include": source.get("archive_include", r".*")}, entry_cursor, Path(path).stem + "/"):
+                    item["cursor"] = {"file": index, "entry": item["cursor"]}
+                    yield item
+            else:
+                data = pending.pop(index).result() if index in pending else hf_asset_bytes(source, path)
+                yield file_item(path, path, data, {"url": url}, {"file": index + 1, "entry": 0})
+            position = {"file": index + 1, "entry": 0}
+            yield {"checkpoint": position}
+    finally:
+        if pool:
+            pool.shutdown(wait=True, cancel_futures=True)
     yield {"complete": True}
 
 def hf_parquet_items(source, cursor):
