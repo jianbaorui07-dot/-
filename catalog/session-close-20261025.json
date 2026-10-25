@@ -1,0 +1,133 @@
+{
+  "closed_at": "2026-10-25T12:37:41.456925+00:00",
+  "closed_at_local": "2026-10-25T20:37:41.456925+08:00",
+  "timezone": "Asia/Shanghai",
+  "status": "paused_by_user",
+  "active_collection_processes": 0,
+  "matching_scheduled_automations": 0,
+  "requested_24h_collection_started": false,
+  "staging_queue_initialized": false,
+  "repository": "jianbaorui07-dot/-",
+  "material_data_branch": "corpus-data",
+  "material_data_commit": "d25dcfbf3a640cf0c1537e632552604aca424d9d",
+  "verified_materials": {
+    "packages": 50,
+    "unique_files": 46503,
+    "source_records": 36845,
+    "bytes": 6767486902,
+    "full_byte_verification_at": "2026-10-25T11:08:33.404927+00:00",
+    "errors": [],
+    "note": "Existing verified snapshot retained; material bytes were not downloaded or reverified again during closeout."
+  },
+  "closeout_validation": {
+    "database_sha256": "145c86e9ebf6c243403806639f694fa24ac5d6e9806c8841b9f010ef783dad25",
+    "remote_checkpoint_checksum_matches": true,
+    "sqlite_quick_check": "ok",
+    "table_counts": {
+      "assets": 46503,
+      "records": 36845
+    },
+    "source_state_exports_matched": 18
+  },
+  "remote_recovery_checkpoint": "state/checkpoint.json",
+  "unfinished_source_checkpoints": [
+    {
+      "id": "cleveland",
+      "records": 170,
+      "cursor": 170
+    },
+    {
+      "id": "lunara-variations",
+      "records": 169,
+      "cursor": {
+        "file": 1,
+        "row": 1
+      }
+    },
+    {
+      "id": "google-fonts",
+      "records": 1742,
+      "cursor": 1742
+    },
+    {
+      "id": "aesmmit",
+      "records": 1388,
+      "cursor": {
+        "file": 2,
+        "entry": 1386
+      }
+    },
+    {
+      "id": "crello",
+      "records": 494,
+      "cursor": {
+        "file": 1,
+        "row": 1
+      }
+    },
+    {
+      "id": "imagereward",
+      "records": 770,
+      "cursor": {
+        "file": 1,
+        "entry": 769
+      }
+    },
+    {
+      "id": "lunara",
+      "records": 1,
+      "cursor": {
+        "file": 0,
+        "row": 1
+      }
+    }
+  ],
+  "retained_source_caches": [
+    {
+      "path": ".collection-work/crello-1.parquet",
+      "bytes": 403233847,
+      "sha256": "42fe49eae3ea79b128ad69a4beff5c3642392b0e1ca0647905d8ed3c2c2cdc9b",
+      "persistence": "Cloud cache only; refetch pinned upstream if unavailable on resume."
+    },
+    {
+      "path": ".collection-work/lunara-0.parquet",
+      "bytes": 494333277,
+      "sha256": "d7d4504e08b8baf2a6ff594d2dc4f3278d0748f6977b2b32ef4258d64c49454d",
+      "persistence": "Cloud cache only; refetch pinned upstream if unavailable on resume."
+    },
+    {
+      "path": ".collection-work/lunara-variations-1.parquet",
+      "bytes": 97048256,
+      "sha256": "d2d5a1fae4d115aac99e6670891985345c1960df3796f79cb47fe8efa4b06586",
+      "persistence": "Cloud cache only; refetch pinned upstream if unavailable on resume."
+    }
+  ],
+  "draft_work": {
+    "path": "scripts/stage_collection.py",
+    "execution_status": "not_run",
+    "behavioral_tests": "not_performed",
+    "required_before_use": [
+      "Verify budget limits before source reads",
+      "Verify formal checkpoint isolation",
+      "Verify interrupted queue resume without duplicates"
+    ]
+  },
+  "remaining_blocker": {
+    "operation": "New raw material uploads to same-repository Releases",
+    "observed_host": "uploads.github.com",
+    "observed_status": 401,
+    "root_cause": "undetermined",
+    "upload_retried_during_closeout": false,
+    "credentials_changed": false
+  },
+  "next_steps": [
+    "Read this closeout note and catalog/continuation.json before resuming in the existing task.",
+    "Restore the verified SQLite checkpoint from GitHub if the cloud instance is replaced.",
+    "Inspect exact live processes and disk capacity; do not duplicate completed sources or existing packages.",
+    "Validate the staging draft before bounded cloud-only collection; keep pending files distinct from verified GitHub inventory.",
+    "Continue the selected Releases repair through a supported review workflow if credential configuration changes are required.",
+    "Only after authorized upload capability is genuinely ready, test one new small package and verify download bytes and SHA before broader raw uploads."
+  ],
+  "human_visual_review": "not_performed",
+  "model_training": "not_performed"
+}
