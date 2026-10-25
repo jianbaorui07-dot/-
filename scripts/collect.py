@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Remote-only collection. Actual files go to this repository's Releases."""
 from __future__ import annotations
-import argparse, collections, csv, datetime as dt, gzip, hashlib, io, json, os
+import argparse, collections, copy, csv, datetime as dt, gzip, hashlib, io, json, os
 import re, sqlite3, subprocess, sys, tarfile, time, urllib.parse, zipfile
 from pathlib import Path
 import requests
@@ -133,7 +133,7 @@ def file_item(identity, path, data, metadata=None, cursor=None, role=None):
     role = role or ("image" if ext in (".jpg", ".jpeg", ".png", ".webp", ".gif", ".tif", ".tiff") else
                     "vector" if ext == ".svg" else
                     "native" if ext in (".blend", ".glb", ".gltf", ".ttf", ".otf", ".woff", ".woff2", ".obj", ".fbx") else
-                    "annotation")
+                            "video" if ext in (".mp4", ".webm", ".mov") else "annotation")
     return {"id": str(identity), "metadata": metadata or {},
             "assets": [{"path": clean_path(path), "data": data, "role": role}],
             "cursor": cursor}
@@ -358,7 +358,7 @@ class Package:
                      "--title", "Design and aesthetics corpus", "--notes",
                      "Actual collected files grouped by source. Each archive is indexed by catalog records; original source licenses are retained."])
         for path in self.pending:
-            command(["gh", "release", "upload", TAG, str(path), "--repo", REPO, "--clobber"])
+            command(["gh", "release", "upload", TAG, str(path), "--repo", REPO])
             path.unlink()
         self.pending.clear()
 
@@ -368,21 +368,39 @@ class Collector:
         self.db.execute("CREATE TABLE IF NOT EXISTS assets (sha TEXT PRIMARY KEY, pixel_sha TEXT, archive TEXT, member TEXT, bytes INTEGER, role TEXT, properties TEXT)")
         self.db.execute("CREATE INDEX IF NOT EXISTS pixels ON assets(pixel_sha)")
         self.db.execute("CREATE TABLE IF NOT EXISTS records (source TEXT, identity TEXT, PRIMARY KEY(source,identity))")
+        if "data" not in {r[1] for r in self.db.execute("PRAGMA table_info(records)")}:
+            self.db.execute("ALTER TABLE records ADD COLUMN data TEXT")
+        self.db.execute("CREATE TABLE IF NOT EXISTS source_state (id TEXT PRIMARY KEY, data TEXT NOT NULL)")
+        self.db.execute("CREATE TABLE IF NOT EXISTS recovered_assets (sha TEXT PRIMARY KEY, archive TEXT, member TEXT, bytes INTEGER)")
         self.db.commit()
+    def export(self, source, state):
+        path = CAT / source["category"] / (source["id"] + ".jsonl")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".jsonl.tmp")
+        with tmp.open("w", encoding="utf-8") as out:
+            for (data,) in self.db.execute("SELECT data FROM records WHERE source=? ORDER BY rowid", (source["id"],)):
+                if data is None:
+                    raise RuntimeError("Legacy catalog must be imported before exporting")
+                out.write(data + "\n")
+        tmp.replace(path)
+        jwrite(STATE / (source["id"] + ".json"), state)
     def collect(self, source, seconds):
         state_path = STATE / (source["id"] + ".json")
-        state = json.loads(state_path.read_text()) if state_path.exists() else {"id": source["id"], "status": "queued", "cursor": None, "records": 0, "unique_files": 0, "duplicate_references": 0, "images": 0, "vectors": 0, "native_files": 0, "bytes": 0}
-        if state.get("status") == "complete": return
+        saved = self.db.execute("SELECT data FROM source_state WHERE id=?", (source["id"],)).fetchone()
+        state = json.loads(saved[0]) if saved else json.loads(state_path.read_text()) if state_path.exists() else {"id": source["id"], "status": "queued", "cursor": None, "records": 0, "unique_files": 0, "duplicate_references": 0, "images": 0, "vectors": 0, "native_files": 0, "videos": 0, "bytes": 0}
+        if state.get("status") == "complete":
+            self.export(source, state)
+            return
+        initial_state = copy.deepcopy(state)
         state["status"] = "in_progress"
         state["updated_at"] = now()
         package = Package(source)
         deadline = time.monotonic() + seconds
-        record_path = CAT / source["category"] / (source["id"] + ".jsonl")
-        record_path.parent.mkdir(parents=True, exist_ok=True)
         initial_cursor = state.get("cursor")
+        iterator = source_items(source, initial_cursor)
+        source_error = None
         try:
-            with record_path.open("a", encoding="utf-8") as out:
-                for item in source_items(source, initial_cursor):
+                for item in iterator:
                     if "complete" in item:
                         state["status"] = "complete"
                         break
@@ -413,13 +431,14 @@ class Collector:
                             canonical = sha
                             ext = Path(asset["path"]).suffix.lower() or ".bin"
                             if len(ext) > 12: ext = ".bin"
-                            archive, member = package.add(sha, ext, data)
+                            recovered = self.db.execute("SELECT archive,member FROM recovered_assets WHERE sha=?", (sha,)).fetchone()
+                            archive, member = recovered if recovered else package.add(sha, ext, data)
                             self.db.execute("INSERT INTO assets VALUES(?,?,?,?,?,?,?)", (sha, properties.get("pixel_sha"), archive, member, len(data), asset["role"], json.dumps(properties)))
                             state["unique_files"] += 1
                             state["bytes"] += len(data)
-                            counter = {"image": "images", "vector": "vectors", "native": "native_files"}.get(asset["role"])
-                            if counter: state[counter] += 1
-                            match = "new"
+                            counter = {"image": "images", "vector": "vectors", "native": "native_files", "video": "videos"}.get(asset["role"])
+                            if counter: state[counter] = state.get(counter, 0) + 1
+                            match = "recovered" if recovered else "new"
                             if im is not None and state["images"] <= 24:
                                 preview = ROOT / "previews" / source["category"] / source["id"] / (sha[:20] + ".jpg")
                                 preview.parent.mkdir(parents=True, exist_ok=True)
@@ -429,37 +448,48 @@ class Collector:
                         record["assets"].append({"source_path": asset["path"], "sha256": canonical, "role": asset["role"],
                                                  "dedup": match, "archive": archive, "member": member,
                                                  "bytes": len(data), **properties})
-                    out.write(json.dumps(record, ensure_ascii=False, default=str) + "\n")
-                    out.flush()
-                    self.db.execute("INSERT INTO records VALUES(?,?)", (source["id"], identity))
+                    self.db.execute("INSERT INTO records(source,identity,data) VALUES(?,?,?)", (source["id"], identity, json.dumps(record, ensure_ascii=False, default=str)))
                     state["records"] += 1
                     state["cursor"] = item.get("cursor", state["cursor"])
                     if state["records"] % 100 == 0:
                         print(json.dumps({"source": source["id"], "records": state["records"], "images": state["images"], "files": state["unique_files"]}), flush=True)
                     if time.monotonic() >= deadline: break
-            # Upload bytes before making catalog entries visible.
-            package.upload()
-            self.db.commit()
-            state.pop("last_error", None)
         except Exception as error:
             state["status"] = "retry_pending"
             state["last_error"] = type(error).__name__ + ": " + str(error)[:500]
+            source_error = state["last_error"]
             print(json.dumps({"source": source["id"], "error": state["last_error"]}), flush=True)
-            try:
-                package.upload()
-                self.db.commit()
-            except Exception:
-                self.db.rollback()
-                raise
         finally:
-            state["updated_at"] = now()
-            jwrite(state_path, state)
+            iterator.close()
+        try:
+            # Catalog, checkpoint and dedup references become durable together,
+            # only after every referenced package is available on GitHub.
+            package.upload()
+        except Exception as error:
+            self.db.rollback()
+            state = initial_state
+            state["status"] = "retry_pending"
+            state["last_error"] = "Upload failed; checkpoint unchanged: " + str(error)[:500]
+            print(json.dumps({"source": source["id"], "error": state["last_error"]}), flush=True)
+        else:
+            if source_error is None:
+                state.pop("last_error", None)
+        state["updated_at"] = now()
+        self.db.execute("INSERT OR REPLACE INTO source_state VALUES(?,?)", (source["id"], json.dumps(state)))
+        self.db.commit()
+        self.export(source, state)
         print(json.dumps({k: state.get(k) for k in ("id", "status", "records", "images", "vectors", "native_files", "unique_files", "duplicate_references", "bytes")}), flush=True)
 
 def publish():
     sources = json.loads((ROOT / "intake/sources.json").read_text())
+    collector = Collector()
+    for source in sources:
+        saved = collector.db.execute("SELECT data FROM source_state WHERE id=?", (source["id"],)).fetchone()
+        if saved:
+            collector.export(source, json.loads(saved[0]))
+    collector.db.close()
     states = {p.stem: json.loads(p.read_text()) for p in STATE.glob("*.json") if p.name != "rotation.json"}
-    totals = {key: sum(s.get(key, 0) for s in states.values()) for key in ("records", "unique_files", "images", "vectors", "native_files", "duplicate_references", "bytes")}
+    totals = {key: sum(s.get(key, 0) for s in states.values()) for key in ("records", "unique_files", "images", "vectors", "native_files", "videos", "duplicate_references", "bytes")}
     manifest = {"updated_at": now(), "scope": "ongoing_multi_domain_collection", "overall_complete": False,
                 "totals": totals, "sources": states, "release_url": "https://github.com/" + REPO + "/releases/tag/" + TAG}
     jwrite(CAT / "summary.json", manifest)
@@ -471,6 +501,7 @@ def publish():
             "| 去重后的文件 | %s |" % format(totals["unique_files"], ","),
             "| 去重后的位图文件 | %s |" % format(totals["images"], ","),
             "| 矢量文件 | %s |" % format(totals["vectors"], ","),
+            "| 视频文件 | %s |" % format(totals["videos"], ","),
             "| 三维／字体等原生文件 | %s |" % format(totals["native_files"], ","),
             "| 已合并的重复引用 | %s |" % format(totals["duplicate_references"], ","),
             "| 实际资料体积 | %.2f MiB |" % (totals["bytes"] / 1024 ** 2), "",
@@ -487,7 +518,10 @@ def publish():
              "3. metadata 和原始标注保留设计意图、字体、坐标、作者或评分信息，实际包含字段以各来源为准。",
              "4. 查看来源自己的许可。仓库内容保留上游不同许可，未用一个统一许可证覆盖所有作品。", "",
              "## 去重方式", "", "按文件内容与解码后的规范化像素合并完全重复，所有引用指向同一份实际文件。保留感知哈希供相似设计聚类；不同题材、配色、语义或设计语言不会仅因缩略图相似而被删除。", "",
-             "## 远端接续", "", "GitHub Actions 工作流 Collect design and aesthetics 可选择来源接续。state 中的游标保存实际进度；新增 intake/requests/*.json 会触发下一批。资料在远端运行器处理，不使用客户本机存储。", ""]
+             "## 远端接续", "", "当前采集在本任务的独立 Codex 云环境 `/workspace/-` 运行，不关联其他服务器，不占用用户本机。state 中的游标和 SQLite 保存已上传资料的进度。", "",
+             "```sh", "python -m venv .venv", ".venv/bin/pip install -r requirements.txt", "COLLECTION_SOURCES=lica,taste .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 12", "```", "",
+             "GitHub 读写沿用环境提供的凭据。图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。", "",
+             "原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。", ""]
     (ROOT / "README.md").write_text("\n".join(rows), encoding="utf-8")
     command(["git", "config", "user.name", "Design Archive"])
     command(["git", "config", "user.email", "design-archive@users.noreply.github.com"])

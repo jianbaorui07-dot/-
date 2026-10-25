@@ -8,7 +8,7 @@
     "source_url": "https://github.com/lica-world/lica-dataset",
     "license": "CC-BY-4.0",
     "license_url": "https://github.com/lica-world/lica-dataset/blob/main/LICENSE",
-    "include": ".*",
+    "include": "^lica-data/(metadata\\.csv|images/.*\\.(png|jpg|jpeg|mp4)|layouts/.*\\.json|annotations/.*\\.json)$",
     "estimated_records": 1183,
     "role": "design_layouts",
     "status": "queued"
@@ -22,10 +22,11 @@
     "source_url": "https://github.com/purvanshi/taste",
     "license": "MIT",
     "license_url": "https://huggingface.co/datasets/purvanshi/TASTE",
-    "include": "^(images/.*\\.(png|jpg|jpeg)|.*\\.parquet|README\\.md)$",
+    "include": "^(images/.*\\.(png|jpg|jpeg)|(?:assets|evaluators|hallucinations|prompts|rankings)\\.parquet|README\\.md|LICENSE)$",
     "estimated_images": 644,
     "role": "human_preference_annotations",
-    "status": "queued"
+    "status": "queued",
+    "notes": "Store standalone images once and use non-embedded ranking tables to avoid duplicating image payloads."
   },
   {
     "id": "open-doodles",
