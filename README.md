@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 41,627 |
-| 去重后的位图文件 | 15,195 |
+| 去重后的文件 | 46,503 |
+| 去重后的位图文件 | 20,071 |
 | 矢量文件 | 12,704 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 651 |
 | 已合并的重复引用 | 1,067 |
-| 实际资料体积 | 4407.70 MiB |
+| 实际资料体积 | 6453.98 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [图片预览](previews/) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -35,7 +35,7 @@
 | interface-design/icons | [Fluent 界面图标设计](catalog/interface-design/icons/fluent-icons.jsonl) | complete | 0 | 5047 | 7936 |
 | illustration/editorial-icons | [OpenMoji 编辑插画图标](catalog/illustration/editorial-icons/openmoji.jsonl) | complete | 0 | 4370 | 4568 |
 | illustration/emoji-character-style | [Fluent 彩色与三维角色风格](catalog/illustration/emoji-character-style/fluent-emoji.jsonl) | complete | 3144 | 3145 | 7887 |
-| aesthetics/personalized-ratings | [PAMELA 个人审美评分](catalog/aesthetics/personalized-ratings/pamela.jsonl) | in_progress | 201 | 0 | 207 |
+| aesthetics/personalized-ratings | [PAMELA 个人审美评分](catalog/aesthetics/personalized-ratings/pamela.jsonl) | complete | 5077 | 0 | 5083 |
 | aesthetics/human-critique | [AesMMIT 人类审美评论](catalog/aesthetics/human-critique/aesmmit.jsonl) | in_progress | 1385 | 0 | 1388 |
 | aesthetics/text-image-preferences | [ImageReward 人类图文偏好](catalog/aesthetics/text-image-preferences/imagereward.jsonl) | in_progress | 766 | 0 | 770 |
 | aesthetics/curated-generated-style | [Lunara 筛选风格图与描述](catalog/aesthetics/curated-generated-style/lunara.jsonl) | in_progress | 1 | 0 | 1 |
@@ -84,6 +84,14 @@ GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Rel
 [逐设计结构化记录](catalog/derived/lica-designs.jsonl) · [实际关联统计](catalog/derived/lica-summary.json)
 
 保留设计意图、审美说明、字体、颜色、文字位置和元素数量。说明来自上游发布者，布局参数从原文件提取；本轮完成素材和结构整理，尚未训练模型。
+
+### Crello 与 OpenCOLE 的项目关联
+
+已关联 494 套 Crello 的成图、源布局参数和 OpenCOLE 记录，其中 493 套同时具有意图与描述。
+
+[逐设计记录](catalog/derived/crello-designs.jsonl) · [关联与缺失统计](catalog/derived/crello-summary.json)
+
+字体、用途和元素类型采用原 Parquet 的官方标签映射；位置、字号、颜色和画布参数来自原布局。OpenCOLE 提供模型生成的意图和描述，没有独立的人类审美评论字段；缺失内容保留为空。
 
 ## 最近完成的完整校验
 
