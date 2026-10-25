@@ -42,8 +42,7 @@ def main():
     source = next(s for s in json.loads((collect.ROOT / "intake/sources.json").read_text()) if s["id"] == "lica")
     catalog = collect.CAT / source["category"] / "lica.jsonl"
     assets = {}
-    for line in catalog.read_text().splitlines():
-        record = json.loads(line)
+    for record in collect.read_jsonl(catalog):
         for asset in record["assets"]:
             assets[asset["source_path"]] = asset
 
@@ -78,11 +77,7 @@ def main():
                          "features": design_features(layout), "assets": refs,
                          "license": source["license"], "source_url": source["source_url"]})
     args.output.mkdir(parents=True, exist_ok=True)
-    tmp = args.output / "lica-designs.jsonl.tmp"
-    with tmp.open("w", encoding="utf-8") as out:
-        for row in rows:
-            out.write(json.dumps(row, ensure_ascii=False) + "\n")
-    tmp.replace(args.output / "lica-designs.jsonl")
+    collect.write_jsonl(args.output / "lica-designs.jsonl", (json.dumps(row, ensure_ascii=False) for row in rows))
     summary = {"source": "lica", "metadata_designs": len(metadata), "linked_designs": len(rows),
                "missing_design_ids": missing, "categories": dict(collections.Counter(r["category"] for r in rows)),
                "scope": "Structured publisher evidence for retrieval; no model training or inferred aesthetic scores.",

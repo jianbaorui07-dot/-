@@ -123,6 +123,17 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual([item["assets"][0]["data"] for item in resumed], [payloads[p] for p in paths[1:]])
         self.assertEqual(sorted(calls), paths)
 
+    def test_partitioned_catalog_round_trip_preserves_every_source_record(self):
+        import catalog_io
+        with patch.object(catalog_io, "PART_BYTES", 200), patch.object(collect, "source_items", self.items), patch.object(collect.Package, "upload", lambda p: p.seal()):
+            self.collector.collect(self.source, 30)
+        base = collect.CAT / "test/fixture.jsonl"
+        self.assertFalse(base.exists())
+        self.assertEqual([r["source_record_id"] for r in collect.read_jsonl(base)], ["0", "1"])
+        index = json.loads(base.with_suffix(".index.json").read_text())
+        self.assertEqual(index["records"], 2)
+        self.assertEqual(len(index["parts"]), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

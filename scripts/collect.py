@@ -7,6 +7,7 @@ import concurrent.futures, threading
 from pathlib import Path
 import requests
 from PIL import Image, ImageOps, ImageStat
+from catalog_io import read_jsonl, write_jsonl
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".collection-work"
@@ -451,6 +452,8 @@ class Package:
 
 class Collector:
     def __init__(self):
+        from checkpoint_store import ensure_database
+        ensure_database(ROOT, WORK, CAT, STATE)
         self.db = sqlite3.connect(STATE / "dedup.sqlite")
         self.db.execute("CREATE TABLE IF NOT EXISTS assets (sha TEXT PRIMARY KEY, pixel_sha TEXT, archive TEXT, member TEXT, bytes INTEGER, role TEXT, properties TEXT)")
         self.db.execute("CREATE INDEX IF NOT EXISTS pixels ON assets(pixel_sha)")
@@ -468,13 +471,12 @@ class Collector:
     def export(self, source, state):
         path = CAT / source["category"] / (source["id"] + ".jsonl")
         path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = path.with_suffix(".jsonl.tmp")
-        with tmp.open("w", encoding="utf-8") as out:
+        def lines():
             for (data,) in self.db.execute("SELECT data FROM records WHERE source=? ORDER BY rowid", (source["id"],)):
                 if data is None:
                     raise RuntimeError("Legacy catalog must be imported before exporting")
-                out.write(data + "\n")
-        tmp.replace(path)
+                yield data
+        write_jsonl(path, lines())
         jwrite(STATE / (source["id"] + ".json"), state)
     def collect(self, source, seconds):
         state_path = STATE / (source["id"] + ".json")
@@ -581,7 +583,13 @@ def publish():
         if saved:
             collector.export(source, json.loads(saved[0]))
     collector.db.close()
-    states = {p.stem: json.loads(p.read_text()) for p in STATE.glob("*.json") if p.name != "rotation.json"}
+    storage_config = ROOT / "intake/storage.json"
+    durable_checkpoint = storage_config.exists() and json.loads(storage_config.read_text()).get("checkpoint_storage") == "git_chunks"
+    if durable_checkpoint:
+        from checkpoint_store import save_checkpoint
+        save_checkpoint(ROOT, WORK, CAT, STATE, REPO)
+    source_ids = {s["id"] for s in sources}
+    states = {p.stem: json.loads(p.read_text()) for p in STATE.glob("*.json") if p.stem in source_ids}
     totals = {key: sum(s.get(key, 0) for s in states.values()) for key in ("records", "unique_files", "images", "vectors", "native_files", "videos", "duplicate_references", "bytes")}
     manifest = {"updated_at": now(), "scope": "ongoing_multi_domain_collection", "overall_complete": False,
                 "totals": totals, "sources": states, "release_url": "https://github.com/" + REPO + "/releases/tag/" + TAG,
@@ -605,6 +613,8 @@ def publish():
     for source in sources:
         state = states.get(source["id"], {})
         path = "catalog/" + source["category"] + "/" + source["id"] + ".jsonl"
+        if (ROOT / path).with_suffix(".index.json").exists():
+            path = path.removesuffix(".jsonl") + ".index.json"
         label = "[" + source["name"] + "](" + path + ")" if state.get("records") else source["name"]
         rows.append("| %s | %s | %s | %s | %s | %s |" % (source["category"], label, state.get("status", source.get("status", "queued")), state.get("images", 0), state.get("vectors", 0)+state.get("native_files", 0), state.get("records", 0)))
     rows += ["", "## 使用与还原", "",
@@ -641,6 +651,8 @@ def publish():
     (ROOT / "README.md").write_text("\n".join(rows), encoding="utf-8")
     command(["git", "config", "user.name", "Design Archive"])
     command(["git", "config", "user.email", "design-archive@users.noreply.github.com"])
+    if durable_checkpoint:
+        command(["git", "rm", "--cached", "--ignore-unmatch", "state/dedup.sqlite"])
     command(["git", "add", "README.md", "catalog", "state"])
     if (ROOT / "previews").exists(): command(["git", "add", "previews"])
     if not command(["git", "diff", "--cached", "--quiet"], check=False).returncode: return

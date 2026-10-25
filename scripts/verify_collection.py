@@ -17,7 +17,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify-bytes", action="store_true")
     args = parser.parse_args()
-    db = sqlite3.connect(collect.STATE / "dedup.sqlite")
+    db = collect.Collector().db
     assets = {r[0]: r[1:] for r in db.execute("SELECT sha,archive,member,bytes,role,properties FROM assets")}
     wanted = collections.defaultdict(dict)
     for sha, (archive, member, size, role, properties) in assets.items():
@@ -42,12 +42,23 @@ def main():
     for source, count in source_counts.items():
         state = json.loads((collect.STATE / (source + ".json")).read_text())
         path = collect.CAT / sources[source]["category"] / (source + ".jsonl")
-        rows = [json.loads(line) for line in path.read_text().splitlines()]
+        rows = list(collect.read_jsonl(path))
         exported = {r["source_record_id"]: r for r in rows}
         if state["records"] != count or len(rows) != count or exported != source_rows[source]:
             raise ValueError("Checkpoint/export mismatch: " + source)
-    remote_tree = subprocess.check_output(["git", "ls-tree", "-r", "refs/remotes/origin/corpus-data"], cwd=collect.ROOT, text=True)
-    remote_blobs = {line.partition("\t")[2]: line.partition("\t")[0].split()[2] for line in remote_tree.splitlines()}
+    config_path = collect.ROOT / "intake/storage.json"
+    config = json.loads(config_path.read_text()) if config_path.exists() else {}
+    if config.get("transport") == "github_git_api":
+        from archive_store import github_api
+        head = github_api(collect.REPO, "git/ref/heads/corpus-data")["object"]["sha"]
+        tree_sha = github_api(collect.REPO, "git/commits/" + head)["tree"]["sha"]
+        tree = github_api(collect.REPO, "git/trees/" + tree_sha + "?recursive=1")
+        if tree.get("truncated"):
+            raise ValueError("Data tree verification response is truncated")
+        remote_blobs = {entry["path"]: entry["sha"] for entry in tree["tree"] if entry["type"] == "blob"}
+    else:
+        remote_tree = subprocess.check_output(["git", "ls-tree", "-r", "refs/remotes/origin/corpus-data"], cwd=collect.ROOT, text=True)
+        remote_blobs = {line.partition("\t")[2]: line.partition("\t")[0].split()[2] for line in remote_tree.splitlines()}
     verified = 0
     for archive, members in wanted.items():
         manifest_path = collect.CAT / "packages" / (archive + ".json")
@@ -67,7 +78,12 @@ def main():
                 full, total = hashlib.sha256(), 0
                 for part in manifest["chunks"]:
                     with tempfile.TemporaryFile() as chunk:
-                        subprocess.run(["git", "cat-file", "blob", part["git_blob"]], cwd=collect.ROOT, stdout=chunk, check=True)
+                        local = subprocess.run(["git", "cat-file", "blob", part["git_blob"]], cwd=collect.ROOT, stdout=chunk, stderr=subprocess.DEVNULL)
+                        if local.returncode:
+                            chunk.seek(0)
+                            chunk.truncate()
+                            subprocess.run(["gh", "api", "repos/" + collect.REPO + "/git/blobs/" + part["git_blob"],
+                                            "-H", "Accept: application/vnd.github.raw+json"], stdout=chunk, check=True)
                         chunk.seek(0)
                         digest, size = hashlib.sha256(), 0
                         for block in iter(lambda: chunk.read(1024 * 1024), b""):

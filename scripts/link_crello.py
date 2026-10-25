@@ -55,7 +55,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=collect.CAT / "derived")
     args = parser.parse_args()
-    records = [json.loads(line) for line in (collect.CAT / "graphic-design/layout-templates/crello.jsonl").read_text().splitlines()]
+    records = list(collect.read_jsonl(collect.CAT / "graphic-design/layout-templates/crello.jsonl"))
     schema_paths = sorted(collect.WORK.glob("crello-*.parquet"))
     if not schema_paths:
         raise RuntimeError("A source Parquet schema is required to decode the original label indices")
@@ -69,7 +69,7 @@ def main():
 
     annotations = collections.defaultdict(list)
     upstream_rows = 0
-    cole = [json.loads(line) for line in (collect.CAT / "graphic-design/intent-annotations/opencole.jsonl").read_text().splitlines()]
+    cole = list(collect.read_jsonl(collect.CAT / "graphic-design/intent-annotations/opencole.jsonl"))
     for record in cole:
         asset = record["assets"][0]
         if not asset["source_path"].endswith(".parquet"):
@@ -138,11 +138,7 @@ def main():
         raise ValueError("Derived designs are not one-to-one with archived layouts")
     output.sort(key=lambda r: r["design_id"])
     args.output.mkdir(parents=True, exist_ok=True)
-    temporary = args.output / "crello-designs.jsonl.tmp"
-    with temporary.open("w", encoding="utf-8") as out:
-        for row in output:
-            out.write(json.dumps(row, ensure_ascii=False) + "\n")
-    temporary.replace(args.output / "crello-designs.jsonl")
+    collect.write_jsonl(args.output / "crello-designs.jsonl", (json.dumps(row, ensure_ascii=False) for row in output))
     summary = {"updated_at": collect.now(), "designs": len(output),
                "with_intent_and_description": sum(bool(r["design_intent"] and r["description"]) for r in output),
                "missing_annotation_design_ids": [r["design_id"] for r in output if not r["annotation_variants"]],
