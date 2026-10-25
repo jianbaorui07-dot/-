@@ -16,6 +16,8 @@ RUN = os.environ.get("COLLECTION_RUN", dt.datetime.now(dt.timezone.utc).strftime
 TAG = "design-corpus-v1"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "Jianbaorui-Design-Archive/1.0 (+https://github.com/" + REPO + ")"})
+HF_FILE_INFO = {}
+RECOVERY_TARS = collections.OrderedDict()
 for directory in (WORK, STATE, CAT):
     directory.mkdir(parents=True, exist_ok=True)
 
@@ -138,6 +140,24 @@ def file_item(identity, path, data, metadata=None, cursor=None, role=None):
             "assets": [{"path": clean_path(path), "data": data, "role": role}],
             "cursor": cursor}
 
+def recovered_bytes(*, sha=None, size=None, crc32=None):
+    database = STATE / "dedup.sqlite"
+    if not database.exists(): return None
+    with sqlite3.connect(database) as db:
+        if sha:
+            row = db.execute("SELECT member,local_path FROM recovered_assets WHERE sha=?", (sha,)).fetchone()
+        else:
+            row = db.execute("SELECT member,local_path FROM recovered_assets WHERE bytes=? AND crc32=?", (size, crc32)).fetchone()
+    if not row or not row[1] or not Path(row[1]).exists(): return None
+    member, local = row
+    if local not in RECOVERY_TARS:
+        RECOVERY_TARS[local] = tarfile.open(local)
+        if len(RECOVERY_TARS) > 4:
+            _, old = RECOVERY_TARS.popitem(last=False)
+            old.close()
+    RECOVERY_TARS.move_to_end(local)
+    return RECOVERY_TARS[local].extractfile(member).read()
+
 def zip_items(url, source, cursor, prefix=""):
     start = int(cursor or 0)
     include = re.compile(source.get("include", r".*"), re.I)
@@ -165,14 +185,16 @@ def zip_items(url, source, cursor, prefix=""):
                    and not exclude.search(x.filename) and not x.filename.startswith("__MACOSX/")]
         for index in range(start, len(entries)):
             entry = entries[index]
-            data = archive.read(entry)
+            data = recovered_bytes(size=entry.file_size, crc32=entry.CRC)
+            if data is None: data = archive.read(entry)
             yield file_item(prefix + entry.filename, prefix + entry.filename, data,
                             {"archive_url": url, "source_path": entry.filename},
                             index + 1)
     if reader: reader.close()
 
 def hf_files(repo):
-    payload = get_json("https://huggingface.co/api/datasets/" + repo)
+    payload = get_json("https://huggingface.co/api/datasets/" + repo + "?blobs=true")
+    HF_FILE_INFO[repo] = {x["rfilename"]: x for x in payload.get("siblings", []) if "rfilename" in x}
     return sorted(x["rfilename"] for x in payload.get("siblings", []) if "rfilename" in x)
 
 def hf_url(repo, path):
@@ -190,7 +212,10 @@ def hf_asset_items(source, cursor):
                 item["cursor"] = {"file": index, "entry": item["cursor"]}
                 yield item
         else:
-            yield file_item(path, path, get_bytes(url), {"url": url}, {"file": index + 1, "entry": 0})
+            digest = HF_FILE_INFO[source["hf_repo"]][path].get("lfs", {}).get("sha256")
+            data = recovered_bytes(sha=digest) if digest else None
+            if data is None: data = get_bytes(url)
+            yield file_item(path, path, data, {"url": url}, {"file": index + 1, "entry": 0})
         position = {"file": index + 1, "entry": 0}
         yield {"checkpoint": position}
     yield {"complete": True}
@@ -353,6 +378,15 @@ class Package:
     def upload(self):
         self.seal()
         if not self.pending: return
+        config = ROOT / "intake/storage.json"
+        storage = os.environ.get("COLLECTION_STORAGE") or (json.loads(config.read_text()).get("mode") if config.exists() else "releases")
+        if storage == "git_chunks":
+            from archive_store import publish_git_package
+            for path in self.pending:
+                publish_git_package(path, ROOT, WORK, CAT)
+                path.unlink()
+            self.pending.clear()
+            return
         if command(["gh", "release", "view", TAG, "--repo", REPO], check=False).returncode:
             command(["gh", "release", "create", TAG, "--repo", REPO, "--target", "main",
                      "--title", "Design and aesthetics corpus", "--notes",
@@ -372,6 +406,11 @@ class Collector:
             self.db.execute("ALTER TABLE records ADD COLUMN data TEXT")
         self.db.execute("CREATE TABLE IF NOT EXISTS source_state (id TEXT PRIMARY KEY, data TEXT NOT NULL)")
         self.db.execute("CREATE TABLE IF NOT EXISTS recovered_assets (sha TEXT PRIMARY KEY, archive TEXT, member TEXT, bytes INTEGER)")
+        recovery_columns = {r[1] for r in self.db.execute("PRAGMA table_info(recovered_assets)")}
+        for name, kind in (("crc32", "INTEGER"), ("local_path", "TEXT")):
+            if name not in recovery_columns:
+                self.db.execute("ALTER TABLE recovered_assets ADD COLUMN " + name + " " + kind)
+        self.db.execute("CREATE INDEX IF NOT EXISTS recovered_crc ON recovered_assets(bytes,crc32)")
         self.db.commit()
     def export(self, source, state):
         path = CAT / source["category"] / (source["id"] + ".jsonl")
@@ -419,16 +458,17 @@ class Collector:
                         data = asset["data"]
                         sha = hashlib.sha256(data).hexdigest()
                         properties, im = image_properties(data) if asset["role"] == "image" else ({}, None)
-                        existing = self.db.execute("SELECT sha,archive,member FROM assets WHERE sha=?", (sha,)).fetchone()
+                        existing = self.db.execute("SELECT sha,archive,member,bytes FROM assets WHERE sha=?", (sha,)).fetchone()
                         match = "exact"
                         if not existing and properties:
-                            existing = self.db.execute("SELECT sha,archive,member FROM assets WHERE pixel_sha=?", (properties["pixel_sha"],)).fetchone()
+                            existing = self.db.execute("SELECT sha,archive,member,bytes FROM assets WHERE pixel_sha=?", (properties["pixel_sha"],)).fetchone()
                             match = "same_pixels"
                         if existing:
-                            canonical, archive, member = existing
+                            canonical, archive, member, canonical_bytes = existing
                             state["duplicate_references"] += 1
                         else:
                             canonical = sha
+                            canonical_bytes = len(data)
                             ext = Path(asset["path"]).suffix.lower() or ".bin"
                             if len(ext) > 12: ext = ".bin"
                             recovered = self.db.execute("SELECT archive,member FROM recovered_assets WHERE sha=?", (sha,)).fetchone()
@@ -447,7 +487,7 @@ class Collector:
                         if im is not None: im.close()
                         record["assets"].append({"source_path": asset["path"], "sha256": canonical, "role": asset["role"],
                                                  "dedup": match, "archive": archive, "member": member,
-                                                 "bytes": len(data), **properties})
+                                                 "bytes": canonical_bytes, "source_sha256": sha, "source_bytes": len(data), **properties})
                     self.db.execute("INSERT INTO records(source,identity,data) VALUES(?,?,?)", (source["id"], identity, json.dumps(record, ensure_ascii=False, default=str)))
                     state["records"] += 1
                     state["cursor"] = item.get("cursor", state["cursor"])
@@ -491,10 +531,11 @@ def publish():
     states = {p.stem: json.loads(p.read_text()) for p in STATE.glob("*.json") if p.name != "rotation.json"}
     totals = {key: sum(s.get(key, 0) for s in states.values()) for key in ("records", "unique_files", "images", "vectors", "native_files", "videos", "duplicate_references", "bytes")}
     manifest = {"updated_at": now(), "scope": "ongoing_multi_domain_collection", "overall_complete": False,
-                "totals": totals, "sources": states, "release_url": "https://github.com/" + REPO + "/releases/tag/" + TAG}
+                "totals": totals, "sources": states, "release_url": "https://github.com/" + REPO + "/releases/tag/" + TAG,
+                "data_branch_url": "https://github.com/" + REPO + "/tree/corpus-data"}
     jwrite(CAT / "summary.json", manifest)
     rows = ["# 审美与设计资料库", "",
-            "实际资料在远端采集、分类和去重后导入本仓库。原始图片、矢量、原生文件和标注分包保存在同一仓库的 Releases；分类目录保存逐文件索引、来源和许可，previews 提供实际图片预览。", "",
+            "实际资料在独立 Codex 云环境采集、分类和去重后导入本仓库。原始图片、矢量、原生文件和标注分包保存在同一仓库的 corpus-data 资料分支；原有 Releases 包继续保留。分类目录保存逐文件索引、来源和许可，previews 提供实际图片预览。", "",
             "**范围：持续覆盖平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。当前仍在采集，不将来源清单或论文规模当成已入库数量。**", "",
             "## 实际入库", "",
             "| 指标 | 数量 |", "|---|---:|",
@@ -505,7 +546,7 @@ def publish():
             "| 三维／字体等原生文件 | %s |" % format(totals["native_files"], ","),
             "| 已合并的重复引用 | %s |" % format(totals["duplicate_references"], ","),
             "| 实际资料体积 | %.2f MiB |" % (totals["bytes"] / 1024 ** 2), "",
-            "[实际资料包](https://github.com/" + REPO + "/releases/tag/" + TAG + ") · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)", "",
+            "[实际资料包](https://github.com/" + REPO + "/tree/corpus-data) · [原有 Release](https://github.com/" + REPO + "/releases/tag/" + TAG + ") · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)", "",
             "文件数不等于独立设计项目数；不同来源的图像、布局、标注与变体保持关联。模板样本、生产素材、技术质量数据和精选审美案例分别标明用途。", "",
             "## 分类与进度", "", "| 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |", "|---|---|---|---:|---:|---:|"]
     for source in sources:
@@ -514,13 +555,14 @@ def publish():
         label = "[" + source["name"] + "](" + path + ")" if state.get("records") else source["name"]
         rows.append("| %s | %s | %s | %s | %s | %s |" % (source["category"], label, state.get("status", source.get("status", "queued")), state.get("images", 0), state.get("vectors", 0)+state.get("native_files", 0), state.get("records", 0)))
     rows += ["", "## 使用与还原", "",
-             "1. 从分类 JSONL 找到目标记录及 assets。", "2. 下载对应 archive，按 member 路径取出实际文件；source_path 保留原来源的文件关系。",
+             "1. 从分类 JSONL 找到目标记录及 assets。", "2. 用 `.venv/bin/python scripts/restore_archive.py ARCHIVE.tar` 还原对应 archive，再按 member 路径取出实际文件；source_path 保留原来源的文件关系。还原脚本会核对每个分块和整包的 SHA-256。",
              "3. metadata 和原始标注保留设计意图、字体、坐标、作者或评分信息，实际包含字段以各来源为准。",
              "4. 查看来源自己的许可。仓库内容保留上游不同许可，未用一个统一许可证覆盖所有作品。", "",
              "## 去重方式", "", "按文件内容与解码后的规范化像素合并完全重复，所有引用指向同一份实际文件。保留感知哈希供相似设计聚类；不同题材、配色、语义或设计语言不会仅因缩略图相似而被删除。", "",
              "## 远端接续", "", "当前采集在本任务的独立 Codex 云环境 `/workspace/-` 运行，不关联其他服务器，不占用用户本机。state 中的游标和 SQLite 保存已上传资料的进度。", "",
              "```sh", "python -m venv .venv", ".venv/bin/pip install -r requirements.txt", "COLLECTION_SOURCES=lica,taste .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 12", "```", "",
-             "GitHub 读写沿用环境提供的凭据。图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。", "",
+             "GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Releases 大文件上传入口返回 HTTP 401，因此新增资料分为不超过 32 MiB 的块，保存在同仓库独立的 corpus-data 分支；catalog/packages 保存分块顺序、字节数和 SHA-256。未增加其他存储服务或凭据。", "",
+             "图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。", "",
              "原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。", ""]
     (ROOT / "README.md").write_text("\n".join(rows), encoding="utf-8")
     command(["git", "config", "user.name", "Design Archive"])
