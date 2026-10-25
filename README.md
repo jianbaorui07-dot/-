@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 28,003 |
-| 去重后的位图文件 | 6,461 |
+| 去重后的文件 | 33,163 |
+| 去重后的位图文件 | 11,182 |
 | 矢量文件 | 12,704 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 651 |
-| 已合并的重复引用 | 765 |
-| 实际资料体积 | 3566.26 MiB |
+| 已合并的重复引用 | 1,049 |
+| 实际资料体积 | 3898.29 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [图片预览](previews/) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -29,7 +29,7 @@
 | illustration/hand-drawn | [Open Doodles 手绘插画](catalog/illustration/hand-drawn/open-doodles.jsonl) | complete | 0 | 33 | 33 |
 | illustration/characters | [Open Peeps 人物插画](catalog/illustration/characters/open-peeps.jsonl) | complete | 0 | 109 | 109 |
 | color-design/interface-palettes | [Radix 明暗配色系统](catalog/color-design/interface-palettes/radix-colors.jsonl) | complete | 0 | 0 | 7 |
-| graphic-design/layout-templates | [Crello 排版与设计结构](catalog/graphic-design/layout-templates/crello.jsonl) | in_progress | 596 | 0 | 55 |
+| graphic-design/layout-templates | [Crello 排版与设计结构](catalog/graphic-design/layout-templates/crello.jsonl) | in_progress | 5317 | 0 | 494 |
 | production-assets/models-materials-hdri | [Poly Haven 三维材质与照明](catalog/production-assets/models-materials-hdri/polyhaven.jsonl) | in_progress | 169 | 0 | 169 |
 | typography/font-families | [Google Fonts 字体与设计者资料](catalog/typography/font-families/google-fonts.jsonl) | in_progress | 0 | 651 | 1742 |
 | interface-design/icons | [Fluent 界面图标设计](catalog/interface-design/icons/fluent-icons.jsonl) | complete | 0 | 5047 | 7936 |
