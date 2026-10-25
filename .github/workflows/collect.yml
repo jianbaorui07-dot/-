@@ -1,0 +1,42 @@
+name: Collect design and aesthetics
+on:
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "Comma-separated source ids, or all"
+        required: false
+        default: "all"
+  push:
+    branches: [main]
+    paths:
+      - "intake/requests/**"
+permissions:
+  contents: write
+concurrency:
+  group: design-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      COLLECTION_REPOSITORY: ${{ github.repository }}
+      COLLECTION_RUN: ${{ github.run_id }}
+      COLLECTION_SOURCES: ${{ inputs.sources || 'all' }}
+      PYTHONUNBUFFERED: "1"
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install collection dependencies
+        run: pip install --disable-pip-version-check requests pillow pyarrow huggingface_hub fsspec aiohttp
+      - name: Collect, deduplicate and publish
+        run: python scripts/collect.py --minutes 42 --source-minutes 7
+      - name: Preserve partial progress
+        if: always()
+        run: python scripts/collect.py --publish-only
