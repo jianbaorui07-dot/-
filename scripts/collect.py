@@ -583,6 +583,13 @@ def publish():
                  "已按同一设计关联 %s 套 LICA 的成图／视频、布局和注释，覆盖 %s 个用途分类。" % (format(detail["linked_designs"], ","), len(detail["categories"])), "",
                  "[逐设计结构化记录](catalog/derived/lica-designs.jsonl) · [实际关联统计](catalog/derived/lica-summary.json)", "",
                  "保留设计意图、审美说明、字体、颜色、文字位置和元素数量。说明来自上游发布者，布局参数从原文件提取；本轮完成素材和结构整理，尚未训练模型。", ""]
+    crello_derived = CAT / "derived/crello-summary.json"
+    if crello_derived.exists():
+        detail = json.loads(crello_derived.read_text())
+        rows += ["### Crello 与 OpenCOLE 的项目关联", "",
+                 "已关联 %s 套 Crello 的成图、源布局参数和 OpenCOLE 记录，其中 %s 套同时具有意图与描述。" % (format(detail["designs"], ","), format(detail["with_intent_and_description"], ",")), "",
+                 "[逐设计记录](catalog/derived/crello-designs.jsonl) · [关联与缺失统计](catalog/derived/crello-summary.json)", "",
+                 "字体、用途和元素类型采用原 Parquet 的官方标签映射；位置、字号、颜色和画布参数来自原布局。OpenCOLE 提供模型生成的意图和描述，没有独立的人类审美评论字段；缺失内容保留为空。", ""]
     verification = CAT / "verification.json"
     if verification.exists():
         checked = json.loads(verification.read_text())
