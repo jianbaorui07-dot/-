@@ -178,7 +178,8 @@ def zip_items(url, source, cursor, prefix=""):
         if reader: reader.close()
         local = WORK / (source["id"] + "-archive.zip")
         if not local.exists():
-            with request(url, stream=True) as response, local.open("wb") as out:
+            partial = local.with_suffix(".zip.part")
+            with request(url, stream=True) as response, partial.open("wb") as out:
                 if int(response.headers.get("Content-Length", "0")) > 5 * 1024 ** 3:
                     raise RuntimeError("large non-range archive requires another transport")
                 total = 0
@@ -187,6 +188,7 @@ def zip_items(url, source, cursor, prefix=""):
                     if total > 5 * 1024 ** 3:
                         raise RuntimeError("large non-range archive requires another transport")
                     out.write(block)
+            partial.replace(local)
         archive = zipfile.ZipFile(local)
     with archive:
         entries = [x for x in archive.infolist() if not x.is_dir() and include.search(x.filename)
@@ -236,8 +238,10 @@ def hf_parquet_items(source, cursor):
         path = paths[file_index]
         local = WORK / (source["id"] + "-" + str(file_index) + ".parquet")
         if not local.exists():
-            with request(hf_url(source["hf_repo"], path), stream=True) as response, local.open("wb") as out:
+            partial = local.with_suffix(".parquet.part")
+            with request(hf_url(source["hf_repo"], path), stream=True) as response, partial.open("wb") as out:
                 for block in response.iter_content(1024 * 1024): out.write(block)
+            partial.replace(local)
         row_start = position.get("row", 0) if file_index == position["file"] else 0
         row_index = 0
         for batch in pq.ParquetFile(local).iter_batches(batch_size=8):
@@ -299,7 +303,7 @@ def web_assets(source, cursor):
             for key, value in attrs:
                 if key in ("href", "src") and value:
                     url = urllib.parse.urljoin(source["url"], value)
-                    if re.search(source["include"], url, re.I): self.urls.add(url)
+                    if re.search(source["include"], url, re.I) and not re.search(source.get("exclude", r"^$"), url, re.I): self.urls.add(url)
     parser = Links()
     parser.feed(get_text(source["url"]))
     urls = sorted(parser.urls)
@@ -554,7 +558,7 @@ def publish():
             "| 三维／字体等原生文件 | %s |" % format(totals["native_files"], ","),
             "| 已合并的重复引用 | %s |" % format(totals["duplicate_references"], ","),
             "| 实际资料体积 | %.2f MiB |" % (totals["bytes"] / 1024 ** 2), "",
-            "[实际资料包](https://github.com/" + REPO + "/tree/corpus-data) · [原有 Release](https://github.com/" + REPO + "/releases/tag/" + TAG + ") · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)", "",
+            "[实际资料包](https://github.com/" + REPO + "/tree/corpus-data) · [图片预览](previews/) · [原有 Release](https://github.com/" + REPO + "/releases/tag/" + TAG + ") · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)", "",
             "文件数不等于独立设计项目数；不同来源的图像、布局、标注与变体保持关联。模板样本、生产素材、技术质量数据和精选审美案例分别标明用途。", "",
             "## 分类与进度", "", "| 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |", "|---|---|---|---:|---:|---:|"]
     for source in sources:

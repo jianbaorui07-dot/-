@@ -26,8 +26,10 @@ def main():
             raise ValueError("Bitmap did not decode: " + sha)
     records = refs = duplicates = 0
     source_counts = collections.Counter()
+    source_rows = collections.defaultdict(dict)
     for source, identity, data in db.execute("SELECT source,identity,data FROM records"):
         record = json.loads(data)
+        source_rows[source][identity] = record
         source_counts[source] += 1
         records += 1
         for asset in record["assets"]:
@@ -41,7 +43,8 @@ def main():
         state = json.loads((collect.STATE / (source + ".json")).read_text())
         path = collect.CAT / sources[source]["category"] / (source + ".jsonl")
         rows = [json.loads(line) for line in path.read_text().splitlines()]
-        if state["records"] != count or len(rows) != count or len({r["source_record_id"] for r in rows}) != count:
+        exported = {r["source_record_id"]: r for r in rows}
+        if state["records"] != count or len(rows) != count or exported != source_rows[source]:
             raise ValueError("Checkpoint/export mismatch: " + source)
     remote_tree = subprocess.check_output(["git", "ls-tree", "-r", "refs/remotes/origin/corpus-data"], cwd=collect.ROOT, text=True)
     remote_blobs = {line.partition("\t")[2]: line.partition("\t")[0].split()[2] for line in remote_tree.splitlines()}
