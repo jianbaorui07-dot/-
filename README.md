@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 26,946 |
-| 去重后的位图文件 | 5,564 |
+| 去重后的文件 | 26,987 |
+| 去重后的位图文件 | 5,599 |
 | 矢量文件 | 12,708 |
 | 视频文件 | 137 |
 | 三维／字体等原生文件 | 651 |
 | 已合并的重复引用 | 610 |
-| 实际资料体积 | 3070.92 MiB |
+| 实际资料体积 | 3138.88 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -35,7 +35,7 @@
 | interface-design/icons | [Fluent 界面图标设计](catalog/interface-design/icons/fluent-icons.jsonl) | complete | 0 | 5047 | 7936 |
 | illustration/editorial-icons | [OpenMoji 编辑插画图标](catalog/illustration/editorial-icons/openmoji.jsonl) | complete | 0 | 4370 | 4568 |
 | illustration/emoji-character-style | [Fluent 彩色与三维角色风格](catalog/illustration/emoji-character-style/fluent-emoji.jsonl) | complete | 3144 | 3145 | 7887 |
-| aesthetics/personalized-ratings | PAMELA 个人审美评分 | queued | 0 | 0 | 0 |
+| aesthetics/personalized-ratings | [PAMELA 个人审美评分](catalog/aesthetics/personalized-ratings/pamela.jsonl) | in_progress | 35 | 0 | 41 |
 | aesthetics/human-critique | AesMMIT 人类审美评论 | queued | 0 | 0 | 0 |
 | aesthetics/text-image-preferences | ImageReward 人类图文偏好 | queued | 0 | 0 | 0 |
 | aesthetics/curated-generated-style | Lunara 筛选风格图与描述 | queued | 0 | 0 | 0 |
