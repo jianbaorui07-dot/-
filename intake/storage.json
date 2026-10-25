@@ -1,8 +1,10 @@
 {
-  "mode": "git_chunks",
+  "mode": "releases",
   "branch": "corpus-data",
   "part_bytes": 33554432,
-  "reason": "Use authenticated Git database APIs for verified 32 MiB data chunks; store SQLite recovery snapshots outside the main branch file-size limit.",
+  "reason": "User selected same-repository Releases for future material archives. Existing Git material packages are preserved; no upload retries until credential configuration review and a real upload/readback validation.",
   "transport": "github_git_api",
-  "checkpoint_storage": "git_chunks"
+  "checkpoint_storage": "git_chunks",
+  "release_upload_enabled": false,
+  "release_auth_status": "awaiting_environment_review"
 }

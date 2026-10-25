@@ -433,7 +433,8 @@ class Package:
         self.seal()
         if not self.pending: return
         config = ROOT / "intake/storage.json"
-        storage = os.environ.get("COLLECTION_STORAGE") or (json.loads(config.read_text()).get("mode") if config.exists() else "releases")
+        settings = json.loads(config.read_text()) if config.exists() else {}
+        storage = os.environ.get("COLLECTION_STORAGE") or settings.get("mode", "releases")
         if storage == "git_chunks":
             from archive_store import publish_git_package
             for path in self.pending:
@@ -441,12 +442,27 @@ class Package:
                 path.unlink()
             self.pending.clear()
             return
-        if command(["gh", "release", "view", TAG, "--repo", REPO], check=False).returncode:
-            command(["gh", "release", "create", TAG, "--repo", REPO, "--target", "main",
-                     "--title", "Design and aesthetics corpus", "--notes",
-                     "Actual collected files grouped by source. Each archive is indexed by catalog records; original source licenses are retained."])
+        if settings.get("release_upload_enabled") is False:
+            raise RuntimeError("Releases upload is awaiting environment credential review and validation")
+        command(["gh", "release", "view", TAG, "--repo", REPO])
         for path in self.pending:
-            command(["gh", "release", "upload", TAG, str(path), "--repo", REPO])
+            from release_store import release_asset, check_release_metadata, restore_release
+            with path.open("rb") as payload:
+                checksum = hashlib.file_digest(payload, "sha256").hexdigest()
+            asset = release_asset(REPO, TAG, path.name, missing_ok=True)
+            if asset is None:
+                command(["gh", "release", "upload", TAG, str(path), "--repo", REPO])
+                asset = release_asset(REPO, TAG, path.name)
+            check_release_metadata(asset, path.name, path.stat().st_size, checksum)
+            if asset.get("digest") != "sha256:" + checksum:
+                restored = restore_release(path.name, WORK / "release-checks", REPO, TAG,
+                                           expected_bytes=path.stat().st_size, expected_sha256=checksum,
+                                           asset_id=asset["id"])
+                restored.unlink()
+            jwrite(CAT / "packages" / (path.name + ".json"), {
+                "archive": path.name, "storage": "github_release", "kind": "assets", "repository": REPO,
+                "release_tag": TAG, "asset_id": asset["id"], "bytes": path.stat().st_size, "sha256": checksum})
+        for path in self.pending:
             path.unlink()
         self.pending.clear()
 
@@ -584,7 +600,8 @@ def publish():
             collector.export(source, json.loads(saved[0]))
     collector.db.close()
     storage_config = ROOT / "intake/storage.json"
-    durable_checkpoint = storage_config.exists() and json.loads(storage_config.read_text()).get("checkpoint_storage") == "git_chunks"
+    storage_settings = json.loads(storage_config.read_text()) if storage_config.exists() else {}
+    durable_checkpoint = storage_settings.get("checkpoint_storage") == "git_chunks"
     if durable_checkpoint:
         from checkpoint_store import save_checkpoint
         save_checkpoint(ROOT, WORK, CAT, STATE, REPO)
@@ -596,8 +613,8 @@ def publish():
                 "data_branch_url": "https://github.com/" + REPO + "/tree/corpus-data"}
     jwrite(CAT / "summary.json", manifest)
     rows = ["# 审美与设计资料库", "",
-            "实际资料在独立 Codex 云环境采集、分类和去重后导入本仓库。原始图片、矢量、原生文件和标注分包保存在同一仓库的 corpus-data 资料分支；原有 Releases 包继续保留。分类目录保存逐文件索引、来源和许可，previews 提供实际图片预览。", "",
-            "**范围：持续覆盖平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。当前仍在采集，不将来源清单或论文规模当成已入库数量。**", "",
+            "实际资料在独立 Codex 云环境采集、分类和去重后导入本仓库。存量原始文件分包位于同库 corpus-data 资料分支及 Releases；各包位置以分类索引和 catalog/packages 为准。后续原文件已选择同库 Releases，上传认证状态见修复计划。分类目录保留来源与许可，previews 提供实际图片预览。", "",
+            "**范围：平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。来源清单或论文规模不作为已入库数量；来源状态不作为后台进程正在执行的证据。**", "",
             "## 实际入库", "",
             "| 指标 | 数量 |", "|---|---:|",
             "| 去重后的文件 | %s |" % format(totals["unique_files"], ","),
@@ -623,8 +640,9 @@ def publish():
              "4. 查看来源自己的许可。仓库内容保留上游不同许可，未用一个统一许可证覆盖所有作品。", "",
              "## 去重方式", "", "按文件内容与解码后的规范化像素合并完全重复，所有引用指向同一份实际文件。保留感知哈希供相似设计聚类；不同题材、配色、语义或设计语言不会仅因缩略图相似而被删除。", "",
              "## 远端接续", "", "当前采集在本任务的独立 Codex 云环境 `/workspace/-` 运行，不关联其他服务器，不占用用户本机。state 中的游标和 SQLite 保存已上传资料的进度。", "",
-             "```sh", "python -m venv .venv", ".venv/bin/pip install -r requirements.txt", "COLLECTION_SOURCES=all .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 3", "```", "",
-             "GitHub 读写沿用环境提供的凭据。当前凭据能推送仓库，但 Releases 大文件上传入口返回 HTTP 401，因此新增资料分为不超过 32 MiB 的块，保存在同仓库独立的 corpus-data 分支；catalog/packages 保存分块顺序、字节数和 SHA-256。未增加其他存储服务或凭据。", "",
+             "先完成云环境上传身份配置审阅和真实小包的上传／读回 SHA-256 验证，再启用接续。release_upload_enabled=false 时，采集命令会在读取新资料前停止。", "",
+             "```sh", "python -m venv .venv", ".venv/bin/pip install -r requirements.txt", "COLLECTION_STORAGE=releases COLLECTION_SOURCES=all .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 3", "```", "",
+             "GitHub 普通 API 与资料分支写入已验证可用，Releases 上传主机曾返回 HTTP 401 Bad credentials；不能据此认定仓库权限不足。现有 Git 分块包保留，不迁移或重复上传。", "",
              "图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。", "",
              "恢复数据库以压缩快照分块保存，state/checkpoint.json 指向可校验的远端副本；新云环境会自动恢复。分类索引达到 16 MiB 后拆成 JSONL 分片，index.json 保存每片记录数、字节数和校验值。", "",
              "原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。", ""]
@@ -653,7 +671,9 @@ def publish():
     if continuation.exists():
         rows += ["## 全量接续与归档方式", "",
                  "[当前验收、未收全来源和归档问题](catalog/continuation.json)", "",
-                 "同库 Git 资料分支的写入已验证可用；原计划的 Releases 大文件上传返回 HTTP 401。五个尚未收全数据源的发布文件合计约 58.8 GB，包含已收集部分与打包开销。后续全量原文件需要明确选择继续放入 Git 资料分支，或修复同库 Releases 上传授权。", "",
+                 "用户已选择修复同库 Releases 上传授权。普通 GitHub API 可用；上传主机的认证与实测进度见修复计划。五个未收全来源的发布文件总量约 58.8 GB，包含已收集部分与打包开销。", "",
+                 "[最小配置审阅与恢复计划](intake/release-upload-review.json) · [历史 Release 资产盘点](catalog/legacy-release-inventory.json)", "",
+                 "历史 Release 有五个 LICA 包，仅一个被当前正式清单引用。另四个只核对了元数据，未纳入已验收包数，保持原样。", "",
                  "GitHub 官方建议仓库 .git 体积保持在 10 GB 内；这是推荐值。当前 100 MB 单对象限制由分块处理规避。", ""]
     (ROOT / "README.md").write_text("\n".join(rows), encoding="utf-8")
     command(["git", "config", "user.name", "Design Archive"])
@@ -678,6 +698,11 @@ def main():
     if args.publish_only:
         publish()
         return
+    storage_path = ROOT / "intake/storage.json"
+    storage_settings = json.loads(storage_path.read_text()) if storage_path.exists() else {}
+    storage_mode = os.environ.get("COLLECTION_STORAGE") or storage_settings.get("mode", "releases")
+    if storage_mode == "releases" and storage_settings.get("release_upload_enabled") is False:
+        raise RuntimeError("Releases upload is awaiting environment credential review; no collection was started")
     sources = json.loads((ROOT / "intake/sources.json").read_text())
     selected = os.environ.get("COLLECTION_SOURCES", "all")
     sources = [s for s in sources if s.get("adapter") and s.get("status") not in ("application_required", "license_review", "reference_only")]

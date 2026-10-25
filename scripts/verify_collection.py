@@ -46,9 +46,14 @@ def main():
         exported = {r["source_record_id"]: r for r in rows}
         if state["records"] != count or len(rows) != count or exported != source_rows[source]:
             raise ValueError("Checkpoint/export mismatch: " + source)
+    manifests = {archive: json.loads((collect.CAT / "packages" / (archive + ".json")).read_text())
+                 if (collect.CAT / "packages" / (archive + ".json")).exists() else None for archive in wanted}
+    needs_git_tree = any(m and m.get("storage") == "git_chunks" for m in manifests.values())
     config_path = collect.ROOT / "intake/storage.json"
     config = json.loads(config_path.read_text()) if config_path.exists() else {}
-    if config.get("transport") == "github_git_api":
+    if not needs_git_tree:
+        remote_blobs = {}
+    elif config.get("transport") == "github_git_api":
         from archive_store import github_api
         head = github_api(collect.REPO, "git/ref/heads/corpus-data")["object"]["sha"]
         tree_sha = github_api(collect.REPO, "git/commits/" + head)["tree"]["sha"]
@@ -61,20 +66,30 @@ def main():
         remote_blobs = {line.partition("\t")[2]: line.partition("\t")[0].split()[2] for line in remote_tree.splitlines()}
     verified = 0
     for archive, members in wanted.items():
-        manifest_path = collect.CAT / "packages" / (archive + ".json")
-        if manifest_path.exists():
-            manifest = json.loads(manifest_path.read_text())
+        manifest = manifests[archive]
+        is_git = manifest is not None and manifest.get("storage") == "git_chunks"
+        release_path = None
+        if is_git:
             for part in manifest["chunks"]:
                 if remote_blobs.get(part["path"]) != part["git_blob"]:
                     raise ValueError("Package part missing from data branch: " + part["path"])
         else:
-            manifest = None
-            if not (collect.WORK / "recovery" / archive).exists():
-                raise ValueError("Original release package unavailable for verification: " + archive)
+            from release_store import release_asset, check_release_metadata
+            if manifest and manifest.get("storage") != "github_release":
+                raise ValueError("Unsupported archive storage: " + archive)
+            if manifest and manifest.get("repository", collect.REPO) != collect.REPO:
+                raise ValueError("Release manifest repository differs")
+            tag = manifest["release_tag"] if manifest else collect.TAG
+            asset = release_asset(collect.REPO, tag, archive, manifest.get("asset_id") if manifest else None)
+            check_release_metadata(asset, archive, manifest.get("bytes") if manifest else None,
+                                   manifest.get("sha256") if manifest else None)
+            if args.verify_bytes:
+                from restore_archive import restore_archive
+                release_path = restore_archive(archive, collect.WORK / "recovery")
         if not args.verify_bytes:
             continue
         with tempfile.TemporaryFile() as assembled:
-            if manifest:
+            if is_git:
                 full, total = hashlib.sha256(), 0
                 for part in manifest["chunks"]:
                     with tempfile.TemporaryFile() as chunk:
@@ -99,7 +114,7 @@ def main():
                 assembled.seek(0)
                 handle = tarfile.open(fileobj=assembled, mode="r|")
             else:
-                handle = tarfile.open(collect.WORK / "recovery" / archive, mode="r|")
+                handle = tarfile.open(release_path, mode="r|")
             found = set()
             with handle:
                 for member in handle:

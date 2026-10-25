@@ -18,10 +18,18 @@ def restore_archive(name, output_dir, *, root=None, catalog=None, repository=Non
     output_dir.mkdir(parents=True, exist_ok=True)
     destination = output_dir / name
     if not manifest_path.exists():
-        subprocess.run(["gh", "release", "download", collect.TAG, "--repo", repository,
-                        "--pattern", name, "--dir", str(output_dir)], check=True)
-        return destination
+        from release_store import restore_release
+        return restore_release(name, output_dir, repository, collect.TAG)
     manifest = json.loads(manifest_path.read_text())
+    if manifest.get("repository", repository) != repository:
+        raise ValueError("Archive manifest points to another repository")
+    if manifest.get("storage") == "github_release":
+        from release_store import restore_release
+        return restore_release(name, output_dir, repository, manifest["release_tag"],
+                               expected_bytes=manifest["bytes"], expected_sha256=manifest["sha256"],
+                               asset_id=manifest.get("asset_id"))
+    if manifest.get("storage") != "git_chunks":
+        raise ValueError("Unsupported archive storage")
     full = hashlib.sha256()
     temporary = destination.with_name(destination.name + ".tmp")
     with tempfile.TemporaryFile() as chunk, temporary.open("wb") as out:

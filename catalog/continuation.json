@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-10-25T11:13:40.683171+00:00",
-  "phase": "verified_checkpoint_ready",
+  "updated_at": "2026-10-25T12:07:37.399651+00:00",
+  "phase": "awaiting_release_credential_review",
   "active_collection_processes": 0,
   "completed_source_scopes": [
     "openmoji",
@@ -135,7 +135,9 @@
       "observed_http_status": 401,
       "host": "uploads.github.com",
       "repository": "jianbaorui07-dot/-",
-      "review_needed": "Cloud environment credential forwarding or a separately configured release-upload credential"
+      "review_needed": "Cloud environment credential forwarding or a separately configured release-upload credential",
+      "root_cause": "undetermined; 401 Bad credentials is observed, repository write capability works on the ordinary API",
+      "live_upload_retested": false
     },
     "git_database_api": {
       "state": "verified_working",
@@ -189,8 +191,8 @@
       }
     ],
     "continuation_options": [
-      "Restore uploads to the existing repository Releases for bulk original files",
-      "Explicitly continue storing the full originals as Git objects in corpus-data"
-    ]
+      "Selected: repair same-repository Releases authentication; preserve existing Git packages"
+    ],
+    "selected_plan": "same_repository_releases"
   }
 }

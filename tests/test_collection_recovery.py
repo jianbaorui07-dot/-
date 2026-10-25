@@ -134,6 +134,53 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(index["records"], 2)
         self.assertEqual(len(index["parts"]), 2)
 
+    def test_release_retry_reuses_completed_upload_and_retains_pending_bytes(self):
+        import release_store
+        from types import SimpleNamespace
+        paths = [collect.WORK / "first.tar", collect.WORK / "second.tar"]
+        for index, path in enumerate(paths):
+            path.write_bytes(("source payload " + str(index)).encode())
+        package = collect.Package(self.source)
+        package.pending = paths.copy()
+        uploaded, attempts = {}, []
+        fail_second = True
+        def metadata(repository, tag, name, asset_id=None, *, missing_ok=False):
+            if name in uploaded:
+                return uploaded[name]
+            if missing_ok:
+                return None
+            raise ValueError("asset not present")
+        def command(arguments, **kwargs):
+            nonlocal fail_second
+            if arguments[:3] == ["gh", "release", "upload"]:
+                path = Path(arguments[4])
+                attempts.append(path.name)
+                if path == paths[1] and fail_second:
+                    fail_second = False
+                    raise RuntimeError("connection interrupted")
+                uploaded[path.name] = {"id": len(uploaded) + 1, "name": path.name, "state": "uploaded",
+                                       "size": path.stat().st_size, "digest": "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()}
+            return SimpleNamespace(returncode=0)
+        with patch.object(collect, "command", side_effect=command), patch.object(release_store, "release_asset", side_effect=metadata):
+            with self.assertRaises(RuntimeError):
+                package.upload()
+            self.assertTrue(all(path.exists() for path in paths))
+            package.upload()
+        self.assertEqual(attempts.count("first.tar"), 1)
+        self.assertEqual(attempts.count("second.tar"), 2)
+        self.assertFalse(any(path.exists() for path in paths))
+        self.assertEqual(package.pending, [])
+
+    def test_pending_release_review_stops_before_collecting_or_uploading(self):
+        import sys
+        (collect.ROOT / "intake").mkdir()
+        (collect.ROOT / "intake/storage.json").write_text(json.dumps({"mode": "releases", "release_upload_enabled": False}))
+        with patch.object(sys, "argv", ["collect.py"]), patch.object(collect, "source_items") as reads, patch.object(collect.Package, "upload") as uploads:
+            with self.assertRaisesRegex(RuntimeError, "no collection was started"):
+                collect.main()
+        reads.assert_not_called()
+        uploads.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

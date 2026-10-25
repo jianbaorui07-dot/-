@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-10-25T12:07:37.399651+00:00",
+  "state": "awaiting_supported_user_review",
+  "repository": "jianbaorui07-dot/-",
+  "release_tag": "design-corpus-v1",
+  "release_id": 423284915,
+  "upload_host": "uploads.github.com",
+  "observed_error": {
+    "status": 401,
+    "message": "Bad credentials"
+  },
+  "connected_github": {
+    "account": "jianbaorui07-dot",
+    "installation_id": 127831102,
+    "installation_settings_url": "https://github.com/settings/installations/127831102",
+    "repository_access_already_present": true
+  },
+  "minimum_review": {
+    "preferred_change": "Check and repair the existing GitHub identity forwarding to uploads.github.com for the same repository",
+    "required_repository_capability": "Release asset upload; Contents write",
+    "repository_scope": "jianbaorui07-dot/- only for any separate upload binding",
+    "existing_git_api_identity": "preserve",
+    "generate_or_replace_tokens": false,
+    "secret_values_in_chat_or_repository": false
+  },
+  "tool_capability_limits": {
+    "github_plugin_release_asset_upload_tool": false,
+    "environment_configuration_write_or_review_submission_tool": false
+  },
+  "prepared_code": {
+    "release_manifest": true,
+    "release_asset_metadata_and_sha_validation": true,
+    "release_archive_reader": true,
+    "retain_existing_files_on_corruption": true,
+    "resume_completed_upload_without_reupload": true,
+    "pause_collection_until_review": true,
+    "tests_passed": 11
+  },
+  "next_after_review": [
+    "Check current environment credential readiness without displaying values",
+    "Validate one real new small archive using the existing release upload_url",
+    "Read asset list and bytes back; compare SHA-256",
+    "Mark upload path verified, then continue the saved seven source cursors"
+  ],
+  "legacy_assets_inventory": "catalog/legacy-release-inventory.json",
+  "material_snapshot": {
+    "packages": 50,
+    "files": 46503
+  }
+}
