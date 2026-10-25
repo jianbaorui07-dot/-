@@ -8,13 +8,13 @@
 
 | 指标 | 数量 |
 |---|---:|
-| 去重后的文件 | 848 |
-| 去重后的位图文件 | 728 |
+| 去重后的文件 | 3,446 |
+| 去重后的位图文件 | 1,011 |
 | 矢量文件 | 0 |
-| 视频文件 | 118 |
+| 视频文件 | 137 |
 | 三维／字体等原生文件 | 0 |
 | 已合并的重复引用 | 0 |
-| 实际资料体积 | 764.61 MiB |
+| 实际资料体积 | 991.16 MiB |
 
 [实际资料包](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [原有 Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)
 
@@ -24,7 +24,7 @@
 
 | 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |
 |---|---|---|---:|---:|---:|
-| graphic-design/layered-layouts | [LICA 分层设计与审美说明](catalog/graphic-design/layered-layouts/lica.jsonl) | retry_pending | 728 | 0 | 848 |
+| graphic-design/layered-layouts | [LICA 分层设计与审美说明](catalog/graphic-design/layered-layouts/lica.jsonl) | complete | 1011 | 0 | 3446 |
 | aesthetics/designer-preferences | TASTE 职业设计师审美偏好 | retry_pending | 0 | 0 | 0 |
 | illustration/hand-drawn | Open Doodles 手绘插画 | queued | 0 | 0 | 0 |
 | illustration/characters | Open Peeps 人物插画 | queued | 0 | 0 | 0 |
