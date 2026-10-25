@@ -41,7 +41,7 @@
 | aesthetics/curated-generated-style | Lunara 筛选风格图与描述 | queued | 0 | 0 | 0 |
 | aesthetics/style-variation-studies | Lunara 风格变化关系 | queued | 0 | 0 | 0 |
 | art-design-reference/open-museum | Cleveland 公版艺术与装饰设计 | queued | 0 | 0 | 0 |
-| graphic-design/intent-annotations | OpenCOLE 设计意图与描述 | queued | 0 | 0 | 0 |
+| graphic-design/intent-annotations | OpenCOLE 设计意图与描述 | retry_pending | 0 | 0 | 0 |
 | graphic-design/chinese-commercial-posters | PKU 中文商业海报 | application_required | 0 | 0 | 0 |
 | graphic-design/chinese-ecommerce | CGL 中文电商海报 | license_review | 0 | 0 | 0 |
 | aesthetics/photographic-composition | CADB 摄影构图标注 | license_review | 0 | 0 | 0 |
