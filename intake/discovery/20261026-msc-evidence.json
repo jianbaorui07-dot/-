@@ -1,0 +1,177 @@
+{
+  "checked_at": "2026-10-26T08:33:33.517977+00:00",
+  "source": "Minimum Semantic Content (MSC)",
+  "paper_doi": "10.1038/s41597-026-06816-0",
+  "osf_project": "https://osf.io/zgsvj/",
+  "article_license": "CC-BY-NC-ND-4.0 (article only)",
+  "project_and_component_evidence": [
+    {
+      "id": "zgsvj",
+      "title": "Minimum Semantic Content (MSC) image dataset, a balanced dataset containing \"ugly\" images (alongside more traditionally appealing ones) of objects with little semantic content",
+      "public": true,
+      "date_modified": "2026-02-02T11:59:30.931655",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+      },
+      "description": "The Minimum Semantic Content (MSC) dataset provides a structured resource aimed at isolating aesthetic judgments from cognitive (semantic) influences, making it particularly useful for advancing empirical studies on aesthetics. Unlike existing image datasets that predominantly feature beautiful images, the MSC dataset offers a balanced selection of 10,426 images, carefully curated span the whole range from \"ugly\" to \"beautiful\". The images were also selected to minimize semantic content. This reduction allows researchers to focus on perceptual factors underlying aesthetic judgments, avoiding the confounding influence of complex cognitive associations. Each image in the MSC dataset has been evaluated by 100 observers, ensuring robust data on aesthetic ratings. By including comparable amounts of \"beautiful\" and \"ugly\" images, the MSC dataset enables a re-examination of relationships between low-level image features and aesthetic valuations. This expanded aesthetic range offers insights that challenge or refine current models, demonstrating that limiting datasets to predominantly beautiful images can skew, exaggerate, or miss significant findings on the aesthetic response to image content.\nEach of the 10,426 images in the MSC dataset has been evaluated by 100 observers, ensuring robust data on aesthetic ratings. By including a method for generating \"ugly\" images alongside more traditionally appealing ones, the MSC dataset enables a re-examination of relationships between low-level image features and aesthetic valuations.\n\nWe provide a .csv file with raw crowdsourcing results, with each column representing the number of votes received for each of the five aesthetic valuation categories (1 = very ugly, 5 = very beautiful). we also provide results from truncated histogram fittings to the crowdsourcing data. These columns include the final value of mu (mean), the final value of sigma (standard deviation), the final FVAL and ExitFlag values from Matlab’s fminsearch function, and the number of iterations required. Images were modified by observers. We provide categorization columns, specifying whether an image is “uglified,” “beautified,” “auto_uglified,” or “unmodified.” This section also indicates if an image served as the starting point for a modification (e.g., “uglified_original” denotes an image used as the basis for an uglification process). This structure ensures that users can easily identify the type and provenance of each image, as well as access comprehensive metadata and aesthetic ratings for further analysis.",
+      "root_file_listing": [
+        {
+          "name": "MSC_database.zip",
+          "kind": "file",
+          "size": 1022157930,
+          "date_modified": "2025-05-15T11:34:34.706791",
+          "extra": {
+            "hashes": {
+              "md5": "e1546d3fd028939e44e8a245ad38b221",
+              "sha256": "00559fd4621246275b6bed41156be0530d232250c84d790f0bc5b83e3332ed5d"
+            },
+            "downloads": 91
+          }
+        }
+      ]
+    },
+    {
+      "id": "k92yt",
+      "title": "Validation Software (R and Matlab R2022)",
+      "public": true,
+      "date_modified": "2026-01-28T15:18:46.597363",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+      },
+      "description": "R scripts (R Core Team, R Foundation for Statistical Computing, Vienna, Austria, 2025; Rstudio, Posit Team, Posit Software PBC, Boston, MA, 2025) for replicating the statistical analysis and for generating the figures in the main manuscript and supplementary material. All the raw data and generated figures are stored in the file MSC statistical validation and_complete analysis of QIP metrics.zip.",
+      "root_file_listing": [
+        {
+          "name": "Wiki files",
+          "kind": "folder",
+          "size": null,
+          "date_modified": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          }
+        },
+        {
+          "name": "MSC dataset captions.zip",
+          "kind": "file",
+          "size": 2513633,
+          "date_modified": "2025-12-23T18:28:35.325956",
+          "extra": {
+            "hashes": {
+              "md5": "c466026d67fb73c16d17e1b7ffdd3c28",
+              "sha256": "07224c5bf73ad0930734de8b385111ec1ad708960ece1cfaf8f2678909c1f87c"
+            },
+            "downloads": 11
+          }
+        },
+        {
+          "name": "MSC statistical validation and complete analysis of QIP metrics.zip",
+          "kind": "file",
+          "size": 153213949,
+          "date_modified": "2026-01-07T09:44:27.971405",
+          "extra": {
+            "hashes": {
+              "md5": "c14c1914aca284c9f16f6bdec9473be4",
+              "sha256": "c8699e70967f4be0ebd167db466ded6f98efa9947ff4c4e0fc3be36e8ca9155e"
+            },
+            "downloads": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "gdyz7",
+      "title": "Software and Results (Matlab R2022b - ArXiv.com paper)",
+      "public": true,
+      "date_modified": "2026-01-28T17:52:17.948719",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+      },
+      "description": "MATLAB R2022b (The Math Works Inc., 2022) scripts  used to generate the results described in Parraga et al, Aesthetics without semantics  arXiv:2505.05331v2, stored in the file MSC_analysis_files.zip. This code generates all the corresponding figures, which are stored in MSC_analysis_results.zip.",
+      "root_file_listing": [
+        {
+          "name": "MSC_analysis_files.zip",
+          "kind": "file",
+          "size": 53645126,
+          "date_modified": "2025-05-16T20:14:34.274555",
+          "extra": {
+            "hashes": {
+              "md5": "9d2d186c4f3dff8319404e91f73c119a",
+              "sha256": "58a037389e1422ee7f4b3a28790f8511b4a0e5dfc5714dd5ba4a523ab1e1045f"
+            },
+            "downloads": 10
+          }
+        },
+        {
+          "name": "MSC_analysis_results.zip",
+          "kind": "file",
+          "size": 35545741,
+          "date_modified": "2025-05-16T20:15:40.629709",
+          "extra": {
+            "hashes": {
+              "md5": "e42a9da301e062d02d684d08ebfa2e9b",
+              "sha256": "e20b5b2e2553eb3510dfe8c8471d9b9795f54708febeef00dfaab0ce93e8bdf4"
+            },
+            "downloads": 8
+          }
+        },
+        {
+          "name": "Wiki images",
+          "kind": "folder",
+          "size": null,
+          "date_modified": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pqtgk",
+      "title": "The MSC dataset",
+      "public": true,
+      "date_modified": "2026-01-28T12:12:04.795405",
+      "license": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+      },
+      "description": "The Minimum Semantic Content (MSC) image dataset (file data and metadata structure)\nEach of the 10,426 images in the MSC dataset has been evaluated by 100 observers, ensuring robust data on aesthetic ratings. By including a method for generating \"ugly\" images alongside more traditionally appealing ones, the MSC dataset enables a re-examination of relationships between low-level image features and aesthetic valuations.\nWe provide a .csv file with raw crowdsourcing results, with each column representing the number of votes received for each of the five aesthetic valuation categories (1 = very ugly, 5 = very beautiful). we also provide results from truncated histogram fittings to the crowdsourcing data. These columns include the final value of mu (mean), the final value of sigma (standard deviation), the final FVAL and ExitFlag values from Matlab’s fminsearch function, and the number of iterations required. Images were modified by observers. We provide categorization columns, specifying whether an image is “uglified,” “beautified,” “auto_uglified,” or “unmodified.” This section also indicates if an image served as the starting point for a modification (e.g., “uglified_original” denotes an image used as the basis for an uglification process). This structure ensures that users can easily identify the type and provenance of each image, as well as access comprehensive metadata and aesthetic ratings for further analysis.",
+      "root_file_listing": [
+        {
+          "name": "MSC_database.zip",
+          "kind": "file",
+          "size": 1022157930,
+          "date_modified": "2025-05-15T11:34:34.706791",
+          "extra": {
+            "hashes": {
+              "md5": "e1546d3fd028939e44e8a245ad38b221",
+              "sha256": "00559fd4621246275b6bed41156be0530d232250c84d790f0bc5b83e3332ed5d"
+            },
+            "downloads": 23
+          }
+        },
+        {
+          "name": "Wiki images",
+          "kind": "folder",
+          "size": null,
+          "date_modified": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dataset_payloads_downloaded": false,
+  "license_note": "Project/component licenses and article license are separate. Preserve per-image provenance/reuse conditions; do not assign the article license to the dataset or treat the project license as relicensing third-party images."
+}

@@ -1,0 +1,1810 @@
+{
+  "checked_at": "2026-10-26T08:29:49.186128+00:00",
+  "material_downloads_started": false,
+  "sources": [
+    {
+      "requested_repo": "Rapidata/human-style-preferences-images",
+      "canonical_repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "license": "cdla-permissive-2.0",
+      "dataset_info": {
+        "features": [
+          {
+            "name": "prompt",
+            "dtype": "string"
+          },
+          {
+            "name": "image1",
+            "dtype": "image"
+          },
+          {
+            "name": "image2",
+            "dtype": "image"
+          },
+          {
+            "name": "votes_image1",
+            "dtype": "int64"
+          },
+          {
+            "name": "votes_image2",
+            "dtype": "int64"
+          },
+          {
+            "name": "model1",
+            "dtype": "string"
+          },
+          {
+            "name": "model2",
+            "dtype": "string"
+          },
+          {
+            "name": "detailed_results",
+            "dtype": "string"
+          },
+          {
+            "name": "image1_path",
+            "dtype": "string"
+          },
+          {
+            "name": "image2_path",
+            "dtype": "string"
+          }
+        ],
+        "splits": [
+          {
+            "name": "train",
+            "num_bytes": 26229461236,
+            "num_examples": 63752
+          }
+        ],
+        "download_size": 17935847407,
+        "dataset_size": 26229461236
+      },
+      "published_file_bytes": 19335227847,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2461
+        },
+        {
+          "rfilename": "README.md",
+          "size": 4187
+        },
+        {
+          "rfilename": "data/train-00000-of-00053.parquet",
+          "size": 128321710,
+          "lfs": {
+            "sha256": "cfab1433d5682bbc80511131dd2e307d8fc85b07f8136a9c6c1cc4b58ea72285",
+            "size": 128321710,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00001-of-00053.parquet",
+          "size": 135274480,
+          "lfs": {
+            "sha256": "f875c574e3299c492c8ac6ee4417caebc3436fb383ce96fe89b17b8ce68abbb8",
+            "size": 135274480,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00002-of-00053.parquet",
+          "size": 148664821,
+          "lfs": {
+            "sha256": "b27fec0ecf0a819bafe3f8aec41216d803cdc742dfa35f3b9cb13dfabfc8a81d",
+            "size": 148664821,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00003-of-00053.parquet",
+          "size": 122198556,
+          "lfs": {
+            "sha256": "7259a67238aea698027db6ae5637a31a96f0fcb220dd8903bbed65d22e9a63e4",
+            "size": 122198556,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00004-of-00053.parquet",
+          "size": 109083851,
+          "lfs": {
+            "sha256": "98561a726b6504172fe0ceab2fd01a3447ab41999fe44b87202a80088bd3eb03",
+            "size": 109083851,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00005-of-00053.parquet",
+          "size": 111500201,
+          "lfs": {
+            "sha256": "a0470bdcba9cfe3fc420df7063a0226bb2bd8c47af8c8ec466e82105f3c5fdb7",
+            "size": 111500201,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00006-of-00053.parquet",
+          "size": 112123259,
+          "lfs": {
+            "sha256": "4096a0244a38e2760ca79d9e7064ac3bb741936e5aecb45337d4dc8dca2e3923",
+            "size": 112123259,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00007-of-00053.parquet",
+          "size": 98362574,
+          "lfs": {
+            "sha256": "742bd256ebdd0d55c7fad857684d3c726991ce9a62913f69f77abde7d9ce8604",
+            "size": 98362574,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00008-of-00053.parquet",
+          "size": 110937532,
+          "lfs": {
+            "sha256": "aa78add6fb389a368946306093f111e07a2a6e3df317dc13424b137d1f41e4e0",
+            "size": 110937532,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00009-of-00053.parquet",
+          "size": 110012630,
+          "lfs": {
+            "sha256": "3d55eb6e5e1c08655818fcce25d2ded7264cb4c097a6e8dcc80b5fe615a94573",
+            "size": 110012630,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00010-of-00053.parquet",
+          "size": 115468057,
+          "lfs": {
+            "sha256": "2aa3b8feeb4b9b834f605d22c28dc60958e85afd29ae0f8da182ea170ec56046",
+            "size": 115468057,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00011-of-00053.parquet",
+          "size": 130239085,
+          "lfs": {
+            "sha256": "cff78f84ab1a4b33e1afaa95426c3e8ccde8e0ccede631b0ca73cf9b643bbd38",
+            "size": 130239085,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00012-of-00053.parquet",
+          "size": 135656764,
+          "lfs": {
+            "sha256": "234756344cd043f216b5c2aba713e94ba3c45bd99cb1ee45977369b32fd52e4a",
+            "size": 135656764,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00013-of-00053.parquet",
+          "size": 135307067,
+          "lfs": {
+            "sha256": "ef4738fb689ac6675a60c6957eab9ca73aedf93ff7a056920d571eb04d49a992",
+            "size": 135307067,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00014-of-00053.parquet",
+          "size": 95585136,
+          "lfs": {
+            "sha256": "edb995599252f2cd672c915fcc7ab9442ed73a415cba676efddc8440492ae734",
+            "size": 95585136,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00015-of-00053.parquet",
+          "size": 110560770,
+          "lfs": {
+            "sha256": "570373c85081ab8b158d6592fbe52c2caa8ca9b8a2f029824cf519069a2e9e01",
+            "size": 110560770,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00016-of-00053.parquet",
+          "size": 103224632,
+          "lfs": {
+            "sha256": "8438b0c42b4054fffa61cdcf182340dc08b6ff4768e6df5dc4d24f8dbfe76215",
+            "size": 103224632,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00017-of-00053.parquet",
+          "size": 97964107,
+          "lfs": {
+            "sha256": "a3de2bc867df925f1059c2e7d0ef1f55913e9f59bbf41c2c0dd74c0163319461",
+            "size": 97964107,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00018-of-00053.parquet",
+          "size": 121044658,
+          "lfs": {
+            "sha256": "532a06b233868258e896c6705819dfcd51df45fafcd2cf7f81dc63a2b3671b81",
+            "size": 121044658,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00019-of-00053.parquet",
+          "size": 132345534,
+          "lfs": {
+            "sha256": "2e531e154253823c31d6206b29c2947623014f44f56de7a7b38386e6f4225fe5",
+            "size": 132345534,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00020-of-00053.parquet",
+          "size": 130109942,
+          "lfs": {
+            "sha256": "27b05ac5b7e4aa119a17d03c62dd8d247e0a7c8b19bb5ff0e24f656884870d2a",
+            "size": 130109942,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00021-of-00053.parquet",
+          "size": 472571850,
+          "lfs": {
+            "sha256": "afd8a29369ad0db136e1ea2ce5e21e4f9d1c73ae4ef8bdea59f82d7b976e78f2",
+            "size": 472571850,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00022-of-00053.parquet",
+          "size": 638297745,
+          "lfs": {
+            "sha256": "e621452121b2682fe8684c36d1ba66018abf9c1c67e46e36c7e02e4a254853a2",
+            "size": 638297745,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00023-of-00053.parquet",
+          "size": 624300856,
+          "lfs": {
+            "sha256": "ac10d911f30622ff48132f35e50c8871b6a05271643e5c60bb8c75b79892eb39",
+            "size": 624300856,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00024-of-00053.parquet",
+          "size": 597693071,
+          "lfs": {
+            "sha256": "f9344374c830933b99705626820b9e0bb5b67cca6d7ca37aff9a123fc4b85aa8",
+            "size": 597693071,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00025-of-00053.parquet",
+          "size": 624301411,
+          "lfs": {
+            "sha256": "ef8ad91fd3a5c97a9ecc4814c1b18e2d482685f4665845fc160ce15fed0324aa",
+            "size": 624301411,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00026-of-00053.parquet",
+          "size": 615518431,
+          "lfs": {
+            "sha256": "58b8cf855f21063a7a0ce9c8726654ae03999c465da16f18b6b835a6f123b08c",
+            "size": 615518431,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00027-of-00053.parquet",
+          "size": 610998936,
+          "lfs": {
+            "sha256": "2ed39ee145d788267f02e9e340cbd79cdc9944a5cd934ed51713af290f839873",
+            "size": 610998936,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00028-of-00053.parquet",
+          "size": 634688926,
+          "lfs": {
+            "sha256": "986688fe4828862aa4344a5b6103e1ef599ac3adab3fafe1b339c1e7f4fc6a06",
+            "size": 634688926,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00029-of-00053.parquet",
+          "size": 733540628,
+          "lfs": {
+            "sha256": "ca9b24af8f7c8a144aa1e76e7047492c5c1024cbecd6a40d4a7824233e8b9062",
+            "size": 733540628,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00030-of-00053.parquet",
+          "size": 740270945,
+          "lfs": {
+            "sha256": "62c30470530c9a1c6df8d7c692a2c2beea1c4d4b61a66bf50111815f02027374",
+            "size": 740270945,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00031-of-00053.parquet",
+          "size": 699066744,
+          "lfs": {
+            "sha256": "88f4b80721ff9d76e50cef474fcd1b7f95d74a18aa3ba48261a26d69c8de503b",
+            "size": 699066744,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00032-of-00053.parquet",
+          "size": 446643079,
+          "lfs": {
+            "sha256": "b21f06880b2049ce6a81627f929e062063baf530aac04c442aced45d109f70a3",
+            "size": 446643079,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00033-of-00053.parquet",
+          "size": 401144620,
+          "lfs": {
+            "sha256": "bca0e01b3534afda7708080c97621cc9aad59456f46153adb769550e7d720207",
+            "size": 401144620,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00034-of-00053.parquet",
+          "size": 385953964,
+          "lfs": {
+            "sha256": "162960149f8b363e6a57428f287a4c1b1fd9a07059b5e160b1c01b5ddcd01972",
+            "size": 385953964,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00035-of-00053.parquet",
+          "size": 424575617,
+          "lfs": {
+            "sha256": "b4459f4f153b464f0ebbd48b4b4985dc2219bdd7abe31bb66fa56dd1981653a9",
+            "size": 424575617,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00036-of-00053.parquet",
+          "size": 591992656,
+          "lfs": {
+            "sha256": "00986b5bf85a0e8f1342acb69c4ecf007318c0b99256fbffa8aba9a97b7f4423",
+            "size": 591992656,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00037-of-00053.parquet",
+          "size": 586872046,
+          "lfs": {
+            "sha256": "15f6a6322c5426bfed31943323b8606f9d26d4036643232fe96c66aeebe7379a",
+            "size": 586872046,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00038-of-00053.parquet",
+          "size": 602726089,
+          "lfs": {
+            "sha256": "7848c80565c736b4b50e16dac658515b087a27ce5b3a5266f4a4d73ed84eacd8",
+            "size": 602726089,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00039-of-00053.parquet",
+          "size": 569390635,
+          "lfs": {
+            "sha256": "2f6eee95993c4d49060edf2f075c891cdc5507fec56a25179c7cc286bc09042d",
+            "size": 569390635,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00040-of-00053.parquet",
+          "size": 599096082,
+          "lfs": {
+            "sha256": "2c7196387fcc522b03ead56c7d4d3de2c42e33bb58689084bb19ee68bfa8e02d",
+            "size": 599096082,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00041-of-00053.parquet",
+          "size": 599957055,
+          "lfs": {
+            "sha256": "4f3421e2987ef6e2128107106f5ddbeb408bfe99469049e6bd9a4ab1c1c95b51",
+            "size": 599957055,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00042-of-00053.parquet",
+          "size": 481129194,
+          "lfs": {
+            "sha256": "8e807824be39ef1c7114685fa1b117b240cea24166486ace8f52753c2b7a1775",
+            "size": 481129194,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00043-of-00053.parquet",
+          "size": 256914811,
+          "lfs": {
+            "sha256": "82362f50e0149d44e4f6940d2e98ed7f5f4eb87aa11b7bdeadf124c2f682574b",
+            "size": 256914811,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00044-of-00053.parquet",
+          "size": 254142377,
+          "lfs": {
+            "sha256": "d41aef70eee055bfc8c80c52f578f062847b82fe33277ca447aec8d24028777a",
+            "size": 254142377,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00045-of-00053.parquet",
+          "size": 257240406,
+          "lfs": {
+            "sha256": "d5c24f4670a5aa60f0a9cebe06c71d6d5709c285dd74afea541bcfb8c7c030ba",
+            "size": 257240406,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00046-of-00053.parquet",
+          "size": 290460109,
+          "lfs": {
+            "sha256": "4a460c8b57a7b6d2b216d8f4eb93898ffcd87bbc9f2753a577a956d347f3bacf",
+            "size": 290460109,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00047-of-00053.parquet",
+          "size": 296644700,
+          "lfs": {
+            "sha256": "c9a3c72cc4efe5fe3ee2bcc2e7f8948cb8e596bf60d5cf82aeaf9f3eacf72607",
+            "size": 296644700,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00048-of-00053.parquet",
+          "size": 292922811,
+          "lfs": {
+            "sha256": "ab6aa7d98b3c6322695c95764c33b38b51781be45f665695b9550791677a9390",
+            "size": 292922811,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00049-of-00053.parquet",
+          "size": 288314605,
+          "lfs": {
+            "sha256": "1e157cb2447daedc7e0d1df115437dfae9e6afd6ff9a15a02fd312c95e6ac3ff",
+            "size": 288314605,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00050-of-00053.parquet",
+          "size": 275369813,
+          "lfs": {
+            "sha256": "f8b90fd2ef9fec20790aab7c84cf923ab18291ee13750a5e44a7096c0a07ea98",
+            "size": 275369813,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00051-of-00053.parquet",
+          "size": 277175877,
+          "lfs": {
+            "sha256": "962e8901962b364c87d3ef4af9c242a73a66a28f838ba2ef7fefddaef96092df",
+            "size": 277175877,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00052-of-00053.parquet",
+          "size": 271945952,
+          "lfs": {
+            "sha256": "d4dc750e3bd1462cb6ca797d2763213d53a0be1571ebc3dcd2f511b5926f6b4c",
+            "size": 271945952,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_dalle-3_preference.json",
+          "size": 7162604
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_flux-1-pro_preference.json",
+          "size": 8082593
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_midjourney-5.2_preference.json",
+          "size": 7098576
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_stable-diffusion-3_preference.json",
+          "size": 4316094
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-dalle-3-preference-image-comparison_results.json",
+          "size": 7690608
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-flux-1-pro-preference-image-comparison_results.json",
+          "size": 10006339
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-flux-1.1-pro-preference-image-comparison_results.json",
+          "size": 10109211
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-midjourney-5.2-preference-image-comparison_results.json",
+          "size": 4350753
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-stable-diffusion-3-preference-image-comparison_results.json",
+          "size": 2919948
+        },
+        {
+          "rfilename": "raw_files/images.zip",
+          "size": 1337572211,
+          "lfs": {
+            "sha256": "e6cb8227e67cf3dd54c22d3cf229fc1185f2a2ec741a941c7f51244111461b0a",
+            "size": 1337572211,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "raw_files/prompts.csv",
+          "size": 64855
+        }
+      ],
+      "card_text": "---\ndataset_info:\n  features:\n  - name: prompt\n    dtype: string\n  - name: image1\n    dtype: image\n  - name: image2\n    dtype: image\n  - name: votes_image1\n    dtype: int64\n  - name: votes_image2\n    dtype: int64\n  - name: model1\n    dtype: string\n  - name: model2\n    dtype: string\n  - name: detailed_results\n    dtype: string\n  - name: image1_path\n    dtype: string\n  - name: image2_path\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 26229461236\n    num_examples: 63752\n  download_size: 17935847407\n  dataset_size: 26229461236\nconfigs:\n- config_name: default\n  data_files:\n  - split: train\n    path: data/train-*\nlicense: cdla-permissive-2.0\ntask_categories:\n- text-to-image\n- image-to-text\n- image-classification\n- reinforcement-learning\nlanguage:\n- en\ntags:\n- Human\n- Preference\n- country\n- language\n- flux\n- midjourney\n- dalle3\n- stabeldiffusion\n- alignment\n- flux1.1\n- flux1\n- imagen3\nsize_categories:\n- 100K<n<1M\npretty_name: >-\n  imagen-3 vs. Flux-1.1-pro vs. Flux-1-pro vs. Dalle-3 vs. Midjourney-5.2 vs.\n  Stabel-Diffusion-3 - Human Preference Dataset\n---\n\n# Rapidata Image Generation Preference Dataset\n\n<a href=\"https://rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_style_preferences_images&utm_content=dataset_card\">\n<img src=\"https://cdn-uploads.huggingface.co/production/uploads/66f5624c42b853e73e0738eb/jfxR79bOztqaC6_yNNnGU.jpeg\" width=\"400\" alt=\"Dataset visualization\">\n</a>\n\nThis dataset was collected in ~4 Days using the [Rapidata Python API](https://docs.rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_style_preferences_images&utm_content=dataset_card), accessible to anyone and ideal for large scale data annotation.\n\nExplore our latest model rankings on our [website](https://www.benchmark.ai/image?utm_source=huggingface&utm_medium=referral&utm_campaign=human_style_preferences_images&utm_content=dataset_card).\n\nIf you get value from this dataset and would like to see more in the future, please consider liking it.\n\n## Overview\nOne of the largest human preference datasets for text-to-image models, this release contains over 1,200,000 human preference votes. This preference dataset builds on the already published [Preference Dataset](https://huggingface.co/datasets/Rapidata/700k_Human_Preference_Dataset_FLUX_SD3_MJ_DALLE3) and shows Rapidata's ability to consistently rank new image generation models at unprecedented speeds.\n\n## Key Features\n- **Massive Scale**: 1,200,000+ individual human preference votes collected in under 100 hours\n- **Global Representation**: Collected from participants across the globe\n- **Diverse Prompts**: Carefully curated prompts testing various aspects of image generation\n- **Leading Models**: Comparisons between state-of-the-art image generation models\n\n\n<img src=\"https://cdn-uploads.huggingface.co/production/uploads/66f5624c42b853e73e0738eb/1LVQj_G5bFio7w4WXPxsC.png\" alt=\"Image description\" width=\"650\">\n**Figure:** Overview of the distribution of annotators by continent (left) compared to the world population distribution (right)\n\n## Applications\nThis dataset is invaluable for:\n- Benchmarking new image generation models\n- Developing better evaluation metrics for generative models\n- Understanding global preferences in AI-generated imagery\n- Training and fine-tuning image generation models\n- Researching cross-cultural aesthetic preferences\n\n## Data Collection Powered by Rapidata\nWhat traditionally would take weeks or months of data collection was accomplished in under 100 hours through Rapidata's innovative annotation platform. Our technology enables:\n- Lightning-fast data collection at massive scale\n- Global reach across 145+ countries\n- Built-in quality assurance mechanisms\n- Comprehensive demographic representation\n- Cost-effective large-scale annotation\n\n\n## About Rapidata\nRapidata's technology makes collecting human feedback at scale faster and more accessible than ever before. Visit [rapidata.ai](https://rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_style_preferences_images&utm_content=dataset_card) to learn more about how we're revolutionizing human feedback collection for AI development.",
+      "card_url": "https://huggingface.co/datasets/Rapidata/human-style-preferences-images/blob/0b9a8d940f4c8e5307019fb207b5707e1e31716c/README.md"
+    },
+    {
+      "requested_repo": "Rapidata/human-coherence-preferences-images",
+      "canonical_repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "license": "cdla-permissive-2.0",
+      "dataset_info": {
+        "features": [
+          {
+            "name": "prompt",
+            "dtype": "string"
+          },
+          {
+            "name": "image1",
+            "dtype": "image"
+          },
+          {
+            "name": "image2",
+            "dtype": "image"
+          },
+          {
+            "name": "votes_image1",
+            "dtype": "int64"
+          },
+          {
+            "name": "votes_image2",
+            "dtype": "int64"
+          },
+          {
+            "name": "model1",
+            "dtype": "string"
+          },
+          {
+            "name": "model2",
+            "dtype": "string"
+          },
+          {
+            "name": "detailed_results",
+            "dtype": "string"
+          },
+          {
+            "name": "image1_path",
+            "dtype": "string"
+          },
+          {
+            "name": "image2_path",
+            "dtype": "string"
+          }
+        ],
+        "splits": [
+          {
+            "name": "train",
+            "num_bytes": 26233103274,
+            "num_examples": 63748
+          }
+        ],
+        "download_size": 17836409651,
+        "dataset_size": 26233103274
+      },
+      "published_file_bytes": 19236887101,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2461
+        },
+        {
+          "rfilename": "README.md",
+          "size": 4369
+        },
+        {
+          "rfilename": "data/train-00000-of-00053.parquet",
+          "size": 127478982,
+          "lfs": {
+            "sha256": "f6c9c118b762d1857e73820835b7709cd4cba805ad0c74466c8de75dcc4816e3",
+            "size": 127478982,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00001-of-00053.parquet",
+          "size": 135934330,
+          "lfs": {
+            "sha256": "3f09aa133f4406f4a9c12a883a6ae93305a2f413ea00e9f34d200e4ac1e3c68d",
+            "size": 135934330,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00002-of-00053.parquet",
+          "size": 149836453,
+          "lfs": {
+            "sha256": "1cef0f4f16ac79b5a39d129c780012f2d731fb908e515080ee88af86173e6333",
+            "size": 149836453,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00003-of-00053.parquet",
+          "size": 121939070,
+          "lfs": {
+            "sha256": "d9e3e5d56fe37442a6eb54111ac9971c9a271386db6210ab6f2f0aa132812f13",
+            "size": 121939070,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00004-of-00053.parquet",
+          "size": 109082206,
+          "lfs": {
+            "sha256": "91962e9dd0b4f64cf92034b8941ebbfcf5c08ec8f9b03e9272b31ccdf84a266b",
+            "size": 109082206,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00005-of-00053.parquet",
+          "size": 111488330,
+          "lfs": {
+            "sha256": "60d1494933a9b23af0d3f3374e77818f85fc21b0b350c22a21c9d273ea4f3e1d",
+            "size": 111488330,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00006-of-00053.parquet",
+          "size": 112125882,
+          "lfs": {
+            "sha256": "4d2ce9d11a15222753feeb913d42a9b4f821525b117143fb3c2bf928c4d750ff",
+            "size": 112125882,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00007-of-00053.parquet",
+          "size": 98677397,
+          "lfs": {
+            "sha256": "60675e0d77a7b4fae27c79ea32e058893472b6928b4702a906fee17670ff3cab",
+            "size": 98677397,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00008-of-00053.parquet",
+          "size": 111258092,
+          "lfs": {
+            "sha256": "fa3e22e50ce168035e2762826f06ac703ae3168a503dfc2be8b9b556d22c556f",
+            "size": 111258092,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00009-of-00053.parquet",
+          "size": 110331047,
+          "lfs": {
+            "sha256": "47b7347738e33239d9e22cc0dc6439bf082189094e76230e155e10b1383e5423",
+            "size": 110331047,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00010-of-00053.parquet",
+          "size": 116213682,
+          "lfs": {
+            "sha256": "0b26b6f64a92da97fb1b313e091381cccde4cc42f6167bdb6fa95b9dd84201e6",
+            "size": 116213682,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00011-of-00053.parquet",
+          "size": 130724431,
+          "lfs": {
+            "sha256": "e5aad473e2a2cd16edbced54f60d4b3c2e8049e7ef9fdfa179b4b39e3f03b08d",
+            "size": 130724431,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00012-of-00053.parquet",
+          "size": 134858631,
+          "lfs": {
+            "sha256": "887145afb90be6d7581204bfc6a2d44111a589eaf92163255ba1db5988d72c5a",
+            "size": 134858631,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00013-of-00053.parquet",
+          "size": 134879130,
+          "lfs": {
+            "sha256": "119636daf171e947f526fb0ce72b2e8dcf988934cc59b55106e921da422c416e",
+            "size": 134879130,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00014-of-00053.parquet",
+          "size": 93860072,
+          "lfs": {
+            "sha256": "90ca717d4261e91d8cd389acfef1879592f5aa1122d419a7f1edbf7d3a0bbba8",
+            "size": 93860072,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00015-of-00053.parquet",
+          "size": 109464885,
+          "lfs": {
+            "sha256": "3d030c6b73515558041961ce1684b630a9c0fb55abad13c5239b7318fb3c15eb",
+            "size": 109464885,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00016-of-00053.parquet",
+          "size": 102315317,
+          "lfs": {
+            "sha256": "99514c574ec0ad69cb38d653aeab9dde778e8f288de31efacc0fc736fd99314e",
+            "size": 102315317,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00017-of-00053.parquet",
+          "size": 95956380,
+          "lfs": {
+            "sha256": "1e520297e68d7c8337b544d5c72c89a8e59a5efc5c3280ee7efc6a2ef34bf110",
+            "size": 95956380,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00018-of-00053.parquet",
+          "size": 122387019,
+          "lfs": {
+            "sha256": "4769033da354b9e25a64fadaeac9f8a36d2f70c7ff9573ee913bd9f1fdceddba",
+            "size": 122387019,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00019-of-00053.parquet",
+          "size": 135029111,
+          "lfs": {
+            "sha256": "2d64809f1eb003bf86f6c5e1b861e01d2ac66a1079fd3f96ced4288b8530e6ab",
+            "size": 135029111,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00020-of-00053.parquet",
+          "size": 129170736,
+          "lfs": {
+            "sha256": "2c2856601a0884465f6347519dc6c234fa73abf1f8f2be64a125227aa8a0349a",
+            "size": 129170736,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00021-of-00053.parquet",
+          "size": 306421851,
+          "lfs": {
+            "sha256": "2b57bf24116baa1844c2c0b03f0c76dff68e087a826a8131783ccecf0ef4447e",
+            "size": 306421851,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00022-of-00053.parquet",
+          "size": 401169640,
+          "lfs": {
+            "sha256": "9ea42f6dd28cb663fd65ca1c021fad1f5886a9a2107100815a3071f2e64d23f3",
+            "size": 401169640,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00023-of-00053.parquet",
+          "size": 384490816,
+          "lfs": {
+            "sha256": "93c2d306073b713dee3df52c4fd9820fdc6866813feae0a02172352dd32b00d9",
+            "size": 384490816,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00024-of-00053.parquet",
+          "size": 368406401,
+          "lfs": {
+            "sha256": "6c3219ac54136f8703a085827b3072c864a9a45197068ddf95b9690895e66545",
+            "size": 368406401,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00025-of-00053.parquet",
+          "size": 253918992,
+          "lfs": {
+            "sha256": "c9616f2384d75946fcff427155ce641834d171938fdcf95f6210c786301871d9",
+            "size": 253918992,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00026-of-00053.parquet",
+          "size": 255108457,
+          "lfs": {
+            "sha256": "a5067c7700fcc61394641f89ad1bb2f36b957bbf22b430a3890920ef1b6d5c4f",
+            "size": 255108457,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00027-of-00053.parquet",
+          "size": 253632577,
+          "lfs": {
+            "sha256": "08ae65c178a99a9395bc5e9f96ccb942ee1d0985d7fcdc90e867fe981be69d30",
+            "size": 253632577,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00028-of-00053.parquet",
+          "size": 529719835,
+          "lfs": {
+            "sha256": "979dcb0a8831fbc9b00a6359892cbad6224be65bcec6657247495c0aa116637d",
+            "size": 529719835,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00029-of-00053.parquet",
+          "size": 582935497,
+          "lfs": {
+            "sha256": "59a4075c0ff1e8034b38389887b3ffc277181e773a513c5f1a5b5e0ca2d71e81",
+            "size": 582935497,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00030-of-00053.parquet",
+          "size": 590031833,
+          "lfs": {
+            "sha256": "7dcc42f740112c002d2bb5178d25c6b6f610b569a34c3cb97294f2d7a0d5ce0d",
+            "size": 590031833,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00031-of-00053.parquet",
+          "size": 552101277,
+          "lfs": {
+            "sha256": "b9d6a0ab773c2ce574e30fe1b1e0d200f99177da4e3145acdc33971bb9710f26",
+            "size": 552101277,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00032-of-00053.parquet",
+          "size": 615087977,
+          "lfs": {
+            "sha256": "6cc258a119ec35faacfd56e61a1dad9d06c78a6e9efdb94632319c311a176a4f",
+            "size": 615087977,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00033-of-00053.parquet",
+          "size": 612578311,
+          "lfs": {
+            "sha256": "bf4ea236a5e4250c2e0015899dd8021e64edc4a487fa7d683916e79727995e24",
+            "size": 612578311,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00034-of-00053.parquet",
+          "size": 604083643,
+          "lfs": {
+            "sha256": "694573aefa24654eea16d231541f3a9d0fdb7060efc7f916abc183f38230612d",
+            "size": 604083643,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00035-of-00053.parquet",
+          "size": 549197044,
+          "lfs": {
+            "sha256": "656ecf27d8f96ba74dd36a5e44ea80ef3dca2c36e29fa65b0b06dd2dd555c2d7",
+            "size": 549197044,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00036-of-00053.parquet",
+          "size": 608586069,
+          "lfs": {
+            "sha256": "d9f5c259adbcbc4539ec1f095c418fdef744c4e9374a06b0c34c378e78c37440",
+            "size": 608586069,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00037-of-00053.parquet",
+          "size": 585664910,
+          "lfs": {
+            "sha256": "9dfbc4f0c00c5a3c3875b100039a3676b3ecabc0de60f8e4d95d07f9a43585c4",
+            "size": 585664910,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00038-of-00053.parquet",
+          "size": 522043681,
+          "lfs": {
+            "sha256": "f68aea9d7ef1364cff6c9cf0a89f10021719d25763142af9d006925d334e61bb",
+            "size": 522043681,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00039-of-00053.parquet",
+          "size": 277397770,
+          "lfs": {
+            "sha256": "a7e90cb1fe44c88f0468d0cc13e81900364cdb3f0d75f67272edd0110ce6e11f",
+            "size": 277397770,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00040-of-00053.parquet",
+          "size": 274817009,
+          "lfs": {
+            "sha256": "cac72f7ec0295a6406d8288236de5c6764040d03b183a7c65cc615db27d11e94",
+            "size": 274817009,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00041-of-00053.parquet",
+          "size": 274447335,
+          "lfs": {
+            "sha256": "d181576d2110fcbfa65e99908c38968b53ba8769d6fa958deb7e61134a809a14",
+            "size": 274447335,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00042-of-00053.parquet",
+          "size": 587490208,
+          "lfs": {
+            "sha256": "1685fbf21b4a0ba4f602fc41fa12d99d80001b8d426f74b0195c5764664295d4",
+            "size": 587490208,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00043-of-00053.parquet",
+          "size": 732613088,
+          "lfs": {
+            "sha256": "85796874f2af490587e2cdfaad0efcb720088aa03508f118606ab45cd355b99c",
+            "size": 732613088,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00044-of-00053.parquet",
+          "size": 723151231,
+          "lfs": {
+            "sha256": "4190c5d5957611e5e516b8e066b54b1412b1e43d7419c1dcc1df652e579cb3fb",
+            "size": 723151231,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00045-of-00053.parquet",
+          "size": 677941315,
+          "lfs": {
+            "sha256": "0037c4c6b0f64a8bb38cfd2909b70f764eba5c57ab5043476b5f4a06da5c2a30",
+            "size": 677941315,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00046-of-00053.parquet",
+          "size": 296526019,
+          "lfs": {
+            "sha256": "0bb9d1fe2f1ad3686fbfca2a9b52ee90ad94847af3f7156a99991c3c4bff843e",
+            "size": 296526019,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00047-of-00053.parquet",
+          "size": 296293412,
+          "lfs": {
+            "sha256": "aaa8168d8b421c9a09b884bff665f8c21947ef1ecb085f5ff8f5676866effdb7",
+            "size": 296293412,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00048-of-00053.parquet",
+          "size": 300148404,
+          "lfs": {
+            "sha256": "b4289a302426269823e000aa778edce250c11c2c375240ccd82d1125ac834889",
+            "size": 300148404,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00049-of-00053.parquet",
+          "size": 479333622,
+          "lfs": {
+            "sha256": "e598f51907473a0fb98fe661b0ce2c7dc28d77a3937412f7af85e7cae0c7d14e",
+            "size": 479333622,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00050-of-00053.parquet",
+          "size": 633622411,
+          "lfs": {
+            "sha256": "02536ef20492721518ec9758d459d376cfb24255e8cb2d71704eac720c6949fb",
+            "size": 633622411,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00051-of-00053.parquet",
+          "size": 630237516,
+          "lfs": {
+            "sha256": "2ab54f31f35ea0fa6a9fc751fe53ef7a6028622901ec60e98e7ffbd951122019",
+            "size": 630237516,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00052-of-00053.parquet",
+          "size": 584200317,
+          "lfs": {
+            "sha256": "e5a8268594ff49c64099815dce5b171fb2e93069e7dba4ce8a1741a81d03a643",
+            "size": 584200317,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro-vs-dalle-3-coherence-image-comparison_results.json",
+          "size": 7774565
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_flux-1-pro_coherence.json",
+          "size": 8086870
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_midjourney-5.2_coherence.json",
+          "size": 7085737
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_stable-diffusion-3_coherence.json",
+          "size": 4322267
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-dalle-3-coherence-image-comparison_results.json",
+          "size": 7688892
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-flux-1-pro-coherence-image-comparison_results.json",
+          "size": 10241787
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-flux-1.1-pro-coherence-image-comparison_results.json",
+          "size": 10352972
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-midjourney-5.2-coherence-image-comparison_results.json",
+          "size": 4353261
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-stable-diffusion-3-coherence-image-comparison_results.json",
+          "size": 2927203
+        },
+        {
+          "rfilename": "raw_files/images.zip",
+          "size": 1337572211,
+          "lfs": {
+            "sha256": "e6cb8227e67cf3dd54c22d3cf229fc1185f2a2ec741a941c7f51244111461b0a",
+            "size": 1337572211,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "raw_files/prompts",
+          "size": 64855
+        }
+      ],
+      "card_text": "---\ndataset_info:\n  features:\n  - name: prompt\n    dtype: string\n  - name: image1\n    dtype: image\n  - name: image2\n    dtype: image\n  - name: votes_image1\n    dtype: int64\n  - name: votes_image2\n    dtype: int64\n  - name: model1\n    dtype: string\n  - name: model2\n    dtype: string\n  - name: detailed_results\n    dtype: string\n  - name: image1_path\n    dtype: string\n  - name: image2_path\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 26233103274\n    num_examples: 63748\n  download_size: 17836409651\n  dataset_size: 26233103274\nconfigs:\n- config_name: default\n  data_files:\n  - split: train\n    path: data/train-*\nlicense: cdla-permissive-2.0\ntask_categories:\n- text-to-image\n- image-to-text\n- question-answering\n- reinforcement-learning\nlanguage:\n- en\ntags:\n- Human\n- Preference\n- country\n- language\n- flux\n- midjourney\n- dalle3\n- stabeldiffusion\n- alignment\n- flux1.1\n- flux1\n- imagen3\nsize_categories:\n- 1M<n<10M\npretty_name: >-\n  imagen-3 vs. Flux-1.1-pro vs. Flux-1-pro vs. Dalle-3 vs. Midjourney-5.2 vs.\n  Stabel-Diffusion-3 - Human Coherence Dataset\n---\n\n# Rapidata Image Generation Coherence Dataset\n\n<a href=\"https://rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_coherence_preferences_images&utm_content=dataset_card\">\n<img src=\"https://cdn-uploads.huggingface.co/production/uploads/66f5624c42b853e73e0738eb/jfxR79bOztqaC6_yNNnGU.jpeg\" width=\"400\" alt=\"Dataset visualization\">\n</a>\n\nThis dataset was collected in ~4 Days using the [Rapidata Python API](https://docs.rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_coherence_preferences_images&utm_content=dataset_card), accessible to anyone and ideal for large scale data annotation.\n\nExplore our latest model rankings on our [website](https://www.benchmark.ai/image?utm_source=huggingface&utm_medium=referral&utm_campaign=human_coherence_preferences_images&utm_content=dataset_card).\n\nIf you get value from this dataset and would like to see more in the future, please consider liking it.\n\n## Overview\nOne of the largest human annotated coherence datasets for text-to-image models, this release contains over 1,200,000 human coherence votes. This coherence dataset builds on the already published [Coherence Dataset](https://huggingface.co/datasets/Rapidata/Flux_SD3_MJ_Dalle_Human_Coherence_Dataset) and shows Rapidata's ability to consistently rank new image generation models at unprecedented speeds.\n\nParticipants were shown two images and asked, \"Which image feels less weird or unnatural when you look closely? I.e., has fewer strange-looking visual errors or glitches?\"\n\n## Key Features\n- **Massive Scale**: 1,200,000+ individual human coherence votes collected in under 100 hours\n- **Global Representation**: Collected from participants across the globe\n- **Diverse Prompts**: Carefully curated prompts testing various aspects of image generation\n- **Leading Models**: Comparisons between state-of-the-art image generation models\n\n\n<img src=\"https://cdn-uploads.huggingface.co/production/uploads/66f5624c42b853e73e0738eb/1LVQj_G5bFio7w4WXPxsC.png\" alt=\"Image description\" width=\"650\">\n**Figure:** Overview of the distribution of annotators by continent (left) compared to the world population distribution (right)\n\n## Applications\nThis dataset is invaluable for:\n- Benchmarking new image generation models\n- Developing better evaluation metrics for generative models\n- Understanding global preferences in AI-generated imagery\n- Training and fine-tuning image generation models\n- Researching cross-cultural aesthetic preferences\n\n## Data Collection Powered by Rapidata\nWhat traditionally would take weeks or months of data collection was accomplished in under 100 hours through Rapidata's innovative annotation platform. Our technology enables:\n- Lightning-fast data collection at massive scale\n- Global reach across 145+ countries\n- Built-in quality assurance mechanisms\n- Comprehensive demographic representation\n- Cost-effective large-scale annotation\n\n\n## About Rapidata\nRapidata's technology makes collecting human feedback at scale faster and more accessible than ever before. Visit [rapidata.ai](https://rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_coherence_preferences_images&utm_content=dataset_card) to learn more about how we're revolutionizing human feedback collection for AI development.",
+      "card_url": "https://huggingface.co/datasets/Rapidata/human-coherence-preferences-images/blob/72a91d94d69ff89656ae34feaf1cef3e16dc3963/README.md"
+    },
+    {
+      "requested_repo": "Rapidata/human-alignment-preferences-images",
+      "canonical_repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "license": "cdla-permissive-2.0",
+      "dataset_info": {
+        "features": [
+          {
+            "name": "prompt",
+            "dtype": "string"
+          },
+          {
+            "name": "image1",
+            "dtype": "image"
+          },
+          {
+            "name": "image2",
+            "dtype": "image"
+          },
+          {
+            "name": "votes_image1",
+            "dtype": "int64"
+          },
+          {
+            "name": "votes_image2",
+            "dtype": "int64"
+          },
+          {
+            "name": "model1",
+            "dtype": "string"
+          },
+          {
+            "name": "model2",
+            "dtype": "string"
+          },
+          {
+            "name": "detailed_results",
+            "dtype": "string"
+          },
+          {
+            "name": "image1_path",
+            "dtype": "string"
+          },
+          {
+            "name": "image2_path",
+            "dtype": "string"
+          }
+        ],
+        "splits": [
+          {
+            "name": "train",
+            "num_bytes": 26216657746.75,
+            "num_examples": 63721
+          }
+        ],
+        "download_size": 17892218611,
+        "dataset_size": 26216657746.75
+      },
+      "published_file_bytes": 19297702194,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2681
+        },
+        {
+          "rfilename": "README.md",
+          "size": 4296
+        },
+        {
+          "rfilename": "data/train-00000-of-00053.parquet",
+          "size": 127408863,
+          "lfs": {
+            "sha256": "8efd3c8d7f086b2f5a6f7b20709ff4ffd3959cf62200ac069606c8157af44905",
+            "size": 127408863,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00001-of-00053.parquet",
+          "size": 135230088,
+          "lfs": {
+            "sha256": "8d8e0ef270017554eeb16edd3cce7e6fabdba12fcb0eb3bf06c195e6ab3f6108",
+            "size": 135230088,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00002-of-00053.parquet",
+          "size": 150110479,
+          "lfs": {
+            "sha256": "da201aafe628ddbc3c0243212f5c0371c2994f3289d166ee7b05bdfec9f99027",
+            "size": 150110479,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00003-of-00053.parquet",
+          "size": 122376483,
+          "lfs": {
+            "sha256": "de25c1ee3a2790d1181f43cec4824bd3401187de04b7705521d83fa91b847eb2",
+            "size": 122376483,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00004-of-00053.parquet",
+          "size": 109150730,
+          "lfs": {
+            "sha256": "cce6f59ce30432bc6b9cc939287fc9d1d8c9cf68db0a63d23df95103f6f1d5b2",
+            "size": 109150730,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00005-of-00053.parquet",
+          "size": 111300661,
+          "lfs": {
+            "sha256": "0bc642e92fc97c6354733178bcf5c284d00914b446cb60ec31cafcd57d340121",
+            "size": 111300661,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00006-of-00053.parquet",
+          "size": 112283202,
+          "lfs": {
+            "sha256": "4b1c60aa3bf18965aa57c701be92e357e2c167c359a3dec9d2196ab31f57e12b",
+            "size": 112283202,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00007-of-00053.parquet",
+          "size": 99329360,
+          "lfs": {
+            "sha256": "172ae83e23cdb6ec44feb676b8ad84e63f4cb6e606682e2f77840f317b35d2a8",
+            "size": 99329360,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00008-of-00053.parquet",
+          "size": 112562397,
+          "lfs": {
+            "sha256": "9e5c954818987c678621901c29d4e021ed01d4bdd8720ebd08f4b935b75f8075",
+            "size": 112562397,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00009-of-00053.parquet",
+          "size": 109256814,
+          "lfs": {
+            "sha256": "c43b78708ab1a2048f6ddf9a9f7a374b5344bda86b682fae0cccd74749ddcbf3",
+            "size": 109256814,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00010-of-00053.parquet",
+          "size": 118379746,
+          "lfs": {
+            "sha256": "8032ef0c316465a599d9273ef85fd1067fd23d5a3197db977aef55d553fcb327",
+            "size": 118379746,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00011-of-00053.parquet",
+          "size": 132738329,
+          "lfs": {
+            "sha256": "6c1c45556c311f3f8b5b0ae0badb31dc5e5eccfa7cc12562e94e1f7a828039e9",
+            "size": 132738329,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00012-of-00053.parquet",
+          "size": 135818620,
+          "lfs": {
+            "sha256": "1b105ae63b10cd84c052cc25781b0e42785e03a8538867a61f04abc2395f1753",
+            "size": 135818620,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00013-of-00053.parquet",
+          "size": 128578789,
+          "lfs": {
+            "sha256": "9cc3ef64fd6ba3520437d9b60302fb7cae4ffd8c6468783cb9b701c7cb23d772",
+            "size": 128578789,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00014-of-00053.parquet",
+          "size": 95989716,
+          "lfs": {
+            "sha256": "dc44c3b008ea488d97b8876ae1709344c01e564160f7f213b01cb7fa35aebcdf",
+            "size": 95989716,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00015-of-00053.parquet",
+          "size": 109744769,
+          "lfs": {
+            "sha256": "7471ed7aa426c6c096f5e4e715a97832d4f79beb263ab9513e82d8ce35647f1c",
+            "size": 109744769,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00016-of-00053.parquet",
+          "size": 103818548,
+          "lfs": {
+            "sha256": "c076212413698f9ac2ce3954b876804393a68442efca4ea66b868a3b7444924b",
+            "size": 103818548,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00017-of-00053.parquet",
+          "size": 98946626,
+          "lfs": {
+            "sha256": "8fee8b36bf18238695f55c2122b754f03216a746de546226a112a3ac26f92833",
+            "size": 98946626,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "data/train-00018-of-00053.parquet",
+          "size": 122670619,
+          "lfs": {
+            "sha256": "3672f5c07a20e544ca870755ed60dfb5d861f3b804fbe08a28e702ebd9870b6a",
+            "size": 122670619,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00019-of-00053.parquet",
+          "size": 131459173,
+          "lfs": {
+            "sha256": "202922c5e43e24f845cfad91153b68324f377f63050981ddabf73e9015ccf023",
+            "size": 131459173,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00020-of-00053.parquet",
+          "size": 124403720,
+          "lfs": {
+            "sha256": "367c344988c45f4bc7aa9781c99d60555b6e455f4d38b4f945a785e0ad480431",
+            "size": 124403720,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00021-of-00053.parquet",
+          "size": 547713281,
+          "lfs": {
+            "sha256": "03d6cfee19c35eacf1bb7ec0c722a1c986ae5ac582d801231b2ac657bc12f279",
+            "size": 547713281,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00022-of-00053.parquet",
+          "size": 729006331,
+          "lfs": {
+            "sha256": "cdb7717c5da7366c5204665fe28bbb5dacef0ff18b62e0a5f8f2b380e768d273",
+            "size": 729006331,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00023-of-00053.parquet",
+          "size": 734668259,
+          "lfs": {
+            "sha256": "5990417b5abd03ec2177c905f7760ff1792d4f3f44138aa54f823fd2fd740dfd",
+            "size": 734668259,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00024-of-00053.parquet",
+          "size": 680070609,
+          "lfs": {
+            "sha256": "98c6115d2c6f718a12b6bc8b485f212977807434bfcdf4357fdf0c15c09cc9d6",
+            "size": 680070609,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00025-of-00053.parquet",
+          "size": 580084030,
+          "lfs": {
+            "sha256": "bcbca4818039e28c41d4a033b9ff94b553179da67bf70119d91d6bc63ec0927c",
+            "size": 580084030,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00026-of-00053.parquet",
+          "size": 600406273,
+          "lfs": {
+            "sha256": "c8f54113d948b2e00d527838d1ec88237afdd1b8ef5b8ec4a6af5280da39688a",
+            "size": 600406273,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00027-of-00053.parquet",
+          "size": 592132343,
+          "lfs": {
+            "sha256": "697b0677d193c4c304a5f658e6d9a8c1dac632799a0b4a6218da8b11e26a037c",
+            "size": 592132343,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00028-of-00053.parquet",
+          "size": 449839247,
+          "lfs": {
+            "sha256": "a809f7288af09dc760efe5239c049d0753891c258cf81dc80b838ec4370fe93e",
+            "size": 449839247,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00029-of-00053.parquet",
+          "size": 277334770,
+          "lfs": {
+            "sha256": "4e1b6463aafd70812fb837aab50a1b94906251a3dd22f93f12d0d9c8343d9b96",
+            "size": 277334770,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00030-of-00053.parquet",
+          "size": 275281334,
+          "lfs": {
+            "sha256": "ae61a6e0ccc7e134605e759a45549d3092cf667d92002256d21ae9892a3d76e9",
+            "size": 275281334,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00031-of-00053.parquet",
+          "size": 271762799,
+          "lfs": {
+            "sha256": "f77a478cdabdb76aa7fe943e39788ca54772eaa9d44bc6162c3e1e06aa3043cc",
+            "size": 271762799,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00032-of-00053.parquet",
+          "size": 613738341,
+          "lfs": {
+            "sha256": "461b0099db29d322f680c8e3c8fdc2149183bc79b5830927c3aeab2a17ab2f03",
+            "size": 613738341,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00033-of-00053.parquet",
+          "size": 607847265,
+          "lfs": {
+            "sha256": "49b761a4bcddf5454aea40bcbaba8013983932f995765c1c1d3072301df240d4",
+            "size": 607847265,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00034-of-00053.parquet",
+          "size": 612893126,
+          "lfs": {
+            "sha256": "d7511c71bd4affa657a3081ac91fc6de80cb742f661357bbe97faab7ff8e54ff",
+            "size": 612893126,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00035-of-00053.parquet",
+          "size": 498879640,
+          "lfs": {
+            "sha256": "e8ad76797dbbc3cd0d5b6c39923047c16394cf4160b090e7b0f64bc3d60f486f",
+            "size": 498879640,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00036-of-00053.parquet",
+          "size": 391679001,
+          "lfs": {
+            "sha256": "21a9e1ad16003a263d54c3ab5bd5a0073589c90ed6b60ee3d580629e26111ea1",
+            "size": 391679001,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00037-of-00053.parquet",
+          "size": 388560865,
+          "lfs": {
+            "sha256": "fac3460f0a4f881b254a7b62edc51f090f6f0c00c741c8c67c6c11a69b53bb79",
+            "size": 388560865,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00038-of-00053.parquet",
+          "size": 395454478,
+          "lfs": {
+            "sha256": "93ccb2ec9bc1d65241f086c692011bd95d52a620554b24b08c8189f60ee0432a",
+            "size": 395454478,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00039-of-00053.parquet",
+          "size": 300970841,
+          "lfs": {
+            "sha256": "bcefabae6f3716d0a89c333ec8da1d14c942a6c1e07f22e3372d7ca1a69f8a14",
+            "size": 300970841,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00040-of-00053.parquet",
+          "size": 296741303,
+          "lfs": {
+            "sha256": "e0f94ce563e27e1241ee4b589b8fa3fe666ff1de1e7fcfbb00b336d9a59f5c2f",
+            "size": 296741303,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00041-of-00053.parquet",
+          "size": 293372084,
+          "lfs": {
+            "sha256": "6bc22b1bb7624d42513ab77fbd0b43c45cb074d267c77df73a0740dccf8d2377",
+            "size": 293372084,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00042-of-00053.parquet",
+          "size": 409289651,
+          "lfs": {
+            "sha256": "788803377c152325ff6293b98c6a5bae4a7a47044f673cd16289baf0a1581f22",
+            "size": 409289651,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00043-of-00053.parquet",
+          "size": 598550835,
+          "lfs": {
+            "sha256": "f523026b6352a2e187e9436d3063fdff2721df563c68bc08b10fa859309c68f8",
+            "size": 598550835,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00044-of-00053.parquet",
+          "size": 594123977,
+          "lfs": {
+            "sha256": "92dfecb0a5d258c7ec5e6610b6c775e5357b75700f15fd15453c194d3af35bad",
+            "size": 594123977,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00045-of-00053.parquet",
+          "size": 566119377,
+          "lfs": {
+            "sha256": "10bc023c27dacdb1020f95ce6594b534871a718329089d8d5aac078ce77366f6",
+            "size": 566119377,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00046-of-00053.parquet",
+          "size": 270222775,
+          "lfs": {
+            "sha256": "153e3aacd78e439ec587c373c5d4ad85674b48a20a3f94e2e644f54cad73e3f1",
+            "size": 270222775,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00047-of-00053.parquet",
+          "size": 257136187,
+          "lfs": {
+            "sha256": "d3a7bd261889f6492c9f851322121984f2d4b043e13b06cf15560161349243ab",
+            "size": 257136187,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00048-of-00053.parquet",
+          "size": 250188574,
+          "lfs": {
+            "sha256": "cf0445ce84566b78379c361bbd40fe1e83d071f30db2792d08e928a5892e52cf",
+            "size": 250188574,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00049-of-00053.parquet",
+          "size": 461353159,
+          "lfs": {
+            "sha256": "b7082bb5e5af6fbf2f494e8fb73515f877a951ba59ab504b5468183a9077dd0d",
+            "size": 461353159,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00050-of-00053.parquet",
+          "size": 633904584,
+          "lfs": {
+            "sha256": "cda32891731e5ee1cd9bac4f7c09d19958b84f20aedfa3274edfdb8e99573abc",
+            "size": 633904584,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00051-of-00053.parquet",
+          "size": 635861959,
+          "lfs": {
+            "sha256": "60974cc9c1f0ec343c70b324b62eb4b8b81605c8a4491e151ae2f44406a2fd51",
+            "size": 635861959,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "data/train-00052-of-00053.parquet",
+          "size": 585473581,
+          "lfs": {
+            "sha256": "2eabcbb65b27bfaeb1e5310c50ea071aa9759d3e088fa5af9802c68683251237",
+            "size": 585473581,
+            "pointerSize": 134
+          }
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_dalle-3_alignment.json",
+          "size": 7657922
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_flux-1-pro_alignment.json",
+          "size": 8633196
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_midjourney-5.2_alignment.json",
+          "size": 7594313
+        },
+        {
+          "rfilename": "raw_files/flux-1.1-pro_stable-diffusion-3_alignment.json",
+          "size": 4806476
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-dalle-3-alignment-image-comparison_results.json",
+          "size": 8414022
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-flux-1-pro-alignment-image-comparison_results.json",
+          "size": 11203349,
+          "lfs": {
+            "sha256": "ad7f18ed59100b2fa5b2482c143c1a0d5d3b0a608e760ac41957c8a36d312dad",
+            "size": 11203349,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-flux-1.1-pro-alignment-image-comparison_results.json",
+          "size": 11320748,
+          "lfs": {
+            "sha256": "858e6b8046292b0535a24bd8ea263de156ae86498691823a5affdfd70425c9dc",
+            "size": 11320748,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-midjourney-5.2-alignment-image-comparison_results.json",
+          "size": 4824805
+        },
+        {
+          "rfilename": "raw_files/imagen-3-vs-stable-diffusion-3-alignment-image-comparison_results.json",
+          "size": 3384709
+        },
+        {
+          "rfilename": "raw_files/images.zip",
+          "size": 1337572211,
+          "lfs": {
+            "sha256": "e6cb8227e67cf3dd54c22d3cf229fc1185f2a2ec741a941c7f51244111461b0a",
+            "size": 1337572211,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "raw_files/prompts.csv",
+          "size": 64855
+        }
+      ],
+      "card_text": "---\ndataset_info:\n  features:\n  - name: prompt\n    dtype: string\n  - name: image1\n    dtype: image\n  - name: image2\n    dtype: image\n  - name: votes_image1\n    dtype: int64\n  - name: votes_image2\n    dtype: int64\n  - name: model1\n    dtype: string\n  - name: model2\n    dtype: string\n  - name: detailed_results\n    dtype: string\n  - name: image1_path\n    dtype: string\n  - name: image2_path\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 26216657746.75\n    num_examples: 63721\n  download_size: 17892218611\n  dataset_size: 26216657746.75\nconfigs:\n- config_name: default\n  data_files:\n  - split: train\n    path: data/train-*\nlicense: cdla-permissive-2.0\ntask_categories:\n- text-to-image\n- image-to-text\n- reinforcement-learning\n- question-answering\nlanguage:\n- en\ntags:\n- Human\n- Preference\n- country\n- language\n- flux\n- midjourney\n- dalle3\n- stabeldiffusion\n- alignment\n- flux1.1\n- flux1\n- imagen3\nsize_categories:\n- 1M<n<10M\npretty_name: >-\n  imagen-3 vs. Flux-1.1-pro vs. Flux-1-pro vs. Dalle-3 vs. Midjourney-5.2 vs.\n  Stabel-Diffusion-3 - Human Alignment Dataset\n---\n\n# Rapidata Image Generation Alignment Dataset\n\n<a href=\"https://rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_alignment_preferences_images&utm_content=dataset_card\">\n<img src=\"https://cdn-uploads.huggingface.co/production/uploads/66f5624c42b853e73e0738eb/jfxR79bOztqaC6_yNNnGU.jpeg\" width=\"400\" alt=\"Dataset visualization\">\n</a>\n\nThis dataset was collected in ~4 Days using the [Rapidata Python API](https://docs.rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_alignment_preferences_images&utm_content=dataset_card), accessible to anyone and ideal for large scale data annotation.\n\nExplore our latest model rankings on our [website](https://www.benchmark.ai/image?utm_source=huggingface&utm_medium=referral&utm_campaign=human_alignment_preferences_images&utm_content=dataset_card).\n\nIf you get value from this dataset and would like to see more in the future, please consider liking it.\n\n## Overview\nOne of the largest human annotated alignment datasets for text-to-image models, this release contains over 1,200,000 human preference votes. This alignment dataset builds on the already published [Alignment Dataset](https://huggingface.co/datasets/Rapidata/Flux_SD3_MJ_Dalle_Human_Alignment_Dataset) and shows Rapidata's ability to consistently rank new image generation models at unprecedented speeds.\n\nParticipants were shown two images and asked, \"Which image matches the description better?\"\n\n## Key Features\n- **Massive Scale**: 1,200,000+ individual human alignment votes collected in under 100 hours\n- **Global Representation**: Collected from participants across the globe\n- **Diverse Prompts**: Carefully curated prompts testing various aspects of image generation\n- **Leading Models**: Comparisons between state-of-the-art image generation models\n\n\n<img src=\"https://cdn-uploads.huggingface.co/production/uploads/66f5624c42b853e73e0738eb/1LVQj_G5bFio7w4WXPxsC.png\" alt=\"Image description\" width=\"650\">\n**Figure:** Overview of the distribution of annotators by continent (left) compared to the world population distribution (right)\n\n## Applications\nThis dataset is invaluable for:\n- Benchmarking new image generation models\n- Developing better evaluation metrics for generative models\n- Understanding global preferences in AI-generated imagery\n- Training and fine-tuning image generation models\n- Researching cross-cultural aesthetic preferences\n\n## Data Collection Powered by Rapidata\nWhat traditionally would take weeks or months of data collection was accomplished in under 100 hours through Rapidata's innovative annotation platform. Our technology enables:\n- Lightning-fast data collection at massive scale\n- Global reach across 145+ countries\n- Built-in quality assurance mechanisms\n- Comprehensive demographic representation\n- Cost-effective large-scale annotation\n\n\n## About Rapidata\nRapidata's technology makes collecting human feedback at scale faster and more accessible than ever before. Visit [rapidata.ai](https://rapidata.ai/?utm_source=huggingface&utm_medium=referral&utm_campaign=human_alignment_preferences_images&utm_content=dataset_card) to learn more about how we're revolutionizing human feedback collection for AI development.",
+      "card_url": "https://huggingface.co/datasets/Rapidata/human-alignment-preferences-images/blob/9064b5e0550ad4c093513a623f7252499e4958cf/README.md"
+    }
+  ]
+}

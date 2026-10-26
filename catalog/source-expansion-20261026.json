@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-26T08:05:15.495405+00:00",
+  "checked_at": "2026-10-26T08:43:21.122802+00:00",
   "scope": "Additional aesthetic, human-preference and poster-layout sources requested by user.",
   "not_imported_counts": true,
   "raw_material_download_job_started": false,
@@ -123,6 +123,154 @@
       ],
       "status": "source_qualified_not_collected",
       "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance."
+    },
+    {
+      "source_id": "Rapidata/human-style-preferences-images",
+      "repo": "Rapidata/human-style-preferences-images",
+      "url": "https://huggingface.co/datasets/Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "dataset_card_license": "cdla-permissive-2.0",
+      "data_license": "cdla-permissive-2.0",
+      "kind": "human_preference",
+      "criterion": "style_preference",
+      "published_file_count": 66,
+      "published_source_bytes": 19335227847,
+      "published_scale": {
+        "card_declared_train_rows": 63752,
+        "publisher_claimed_human_votes_more_than": 1200000,
+        "count_scope": "Dataset-card declarations; raw row/vote totals not locally verified and not imported counts."
+      },
+      "scope": "Human votes for this named criterion, source images and original prompt/model metadata.",
+      "overlap": "Raw images.zip has the same publisher SHA-256 in all three criteria repositories. Keep each criterion/vote relationship distinct.",
+      "status": "source_qualified_not_collected",
+      "evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "preferred_input_files": {
+        "one_shared_image_zip": "raw_files/images.zip",
+        "criterion_annotations": [
+          "raw_files/flux-1.1-pro_dalle-3_preference.json",
+          "raw_files/flux-1.1-pro_flux-1-pro_preference.json",
+          "raw_files/flux-1.1-pro_midjourney-5.2_preference.json",
+          "raw_files/flux-1.1-pro_stable-diffusion-3_preference.json",
+          "raw_files/imagen-3-vs-dalle-3-preference-image-comparison_results.json",
+          "raw_files/imagen-3-vs-flux-1-pro-preference-image-comparison_results.json",
+          "raw_files/imagen-3-vs-flux-1.1-pro-preference-image-comparison_results.json",
+          "raw_files/imagen-3-vs-midjourney-5.2-preference-image-comparison_results.json",
+          "raw_files/imagen-3-vs-stable-diffusion-3-preference-image-comparison_results.json"
+        ],
+        "prompt_files": [
+          "raw_files/prompts.csv"
+        ]
+      },
+      "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
+      "priority": 6
+    },
+    {
+      "source_id": "Rapidata/human-coherence-preferences-images",
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "url": "https://huggingface.co/datasets/Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "dataset_card_license": "cdla-permissive-2.0",
+      "data_license": "cdla-permissive-2.0",
+      "kind": "human_preference",
+      "criterion": "visual_coherence",
+      "published_file_count": 66,
+      "published_source_bytes": 19236887101,
+      "published_scale": {
+        "card_declared_train_rows": 63748,
+        "publisher_claimed_human_votes_more_than": 1200000,
+        "count_scope": "Dataset-card declarations; raw row/vote totals not locally verified and not imported counts."
+      },
+      "scope": "Human votes for this named criterion, source images and original prompt/model metadata.",
+      "overlap": "Raw images.zip has the same publisher SHA-256 in all three criteria repositories. Keep each criterion/vote relationship distinct.",
+      "status": "source_qualified_not_collected",
+      "evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "preferred_input_files": {
+        "one_shared_image_zip": "raw_files/images.zip",
+        "criterion_annotations": [
+          "raw_files/flux-1.1-pro-vs-dalle-3-coherence-image-comparison_results.json",
+          "raw_files/flux-1.1-pro_flux-1-pro_coherence.json",
+          "raw_files/flux-1.1-pro_midjourney-5.2_coherence.json",
+          "raw_files/flux-1.1-pro_stable-diffusion-3_coherence.json",
+          "raw_files/imagen-3-vs-dalle-3-coherence-image-comparison_results.json",
+          "raw_files/imagen-3-vs-flux-1-pro-coherence-image-comparison_results.json",
+          "raw_files/imagen-3-vs-flux-1.1-pro-coherence-image-comparison_results.json",
+          "raw_files/imagen-3-vs-midjourney-5.2-coherence-image-comparison_results.json",
+          "raw_files/imagen-3-vs-stable-diffusion-3-coherence-image-comparison_results.json"
+        ],
+        "prompt_files": [
+          "raw_files/prompts"
+        ]
+      },
+      "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
+      "priority": 7
+    },
+    {
+      "source_id": "Rapidata/human-alignment-preferences-images",
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "url": "https://huggingface.co/datasets/Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "dataset_card_license": "cdla-permissive-2.0",
+      "data_license": "cdla-permissive-2.0",
+      "kind": "human_preference",
+      "criterion": "text_image_alignment",
+      "published_file_count": 66,
+      "published_source_bytes": 19297702194,
+      "published_scale": {
+        "card_declared_train_rows": 63721,
+        "publisher_claimed_human_votes_more_than": 1200000,
+        "count_scope": "Dataset-card declarations; raw row/vote totals not locally verified and not imported counts."
+      },
+      "scope": "Human votes for this named criterion, source images and original prompt/model metadata.",
+      "overlap": "Raw images.zip has the same publisher SHA-256 in all three criteria repositories. Keep each criterion/vote relationship distinct.",
+      "status": "source_qualified_not_collected",
+      "evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "preferred_input_files": {
+        "one_shared_image_zip": "raw_files/images.zip",
+        "criterion_annotations": [
+          "raw_files/flux-1.1-pro_dalle-3_alignment.json",
+          "raw_files/flux-1.1-pro_flux-1-pro_alignment.json",
+          "raw_files/flux-1.1-pro_midjourney-5.2_alignment.json",
+          "raw_files/flux-1.1-pro_stable-diffusion-3_alignment.json",
+          "raw_files/imagen-3-vs-dalle-3-alignment-image-comparison_results.json",
+          "raw_files/imagen-3-vs-flux-1-pro-alignment-image-comparison_results.json",
+          "raw_files/imagen-3-vs-flux-1.1-pro-alignment-image-comparison_results.json",
+          "raw_files/imagen-3-vs-midjourney-5.2-alignment-image-comparison_results.json",
+          "raw_files/imagen-3-vs-stable-diffusion-3-alignment-image-comparison_results.json"
+        ],
+        "prompt_files": [
+          "raw_files/prompts.csv"
+        ]
+      },
+      "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
+      "priority": 8
+    },
+    {
+      "source_id": "osf:zgsvj/msc",
+      "repo": null,
+      "url": "https://osf.io/pqtgk/",
+      "kind": "controlled_visual_aesthetics",
+      "revision": "sha256:00559fd4621246275b6bed41156be0530d232250c84d790f0bc5b83e3332ed5d",
+      "revision_type": "publisher_declared_archive_sha256",
+      "dataset_card_license": null,
+      "data_license": "cc0-1.0",
+      "license_evidence": {
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+      },
+      "license_scope": "Project/data-component CC0 declaration; preserve original per-image provenance and licensing rather than relicensing third-party images.",
+      "published_scale": {
+        "image_count": "Unverified until source archive/CSV inspection"
+      },
+      "published_source_bytes": 1022157930,
+      "published_file_count": 1,
+      "status": "source_qualified_pending_per_image_provenance",
+      "scope": "MSC image pool, source/provenance metadata, aesthetic ratings and supplied visual-feature metrics.",
+      "overlap": "Parent project and data component expose the same ZIP size and SHA-256; count/download it once.",
+      "evidence": "intake/discovery/20261026-msc-evidence.json",
+      "required_adapter_work": [
+        "Inspect source ZIP/CSV schema and per-image provenance before ingestion."
+      ],
+      "priority": 9
     }
   ],
   "held_sources": [
@@ -169,6 +317,37 @@
       "published_file_count": 6,
       "status": "reference_or_license_review_only",
       "reason": "Source does not declare a dataset license; do not infer rights from its loader."
+    },
+    {
+      "source_id": "arxiv:2602.23438v1",
+      "repo": null,
+      "url": "https://arxiv.org/abs/2602.23438v1",
+      "name": "DesignSense-10k",
+      "revision": "arxiv:2602.23438v1",
+      "status": "official_data_access_and_license_not_verified",
+      "paper_declared_scale": {
+        "human_annotated_pairs": 10235
+      },
+      "label_schema": [
+        "left",
+        "right",
+        "both_good",
+        "both_bad"
+      ],
+      "reason": "Official paper is verified; no official dataset download or dataset-specific license has been verified. Empty Hugging Face search results do not prove non-release."
+    },
+    {
+      "source_id": "arxiv:2511.20513v1",
+      "repo": null,
+      "url": "https://arxiv.org/abs/2511.20513v1",
+      "name": "DesignPref",
+      "revision": "arxiv:2511.20513v1",
+      "status": "official_data_access_and_license_not_verified",
+      "paper_declared_scale": {
+        "pairwise_ui_comparisons_approx": 12000,
+        "professional_designers": 20
+      },
+      "reason": "Preserve per-designer preference/rationale if released; paper license does not establish dataset license. Official data access is unverified."
     }
   ],
   "loop_plan": {
@@ -209,5 +388,6 @@
     "verified_ui_field_label": null,
     "settings_evidence_limit": "Current tools do not return an environment display name, settings link, or actual UI field names; these cannot be stated as verified.",
     "needed_capability": "Supported authentication for same-repository Release asset uploads using the existing authorized GitHub connection, followed by one real small-package upload/readback test."
-  }
+  },
+  "latest_discovery_round": "catalog/discovery-round-20261026-rapidata-msc.json"
 }

@@ -23,3 +23,13 @@ GenPoster100K、PosterIQ、PosterRewardBench、AesEvalBench 分别保留为受�
 [来源版本、许可证据、重叠与适配工作](../../catalog/source-expansion-20261026.json) · [源卡及文件清单快照](20261026-source-evidence.json)
 
 当前工具只返回云环境 ID，未返回显示名称、设置链接或界面字段名；具体配置入口尚未核实。故障证据仍为 uploads.github.com 的 401 Bad credentials，普通 API/Git 写入正常。
+
+## 本轮新增核对
+
+Rapidata 的 style/coherence/alignment 三组来源均声明 CDLA-Permissive-2.0。数据卡训练行数分别为 63,752、63,748、63,721；这些是发布者声明，尚未入库。三份 raw_files/images.zip 的发布 SHA-256 完全相同，后续按一份 1.34 GB 图片池关联三个维度的标注。
+
+一份图片 ZIP、27 个原始标注 JSON 和三份提示词文件合计发布体量约 1.53 GB。原始 JSON 对 Parquet 全量行数的覆盖率尚待实际解析；该体量不是已完成下载或等价节省量。
+
+MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许可直接套到数据上；第三方图片的具体来源和许可仍需随记录保留。父项目和数据组件中的 ZIP 哈希相同，按一份资料处理。DesignSense 和 DesignPref 暂列官方数据访问/许可待核对。
+
+[本轮证据与清洗规则](../../catalog/discovery-round-20261026-rapidata-msc.json) · [Rapidata 源卡/文件清单](20261026-rapidata-evidence.json) · [MSC 项目、组件许可与文件哈希](20261026-msc-evidence.json)
