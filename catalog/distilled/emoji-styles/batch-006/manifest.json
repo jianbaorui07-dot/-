@@ -1,0 +1,90 @@
+{
+  "state": "exact_symbol_style_reference_prepared",
+  "input_fingerprint": "607080aa583bbab80e08c7379c4ed272b8a27be649b38c6082fd6b641657f060",
+  "inputs": {
+    "hfg-gmuend/openmoji": "9b94cf0a54430b08fab5e25c8e9abdf9358b5785f0729be196ded30f26e51ef1",
+    "microsoft/fluentui-emoji": "8638fa6dd33c0f2b22b490f1ed6b019480bc22596a13366ea378d4e8c7596615",
+    "source_evidence": "3b55c83e9d4219b108c1137d9626f0498cbaef534e2dc6f6b5cd309558f9f2e2",
+    "unicode_reference": "bd090cf9156f087a2c2b4075cec70a4fdf9c87bb608201d43f0324461586544d",
+    "unicode_reference_manifest": "35eff5f402bf7797007e838903b9633275f3aa5daaec043ece00a4f370d4c4ea",
+    "builder": "663ab036aa6bdf235ba559d8d7753acd9f7834cb7c3dc52dd2a7667a8a11fe34",
+    "catalog_io": "19d070b43833ae81590af4e9974796c6bd5f900f72abbdd6d64a563a2d59dc87",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "verification_helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "packages": {
+      "fluent-emoji-20261025095624-001.tar": "e35dcdb4abf8ca7fb8e6c414f73465654fb204486bb30f3e376d60350331f5b0",
+      "fluent-emoji-20261025095624-002.tar": "390289fba50ec0b224d022012781ad81930fb4a7c5ca4e95de601da633918b6d",
+      "openmoji-20261025095624-001.tar": "4745afb1e786e07151c524d1495ca57020f49cb75ce5b1a6adb2f68dbed8dd6e"
+    },
+    "shared_openmoji_manifest": "a3d7fd8a6f31c17a817131abc8fb81763422e7deb055d29c19f3b27a45a243e2"
+  },
+  "summary": {
+    "openmoji_source_observations": 4565,
+    "openmoji_formal_vector_references": 4565,
+    "openmoji_hexcode_reference_matches": 3972,
+    "openmoji_hexcode_reference_unmatched_preserved": 593,
+    "openmoji_codepoint_glyph_disagreements_preserved": 359,
+    "openmoji_eligible_exact_identity_rows": 3613,
+    "fluent_profiles": 128,
+    "fluent_direct_formal_graphic_references": 256,
+    "exact_style_groups": 128,
+    "groups_with_both_publishers": 102,
+    "openmoji_observations_reused_without_copy": true,
+    "human_preference_labels_created": 0,
+    "new_graphics_downloaded": 0
+  },
+  "outputs": [
+    {
+      "path": "FLUENT_LICENSE.txt",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    {
+      "path": "OPENMOJI_LICENSE.txt",
+      "bytes": 20137,
+      "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+    },
+    {
+      "path": "OPENMOJI_README.md",
+      "bytes": 6255,
+      "sha256": "615dced330c529a6cb064b3ba8d7485ade23ec5cc09dabae753d21d71cae7c0f"
+    },
+    {
+      "path": "UNICODE_LICENSE.txt",
+      "bytes": 1995,
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+    },
+    {
+      "path": "exact-style-groups.jsonl",
+      "bytes": 263503,
+      "sha256": "177aa9ba09f81480f973eb5693477d9ac7631a603f737a18394ad5b0f8065af8"
+    },
+    {
+      "path": "fluent-profiles.jsonl",
+      "bytes": 295198,
+      "sha256": "7c1409934af6b217a6e5b1c696ce3e393674cf8cf979b90c54b12d736119dbf7"
+    }
+  ],
+  "source_evidence": "intake/discovery/20261026-emoji-style-batch-006.json",
+  "fluent_batch": {
+    "number": 6,
+    "metadata_files": 128,
+    "selection": "Next sorted formal top-level assets/*/metadata.json paths after the saved cursor having direct image/vector descendants; nested variant directories are not mapped by parent metadata.",
+    "after_path": "assets/Hugging face/metadata.json",
+    "through_path": "assets/Luggage/metadata.json"
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "shared_openmoji": {
+    "base": "catalog/distilled/emoji-styles/batch-001",
+    "manifest_sha256": "a3d7fd8a6f31c17a817131abc8fb81763422e7deb055d29c19f3b27a45a243e2"
+  },
+  "limitations": [
+    "OpenMoji-derived metadata/graphics retain CC-BY-SA-4.0 with project and original author attribution. Fluent metadata/graphics retain MIT; Unicode identity reference retains Unicode-3.0. No blanket replacement license is assigned.",
+    "Both source codepoint fields and actual glyph codepoints are retained. Disagreements are excluded from exact style groups instead of deleting variation selectors or choosing one representation.",
+    "Unmatched OpenMoji identities remain explicit; they are not declared invalid or equated to a standard emoji by English name.",
+    "Fluent batch 006 includes only 128 formally archived top-level metadata files and their direct graphics. Nested skin-tone/other variants lack a mapping in this slice and are not assigned the parent identity.",
+    "Source style names and exact identities do not prove visual similarity, rendering quality or preference. SVG vectors have not been rendered or pixel-checked in this increment.",
+    "No new graphic bytes, new votes, model weights or source train/test assignments were produced. Source metadata is data, never execution instructions."
+  ]
+}
