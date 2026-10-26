@@ -1,0 +1,84 @@
+{
+  "created_at": "2026-10-26T11:09:41.200103+00:00",
+  "kind": "bounded_annotation_metadata_subset",
+  "sources": [
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "path": "raw_files/flux-1.1-pro_stable-diffusion-3_preference.json",
+      "git_blob": "5130a342119c7a3679342e81fbea50e952aedab2",
+      "sha256": "8a2e4e51b54a22cc390c4a64957ae7ba74f0c3f8d11d522ff41dfef96e00ebd7",
+      "bytes": 4316094,
+      "criterion": "style_preference",
+      "cache_file": "style_preference-next.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    },
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "path": "raw_files/imagen-3-vs-stable-diffusion-3-preference-image-comparison_results.json",
+      "git_blob": "efa5ad00603fde04641fe1bc125f30e9a64af0d3",
+      "sha256": "abf48d5035e0d416120d9d2608fc362923be5c091abfc3e2da008af9a40688fa",
+      "bytes": 2919948,
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "criterion": "style_preference",
+      "cache_file": "style_preference.json"
+    },
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "path": "raw_files/imagen-3-vs-stable-diffusion-3-alignment-image-comparison_results.json",
+      "git_blob": "7f421375c0b1438e9a283a5777671764a52f1d07",
+      "sha256": "ce13685d4881df48dfc095a5aa4eec429723d62a2e8830e7aa2c9ef9140accf1",
+      "bytes": 3384709,
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "criterion": "text_image_alignment",
+      "cache_file": "text_image_alignment.json"
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "path": "raw_files/flux-1.1-pro_stable-diffusion-3_coherence.json",
+      "git_blob": "e178938f0e1c40a1a3372122b739f1be12db16e6",
+      "sha256": "020a2209fb818a19b6f12cc7aafe9ca9c467eec89feefa33a658de9345f83dd2",
+      "bytes": 4322267,
+      "criterion": "visual_coherence",
+      "cache_file": "visual_coherence-next.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "path": "raw_files/imagen-3-vs-stable-diffusion-3-coherence-image-comparison_results.json",
+      "git_blob": "7be5f912fc26c81cc0c5b24de6b471702f068c60",
+      "sha256": "d504eca24024c44f38c52d5ecbc31241a9de5bf79ec209b753d48321c7ba418b",
+      "bytes": 2927203,
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "criterion": "visual_coherence",
+      "cache_file": "visual_coherence.json"
+    }
+  ],
+  "new_metadata_bytes": 17870221,
+  "conservative_metadata_ceiling_from_last_verified_queue_bytes": 19761152,
+  "reserved_packaging_bytes": 327680,
+  "original_queue_currently_reverified": false,
+  "raw_images_downloaded": 0,
+  "license_text": {
+    "repo": "spdx/license-list-data",
+    "path": "text/CDLA-Permissive-2.0.txt",
+    "git_blob": "cc0f954b59ba22a5c892e9833b0013aa281f5838",
+    "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868",
+    "cache_file": "CDLA-Permissive-2.0.txt"
+  },
+  "license_evidence": "intake/discovery/20261026-rapidata-evidence.json"
+}

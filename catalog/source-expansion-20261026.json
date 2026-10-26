@@ -142,7 +142,7 @@
       },
       "scope": "Human votes for this named criterion, source images and original prompt/model metadata.",
       "overlap": "Raw images.zip has the same publisher SHA-256 in all three criteria repositories. Keep each criterion/vote relationship distinct.",
-      "status": "source_qualified_not_collected",
+      "status": "annotation_subset_indexed_media_not_collected",
       "evidence": "intake/discovery/20261026-rapidata-evidence.json",
       "preferred_input_files": {
         "one_shared_image_zip": "raw_files/images.zip",
@@ -162,7 +162,15 @@
         ]
       },
       "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
-      "priority": 6
+      "priority": 6,
+      "annotation_subset": {
+        "manifest": "catalog/distilled/rapidata/batch-001/manifest.json",
+        "source_files": 2,
+        "criterion_records": 8196,
+        "original_vote_observations": 37677,
+        "raw_image_files_collected": 0,
+        "full_source_coverage": false
+      }
     },
     {
       "source_id": "Rapidata/human-coherence-preferences-images",
@@ -182,7 +190,7 @@
       },
       "scope": "Human votes for this named criterion, source images and original prompt/model metadata.",
       "overlap": "Raw images.zip has the same publisher SHA-256 in all three criteria repositories. Keep each criterion/vote relationship distinct.",
-      "status": "source_qualified_not_collected",
+      "status": "annotation_subset_indexed_media_not_collected",
       "evidence": "intake/discovery/20261026-rapidata-evidence.json",
       "preferred_input_files": {
         "one_shared_image_zip": "raw_files/images.zip",
@@ -202,7 +210,15 @@
         ]
       },
       "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
-      "priority": 7
+      "priority": 7,
+      "annotation_subset": {
+        "manifest": "catalog/distilled/rapidata/batch-001/manifest.json",
+        "source_files": 2,
+        "criterion_records": 8196,
+        "original_vote_observations": 37639,
+        "raw_image_files_collected": 0,
+        "full_source_coverage": false
+      }
     },
     {
       "source_id": "Rapidata/human-alignment-preferences-images",
@@ -222,7 +238,7 @@
       },
       "scope": "Human votes for this named criterion, source images and original prompt/model metadata.",
       "overlap": "Raw images.zip has the same publisher SHA-256 in all three criteria repositories. Keep each criterion/vote relationship distinct.",
-      "status": "source_qualified_not_collected",
+      "status": "annotation_subset_indexed_media_not_collected",
       "evidence": "intake/discovery/20261026-rapidata-evidence.json",
       "preferred_input_files": {
         "one_shared_image_zip": "raw_files/images.zip",
@@ -242,7 +258,15 @@
         ]
       },
       "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
-      "priority": 8
+      "priority": 8,
+      "annotation_subset": {
+        "manifest": "catalog/distilled/rapidata/batch-001/manifest.json",
+        "source_files": 1,
+        "criterion_records": 3992,
+        "original_vote_observations": 12171,
+        "raw_image_files_collected": 0,
+        "full_source_coverage": false
+      }
     },
     {
       "source_id": "osf:zgsvj/msc",
@@ -389,5 +413,8 @@
     "settings_evidence_limit": "Current tools do not return an environment display name, settings link, or actual UI field names; these cannot be stated as verified.",
     "needed_capability": "Supported authentication for same-repository Release asset uploads using the existing authorized GitHub connection, followed by one real small-package upload/readback test."
   },
-  "latest_discovery_round": "catalog/discovery-round-20261026-rapidata-msc.json"
+  "latest_discovery_round": "catalog/discovery-round-20261026-rapidata-msc.json",
+  "annotation_metadata_downloaded_files": 5,
+  "annotation_metadata_downloaded_bytes": 17870221,
+  "annotation_metadata_raw_release_archived": false
 }

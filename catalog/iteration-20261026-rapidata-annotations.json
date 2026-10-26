@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-10-26T11:16:51.562083+00:00",
+  "baseline_main_commit": "a0ff33ff62f0a7b40c0f36a9dbc68cd2fd14e0e2",
+  "state": "annotation_subset_prepared_media_unavailable",
+  "manifest": "catalog/distilled/rapidata/batch-001/manifest.json",
+  "summary": {
+    "criterion_relations": 20384,
+    "original_vote_observations": 87487,
+    "distinct_visual_pair_keys": 8196,
+    "image_filename_references": 3106,
+    "source_annotation_files": 5,
+    "per_criterion": {
+      "style_preference": {
+        "relations": 8196,
+        "original_vote_observations": 37677,
+        "raw_count_ties": 975,
+        "raw_vs_weighted_winner_set_differences": 1033,
+        "distinct_visual_pair_keys": 8196
+      },
+      "visual_coherence": {
+        "relations": 8196,
+        "original_vote_observations": 37639,
+        "raw_count_ties": 1163,
+        "raw_vs_weighted_winner_set_differences": 1225,
+        "distinct_visual_pair_keys": 8196
+      },
+      "text_image_alignment": {
+        "relations": 3992,
+        "original_vote_observations": 12171,
+        "raw_count_ties": 48,
+        "raw_vs_weighted_winner_set_differences": 91,
+        "distinct_visual_pair_keys": 3992
+      }
+    },
+    "verified_raw_images_added": 0,
+    "training_eligible_relations": 0
+  },
+  "validation": "catalog/distillation-audits/rapidata-batch-001-validation-20261026.json",
+  "unit_tests_passed": 56,
+  "source_metadata_collection": {
+    "new_annotation_files": 5,
+    "bytes": 17870221,
+    "all_source_git_blobs_and_sha256_verified": true,
+    "raw_annotation_packages_archived_to_user_releases": 0,
+    "actual_image_files_downloaded": 0
+  },
+  "capacity_guard": {
+    "metadata_plus_packaging_bytes": 18197901,
+    "conservative_ceiling_from_last_verified_queue": 19761152,
+    "original_pending_queue_reverified": false
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": "Distill the existing formally archived Crello layouts with OpenCOLE annotation variants, preserving both source split namespaces and holding out any design in the original Crello test split."
+}
