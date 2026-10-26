@@ -366,5 +366,14 @@
     ],
     "permissions_or_credentials_changed": false,
     "failed_release_upload_repeated": false
+  },
+  "ongoing_work": {
+    "enabled": true,
+    "frequency": "hourly",
+    "mode": "condition_watch",
+    "record": "catalog/continuous-work.json",
+    "raw_material_phase": "cloud_queue_verified_at_capacity",
+    "current_work": "Source qualification, annotation/index cleanup and readiness checks; bulk downloads remain gated.",
+    "notify_on": "Meaningful new results or changes only"
   }
 }

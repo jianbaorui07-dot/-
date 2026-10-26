@@ -111,6 +111,8 @@ GitHub 普通 API 与资料分支写入已验证可用，Releases 上传主机�
 
 ## 全量接续与归档方式
 
+[每小时自动接续](catalog/continuous-work.json)已启用并绑定原线程，持续开展来源核查、标注与索引整理；新增原文件下载仍需满足队列容量及 Releases 认证条件。
+
 [新增来源筛选与多轮采集计划](intake/discovery/README.md)：新增核查 9 个来源，5 个进入优先清单，4 个保留为受限参考或许可待核对；尚未采集这些来源的原文件。
 
 [当前验收、未收全来源和归档问题](catalog/continuation.json)
