@@ -6,6 +6,8 @@
 
 [ImageReward 评测关系](imagereward/README.md)另整理出 947 条严格偏好、116 条平票，保留官方 test 边界，并排除 6 次相同视觉输入的比较。历史待上传图片保持单独状态。
 
+[Rapidata 标注子集](rapidata/batch-001/README.md)另有 20,384 条分维度记录与 87,487 次原始投票观察；图片尚未取得，全部保持不可用于训练的状态。
+
 - `taste/preferences.jsonl`：21,570 条由原排名导出的严格偏好，保留评委、评价语境、会话及原表行号。它们来自 3,595 个有效排名会话，不能计作同等数量的独立人工投票。
 - `taste/contexts.jsonl`、`assets.jsonl`、`evaluators.jsonl`：通过 ID 关联提示词、原图归档位置和评委；`panels.jsonl` 保留意见分歧，不用多数票覆盖个人偏好。
 - `taste/quarantine.jsonl`：10 组、80 行歧义排名，涉及源提示词 613 的场景碰撞；不推断配对，也不把重复名次当平票。真实平票单独写入 `ties.jsonl`，本快照为 0 条。
