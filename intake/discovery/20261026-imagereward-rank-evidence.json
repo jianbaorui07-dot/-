@@ -1,0 +1,18 @@
+{
+  "repo": "zai-org/ImageReward",
+  "revision": "78f8051059b34fef8e0032ccb40561c23a2ddbbb",
+  "path": "train/src/rank_pair_dataset.py",
+  "git_blob": "efcb1bda4375ef52013434b3cc705d1a85ea8f85",
+  "source_line": 94,
+  "quote": "                    if labels[id_l] < labels[id_r]:\n                        dict_item['img_better'] = img_set[id_l]\n                        dict_item['img_worse'] = img_set[id_r]\n                    elif labels[id_l] > labels[id_r]:\n                        dict_item['img_better'] = img_set[id_r]\n                        dict_item['img_worse'] = img_set[id_l]\n                    else:\n                        continue\n                    data_items.append(dict_item)",
+  "rank_direction": "lower_rank_is_preferred",
+  "evidence_scope": "Publisher training-code interpretation of rank labels; this is semantic evidence, not the dataset license.",
+  "license_text": {
+    "repo": "zai-org/ImageReward",
+    "revision": "78f8051059b34fef8e0032ccb40561c23a2ddbbb",
+    "path": "LICENSE",
+    "git_blob": "f79cc2b7d2623c6fbf15de892f9aa3d73c712f61",
+    "sha256": "530f0ed2f7134965529457ec3d16400a508ebe6ae5400f445299f2fe26c048b3",
+    "scope": "Apache legal text accompanies the dataset-card Apache-2.0 declaration; code licensing alone does not establish annotation rights."
+  }
+}
