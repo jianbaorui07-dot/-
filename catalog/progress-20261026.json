@@ -237,5 +237,26 @@
     "errors": [],
     "human_visual_review": "not_performed",
     "model_training": "not_performed"
+  },
+  "aesmmit_association_audit": {
+    "updated_at": "2026-10-26T07:32:53.063223+00:00",
+    "catalog_state": "pending_material_upload",
+    "annotation_source_repo": "YiPo/AesMMIT",
+    "annotation_source_revision": "0851a2959be65870257d9ddb1a653e0d1ab621dc",
+    "annotation_sha256": "2965923bd1b0f80f72626c8e57910a11f8a4cc95ba2a8e8ab8c7b31d4af7a7d0",
+    "annotation_rows": 409000,
+    "unique_annotated_image_paths": 21904,
+    "annotation_paths_with_collected_images": 6484,
+    "annotation_paths_without_collected_images": 15420,
+    "collected_image_records": 6484,
+    "linked_image_records": 6484,
+    "unique_linked_image_contents": 6479,
+    "duplicate_linked_image_references": 5,
+    "missing_annotation_image_ids": [],
+    "indexed_instruction_rows": 120735,
+    "annotation_origin": "Publisher's LLaVA-format instruction labels; conversational roles do not establish human authorship.",
+    "human_visual_review": "not_performed",
+    "model_training": "not_performed",
+    "association_errors": 0
   }
 }
