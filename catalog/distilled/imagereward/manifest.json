@@ -1,0 +1,93 @@
+{
+  "state": "source_rank_relations_prepared",
+  "input_fingerprint": "59e54f817d804b64ebc07a76aa54071e9b8fe12bb756770f1ce80857f45d3f34",
+  "inputs": {
+    "catalog": "23e0c7df08ed7e809aae257650154790933649227988b4163cd3944f26fc438b",
+    "builder": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "source_summary": "24f1dfc18de8ce21c2c7bd6e77a563cdf34ff9133c7f5987a4db9a3a046f9a96",
+    "rank_evidence": "2458c51fd512dfbbdd2dc6995187a94a49944f4fc96c89afd47c7032caa78a00",
+    "table_hashes": {
+      "train": "0dbadccb812ea20f7072b4dbe76f103c36740c9acdcf07eaccabb6ae110cb3d2",
+      "validation": "c022eff66ce7241c8f5eaf8a1314b9fdbf36a562655b1a69a3c8668452c6d3db",
+      "test": "318b071eb7a53565138ccc215d6cfeaf513b31ee7c03bda89efb590b2b7cd072"
+    },
+    "readme": "2965f9f966d8aa56ebb070d7b92bf83ea4072a9e34011eddf5e3fcdc690c6b44",
+    "revision": "c493721e19e296eb615420036f2a2eed08412bb4"
+  },
+  "source": {
+    "repo": "zai-org/ImageRewardDB",
+    "revision": "c493721e19e296eb615420036f2a2eed08412bb4",
+    "data_license": "Apache-2.0 as explicitly declared in the dataset card",
+    "image_origin": "DiffusionDB",
+    "annotation_table_archival_state": "Original tables remain in the historical pending queue; independently reverified metadata is used without promoting that queue.",
+    "annotation_origin": "Publisher expert-comparison ranks and scalar ratings; no individual evaluator IDs provided"
+  },
+  "summary": {
+    "source_metadata_rows": 55247,
+    "archived_image_references": 769,
+    "unique_archived_image_contents": 766,
+    "context_panels": 247,
+    "complete_context_panels": 16,
+    "partial_context_panels": 231,
+    "panels_with_source_ranks_above_image_count": 52,
+    "strict_preference_relations": 947,
+    "tied_relations": 116,
+    "excluded_self_comparisons": 6,
+    "training_preference_relations": 0,
+    "held_out_preference_relations": 947,
+    "image_references_by_split": {
+      "test": 769
+    },
+    "pending_image_references_promoted": 0,
+    "official_splits_preserved": true
+  },
+  "outputs": [
+    {
+      "path": "preferences.jsonl",
+      "rows": 947,
+      "bytes": 373437,
+      "sha256": "1e216aa3df77a2442f7c4ba8afcc05cc8384ae214e0ee2085288773279708079"
+    },
+    {
+      "path": "ties.jsonl",
+      "rows": 116,
+      "bytes": 33562,
+      "sha256": "55bf159f75d78df8291944eb59095f2618831fa3cfcb3f3b41d0d89b513dd6d1"
+    },
+    {
+      "path": "excluded-self-comparisons.jsonl",
+      "rows": 6,
+      "bytes": 2046,
+      "sha256": "cad105698f8bdd8563b6fe39a2cab4e79ff80db54fef99d2d122f8c49f07b212"
+    },
+    {
+      "path": "contexts.jsonl",
+      "rows": 247,
+      "bytes": 97527,
+      "sha256": "7684e02fb05332dc6689b93113f0771b13da3b23c52a3a1784c1cc8e0ca0dc7f"
+    },
+    {
+      "path": "images.jsonl",
+      "rows": 769,
+      "bytes": 891477,
+      "sha256": "aa550ae1392b00850f69fe915b58a4f9653ed14f80e70820f6c2b1229a0ca3dc"
+    },
+    {
+      "path": "SOURCE_LICENSE.txt",
+      "rows": null,
+      "bytes": 11351,
+      "sha256": "530f0ed2f7134965529457ec3d16400a508ebe6ae5400f445299f2fe26c048b3"
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Derived relations share original rank panels and are not new independent human votes.",
+    "Only images referenced by the formal package catalog are eligible; historical pending images remain excluded.",
+    "Partial source panels stay marked partial; no absent image or rating is synthesized.",
+    "Original ordinal ranks can be nonconsecutive or exceed the current image count; their publisher-defined relative order is retained without renumbering.",
+    "Official test/validation relations remain held-out evaluation, not training targets.",
+    "Exact/pixel-equivalent self-comparisons are excluded while all original image/rating references and tied ranks remain traceable."
+  ]
+}

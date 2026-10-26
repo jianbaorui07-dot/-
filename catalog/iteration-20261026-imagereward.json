@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-10-26T10:58:59.302588+00:00",
+  "baseline_main_commit": "bdce367bc99cab1cb86b824bafc129c5cfa783ba",
+  "state": "source_rank_relations_prepared",
+  "manifest": "catalog/distilled/imagereward/manifest.json",
+  "summary": {
+    "source_metadata_rows": 55247,
+    "archived_image_references": 769,
+    "unique_archived_image_contents": 766,
+    "context_panels": 247,
+    "complete_context_panels": 16,
+    "partial_context_panels": 231,
+    "panels_with_source_ranks_above_image_count": 52,
+    "strict_preference_relations": 947,
+    "tied_relations": 116,
+    "excluded_self_comparisons": 6,
+    "training_preference_relations": 0,
+    "held_out_preference_relations": 947,
+    "image_references_by_split": {
+      "test": 769
+    },
+    "pending_image_references_promoted": 0,
+    "official_splits_preserved": true
+  },
+  "validation": "catalog/distillation-audits/imagereward-validation-20261026.json",
+  "unit_tests_passed": 50,
+  "source_metadata_collection": {
+    "repo": "zai-org/ImageRewardDB",
+    "revision": "c493721e19e296eb615420036f2a2eed08412bb4",
+    "table_files": 3,
+    "table_bytes": 3184150,
+    "table_rows": 55247,
+    "all_match_previous_pending_annotation_sha256": true,
+    "original_pending_table_packages_promoted": false
+  },
+  "raw_material_counters_advanced": false,
+  "new_image_downloads": 0,
+  "model_training": "not_performed",
+  "next_work": "Inspect and collect bounded, fixed-revision Rapidata criterion annotation metadata using the existing license/shared-image evidence, retaining media-unavailable states until actual image archival is verified."
+}
