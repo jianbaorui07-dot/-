@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-10-26T07:38:29.160833+00:00",
+  "checked_at_local": "2026-10-26T15:38:29.160833+08:00",
+  "phase": "cloud_queue_verified_at_capacity",
+  "active_collection_processes": 0,
+  "github_verified": {
+    "packages": 50,
+    "unique_files": 46503,
+    "source_records": 36845
+  },
+  "cloud_only_pending": {
+    "packages": 44,
+    "unique_files": 44998,
+    "source_records": 20489,
+    "unique_file_bytes": 8535396378,
+    "archive_bytes": 8570173440,
+    "archive_budget_bytes": 8589934592,
+    "archive_budget_remaining_bytes": 19761152,
+    "new_raw_packages_uploaded_to_github": 0
+  },
+  "disk_free_bytes_at_check": 15323332608,
+  "required_free_reserve_bytes": 6442450944,
+  "formal_checkpoint_sha256_unchanged": "145c86e9ebf6c243403806639f694fa24ac5d6e9806c8841b9f010ef783dad25",
+  "cloud_queue_checkpoint": {
+    "path": ".collection-work/staging/state/dedup.sqlite",
+    "bytes": 149291008,
+    "sha256": "8b14064dadc51d2475aaf4633812bc391f66d9951436d423cd4c74e91bdaf457",
+    "table_counts": {
+      "assets": 91501,
+      "records": 57334
+    },
+    "sqlite_quick_check": "ok",
+    "binary_checkpoint_location": "This managed cloud environment only; it is not the formal GitHub recovery snapshot."
+  },
+  "source_cursors": "catalog/pending/summary.json#cloud_source_checkpoints",
+  "verified_raw_files": 44998,
+  "raw_verification_errors": 0,
+  "catalog_verification": "catalog/pending/index-verification.json",
+  "association_reports": [
+    "catalog/pending/derived/imagereward-summary.json",
+    "catalog/pending/derived/aesmmit-summary.json"
+  ],
+  "data_and_association_commit": "6fdb5baa3ae7353633fc947cdb0aac1aeeec19c2",
+  "remaining_sources": [
+    "crello",
+    "imagereward",
+    "aesmmit",
+    "lunara-variations",
+    "cleveland"
+  ],
+  "blocked_action": "Uploading new raw archives to the same-repository Release; earlier uploads.github.com authentication returned HTTP 401 Bad credentials, cause undetermined.",
+  "minimum_user_step": "Review the existing GitHub upload identity in this task cloud-environment configuration, using intake/release-upload-review.json. Current tools expose runtime reads but cannot submit the configuration review.",
+  "retry_or_permission_change_performed": false,
+  "human_visual_review": "not_performed",
+  "model_training": "not_performed"
+}
