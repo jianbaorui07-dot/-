@@ -1,0 +1,267 @@
+{
+  "created_at": "2026-10-26T10:16:54.234064+00:00",
+  "state": "training_data_prepared",
+  "input_fingerprint": "84320c552aafd245cbe0f7284e394d7b4915c3c984c159f11761d61acf53246f",
+  "inputs": {
+    "taste_tables": {
+      "assets.parquet": "326e9300bac89f5ed884de7a9a59dccfc7d5aa203f6d2844f604000dc4e32bf1",
+      "prompts.parquet": "12c3d2782c61d9ed7a5c84e4615145aa1688c79392c42974b9616b0b2cd1c1b9",
+      "rankings.parquet": "7a9b57e442577dc296d48321c3cc165da25c59326bd7e5401e13008d475e0ffa",
+      "evaluators.parquet": "1136892daada59c9dc0e54508c1ef6892e60eab12dc492c4ecc19ac27e5c4c7d",
+      "hallucinations.parquet": "2f1ed706c1a0ff2cb101afd7c2f47cf0d21fdc0e2a2ef59719e97ae4f1e3efc6",
+      "README.md": "a602cf5bf11e67ab3e89f4fe3853326ae2978a8312f8d1633b1f2a9d3d1c562b",
+      "LICENSE": "6e9eb88abef0026f6146ddb3ce982f8f11f60e5bb57742512b3a8236eb9aa3ba"
+    },
+    "taste_catalogue": "6424bc8dee31f2bd5de117cb45e2ad378de907c9cec2f36090b4fa0acdc94f47",
+    "lica_design_manifest": "9f5f34609b7135024ac1d62a562b3e988c278b886bcd638c2f68756c26814d96",
+    "builder": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+  },
+  "source_refs": {
+    "assets.parquet": {
+      "source_path": "assets.parquet",
+      "sha256": "326e9300bac89f5ed884de7a9a59dccfc7d5aa203f6d2844f604000dc4e32bf1",
+      "role": "annotation",
+      "dedup": "recovered",
+      "archive": "taste-20261025093832-001.tar",
+      "member": "files/32/326e9300bac89f5ed884de7a9a59dccfc7d5aa203f6d2844f604000dc4e32bf1.parquet",
+      "bytes": 26772,
+      "source_sha256": "326e9300bac89f5ed884de7a9a59dccfc7d5aa203f6d2844f604000dc4e32bf1",
+      "source_bytes": 26772
+    },
+    "prompts.parquet": {
+      "source_path": "prompts.parquet",
+      "sha256": "12c3d2782c61d9ed7a5c84e4615145aa1688c79392c42974b9616b0b2cd1c1b9",
+      "role": "annotation",
+      "dedup": "new",
+      "archive": "taste-20261025095330-001.tar",
+      "member": "files/12/12c3d2782c61d9ed7a5c84e4615145aa1688c79392c42974b9616b0b2cd1c1b9.parquet",
+      "bytes": 116970,
+      "source_sha256": "12c3d2782c61d9ed7a5c84e4615145aa1688c79392c42974b9616b0b2cd1c1b9",
+      "source_bytes": 116970
+    },
+    "rankings.parquet": {
+      "source_path": "rankings.parquet",
+      "sha256": "7a9b57e442577dc296d48321c3cc165da25c59326bd7e5401e13008d475e0ffa",
+      "role": "annotation",
+      "dedup": "new",
+      "archive": "taste-20261025095330-001.tar",
+      "member": "files/7a/7a9b57e442577dc296d48321c3cc165da25c59326bd7e5401e13008d475e0ffa.parquet",
+      "bytes": 28566,
+      "source_sha256": "7a9b57e442577dc296d48321c3cc165da25c59326bd7e5401e13008d475e0ffa",
+      "source_bytes": 28566
+    },
+    "evaluators.parquet": {
+      "source_path": "evaluators.parquet",
+      "sha256": "1136892daada59c9dc0e54508c1ef6892e60eab12dc492c4ecc19ac27e5c4c7d",
+      "role": "annotation",
+      "dedup": "recovered",
+      "archive": "taste-20261025093832-001.tar",
+      "member": "files/11/1136892daada59c9dc0e54508c1ef6892e60eab12dc492c4ecc19ac27e5c4c7d.parquet",
+      "bytes": 3121,
+      "source_sha256": "1136892daada59c9dc0e54508c1ef6892e60eab12dc492c4ecc19ac27e5c4c7d",
+      "source_bytes": 3121
+    },
+    "hallucinations.parquet": {
+      "source_path": "hallucinations.parquet",
+      "sha256": "2f1ed706c1a0ff2cb101afd7c2f47cf0d21fdc0e2a2ef59719e97ae4f1e3efc6",
+      "role": "annotation",
+      "dedup": "recovered",
+      "archive": "taste-20261025093832-001.tar",
+      "member": "files/2f/2f1ed706c1a0ff2cb101afd7c2f47cf0d21fdc0e2a2ef59719e97ae4f1e3efc6.parquet",
+      "bytes": 17769,
+      "source_sha256": "2f1ed706c1a0ff2cb101afd7c2f47cf0d21fdc0e2a2ef59719e97ae4f1e3efc6",
+      "source_bytes": 17769
+    },
+    "README.md": {
+      "source_path": "README.md",
+      "sha256": "a602cf5bf11e67ab3e89f4fe3853326ae2978a8312f8d1633b1f2a9d3d1c562b",
+      "role": "annotation",
+      "dedup": "recovered",
+      "archive": "taste-20261025093832-001.tar",
+      "member": "files/a6/a602cf5bf11e67ab3e89f4fe3853326ae2978a8312f8d1633b1f2a9d3d1c562b.md",
+      "bytes": 16179,
+      "source_sha256": "a602cf5bf11e67ab3e89f4fe3853326ae2978a8312f8d1633b1f2a9d3d1c562b",
+      "source_bytes": 16179
+    },
+    "LICENSE": {
+      "source_path": "LICENSE",
+      "sha256": "6e9eb88abef0026f6146ddb3ce982f8f11f60e5bb57742512b3a8236eb9aa3ba",
+      "role": "annotation",
+      "dedup": "recovered",
+      "archive": "taste-20261025093832-001.tar",
+      "member": "files/6e/6e9eb88abef0026f6146ddb3ce982f8f11f60e5bb57742512b3a8236eb9aa3ba.bin",
+      "bytes": 1052,
+      "source_sha256": "6e9eb88abef0026f6146ddb3ce982f8f11f60e5bb57742512b3a8236eb9aa3ba",
+      "source_bytes": 1052
+    }
+  },
+  "taste_summary": {
+    "source_rank_rows": 14460,
+    "ranking_session_groups": 3605,
+    "session_group_sizes": {
+      "4": 3595,
+      "8": 10
+    },
+    "usable_rank_rows": 14380,
+    "quarantined_session_groups": 10,
+    "quarantined_rank_rows": 80,
+    "strict_preference_relations": 21570,
+    "tied_relations": 0,
+    "panel_comparisons": 4314,
+    "panel_comparisons_with_opposing_preferences": 3567,
+    "source_image_records": 644,
+    "source_evaluators": 10,
+    "criterion_contexts": 9,
+    "hallucination_rows": 3200,
+    "hallucination_value_counts": {
+      "0": 1746,
+      "1": 1118,
+      "2": 336
+    },
+    "hallucination_null_asset_rows": 20,
+    "count_scope": "Pairwise relations derived from the original rankings; these are not additional independent human votes.",
+    "split_policy": "Unassigned; group by source prompt and canonical image before downstream train/evaluation splitting."
+  },
+  "design_knowledge_samples": 1148,
+  "license_notice": {
+    "path": "taste/LICENSE.source.txt",
+    "sha256": "6e9eb88abef0026f6146ddb3ce982f8f11f60e5bb57742512b3a8236eb9aa3ba"
+  },
+  "publisher_pattern_topics": 9,
+  "documented_evaluation_contexts": 9,
+  "outputs": [
+    {
+      "logical_path": "taste/preferences.jsonl",
+      "rows": 21570,
+      "files": [
+        {
+          "path": "taste/preferences.jsonl",
+          "bytes": 7638705,
+          "sha256": "fd2d056c3f6f079db6a85f0ea541068b721cbd0f5b4cd656066b5cc218651f2d"
+        }
+      ]
+    },
+    {
+      "logical_path": "taste/ties.jsonl",
+      "rows": 0,
+      "files": [
+        {
+          "path": "taste/ties.jsonl",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "logical_path": "taste/quarantine.jsonl",
+      "rows": 10,
+      "files": [
+        {
+          "path": "taste/quarantine.jsonl",
+          "bytes": 16560,
+          "sha256": "a2d8653ebdcaf5c6dfb3df38f782da170751945806b708fdcd457dc25b6bbcb3"
+        }
+      ]
+    },
+    {
+      "logical_path": "taste/panels.jsonl",
+      "rows": 4314,
+      "files": [
+        {
+          "path": "taste/panels.jsonl",
+          "bytes": 3173679,
+          "sha256": "04d0700ec9b79699bc0e938f5f5a939c8a41a77171457c9343e5852834d6b4be"
+        }
+      ]
+    },
+    {
+      "logical_path": "taste/assets.jsonl",
+      "rows": 644,
+      "files": [
+        {
+          "path": "taste/assets.jsonl",
+          "bytes": 541546,
+          "sha256": "9cf0ff36b7e26ca255425ede1316980436022e71a891d82a0891d512ba877131"
+        }
+      ]
+    },
+    {
+      "logical_path": "taste/contexts.jsonl",
+      "rows": 721,
+      "files": [
+        {
+          "path": "taste/contexts.jsonl",
+          "bytes": 1041016,
+          "sha256": "a82e8937873950b4ec41276833e11da32688194aff8b8282b553be40e850fb98"
+        }
+      ]
+    },
+    {
+      "logical_path": "taste/evaluators.jsonl",
+      "rows": 10,
+      "files": [
+        {
+          "path": "taste/evaluators.jsonl",
+          "bytes": 1020,
+          "sha256": "50d96297866340ef6520ff91a33515d699b2c41fd69e605c3edcff0eb819ab69"
+        }
+      ]
+    },
+    {
+      "logical_path": "taste/hallucinations.jsonl",
+      "rows": 3200,
+      "files": [
+        {
+          "path": "taste/hallucinations.jsonl",
+          "bytes": 495491,
+          "sha256": "ed73c1a21ce7a011624ea5d7090d12a861799bccb16c4c23993437ed67dfd1d5"
+        }
+      ]
+    },
+    {
+      "logical_path": "design-knowledge.jsonl",
+      "rows": 1148,
+      "files": [
+        {
+          "path": "design-knowledge.jsonl",
+          "bytes": 6681683,
+          "sha256": "e305e31e34445c8b3247fefe010edbd83a91a0ce3c6eba9ce26e84491273df3c"
+        }
+      ]
+    },
+    {
+      "logical_path": "aesthetic-patterns.jsonl",
+      "rows": 9,
+      "files": [
+        {
+          "path": "aesthetic-patterns.jsonl",
+          "bytes": 192298,
+          "sha256": "487e5d1787922fb905cf666fda1a2b384d02a2336e1f3f6e892435433e5af9c5"
+        }
+      ]
+    },
+    {
+      "logical_path": "evaluation-criteria.jsonl",
+      "rows": 9,
+      "files": [
+        {
+          "path": "evaluation-criteria.jsonl",
+          "bytes": 5381,
+          "sha256": "8ebf9227c76619a5e086b6d77cfcc0dfcd68dbc0a34578894ce11fc7d5b9dddd"
+        }
+      ]
+    }
+  ],
+  "new_source_material_downloaded": false,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "limitations": [
+    "Rank-derived pairs are correlated within each original ranking session, not new human annotations.",
+    "Publisher rationale and pattern quotes are separate from designer-panel preference labels.",
+    "No universal aesthetic laws or absent human rationales were generated.",
+    "No train/evaluation partition was assigned; preserve source prompts and canonical-image groups in downstream splitting.",
+    "Hallucination values and null asset references remain unchanged: the archived table includes Major=2 despite the README binary description.",
+    "README examples describe five ranks; the actual archived asset table has four models. Ambiguous sessions are quarantined."
+  ]
+}
