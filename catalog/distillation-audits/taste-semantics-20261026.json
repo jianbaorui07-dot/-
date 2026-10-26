@@ -1,0 +1,562 @@
+{
+  "source_repo": "purvanshi/TASTE",
+  "revision": "731a7f588d433214c6d864d2e9f47978d91aed6b",
+  "source_table_sha256": {
+    "assets.parquet": "326e9300bac89f5ed884de7a9a59dccfc7d5aa203f6d2844f604000dc4e32bf1",
+    "evaluators.parquet": "1136892daada59c9dc0e54508c1ef6892e60eab12dc492c4ecc19ac27e5c4c7d",
+    "hallucinations.parquet": "2f1ed706c1a0ff2cb101afd7c2f47cf0d21fdc0e2a2ef59719e97ae4f1e3efc6",
+    "prompts.parquet": "12c3d2782c61d9ed7a5c84e4615145aa1688c79392c42974b9616b0b2cd1c1b9",
+    "rankings.parquet": "7a9b57e442577dc296d48321c3cc165da25c59326bd7e5401e13008d475e0ffa"
+  },
+  "readme_sha256": "a602cf5bf11e67ab3e89f4fe3853326ae2978a8312f8d1633b1f2a9d3d1c562b",
+  "archived_hash_comparison": "all_match_existing_catalog",
+  "readme_evidence_lines": {
+    "rank_direction": 200,
+    "pair_group_key": 321,
+    "prompt_src_collision": 155,
+    "hallucination_null_meaning": 208,
+    "hallucination_declared_values": 210,
+    "tracks": 112,
+    "dimensions": 127
+  },
+  "rankings": {
+    "rows": 14460,
+    "group_key": [
+      "eval_round_stage_id",
+      "evaluator_id",
+      "prompt_id",
+      "dimension",
+      "track"
+    ],
+    "groups": 3605,
+    "group_size_counts": {
+      "4": 3595,
+      "8": 10
+    },
+    "rank_counts": {
+      "1": 3615,
+      "2": 3615,
+      "3": 3615,
+      "4": 3615
+    },
+    "exact_duplicate_rows": 0,
+    "prompt_fk_and_track_dimension_mismatches": 0,
+    "asset_fk_and_track_mismatches": 0,
+    "unambiguous_rows": 14380,
+    "unambiguous_groups": 3595,
+    "strict_pairs_if_all_six_pairs_per_unambiguous_group": 21570,
+    "quarantined_rows": 80,
+    "quarantined_groups": [
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_002",
+          "prompt_id": 217,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4900,
+          4902,
+          4905,
+          4907,
+          4908,
+          4910,
+          4912,
+          4915
+        ],
+        "rows": 8,
+        "asset_ids": [
+          188,
+          606,
+          460,
+          566,
+          27,
+          601,
+          636,
+          593
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "FLUX.2 [max]": 2,
+          "GPT Image 1.5": 2,
+          "Nano Banana 2": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_002",
+          "prompt_id": 213,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4901,
+          4903,
+          4904,
+          4906,
+          4909,
+          4911,
+          4913,
+          4914
+        ],
+        "rows": 8,
+        "asset_ids": [
+          606,
+          188,
+          460,
+          566,
+          601,
+          27,
+          636,
+          593
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "FLUX.2 [max]": 2,
+          "GPT Image 1.5": 2,
+          "Nano Banana 2": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_004",
+          "prompt_id": 213,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4916,
+          4917,
+          4921,
+          4922,
+          4925,
+          4926,
+          4929,
+          4930
+        ],
+        "rows": 8,
+        "asset_ids": [
+          601,
+          27,
+          460,
+          566,
+          188,
+          606,
+          593,
+          636
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "Nano Banana 2": 2,
+          "GPT Image 1.5": 2,
+          "FLUX.2 [max]": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_004",
+          "prompt_id": 217,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4918,
+          4919,
+          4920,
+          4923,
+          4924,
+          4927,
+          4928,
+          4931
+        ],
+        "rows": 8,
+        "asset_ids": [
+          27,
+          601,
+          566,
+          460,
+          188,
+          606,
+          636,
+          593
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "Nano Banana 2": 2,
+          "GPT Image 1.5": 2,
+          "FLUX.2 [max]": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_005",
+          "prompt_id": 217,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4932,
+          4934,
+          4936,
+          4937,
+          4940,
+          4942,
+          4944,
+          4945
+        ],
+        "rows": 8,
+        "asset_ids": [
+          566,
+          460,
+          601,
+          27,
+          606,
+          188,
+          636,
+          593
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "GPT Image 1.5": 2,
+          "Nano Banana 2": 2,
+          "FLUX.2 [max]": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_005",
+          "prompt_id": 213,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4933,
+          4935,
+          4938,
+          4939,
+          4941,
+          4943,
+          4946,
+          4947
+        ],
+        "rows": 8,
+        "asset_ids": [
+          460,
+          566,
+          27,
+          601,
+          188,
+          606,
+          593,
+          636
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "GPT Image 1.5": 2,
+          "Nano Banana 2": 2,
+          "FLUX.2 [max]": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_007",
+          "prompt_id": 217,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4948,
+          4950,
+          4953,
+          4954,
+          4956,
+          4959,
+          4961,
+          4962
+        ],
+        "rows": 8,
+        "asset_ids": [
+          460,
+          566,
+          606,
+          188,
+          27,
+          601,
+          636,
+          593
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "GPT Image 1.5": 2,
+          "FLUX.2 [max]": 2,
+          "Nano Banana 2": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_007",
+          "prompt_id": 213,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4949,
+          4951,
+          4952,
+          4955,
+          4957,
+          4958,
+          4960,
+          4963
+        ],
+        "rows": 8,
+        "asset_ids": [
+          566,
+          460,
+          606,
+          188,
+          27,
+          601,
+          636,
+          593
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "GPT Image 1.5": 2,
+          "FLUX.2 [max]": 2,
+          "Nano Banana 2": 2,
+          "Seedream 5.0 Lite": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_010",
+          "prompt_id": 213,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4964,
+          4965,
+          4969,
+          4971,
+          4972,
+          4973,
+          4977,
+          4979
+        ],
+        "rows": 8,
+        "asset_ids": [
+          460,
+          566,
+          606,
+          188,
+          593,
+          636,
+          27,
+          601
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "GPT Image 1.5": 2,
+          "FLUX.2 [max]": 2,
+          "Seedream 5.0 Lite": 2,
+          "Nano Banana 2": 2
+        },
+        "source_prompt_id": 613
+      },
+      {
+        "key": {
+          "eval_round_stage_id": 276,
+          "evaluator_id": "eval_010",
+          "prompt_id": 217,
+          "dimension": "preference",
+          "track": "aesthetics"
+        },
+        "ranking_row_indices_zero_based": [
+          4966,
+          4967,
+          4968,
+          4970,
+          4974,
+          4975,
+          4976,
+          4978
+        ],
+        "rows": 8,
+        "asset_ids": [
+          460,
+          566,
+          188,
+          606,
+          636,
+          593,
+          601,
+          27
+        ],
+        "rank_counts": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "generator_counts": {
+          "GPT Image 1.5": 2,
+          "FLUX.2 [max]": 2,
+          "Seedream 5.0 Lite": 2,
+          "Nano Banana 2": 2
+        },
+        "source_prompt_id": 613
+      }
+    ]
+  },
+  "hallucinations": {
+    "rows": 3200,
+    "observed_value_counts": {
+      "0": 1746,
+      "1": 1118,
+      "2": 336
+    },
+    "flag_value_counts": [
+      {
+        "flag": "No Hallucination",
+        "value": 0,
+        "rows": 1746
+      },
+      {
+        "flag": "Minor",
+        "value": 1,
+        "rows": 1118
+      },
+      {
+        "flag": "Major",
+        "value": 2,
+        "rows": 336
+      }
+    ],
+    "null_asset_id_rows": 20,
+    "null_asset_id_source_keys": [
+      {
+        "track": "aesthetics",
+        "prompt_id_src": 613
+      }
+    ],
+    "exact_duplicate_rows_beyond_first": 10,
+    "null_rows_must_preserve_original_row_index_and_values": true,
+    "per_dimension_join_permitted": false
+  },
+  "semantic_conclusions": [
+    "Lower integer rank is preferred. Actual selected snapshot is rank 1..4, despite data card saying 1..5.",
+    "Keep track and dimension distinct: preference/typography exist under both evaluator prompt regimes.",
+    "Join rankings to prompts with prompt_id, checking track and dimension; prompt_id_src is provenance and is not unique.",
+    "The 80 ranking rows are ambiguous model/scene joins rather than verified ties; quarantine them and keep original row indices.",
+    "Do not fabricate missing hallucination asset links, fan out to dimensions, binarize Major=2, or drop apparently duplicate null votes.",
+    "Do not assume pairwise rows are statistically independent; six pairs in a valid group share a single ranking judgment.",
+    "Use source-stable asset/image identity when planning train/test separation to avoid leakage across evaluators/dimensions; no split was created in this audit."
+  ],
+  "repository_modified": false,
+  "images_or_archives_downloaded": false,
+  "human_visual_review": "not_performed",
+  "model_training": "not_performed",
+  "readme_evidence": [
+    {
+      "start_line": 112,
+      "end_line": 145,
+      "original_text": "## Tracks and dimensions\n\nThe corpus is split into two **tracks** by which side of image quality\nthe evaluator was asked to judge.  Each prompt belongs to exactly one\ntrack (prompt-id ranges are disjoint).\n\n| Track          | Prompt content                                       | What evaluators judge                          |\n|----------------|------------------------------------------------------|------------------------------------------------|\n| `aesthetics`   | `User Intent` + an `Aesthetics` guidance section.    | Whether the image *looks good* on this axis.   |\n| `descriptions` | `User Intent` + a literal `Description` of the scene.| Whether the image *faithfully realises* the description. |\n\nThe naming `ui+a` / `ui+d` in the raw filenames comes from this:\n**ui** = user intent, **+a** = aesthetics guidance appended,\n**+d** = description appended.\n\nEach track is annotated on its own subset of ranking **dimensions**:\n\n| Dimension              | aesthetics | descriptions | What it measures                              |\n|------------------------|:----------:|:------------:|-----------------------------------------------|\n| `preference`           | yes        | yes          | Overall preference (HPS-style head).          |\n| `typography`           | yes        | yes          | Quality and legibility of typesetting.        |\n| `color_harmony`        | yes        |  —           | Whether colors work together.                |\n| `mood_and_color_tone`  | yes        |  —           | Atmosphere / palette match.                   |\n| `visual_hierarchy`     | yes        |  —           | Whether the eye is guided correctly.          |\n| `color_accuracy`       |  —         | yes          | Faithfulness to colors specified in prompt.  |\n| `spatial_accuracy`     |  —         | yes          | Layout / placement correctness.               |\n\n`preference` and `typography` are evaluated under both prompt regimes,\nso you can directly study how added aesthetic vs descriptive guidance\nshifts the same axis.  The remaining five dimensions are exclusive to\ntheir track.\n\nA separate hallucination judgement is collected per (asset, evaluator)\nin both tracks — see `hallucinations.parquet`."
+    },
+    {
+      "start_line": 151,
+      "end_line": 160,
+      "original_text": "`prompt_id` and `asset_id` in this release are **content-derived** —\nsequential integers assigned over the unique\n`(track, dimension, prompt_text)` and `image_url` values in the source\nCSVs.  We do *not* reuse the upstream numeric `prompt_id` as a key,\nbecause the raw data has at least one collision (`prompt_id 613` in\n`ui+a_preference.csv` references two completely different scenes with\ntwo distinct image URLs).  Both id columns are guaranteed unique under\nthe new scheme; the original numeric id is preserved as `prompt_id_src`\non `prompts.parquet` (and as `prompt_id_src` on `hallucinations.parquet`)\nfor provenance and cross-reference with the upstream system."
+    },
+    {
+      "start_line": 194,
+      "end_line": 200,
+      "original_text": "| `eval_round_stage_id` | int64   | Passthrough; identifies an evaluation session. |\n| `dimension`           | enum    | one of the dimensions above                 |\n| `track`               | enum    | `aesthetics` / `descriptions`               |\n| `prompt_id`           | int64   | FK                                          |\n| `asset_id`            | int64   | FK                                          |\n| `evaluator_id`        | string  | anonymised, e.g. `eval_037`                 |\n| `rank`                | int8    | 1 (best) … 5 (worst) within the session     |"
+    },
+    {
+      "start_line": 205,
+      "end_line": 211,
+      "original_text": "|-----------------------|---------|---------------------------------------------|\n| `track`               | enum    | `aesthetics` / `descriptions`               |\n| `prompt_id_src`       | int64   | Upstream CSV's numeric prompt_id (provenance, not unique). |\n| `asset_id`            | int64?  | FK → `assets.asset_id`; null when `(track, prompt_id_src, model)` is ambiguous (multiple distinct images) or unseen in any ranking CSV. |\n| `evaluator_id`        | string  | anonymised                                  |\n| `hallucination_value` | int8    | 0 / 1                                       |\n| `hallucination_flag`  | string  | e.g. `\"No Hallucination\"`, `\"Minor\"`, etc.  |"
+    },
+    {
+      "start_line": 241,
+      "end_line": 249,
+      "original_text": "### `hallucinations_with_images.parquet` (browseable view)\n\nSame idea for the hallucination judgements, but **no `dimension`\ncolumn**: a halluc vote is collected once per `(evaluator, asset)` and\nthe regime under which it was made is identified by `track` alone\n(`aesthetics` or `descriptions`), not by a sub-criterion.\n\n`prompt_text` is a representative prompt for the scene (chosen\ndeterministically; the User Intent half is shared across criteria, only"
+    },
+    {
+      "start_line": 309,
+      "end_line": 327,
+      "original_text": "## How to derive pairwise battles\n\nEach (evaluator, prompt_id, dimension, track) group contains five\nranked assets (rank 1..5).  To produce Bradley-Terry battles, pick any\ntwo ranks (e.g. rank 1 vs rank 5 for clear pairs, or every pair for full\ninformation):\n\n```python\nimport pandas as pd\n\nr = pd.read_parquet(\"data_hf/rankings.parquet\")\npairs = (\n    r.merge(r, on=[\"eval_round_stage_id\", \"evaluator_id\", \"prompt_id\",\n                   \"dimension\", \"track\"], suffixes=(\"_a\", \"_b\"))\n     .query(\"rank_a < rank_b\")\n)\n# pairs[asset_id_a] is preferred over pairs[asset_id_b]\n```\n"
+    }
+  ]
+}

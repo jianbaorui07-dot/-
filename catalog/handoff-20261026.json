@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-10-26T10:19:43.752933+00:00",
+  "source_thread": "01a17267-d265-7512-bd85-03ac071c80ea",
+  "repository": "jianbaorui07-dot/-",
+  "baseline_main_commit": "7e43b28527c75eb143e34c47aaccbf9fb3f180ab",
+  "phase": "traceable_training_data_prepared",
+  "attached_workspace": {
+    "original_pending_archives_available": false,
+    "original_pending_sqlite_available": false,
+    "active_collectors": [],
+    "disk_free_bytes": 31537016832,
+    "old_pending_queue_state": "Previously verified in the original workspace; not rechecked in this attached environment. Do not treat it as lost or archived."
+  },
+  "recovered_uncommitted_work": [
+    "scripts/prepare_distillation.py",
+    "tests/test_prepare_distillation.py"
+  ],
+  "delivery": {
+    "manifest": "catalog/distilled/manifest.json",
+    "strict_preference_relations": 21570,
+    "quarantined_rank_rows": 80,
+    "design_knowledge_samples": 1148,
+    "publisher_pattern_topics": 9,
+    "documented_evaluation_contexts": 9
+  },
+  "validation": {
+    "unit_tests_passed": 26,
+    "offline_build": true,
+    "repeat_run": "unchanged_after_checksum_verification",
+    "source_semantics": "catalog/distillation-audits/taste-semantics-20261026.json",
+    "independent_artifact_validation": "catalog/distillation-audits/validation-20261026.json"
+  },
+  "metadata_rehydration": {
+    "repo": "purvanshi/TASTE",
+    "revision": "731a7f588d433214c6d864d2e9f47978d91aed6b",
+    "files": 7,
+    "all_match_archived_sha256": true,
+    "new_corpus_files": 0,
+    "scope": "Only small metadata needed to reproduce existing annotations; no images or original pending packages were downloaded."
+  },
+  "raw_material_counters_advanced": false,
+  "release_upload_retried": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "next_steps": [
+    "Continue small source and annotation increments without recreating old pending data.",
+    "Preserve the existing hourly continuation and task-specific PR review/merge policy.",
+    "Resume original raw queue only when its actual files/checkpoint and authenticated Release transport can be verified."
+  ]
+}

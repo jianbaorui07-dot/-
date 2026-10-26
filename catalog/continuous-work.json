@@ -28,5 +28,22 @@
   "credentials_or_permissions_changed": false,
   "notification_policy": "Notify only on useful new verified results, real collection/archival progress, completion, failure, or a new required user action. Stay quiet for unchanged previously reported blockers.",
   "material_collector_started_at_setup": false,
-  "note": "This confirms a recurring continuation schedule, not continuous bulk downloading or repaired Release authentication."
+  "note": "This confirms a recurring continuation schedule, not continuous bulk downloading or repaired Release authentication.",
+  "distillation_delivery": {
+    "user_confirmed_scope": "Traceable training samples, preference relationships and source-backed aesthetic knowledge; no model-weight training is implied.",
+    "builder": "scripts/prepare_distillation.py",
+    "manifest": "catalog/distilled/manifest.json",
+    "repeat_policy": "Verify input/output hashes and keep unchanged results without creating duplicate activity. Use a new build directory when inputs change."
+  },
+  "pull_request_policy": {
+    "user_requested": true,
+    "scope": "Pull requests produced by or explicitly related to this collection/distillation task; do not expand to unrelated account repositories.",
+    "before_merge": [
+      "Read current repository instructions and available merge requirements; inspect the full relevant diff and unresolved review discussion.",
+      "Run applicable validation, resolve conflicts while preserving other work, and use the verified current PR head SHA.",
+      "Merge only through the ordinary GitHub merge action after applicable requirements are met; never bypass required checks or change protection settings.",
+      "Verify the merged state and resulting default-branch contents."
+    ],
+    "unreadable_rules": "Record access limitations accurately; missing rule visibility or absent CI checks is not evidence that all checks passed."
+  }
 }

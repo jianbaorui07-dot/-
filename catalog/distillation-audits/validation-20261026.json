@@ -1,0 +1,99 @@
+{
+  "state": "passed",
+  "manifest_path": "/workspace/-/catalog/distilled/manifest.json",
+  "manifest_sha256": "974e031130ae849176d6769ab58594afd89d1bdb29b60f386b64e0c765ca9421",
+  "builder_sha256": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324",
+  "input_fingerprint": "84320c552aafd245cbe0f7284e394d7b4915c3c984c159f11761d61acf53246f",
+  "all_manifest_output_file_bytes_and_sha256_verified": true,
+  "verified_files": [
+    {
+      "path": "taste/preferences.jsonl",
+      "bytes": 7638705,
+      "sha256": "fd2d056c3f6f079db6a85f0ea541068b721cbd0f5b4cd656066b5cc218651f2d"
+    },
+    {
+      "path": "taste/ties.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "taste/quarantine.jsonl",
+      "bytes": 16560,
+      "sha256": "a2d8653ebdcaf5c6dfb3df38f782da170751945806b708fdcd457dc25b6bbcb3"
+    },
+    {
+      "path": "taste/panels.jsonl",
+      "bytes": 3173679,
+      "sha256": "04d0700ec9b79699bc0e938f5f5a939c8a41a77171457c9343e5852834d6b4be"
+    },
+    {
+      "path": "taste/assets.jsonl",
+      "bytes": 541546,
+      "sha256": "9cf0ff36b7e26ca255425ede1316980436022e71a891d82a0891d512ba877131"
+    },
+    {
+      "path": "taste/contexts.jsonl",
+      "bytes": 1041016,
+      "sha256": "a82e8937873950b4ec41276833e11da32688194aff8b8282b553be40e850fb98"
+    },
+    {
+      "path": "taste/evaluators.jsonl",
+      "bytes": 1020,
+      "sha256": "50d96297866340ef6520ff91a33515d699b2c41fd69e605c3edcff0eb819ab69"
+    },
+    {
+      "path": "taste/hallucinations.jsonl",
+      "bytes": 495491,
+      "sha256": "ed73c1a21ce7a011624ea5d7090d12a861799bccb16c4c23993437ed67dfd1d5"
+    },
+    {
+      "path": "design-knowledge.jsonl",
+      "bytes": 6681683,
+      "sha256": "e305e31e34445c8b3247fefe010edbd83a91a0ce3c6eba9ce26e84491273df3c"
+    },
+    {
+      "path": "aesthetic-patterns.jsonl",
+      "bytes": 192298,
+      "sha256": "487e5d1787922fb905cf666fda1a2b384d02a2336e1f3f6e892435433e5af9c5"
+    },
+    {
+      "path": "evaluation-criteria.jsonl",
+      "bytes": 5381,
+      "sha256": "8ebf9227c76619a5e086b6d77cfcc0dfcd68dbc0a34578894ce11fc7d5b9dddd"
+    },
+    {
+      "path": "taste/LICENSE.source.txt",
+      "bytes": 1052,
+      "sha256": "6e9eb88abef0026f6146ddb3ce982f8f11f60e5bb57742512b3a8236eb9aa3ba"
+    }
+  ],
+  "all_input_hashes_verified": true,
+  "source_revision": "731a7f588d433214c6d864d2e9f47978d91aed6b",
+  "ranking_rows": 14460,
+  "strict_preference_relations_checked": 21570,
+  "valid_ranking_groups": 3595,
+  "quarantined_groups": 10,
+  "quarantined_rows": 80,
+  "quarantined_rows_used_in_preferences": 0,
+  "preference_ids_group_context_evaluator_source_rows_rank_direction": "all_verified_independently",
+  "all_unambiguous_rows_represented": true,
+  "panel_comparisons_checked": 4314,
+  "opposing_preference_comparisons": 3567,
+  "hallucination_rows_preserved_in_source_order": 3200,
+  "hallucination_values": {
+    "0": 1746,
+    "1": 1118,
+    "2": 336
+  },
+  "hallucination_null_asset_rows_preserved": 20,
+  "hallucination_apparent_duplicate_rows_preserved": 10,
+  "taste_source_asset_pointers_checked": 644,
+  "lica_knowledge_targets_inputs_and_provenance_checked": 1148,
+  "publisher_topics_checked": 9,
+  "original_quote_spans_checked": 27,
+  "documented_criterion_contexts_checked": 9,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "repository_modified": false,
+  "data_rebuilt": false
+}
