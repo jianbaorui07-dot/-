@@ -11,6 +11,18 @@
 
 所有样本暂不分配训练／测试集。下游拆分应同时约束源提示词和规范化图像分组，避免相同素材或相关偏好跨集合泄漏。媒体使用来源各自的许可；TASTE 许可副本见 `taste/LICENSE.source.txt`，LICA 保留 CC-BY-4.0 归属信息。
 
+[划分分组索引](split-groups/manifest.json)已将 TASTE 的 721 个语境、644 个素材引用连接为 160 组，并按原模板关系将 1,148 条 LICA 样本连接为 459 组，共 619 组。关系同时考虑源提示词、文件 SHA、规范化像素 SHA、比较双方及 LICA 模板 ID。同一组的所有成员应进入同一个下游集合；两个来源间未发现此次精确哈希规则定义的跨源组，这不排除其他近似重复。
+
+`split-groups/taste-contexts.jsonl`、`taste-assets.jsonl` 和 `lica-designs.jsonl` 用原 ID 关联 `split_group_id`；`groups.jsonl` 保留每组的比较数与隔离行数。80 行歧义记录只用于保守约束分组，仍不参与偏好训练。这些分组没有分配 train/test，也没有改变任何原始标签或独立样本计数。
+
+分组可完全离线重建，输入、生成脚本和输出均有哈希；相同输入运行会校验后返回 `unchanged`，输入变化时要求使用新输出目录以保留旧成果：
+
+```sh
+.venv/bin/python scripts/group_training_splits.py
+```
+
+[独立核验报告](../distillation-audits/split-groups-validation-20261026.json)从原始排名表和源目录以另一种图遍历算法重新计算了全部分组，并核对全部 21,570 条偏好关系。
+
 [TASTE 语义与固定版本证据](../distillation-audits/taste-semantics-20261026.json)记录版本 `731a7f588d433214c6d864d2e9f47978d91aed6b`，小型元数据全部与既有归档 SHA 匹配。
 
 在云端已有经验证的 7 份 TASTE 表、README、LICENSE 缓存时运行：

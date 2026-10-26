@@ -2,6 +2,8 @@
 
 **2026-10-26 蒸馏增量：已整理 21,570 条可追溯偏好关系、1,148 条设计知识样本和 9 个原文主题索引，隔离 80 行歧义排名。** [成果与使用说明](catalog/distilled/README.md) · [输入、数量与校验值](catalog/distilled/manifest.json)。这是训练资料整理，尚未训练模型；本轮未增加原始文件计数。
 
+[后续迭代：619 个训练／测试划分分组](catalog/distilled/split-groups/manifest.json)保留共享素材、源提示词与模板关系，供下游避免跨集合泄漏；尚未分配训练／测试标签。
+
 **2026-10-26 本轮完成：新增 44,998 个去重文件、20,489 条记录，约 8.54 GB，分为 44 个云端暂存包；逐文件校验通过。GitHub 已验收资料仍为 50 包、46,503 个去重文件。**
 
 [本轮进度与准确阻塞](catalog/progress-20261026.json) · [待上传分类清单](catalog/pending/README.md) · [校验统计](catalog/pending/summary.json)。新增分类索引已同步，原文件仍在云端；8 GiB 暂存预算已接近，下载停止，等待同库 Releases 上传身份审阅与恢复。
