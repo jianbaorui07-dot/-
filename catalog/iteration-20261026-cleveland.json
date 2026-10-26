@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-10-26T12:30:38.482209+00:00",
+  "baseline_main_commit": "185a70158044442325e28d4d6523e5d460d2544d",
+  "state": "source_artwork_reference_prepared",
+  "manifest": "catalog/distilled/cleveland/manifest.json",
+  "summary": {
+    "artwork_knowledge_records": 170,
+    "unique_formal_image_contents": 170,
+    "source_field_search_references": 1344,
+    "source_object_types": {
+      "Painting": 97,
+      "Sculpture": 37,
+      "Furniture and woodwork": 2,
+      "Ceramic": 8,
+      "Metalwork": 7,
+      "Drawing": 2,
+      "Bound Volume": 1,
+      "Silver": 4,
+      "Textile": 1,
+      "Jade": 3,
+      "Tools and Equipment": 1,
+      "Mask": 1,
+      "Funerary Equipment": 1,
+      "Jewelry": 1,
+      "Miscellaneous": 2,
+      "Print": 1,
+      "Lacquer": 1
+    },
+    "records_with_empty_creator_arrays_preserved": 51,
+    "records_with_multiple_creator_entries_preserved": 6,
+    "original_creator_entries": 126,
+    "creator_identity_merges_performed": 0,
+    "date_strings_converted_to_inferred_years": 0,
+    "human_preference_labels_created": 0,
+    "new_images_downloaded": 0
+  },
+  "validation": "catalog/distillation-audits/cleveland-validation-20261026.json",
+  "unit_tests_passed": 91,
+  "source_policy_checked": {
+    "url": "https://www.clevelandart.org/open-access",
+    "html_bytes": 680501,
+    "cc0_legal_text_bytes": 6555,
+    "artwork_api_refreshed": false
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "emoji-style-reference",
+    "sources": [
+      "openmoji",
+      "fluent-emoji"
+    ],
+    "instruction": "Inspect source metadata and licenses, then link only exact source-backed Unicode sequences across already formally archived style assets. First qualify a bounded official Unicode emoji-test text snapshot and its data license, without downloading images or changing the raw archive queue. Preserve qualification status, variation selectors, ZWJ and skin-tone sequences; do not merge by English-name similarity or generate preference labels. Keep any missing metadata, unmatched assets and licensing boundaries explicit."
+  }
+}

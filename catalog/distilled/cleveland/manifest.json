@@ -1,0 +1,77 @@
+{
+  "state": "source_artwork_reference_prepared",
+  "input_fingerprint": "951dbd097062cbe069b4e4ede2098ab2836c8895b3ed1b1bb2169b5ed26fddf2",
+  "inputs": {
+    "catalog": "026bc6404dd9c3b295be8f7aed70db2e0f4f9883bc874b6506ce5718fd2c9ee1",
+    "license_evidence": "9d0bd3bc79ec7ff9d036cd5947877b5135d026ac4bd8f4b2404c1a3ed95518d4",
+    "legal_text": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+    "builder": "aae398b09561defa0556ea38d4b9d7d291f0c63777ad8301b2099b421607925c",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "catalog_io": "19d070b43833ae81590af4e9974796c6bd5f900f72abbdd6d64a563a2d59dc87",
+    "verification_helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "packages": {
+      "cleveland-20261025095624-001.tar": "81adbcb3b4da819ddc595b3a40b3f2d9bdc89c8cdf345d3bbf97ee987c144864"
+    }
+  },
+  "summary": {
+    "artwork_knowledge_records": 170,
+    "unique_formal_image_contents": 170,
+    "source_field_search_references": 1344,
+    "source_object_types": {
+      "Painting": 97,
+      "Sculpture": 37,
+      "Furniture and woodwork": 2,
+      "Ceramic": 8,
+      "Metalwork": 7,
+      "Drawing": 2,
+      "Bound Volume": 1,
+      "Silver": 4,
+      "Textile": 1,
+      "Jade": 3,
+      "Tools and Equipment": 1,
+      "Mask": 1,
+      "Funerary Equipment": 1,
+      "Jewelry": 1,
+      "Miscellaneous": 2,
+      "Print": 1,
+      "Lacquer": 1
+    },
+    "records_with_empty_creator_arrays_preserved": 51,
+    "records_with_multiple_creator_entries_preserved": 6,
+    "original_creator_entries": 126,
+    "creator_identity_merges_performed": 0,
+    "date_strings_converted_to_inferred_years": 0,
+    "human_preference_labels_created": 0,
+    "new_images_downloaded": 0
+  },
+  "outputs": [
+    {
+      "path": "SOURCE_LICENSE.txt",
+      "bytes": 6555,
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+    },
+    {
+      "path": "artwork-knowledge.jsonl",
+      "bytes": 391220,
+      "sha256": "f7f5bff2e49cee335437584561687f4c2f4dcb6124a6f6e11fb4011fc41dc088"
+    },
+    {
+      "path": "source-field-search.jsonl",
+      "bytes": 270839,
+      "sha256": "269171123757934afe17bae8b71df4ca8964e1df653ff92340874fc7fae10284"
+    }
+  ],
+  "source": "Cleveland Museum of Art",
+  "catalog_snapshot_verified_at_commit": "185a70158044442325e28d4d6523e5d460d2544d",
+  "license_evidence": "intake/discovery/20261026-cleveland-license-evidence.json",
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "image_pixels_reread": false,
+  "limitations": [
+    "Only individually CC0-flagged objects already present in formal material packages are exported. This is not a blanket license for all museum works.",
+    "Metadata is the original repository catalog snapshot. Current policy evidence is separate and does not assert that the current artwork API contains identical facts.",
+    "Source metadata, creator arrays, roles, qualifiers, nulls, empty lists, approximate dates and ranges are retained. No authorship resolution, inferred numeric year or aesthetic ranking is created.",
+    "Search keys only normalize Unicode, case and whitespace; each keeps the exact original field value and path. A date search key is not a precise historical date.",
+    "No new artwork images were downloaded, archive bytes rehydrated, image pixels reread, model trained or manual visual review performed."
+  ]
+}
