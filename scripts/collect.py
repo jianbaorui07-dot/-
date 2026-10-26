@@ -211,13 +211,14 @@ def zip_items(url, source, cursor, prefix=""):
                             index + 1)
     if reader: reader.close()
 
-def hf_files(repo):
-    payload = get_json("https://huggingface.co/api/datasets/" + repo + "?blobs=true")
+def hf_files(repo, revision=None):
+    suffix = "/revision/" + urllib.parse.quote(revision, safe="") if revision else ""
+    payload = get_json("https://huggingface.co/api/datasets/" + repo + suffix + "?blobs=true")
     HF_FILE_INFO[repo] = {x["rfilename"]: x for x in payload.get("siblings", []) if "rfilename" in x}
     return sorted(x["rfilename"] for x in payload.get("siblings", []) if "rfilename" in x)
 
-def hf_url(repo, path):
-    return "https://huggingface.co/datasets/" + repo + "/resolve/main/" + urllib.parse.quote(path, safe="/")
+def hf_url(repo, path, revision=None):
+    return "https://huggingface.co/datasets/" + repo + "/resolve/" + (revision or "main") + "/" + urllib.parse.quote(path, safe="/")
 
 def hf_asset_bytes(source, path):
     info = HF_FILE_INFO[source["hf_repo"]][path]
@@ -230,7 +231,7 @@ def hf_asset_bytes(source, path):
         cache.unlink(missing_ok=True)
     data = recovered_bytes(sha=digest) if digest else None
     if data is None:
-        data = get_bytes(hf_url(source["hf_repo"], path))
+        data = get_bytes(hf_url(source["hf_repo"], path, source.get("revision")))
     if digest and hashlib.sha256(data).hexdigest() != digest:
         raise ValueError("Source checksum mismatch: " + source["id"] + "/" + path)
     if cache and re.search(r"\.(png|jpg|jpeg|webp)$", path, re.I):
@@ -241,7 +242,7 @@ def hf_asset_bytes(source, path):
     return data
 
 def hf_asset_items(source, cursor):
-    paths = [x for x in hf_files(source["hf_repo"]) if re.search(source["include"], x, re.I)]
+    paths = [x for x in hf_files(source["hf_repo"], source.get("revision")) if re.search(source["include"], x, re.I)]
     position = cursor or {"file": 0, "entry": 0}
     workers = max(1, min(8, int(source.get("download_workers", 1))))
     pool = concurrent.futures.ThreadPoolExecutor(max_workers=workers) if workers > 1 else None
@@ -256,7 +257,7 @@ def hf_asset_items(source, cursor):
                     if ahead not in pending and re.search(r"\.(png|jpg|jpeg|webp)$", paths[ahead], re.I):
                         pending[ahead] = pool.submit(hf_asset_bytes, source, paths[ahead])
             path = paths[index]
-            url = hf_url(source["hf_repo"], path)
+            url = hf_url(source["hf_repo"], path, source.get("revision"))
             if path.lower().endswith(".zip"):
                 entry_cursor = position.get("entry", 0) if index == position["file"] else 0
                 for item in zip_items(url, {**source, "include": source.get("archive_include", r".*")}, entry_cursor, Path(path).stem + "/"):
@@ -274,14 +275,14 @@ def hf_asset_items(source, cursor):
 
 def hf_parquet_items(source, cursor):
     import pyarrow.parquet as pq
-    paths = [x for x in hf_files(source["hf_repo"]) if re.search(source.get("include", r"\.parquet$"), x)]
+    paths = [x for x in hf_files(source["hf_repo"], source.get("revision")) if re.search(source.get("include", r"\.parquet$"), x)]
     position = cursor or {"file": 0, "row": 0}
     for file_index in range(position["file"], len(paths)):
         path = paths[file_index]
         local = WORK / (source["id"] + "-" + str(file_index) + ".parquet")
         if not local.exists():
             partial = local.with_suffix(".parquet.part")
-            with request(hf_url(source["hf_repo"], path), stream=True) as response, partial.open("wb") as out:
+            with request(hf_url(source["hf_repo"], path, source.get("revision")), stream=True) as response, partial.open("wb") as out:
                 for block in response.iter_content(1024 * 1024): out.write(block)
             partial.replace(local)
         row_start = position.get("row", 0) if file_index == position["file"] else 0
@@ -467,7 +468,8 @@ class Package:
         self.pending.clear()
 
 class Collector:
-    def __init__(self):
+    def __init__(self, *, preview_root=None):
+        self.preview_root = preview_root if preview_root is not None else ROOT / "previews"
         from checkpoint_store import ensure_database
         ensure_database(ROOT, WORK, CAT, STATE)
         self.db = sqlite3.connect(STATE / "dedup.sqlite")
@@ -551,7 +553,7 @@ class Collector:
                             if counter: state[counter] = state.get(counter, 0) + 1
                             match = "recovered" if recovered else "new"
                             if im is not None and state["images"] <= 24:
-                                preview = ROOT / "previews" / source["category"] / source["id"] / (sha[:20] + ".jpg")
+                                preview = self.preview_root / source["category"] / source["id"] / (sha[:20] + ".jpg")
                                 preview.parent.mkdir(parents=True, exist_ok=True)
                                 im.thumbnail((600, 600))
                                 im.save(preview, quality=82, optimize=True)

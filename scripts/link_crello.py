@@ -6,7 +6,6 @@ import contextlib
 import hashlib
 import io
 import json
-import subprocess
 import tarfile
 import tempfile
 from pathlib import Path
@@ -22,13 +21,10 @@ def archive_reader(name):
         with tarfile.open(local) as archive:
             yield archive
         return
-    manifest = json.loads((collect.CAT / "packages" / (name + ".json")).read_text())
-    with tempfile.TemporaryFile() as assembled:
-        for part in manifest["chunks"]:
-            subprocess.run(["git", "cat-file", "blob", part["git_blob"]], cwd=collect.ROOT,
-                           stdout=assembled, check=True)
-        assembled.seek(0)
-        with tarfile.open(fileobj=assembled) as archive:
+    from restore_archive import restore_archive
+    with tempfile.TemporaryDirectory(dir=collect.WORK) as directory:
+        restored = restore_archive(name, Path(directory))
+        with tarfile.open(restored) as archive:
             yield archive
 
 
@@ -57,11 +53,15 @@ def main():
     args = parser.parse_args()
     records = list(collect.read_jsonl(collect.CAT / "graphic-design/layout-templates/crello.jsonl"))
     schema_paths = sorted(collect.WORK.glob("crello-*.parquet"))
-    if not schema_paths:
-        raise RuntimeError("A source Parquet schema is required to decode the original label indices")
-    info = json.loads(pq.ParquetFile(schema_paths[0]).schema_arrow.metadata[b"huggingface"])
-    features = info.get("info", info)["features"]
-    labels = {key: class_names(feature) for key, feature in features.items() if class_names(feature)}
+    if schema_paths:
+        info = json.loads(pq.ParquetFile(schema_paths[0]).schema_arrow.metadata[b"huggingface"])
+        features = info.get("info", info)["features"]
+        labels = {key: class_names(feature) for key, feature in features.items() if class_names(feature)}
+    else:
+        saved_labels = collect.CAT / "derived/crello-label-maps.json"
+        if not saved_labels.exists():
+            raise RuntimeError("Original label schema or saved label mappings are required")
+        labels = json.loads(saved_labels.read_text())
 
     def label(key, value):
         names = labels.get(key, [])
