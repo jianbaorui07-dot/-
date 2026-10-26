@@ -120,7 +120,7 @@ def main():
     parser.add_argument('--reuse-openmoji', type=Path, help='Reuse the verified original OpenMoji artifact without duplicating it')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
-    evidence_path = args.source_evidence
+    evidence_path = args.source_evidence.resolve()
     evidence = json.loads(evidence_path.read_text())
     batch_number = evidence['fluent_batch']['number']
     if isinstance(batch_number, bool) or not isinstance(batch_number, int) or batch_number < 1:

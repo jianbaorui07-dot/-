@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-10-26T13:11:00.035389+00:00",
+  "baseline_main_commit": "64d1ad6b6384f5d7400847678f5816f4e234d508",
+  "state": "direct_fluent_profile_slice_complete",
+  "manifest_index": "catalog/distilled/emoji-styles/README.md",
+  "new_batches": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "new_fluent_profiles": 1253,
+  "new_metadata_bytes": 397523,
+  "cumulative_direct_profiles": 1285,
+  "cumulative_direct_graphic_references": 2570,
+  "cumulative_exact_style_groups": 1285,
+  "groups_with_both_publishers": 948,
+  "shared_openmoji_observations_duplicated": 0,
+  "validation": "catalog/distillation-audits/emoji-direct-complete-validation-20261026.json",
+  "unit_tests_passed": 105,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "fluent-emoji-nested-variants",
+    "metadata_profiles": 310,
+    "formal_nested_graphic_references": 3720,
+    "source_revision": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+    "metadata_evidence": "Publisher metadata contains unicodeSkintones; pinned scripts/check_assets.py Git blob 8bd8717daada58d79b0eda06ea365f5eb3fd33e5 names six tone folders and distinguishes them from direct styles.",
+    "instruction": "Recover only the remaining formal metadata and the small publisher schema evidence, retaining licenses and source hashes. Verify exact allowed unicodeSkintones entries and source tone-folder conventions using the captured Unicode modifier names, without whole-emoji name similarity, array-order guesses or graphic downloads. Keep mixed/ambiguous/unmatched variants flagged and unlinked; retain exact raw metadata, codepoints and source field paths. Reuse the verified OpenMoji base, validate relationships, then follow the ordinary PR checks. Continue the collection/distillation loop after the slice."
+  }
+}
