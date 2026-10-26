@@ -1,0 +1,36 @@
+{
+  "repo": "cyberagent/opencole",
+  "revision": "1f64754a24b9afade38927783443da6faf4ff326",
+  "annotation_files": [
+    {
+      "source_path": "data/test-00000-of-00001.parquet",
+      "sha256": "b4ef35cb9f90bffd70abc0de79975b5cf59fdd443448675915c0c2f0e39ee37f",
+      "bytes": 1765015,
+      "matches_archived_annotation": true
+    },
+    {
+      "source_path": "data/train-00000-of-00001.parquet",
+      "sha256": "55c7095ad3e7326a12b3762e8b7b16a383f3d616ee7508124dbab4251896f9e8",
+      "bytes": 14345241,
+      "matches_archived_annotation": true
+    },
+    {
+      "source_path": "data/validation-00000-of-00001.parquet",
+      "sha256": "3135b6da7b45a79d4ca46a1154bc06054a10cab6f045437c8adc6423242fdb72",
+      "bytes": 1470385,
+      "matches_archived_annotation": true
+    }
+  ],
+  "scope": "Source version and publisher file hashes matched to existing archived annotation assets without downloading the Parquet files.",
+  "dataset_card_sha256": "d615f08d18dec95d4c250d2a3a0d9d77c4539b685e2b76477ce4d9cd34b066c6",
+  "license_evidence_lines": [
+    {
+      "line": 43,
+      "text": "license: apache-2.0"
+    },
+    {
+      "line": 76,
+      "text": "- **License:** Apache license 2.0"
+    }
+  ]
+}
