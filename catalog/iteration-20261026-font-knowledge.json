@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-10-26T11:57:57.747111+00:00",
+  "baseline_main_commit": "2fc42befa392fe1741e8791033d681f142d0168d",
+  "state": "source_font_knowledge_prepared",
+  "manifest": "catalog/distilled/font-knowledge/manifest.json",
+  "summary": {
+    "font_family_profiles": 334,
+    "declared_font_variants": 632,
+    "declared_variants_archived": 632,
+    "variable_family_profiles": 98,
+    "unlisted_native_font_records_preserved": 19,
+    "family_license_notice_missing_from_current_catalog": 6,
+    "declared_license_codes": {
+      "APACHE2": 42,
+      "OFL": 292
+    },
+    "design_font_references": 3107,
+    "unique_exact_family_links": 465,
+    "unmatched_font_references_preserved": 2642,
+    "ambiguous_font_references_preserved": 0,
+    "matched_designs_by_source": {
+      "lica": 282,
+      "crello": 123
+    },
+    "new_font_binaries_downloaded": 0,
+    "training_preference_labels_created": 0
+  },
+  "validation": "catalog/distillation-audits/font-knowledge-validation-20261026.json",
+  "unit_tests_passed": 68,
+  "metadata_rehydration": {
+    "files": 334,
+    "bytes": 390340,
+    "source_repo": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "all_match_formally_archived_sha256": true,
+    "new_raw_material_files": 0
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "font_rendering": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "aesmmit",
+    "formal_image_references": 1386,
+    "unique_formal_image_contents": 1385,
+    "pending_image_references_must_not_be_promoted": true,
+    "annotation_source_revision": "0851a2959be65870257d9ddb1a653e0d1ab621dc",
+    "annotation_sha256": "2965923bd1b0f80f72626c8e57910a11f8a4cc95ba2a8e8ab8c7b31d4af7a7d0",
+    "instruction": "Inspect the actual verified cache first. If available, project only instructions linked to formal images, retaining raw conversation roles, source row indices, nulls and type/qtype; human role/type names do not prove human authorship. If cache is unavailable, evaluate bounded streaming recovery of the already-archived annotation rather than downloading images or building an unbounded raw queue. Keep source access/license/material gates and verify the full annotation hash before promoting any derived subset."
+  }
+}

@@ -10,6 +10,8 @@
 
 [Crello 布局评测样本](crello/README.md)另有 494 个布局、5,118 个元素与组件引用；同时保留 Crello 和 OpenCOLE 的源划分，阻止 401 条“底层布局为 test、说明为 train”的记录进入训练集。
 
+[字体事实与设计引用](font-knowledge/README.md)另有 334 个家族档案、632 个已列出变体引用及 465 次家族精确匹配；保持每家族许可、未匹配引用和未列出的原生文件，不生成审美偏好标签。
+
 - `taste/preferences.jsonl`：21,570 条由原排名导出的严格偏好，保留评委、评价语境、会话及原表行号。它们来自 3,595 个有效排名会话，不能计作同等数量的独立人工投票。
 - `taste/contexts.jsonl`、`assets.jsonl`、`evaluators.jsonl`：通过 ID 关联提示词、原图归档位置和评委；`panels.jsonl` 保留意见分歧，不用多数票覆盖个人偏好。
 - `taste/quarantine.jsonl`：10 组、80 行歧义排名，涉及源提示词 613 的场景碰撞；不推断配对，也不把重复名次当平票。真实平票单独写入 `ties.jsonl`，本快照为 0 条。

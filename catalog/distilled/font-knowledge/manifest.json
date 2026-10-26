@@ -1,0 +1,71 @@
+{
+  "state": "source_font_knowledge_prepared",
+  "input_fingerprint": "0b2a14b456e0cacca05ff1963f4a834a6f95b4f57f6c343b67af4a4a7b3c99be",
+  "inputs": {
+    "catalog": "329d15357e06af7b0b0f7059ff32bf802b5f861364584b21a152f74937d9cc45",
+    "pin": "c9642fc595c83e365bb617f3b4b7c4746c2f7544a4b3307db5c4e839f3c13f53",
+    "version": "cdf189f67b46247a87f18b6c352764860a91c536009f3101c9359884b8da0008",
+    "lica": "9f5f34609b7135024ac1d62a562b3e988c278b886bcd638c2f68756c26814d96",
+    "crello": "89ee5cb1268d2108d5de064bdd4642a47f3112d3d93f7c1df21e93c33da8d61d",
+    "builder": "76d96dcf17da4a47ac69cdb0ad252d3cef92a8d33031a56c5d8c94a94163a930",
+    "helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "gfmetadata_version": "0.2.5",
+    "protobuf_version": "7.36.2"
+  },
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "summary": {
+    "font_family_profiles": 334,
+    "declared_font_variants": 632,
+    "declared_variants_archived": 632,
+    "variable_family_profiles": 98,
+    "unlisted_native_font_records_preserved": 19,
+    "family_license_notice_missing_from_current_catalog": 6,
+    "declared_license_codes": {
+      "APACHE2": 42,
+      "OFL": 292
+    },
+    "design_font_references": 3107,
+    "unique_exact_family_links": 465,
+    "unmatched_font_references_preserved": 2642,
+    "ambiguous_font_references_preserved": 0,
+    "matched_designs_by_source": {
+      "lica": 282,
+      "crello": 123
+    },
+    "new_font_binaries_downloaded": 0,
+    "training_preference_labels_created": 0
+  },
+  "outputs": [
+    {
+      "path": "font-families.jsonl",
+      "rows": 334,
+      "bytes": 904982,
+      "sha256": "91058238f74a65735c2d60fa4d53bc9073c5b93bdc2754409955b7819b329e95"
+    },
+    {
+      "path": "design-font-references.jsonl",
+      "rows": 3107,
+      "bytes": 862210,
+      "sha256": "d14362fcef1237d9a26fa140548a7f6574064be57699d139bc88817b957537be"
+    },
+    {
+      "path": "unlisted-native-fonts.jsonl",
+      "rows": 19,
+      "bytes": 10855,
+      "sha256": "fc11beaadb4cd7004a2d3515c2f38bd1ff58a3f6833bce36f8c35ae18c7aff4a"
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "font_rendering": "not_performed",
+  "limitations": [
+    "Profiles retain selected publisher-declared metadata facts; native glyph coverage and visual quality were not tested.",
+    "Each family keeps its own license declaration and archived notices. A missing notice in this partial catalog does not prove that upstream lacks a license.",
+    "Exact matching normalizes Unicode/case/whitespace and only separates a trailing numeric --weight reference; punctuation and unrelated family names are not fuzzy-matched.",
+    "A family match is not a resolved font variant or a font-pairing recommendation. Unmatched/ambiguous names remain explicit.",
+    "Variable-axis ranges are source metadata; a default variant weight does not limit a variable font to that weight.",
+    "Profiles and layout associations are factual retrieval knowledge, not human preference labels or newly collected font binaries."
+  ]
+}
