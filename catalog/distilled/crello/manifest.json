@@ -1,0 +1,76 @@
+{
+  "state": "source_layout_samples_prepared",
+  "input_fingerprint": "ef7d501b4fdecab70c5097a6998745de41dd9492ca6d029d9b44d53ae449c3ec",
+  "inputs": {
+    "derived": "89ee5cb1268d2108d5de064bdd4642a47f3112d3d93f7c1df21e93c33da8d61d",
+    "catalog": "e467801e2281cc48b5c06ec227f420b9c7d9a59da3e5ee4c2d051facc5df9b14",
+    "annotation_catalog": "9d212b801f6b809b31ceed5b876fa61b60a9d2b0b2b5dd90b3ef08129d7bdb89",
+    "annotation_version": "85a9b6c7b538011ac17cfbd6cf36cd92cd5c3199247e2ee20b3a9d8a982aa83f",
+    "layout_license": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868",
+    "annotation_license": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+    "builder": "e0a4850566c284fc9de354b24734eb414665c432e58f20c134a7e0eb80fd3fa0",
+    "helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4"
+  },
+  "summary": {
+    "design_samples": 494,
+    "layout_elements": 5118,
+    "component_asset_references": 5118,
+    "layout_source_splits": {
+      "test": 494
+    },
+    "annotation_source_splits": {
+      "test": 55,
+      "train": 401,
+      "validation": 38
+    },
+    "layout_test_with_train_annotation": 401,
+    "held_out_samples": 494,
+    "training_eligible_samples": 0,
+    "missing_source_descriptions_preserved": 1,
+    "null_aesthetic_notes_preserved": 494,
+    "original_source_splits_preserved": true
+  },
+  "sources": {
+    "crello": {
+      "repo": "cyberagent/crello",
+      "revision": "7997e2f434ee4aa73cf4cdf22c5954cb175872e1",
+      "data_license": "CDLA-Permissive-2.0"
+    },
+    "opencole": {
+      "repo": "cyberagent/opencole",
+      "revision": "1f64754a24b9afade38927783443da6faf4ff326",
+      "annotation_license": "Apache-2.0"
+    }
+  },
+  "outputs": [
+    {
+      "path": "layout-samples.jsonl",
+      "rows": 494,
+      "bytes": 6130219,
+      "sha256": "aa08d29fc14014f552759b8a4886b69295a6a0246325674d9c2b9635eb8a98a7"
+    },
+    {
+      "path": "LAYOUT_LICENSE.txt",
+      "rows": null,
+      "bytes": 2354,
+      "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+    },
+    {
+      "path": "ANNOTATION_LICENSE.txt",
+      "rows": null,
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "limitations": [
+    "Targets copy previously extracted source layout properties and archived material pointers; original Parquet/layout bytes and image pixels were not independently reread in this iteration.",
+    "Intent and description are OpenCOLE model-generated labels, not human aesthetic judgments.",
+    "Both source split namespaces remain explicit. A held-out split in either source prevents training eligibility.",
+    "Original coordinates, including out-of-canvas values, nulls and empty descriptions, are retained without clipping or filling.",
+    "Source fonts, media and annotation rights remain distinct; no independent new designs or raw files are added."
+  ]
+}

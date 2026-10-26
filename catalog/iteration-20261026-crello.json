@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-26T11:30:24.672961+00:00",
+  "baseline_main_commit": "8c9a2d444b04bb621ab3daa715cc8674b9fbb88a",
+  "state": "source_layout_samples_prepared",
+  "manifest": "catalog/distilled/crello/manifest.json",
+  "summary": {
+    "design_samples": 494,
+    "layout_elements": 5118,
+    "component_asset_references": 5118,
+    "layout_source_splits": {
+      "test": 494
+    },
+    "annotation_source_splits": {
+      "test": 55,
+      "train": 401,
+      "validation": 38
+    },
+    "layout_test_with_train_annotation": 401,
+    "held_out_samples": 494,
+    "training_eligible_samples": 0,
+    "missing_source_descriptions_preserved": 1,
+    "null_aesthetic_notes_preserved": 494,
+    "original_source_splits_preserved": true
+  },
+  "validation": "catalog/distillation-audits/crello-validation-20261026.json",
+  "unit_tests_passed": 62,
+  "new_image_downloads": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "source_scope": "Copies existing extracted source layout properties and formal archive associations; no original layout/Parquet payloads or pixels independently reread. OpenCOLE version and dataset-card license matched existing archived hashes.",
+  "loop_continues": true,
+  "next_work": "Inspect formally archived Google Fonts metadata and license associations for a bounded typography knowledge increment, keeping font facts separate from human aesthetic judgments and preserving the raw archive gate."
+}
