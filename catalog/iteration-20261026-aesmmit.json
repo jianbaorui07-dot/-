@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-10-26T12:18:39.450626+00:00",
+  "baseline_main_commit": "1539186de765c8c752d7b7bb24f5246a008ea58a",
+  "state": "source_instruction_candidates_prepared",
+  "manifest": "catalog/distilled/aesmmit/manifest.json",
+  "summary": {
+    "instruction_candidates": 27113,
+    "formal_image_references": 1386,
+    "unique_formal_image_contents": 1385,
+    "source_task_types": {
+      "gpt_q2": 9837,
+      "gpt_q1": 1950,
+      "gpt_q3": 7526,
+      "human_q3": 1950,
+      "human_q1": 1950,
+      "human_q2": 1950,
+      "human_description": 1950
+    },
+    "source_question_types": {
+      "vqa": 16533,
+      "mcq": 10580
+    },
+    "original_conversation_roles": {
+      "human": 27113,
+      "gpt": 27113
+    },
+    "source_field_occurrences": {
+      "conversations": 27113,
+      "id": 27113,
+      "image": 27113,
+      "qtype": 27113,
+      "type": 27113
+    },
+    "explicit_null_field_occurrences": {},
+    "conversation_review_flags": {},
+    "source_id_values": 48,
+    "rows_sharing_a_source_id": 27113,
+    "repeated_exact_annotation_rows_preserved": 32,
+    "pending_image_references_promoted": 0,
+    "assigned_training_rows": 0,
+    "new_images_downloaded": 0
+  },
+  "validation": "catalog/distillation-audits/aesmmit-validation-20261026.json",
+  "unit_tests_passed": 76,
+  "metadata_rehydration": {
+    "complete_annotation_stream_bytes": 197957966,
+    "complete_annotation_rows": 409000,
+    "persisted_full_annotation": false,
+    "selected_cache_bytes": 13324302,
+    "new_raw_material_files": 0
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "radix-colors",
+    "formal_source_files": 7,
+    "instruction": "Recover only the small source files LICENSE, README.md, src/blackA.ts, src/whiteA.ts, src/light.ts, src/dark.ts and src/index.ts from an immutable revision whose hashes match the formal catalog. Preserve MIT license and original RGB/alpha values; parse source text as data without executing TypeScript. Index source palette steps and documented role evidence separately from measured contrast; do not turn publisher choices into human preference votes. Keep raw counters and pending queue unchanged."
+  }
+}

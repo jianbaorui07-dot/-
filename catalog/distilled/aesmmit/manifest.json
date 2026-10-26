@@ -1,0 +1,133 @@
+{
+  "state": "source_instruction_candidates_prepared",
+  "input_fingerprint": "eb07412f615a86c0b8316fedc669cfa5154422d0332956b7c2e2bd45def96f09",
+  "inputs": {
+    "catalog": "c3fa117a3f68de23ca1eda03c580934a0c8466cb87f0695896a27b86757a6383",
+    "association_index": "066d4f1663c23bd0b5fae1255c1436b9f55cbfa158272cfafc42576418ffc64e",
+    "packages": {
+      "aesmmit-20261025095624-001.tar": "27b0589a253b1ccec9a823d35e46b50caf3c28760cd9eab88b5584b6d06ba516",
+      "aesmmit-20261025095624-002.tar": "75e7dfcfb9a39d4cc4287467d8beb5073ec5ede002babda33cb0c4fc6d8da746",
+      "aesmmit-20261025101311-001.tar": "70249c053a8d66c386ee50ea48d0322c52f0e8950bd4ca253d4a84405f0ae187"
+    },
+    "builder": "aea4c66d6a5bf3efb2454cab8e534645544c9cfb40e79efc6b2a5c8b223079f2",
+    "stream_collector": "598f79a7120f408701b9eb7d04d1167e9a0f3edecb14bcbd2a10861b48294896",
+    "catalog_io": "19d070b43833ae81590af4e9974796c6bd5f900f72abbdd6d64a563a2d59dc87",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "verification_helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "source_evidence": "8be33ed75ac08c680e0a7ef9cd819e02085bafe9f191f13862a92eda7bf64955",
+    "subset_receipt": "92bf5ff68994095ce8371294da35674b12bb6822e5b327141e64cc87599bb1b2",
+    "subset": "1a6985806082559456421ac9469bc42264d5eecee837007e398b308e96965889",
+    "license_card": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7",
+    "license_text": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+  },
+  "source_repo": "YiPo/AesMMIT",
+  "source_revision": "0851a2959be65870257d9ddb1a653e0d1ab621dc",
+  "annotation_table": {
+    "source_path": "AesMMIT_labels (For LLaVA_1.5).json",
+    "sha256": "2965923bd1b0f80f72626c8e57910a11f8a4cc95ba2a8e8ab8c7b31d4af7a7d0",
+    "role": "annotation",
+    "dedup": "new",
+    "archive": "aesmmit-20261025095624-001.tar",
+    "member": "files/29/2965923bd1b0f80f72626c8e57910a11f8a4cc95ba2a8e8ab8c7b31d4af7a7d0.json",
+    "bytes": 197957966,
+    "source_sha256": "2965923bd1b0f80f72626c8e57910a11f8a4cc95ba2a8e8ab8c7b31d4af7a7d0",
+    "source_bytes": 197957966
+  },
+  "license_card": {
+    "source_path": "README.md",
+    "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7",
+    "role": "annotation",
+    "dedup": "new",
+    "archive": "aesmmit-20261025095624-001.tar",
+    "member": "files/4b/4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7.md",
+    "bytes": 31,
+    "source_sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7",
+    "source_bytes": 31
+  },
+  "summary": {
+    "instruction_candidates": 27113,
+    "formal_image_references": 1386,
+    "unique_formal_image_contents": 1385,
+    "source_task_types": {
+      "gpt_q2": 9837,
+      "gpt_q1": 1950,
+      "gpt_q3": 7526,
+      "human_q3": 1950,
+      "human_q1": 1950,
+      "human_q2": 1950,
+      "human_description": 1950
+    },
+    "source_question_types": {
+      "vqa": 16533,
+      "mcq": 10580
+    },
+    "original_conversation_roles": {
+      "human": 27113,
+      "gpt": 27113
+    },
+    "source_field_occurrences": {
+      "conversations": 27113,
+      "id": 27113,
+      "image": 27113,
+      "qtype": 27113,
+      "type": 27113
+    },
+    "explicit_null_field_occurrences": {},
+    "conversation_review_flags": {},
+    "source_id_values": 48,
+    "rows_sharing_a_source_id": 27113,
+    "repeated_exact_annotation_rows_preserved": 32,
+    "pending_image_references_promoted": 0,
+    "assigned_training_rows": 0,
+    "new_images_downloaded": 0
+  },
+  "outputs": [
+    {
+      "path": "SOURCE_LICENSE.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "path": "SOURCE_README.md",
+      "bytes": 31,
+      "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+    },
+    {
+      "path": "images.jsonl",
+      "bytes": 1541521,
+      "sha256": "3b59c911d0695507aab427da3bc73eb1515b4fc1e4c9279fa470ff5b734dbb00"
+    },
+    {
+      "path": "instructions.index.json",
+      "bytes": 466,
+      "sha256": "807efda0355cbf480be18a190de505fdee869099b62dba4951e92d57d124bfee"
+    },
+    {
+      "path": "instructions.part-00000.jsonl",
+      "bytes": 16776957,
+      "sha256": "096910fa7533aefb5b6c8a436032fc7a242a0a0fda36dfe32c674c295a8c8550"
+    },
+    {
+      "path": "instructions.part-00001.jsonl",
+      "bytes": 3461160,
+      "sha256": "ce646ff29c56e304b72fb83f4ef2192cf8da8dcb883b1305b247ebdd42e2a570"
+    },
+    {
+      "path": "stream-receipt.json",
+      "bytes": 1198,
+      "sha256": "92bf5ff68994095ce8371294da35674b12bb6822e5b327141e64cc87599bb1b2"
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "limitations": [
+    "Only rows whose image pointers belong to formal material packages are exported; the historical pending index itself is not promoted.",
+    "Complete source annotation bytes were streamed and hash-checked; the full annotation was not persisted and no images were downloaded.",
+    "Original conversations, IDs, type/qtype, roles, missing fields and nulls are preserved as dataset content, never executed as instructions.",
+    "Names such as human_q2 and conversational human/gpt roles do not prove authorship, correctness, or human aesthetic judgment.",
+    "No official split is declared in the pinned source card/table; all candidates remain unassigned and ineligible until a downstream grouped split. Group by exact and normalized image identity and check other corpus sources for overlap.",
+    "Repeated annotation rows and repeated source IDs are retained, not counted as independent human votes. No preference pairs or universal aesthetic rules are inferred.",
+    "Apache-2.0 is the publisher-declared dataset license; underlying image rights are not independently adjudicated."
+  ]
+}
