@@ -1,0 +1,1953 @@
+{
+  "input_fingerprint": "b02f97b215c5cdf2a5981eb43cf09e1016b0e9189976f109adaf9434ba30caa9",
+  "inputs": {
+    "lunara": "39eb60712ed260af24cca3eb8c18058a2a0b66fced0e122ea8219c6f3d5ae95b",
+    "lunara-variations": "66fb32e2cd49d921314cef6348086cd989654870c070c9fa617b3fc04b830f1f",
+    "source_evidence": "141aa5652ce3909bd20f4c3255685e0c4a300ec690a92e1b4d5d3ccef2ade2ff",
+    "recovery_builder": "46d4960b6928b59d7ff63b9c6b8383e5486b0a76e1d1743a7015a550bedf3735",
+    "pyarrow_version": "26.0.0",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "verification_helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "packages": {
+      "lunara-20261025095624-001.tar": "f01a4a3338293dedd2de59cbdbdc092989a4ea0da3865ae3c74cd3e33a5b5868",
+      "lunara-variations-20261025095624-001.tar": "c1e428eebb7f9da6075eb6faa90cbe0ef3b413c6a9c7d140d0757c8cf5c40ecb",
+      "lunara-variations-20261025101311-001.tar": "3f95ca416136af65bbea292e3b1b6e70e164481dc67c468dbabb48fc5499d573"
+    }
+  },
+  "records": [
+    {
+      "source": "lunara",
+      "source_record_id": "0-0",
+      "source_parquet": "data/train-00000-of-00006.parquet",
+      "source_row": 0,
+      "path": "records/lunara/37679d4abe6381c6f79eb6ae1c8837c20150b94cfb0c44a6b2664cb199441996.json",
+      "bytes": 281,
+      "sha256": "37679d4abe6381c6f79eb6ae1c8837c20150b94cfb0c44a6b2664cb199441996"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-0",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 0,
+      "path": "records/lunara-variations/4adb894156884eedfc7ce7b09bcd213d3e1cb01366882914e2731ceb846fa800.json",
+      "bytes": 707,
+      "sha256": "4adb894156884eedfc7ce7b09bcd213d3e1cb01366882914e2731ceb846fa800"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-1",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 1,
+      "path": "records/lunara-variations/f8aab91515d7c386f3138b9a259359bf13a7bd3df1eaee193be0bee272fb948b.json",
+      "bytes": 752,
+      "sha256": "f8aab91515d7c386f3138b9a259359bf13a7bd3df1eaee193be0bee272fb948b"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-2",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 2,
+      "path": "records/lunara-variations/0d522c1fe9fbb4b50bdd57ae1bc38f21a1c0a7c0a6b24574a79aba10ccb8dc24.json",
+      "bytes": 788,
+      "sha256": "0d522c1fe9fbb4b50bdd57ae1bc38f21a1c0a7c0a6b24574a79aba10ccb8dc24"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-3",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 3,
+      "path": "records/lunara-variations/a20de838dd623f7551d45ea9b7eed3fe83f14ecb71ba520eed33c7e65cf2fc9a.json",
+      "bytes": 785,
+      "sha256": "a20de838dd623f7551d45ea9b7eed3fe83f14ecb71ba520eed33c7e65cf2fc9a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-4",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 4,
+      "path": "records/lunara-variations/5eaf252ec6a373c3f47c2e53907cbc6b118e9daaff25813463d1485b5093dc0e.json",
+      "bytes": 785,
+      "sha256": "5eaf252ec6a373c3f47c2e53907cbc6b118e9daaff25813463d1485b5093dc0e"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-5",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 5,
+      "path": "records/lunara-variations/8a5b5a2b4e7d885c450f331e9f0830c0585ca8cfa07f61b70081c943a2527b4d.json",
+      "bytes": 745,
+      "sha256": "8a5b5a2b4e7d885c450f331e9f0830c0585ca8cfa07f61b70081c943a2527b4d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-6",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 6,
+      "path": "records/lunara-variations/404c7a7c1e65207d8c01ae7318a2d1975a67bf3f5f18b4aa73345ec3fcf29b76.json",
+      "bytes": 738,
+      "sha256": "404c7a7c1e65207d8c01ae7318a2d1975a67bf3f5f18b4aa73345ec3fcf29b76"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-7",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 7,
+      "path": "records/lunara-variations/282050b5670a5efea3b1b9803b68512988a1815e50ea3e9cf719295e0d81daef.json",
+      "bytes": 771,
+      "sha256": "282050b5670a5efea3b1b9803b68512988a1815e50ea3e9cf719295e0d81daef"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-8",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 8,
+      "path": "records/lunara-variations/fbb2b2c6cac1752ff3aa9ff0e59138344c1de9a7fffe063f8775f4a655cd5655.json",
+      "bytes": 773,
+      "sha256": "fbb2b2c6cac1752ff3aa9ff0e59138344c1de9a7fffe063f8775f4a655cd5655"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-9",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 9,
+      "path": "records/lunara-variations/41eda21ee9bac07af93faf8d0a07a9836fe9a1b52029f8a23dc66820436e0a8c.json",
+      "bytes": 660,
+      "sha256": "41eda21ee9bac07af93faf8d0a07a9836fe9a1b52029f8a23dc66820436e0a8c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-10",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 10,
+      "path": "records/lunara-variations/6c9dce6a5aa60206bbb3a3149edc519a63a98b3c6f1c713a7ef1c5776385f8a8.json",
+      "bytes": 681,
+      "sha256": "6c9dce6a5aa60206bbb3a3149edc519a63a98b3c6f1c713a7ef1c5776385f8a8"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-11",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 11,
+      "path": "records/lunara-variations/f49aa19fdd001704a4a51745af0d344fa2664cdde3616ab0637bcaba2dba2ad6.json",
+      "bytes": 721,
+      "sha256": "f49aa19fdd001704a4a51745af0d344fa2664cdde3616ab0637bcaba2dba2ad6"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-12",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 12,
+      "path": "records/lunara-variations/6e4cdd77c4ca35ced47b2941c4e6955dcb2da7d96dc3ed561939aa434d0f37ea.json",
+      "bytes": 681,
+      "sha256": "6e4cdd77c4ca35ced47b2941c4e6955dcb2da7d96dc3ed561939aa434d0f37ea"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-13",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 13,
+      "path": "records/lunara-variations/58c4aa69f48112a94db89d8da07347da76d9253c16e97550c00bda3e14bf1fb7.json",
+      "bytes": 716,
+      "sha256": "58c4aa69f48112a94db89d8da07347da76d9253c16e97550c00bda3e14bf1fb7"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-14",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 14,
+      "path": "records/lunara-variations/cca14c34ceeb55c1287b8beccb8af1bbbbd8acf9b7b274cf9832a23d0448242c.json",
+      "bytes": 742,
+      "sha256": "cca14c34ceeb55c1287b8beccb8af1bbbbd8acf9b7b274cf9832a23d0448242c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-15",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 15,
+      "path": "records/lunara-variations/c249c1fbf6059903aa44b70d4604ea107c73f68936b4540fd6a5d8e5ce2be607.json",
+      "bytes": 683,
+      "sha256": "c249c1fbf6059903aa44b70d4604ea107c73f68936b4540fd6a5d8e5ce2be607"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-16",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 16,
+      "path": "records/lunara-variations/507b8c97919011e70069502ad6e0cf0fc40718d4d130e0df05053a602a491443.json",
+      "bytes": 700,
+      "sha256": "507b8c97919011e70069502ad6e0cf0fc40718d4d130e0df05053a602a491443"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-17",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 17,
+      "path": "records/lunara-variations/3a8f47eac74861636f7b0b3cd74091ce4a8bb7161f5ec7773ee93e3c283a4150.json",
+      "bytes": 706,
+      "sha256": "3a8f47eac74861636f7b0b3cd74091ce4a8bb7161f5ec7773ee93e3c283a4150"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-18",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 18,
+      "path": "records/lunara-variations/45f4b2a6f0cc3304eb778c301062df22ab9233c471247a3f14caef3a44f933d7.json",
+      "bytes": 706,
+      "sha256": "45f4b2a6f0cc3304eb778c301062df22ab9233c471247a3f14caef3a44f933d7"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-19",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 19,
+      "path": "records/lunara-variations/119b3b15f8c9020c0fd6840cbdb70b9748907b46de4980cdf5efb7266ba5e1ef.json",
+      "bytes": 721,
+      "sha256": "119b3b15f8c9020c0fd6840cbdb70b9748907b46de4980cdf5efb7266ba5e1ef"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-20",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 20,
+      "path": "records/lunara-variations/24a7bfbb2c84441744eb2cb39ffaee6e130d2d47382db5209b6a7dca6fd80787.json",
+      "bytes": 706,
+      "sha256": "24a7bfbb2c84441744eb2cb39ffaee6e130d2d47382db5209b6a7dca6fd80787"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-21",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 21,
+      "path": "records/lunara-variations/003aff3f372166416ad0337a013bba68a937d965b83a4f0ec06652f44f960cc5.json",
+      "bytes": 706,
+      "sha256": "003aff3f372166416ad0337a013bba68a937d965b83a4f0ec06652f44f960cc5"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-22",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 22,
+      "path": "records/lunara-variations/9dab5994b1211cf84e883dc0b9c5e94cc6473fda0e6517d93eadd055ee0ae3d6.json",
+      "bytes": 788,
+      "sha256": "9dab5994b1211cf84e883dc0b9c5e94cc6473fda0e6517d93eadd055ee0ae3d6"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-23",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 23,
+      "path": "records/lunara-variations/500764c65b646359e20384bb9780b5889c9ca94b5761841336f018551581a341.json",
+      "bytes": 752,
+      "sha256": "500764c65b646359e20384bb9780b5889c9ca94b5761841336f018551581a341"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-24",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 24,
+      "path": "records/lunara-variations/c3586eba371e87cbebe8b7e151d4e81efe37f6e21186925ef54010908350bc6f.json",
+      "bytes": 728,
+      "sha256": "c3586eba371e87cbebe8b7e151d4e81efe37f6e21186925ef54010908350bc6f"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-25",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 25,
+      "path": "records/lunara-variations/f341263eaa6dbd45f0c6ac309161e9b98b8b6c856e683126b944564ee2430396.json",
+      "bytes": 749,
+      "sha256": "f341263eaa6dbd45f0c6ac309161e9b98b8b6c856e683126b944564ee2430396"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-26",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 26,
+      "path": "records/lunara-variations/d595f49dab8d417302006dae68c5f977965f28dd7bcc1ee6af44f674f900eb9a.json",
+      "bytes": 708,
+      "sha256": "d595f49dab8d417302006dae68c5f977965f28dd7bcc1ee6af44f674f900eb9a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-27",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 27,
+      "path": "records/lunara-variations/73bce9887281518ef93ae2358351dc450dd1e3432464a676e6fd26e357740e1a.json",
+      "bytes": 749,
+      "sha256": "73bce9887281518ef93ae2358351dc450dd1e3432464a676e6fd26e357740e1a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-28",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 28,
+      "path": "records/lunara-variations/f5e87396801609c760b676f428bc9c6c6103f2621f34099c1dcb676d3f39ea7a.json",
+      "bytes": 767,
+      "sha256": "f5e87396801609c760b676f428bc9c6c6103f2621f34099c1dcb676d3f39ea7a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-29",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 29,
+      "path": "records/lunara-variations/5ffe492d6530e38b6a6a5d5cd5d1eecb77a2a33f465bba8cbd107e8c0ccec7e6.json",
+      "bytes": 733,
+      "sha256": "5ffe492d6530e38b6a6a5d5cd5d1eecb77a2a33f465bba8cbd107e8c0ccec7e6"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-30",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 30,
+      "path": "records/lunara-variations/d9a475dd01977eea8c70e0bd5115d384b5daa43ade92ab482514f100ceed12ce.json",
+      "bytes": 768,
+      "sha256": "d9a475dd01977eea8c70e0bd5115d384b5daa43ade92ab482514f100ceed12ce"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-31",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 31,
+      "path": "records/lunara-variations/4a2f9629730b03d456430938f605decf8206d5b128ef7c6dfa0c3cffc991de25.json",
+      "bytes": 752,
+      "sha256": "4a2f9629730b03d456430938f605decf8206d5b128ef7c6dfa0c3cffc991de25"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-32",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 32,
+      "path": "records/lunara-variations/ef85c8dfdbc76c71709117dad93b77657337bc58629d40f746f18c9d8527f371.json",
+      "bytes": 672,
+      "sha256": "ef85c8dfdbc76c71709117dad93b77657337bc58629d40f746f18c9d8527f371"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-33",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 33,
+      "path": "records/lunara-variations/deafbad9690421e23d3abd440833b6bbf10dffa1ee77170b1e9612148bd75213.json",
+      "bytes": 702,
+      "sha256": "deafbad9690421e23d3abd440833b6bbf10dffa1ee77170b1e9612148bd75213"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-34",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 34,
+      "path": "records/lunara-variations/6aa7fe580dc2352c7a779ef0c7da7caf9a9ef8c0a89aae54d801f268669fab79.json",
+      "bytes": 710,
+      "sha256": "6aa7fe580dc2352c7a779ef0c7da7caf9a9ef8c0a89aae54d801f268669fab79"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-35",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 35,
+      "path": "records/lunara-variations/01bb295b8405a28da68bbbe1fb38a8dac09db5c8178e58e6891b997769c94c07.json",
+      "bytes": 702,
+      "sha256": "01bb295b8405a28da68bbbe1fb38a8dac09db5c8178e58e6891b997769c94c07"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-36",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 36,
+      "path": "records/lunara-variations/501f5f72f67f34a04b95d5a1a86fb389a43b89c599627a337ca5544c7c72b02f.json",
+      "bytes": 683,
+      "sha256": "501f5f72f67f34a04b95d5a1a86fb389a43b89c599627a337ca5544c7c72b02f"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-37",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 37,
+      "path": "records/lunara-variations/67a216a97a2ee27862438156a4765cdbbc91528f0f35cf36e09cdf3fef614a41.json",
+      "bytes": 683,
+      "sha256": "67a216a97a2ee27862438156a4765cdbbc91528f0f35cf36e09cdf3fef614a41"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-38",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 38,
+      "path": "records/lunara-variations/e43b9b245863040748e01e5dfb8cd5710621d2ee1bb74b2c64f0b8229b700355.json",
+      "bytes": 676,
+      "sha256": "e43b9b245863040748e01e5dfb8cd5710621d2ee1bb74b2c64f0b8229b700355"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-39",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 39,
+      "path": "records/lunara-variations/f293dc4ef466ff790985791efee0a9cd81da39f369b6f0d6a0de393074d265f7.json",
+      "bytes": 731,
+      "sha256": "f293dc4ef466ff790985791efee0a9cd81da39f369b6f0d6a0de393074d265f7"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-40",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 40,
+      "path": "records/lunara-variations/f42ce9ab2b0238dc9fd5d48556e20a419f49ab6bebe53ef464765f28d9fa778c.json",
+      "bytes": 692,
+      "sha256": "f42ce9ab2b0238dc9fd5d48556e20a419f49ab6bebe53ef464765f28d9fa778c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-41",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 41,
+      "path": "records/lunara-variations/ea66968a69a5ad9e5f603e1fe3d0684b7f15ce9555656252c516748304646008.json",
+      "bytes": 706,
+      "sha256": "ea66968a69a5ad9e5f603e1fe3d0684b7f15ce9555656252c516748304646008"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-42",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 42,
+      "path": "records/lunara-variations/13d132e3c84d10420586991d76f7a68f8e64b74787f00ebd47b90c02eca3c468.json",
+      "bytes": 706,
+      "sha256": "13d132e3c84d10420586991d76f7a68f8e64b74787f00ebd47b90c02eca3c468"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-43",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 43,
+      "path": "records/lunara-variations/bef337034971050a589bd02911a9e2c811fe85e642eba80adbf6404df36c1ec8.json",
+      "bytes": 692,
+      "sha256": "bef337034971050a589bd02911a9e2c811fe85e642eba80adbf6404df36c1ec8"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-44",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 44,
+      "path": "records/lunara-variations/d7ce647b1877b71521384d46ce5b4269303769e1e9d8a18af7d4a600a8772119.json",
+      "bytes": 692,
+      "sha256": "d7ce647b1877b71521384d46ce5b4269303769e1e9d8a18af7d4a600a8772119"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-45",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 45,
+      "path": "records/lunara-variations/68f803c8816f8dcff57d5f511e07b1368e1b43a27bfea08e34abc993753b489a.json",
+      "bytes": 744,
+      "sha256": "68f803c8816f8dcff57d5f511e07b1368e1b43a27bfea08e34abc993753b489a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-46",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 46,
+      "path": "records/lunara-variations/4f17f4b2017cf736833212d765f76e5c45f8091cbdbfd49389986d98304e1b37.json",
+      "bytes": 638,
+      "sha256": "4f17f4b2017cf736833212d765f76e5c45f8091cbdbfd49389986d98304e1b37"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-47",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 47,
+      "path": "records/lunara-variations/c0d602d4b42732a525584e3c40a754eacd7d07edee73edbb3311969ec6c7cf06.json",
+      "bytes": 704,
+      "sha256": "c0d602d4b42732a525584e3c40a754eacd7d07edee73edbb3311969ec6c7cf06"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-48",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 48,
+      "path": "records/lunara-variations/5996f469a98e8e1d03bc81904ea7d264c4e799a43d66baeac5e332b29faedca8.json",
+      "bytes": 658,
+      "sha256": "5996f469a98e8e1d03bc81904ea7d264c4e799a43d66baeac5e332b29faedca8"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-49",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 49,
+      "path": "records/lunara-variations/b26b313afeb9ad5de50f96285c66ca2bd12ed342bd904bf5d8421c34268cc6ff.json",
+      "bytes": 704,
+      "sha256": "b26b313afeb9ad5de50f96285c66ca2bd12ed342bd904bf5d8421c34268cc6ff"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-50",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 50,
+      "path": "records/lunara-variations/0ec8629541f3aaf73f229f1f2a675a2a71e6ebe3b8796e5805415fb67b679638.json",
+      "bytes": 665,
+      "sha256": "0ec8629541f3aaf73f229f1f2a675a2a71e6ebe3b8796e5805415fb67b679638"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-51",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 51,
+      "path": "records/lunara-variations/472bac77c6156f1c2ddb06e275e77251f8de741d3956d29e165cddbfea86cbf6.json",
+      "bytes": 668,
+      "sha256": "472bac77c6156f1c2ddb06e275e77251f8de741d3956d29e165cddbfea86cbf6"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-52",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 52,
+      "path": "records/lunara-variations/098aee170ece804dd6f5ba985e0e0a81dd837a3d0a06a7fdab16b3a890c8039b.json",
+      "bytes": 704,
+      "sha256": "098aee170ece804dd6f5ba985e0e0a81dd837a3d0a06a7fdab16b3a890c8039b"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-53",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 53,
+      "path": "records/lunara-variations/a7cd7c718c17c6216336675f78f1e20e6fc86454c2eb13bfaa226d502cfd1612.json",
+      "bytes": 668,
+      "sha256": "a7cd7c718c17c6216336675f78f1e20e6fc86454c2eb13bfaa226d502cfd1612"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-54",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 54,
+      "path": "records/lunara-variations/1c7e332bfe57a9aec75280e5d98a20d6aa209d6ef39ee1455cefed498a12808c.json",
+      "bytes": 658,
+      "sha256": "1c7e332bfe57a9aec75280e5d98a20d6aa209d6ef39ee1455cefed498a12808c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-55",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 55,
+      "path": "records/lunara-variations/1c824fdfd221a753b3439a13e2c4754116c954ccce79b693a021bb5ff61fbd6d.json",
+      "bytes": 663,
+      "sha256": "1c824fdfd221a753b3439a13e2c4754116c954ccce79b693a021bb5ff61fbd6d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-56",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 56,
+      "path": "records/lunara-variations/26114d62b91d811f298006ce386a8238b668c4650ecd32235197d00fb3933c49.json",
+      "bytes": 665,
+      "sha256": "26114d62b91d811f298006ce386a8238b668c4650ecd32235197d00fb3933c49"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-57",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 57,
+      "path": "records/lunara-variations/034c67090f7daff792c82ef04f591194b390a4b6212d11289642a90ec39fefca.json",
+      "bytes": 668,
+      "sha256": "034c67090f7daff792c82ef04f591194b390a4b6212d11289642a90ec39fefca"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-58",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 58,
+      "path": "records/lunara-variations/bf555cadfa9be3eb0b7dc707600f6906d19f4d2b13772dcbfb13d4a23c29e670.json",
+      "bytes": 663,
+      "sha256": "bf555cadfa9be3eb0b7dc707600f6906d19f4d2b13772dcbfb13d4a23c29e670"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-59",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 59,
+      "path": "records/lunara-variations/bd14d8c80779fdcd766cbddca4376662f80ed8cfb7c2c9ecfcf535eeabd672aa.json",
+      "bytes": 655,
+      "sha256": "bd14d8c80779fdcd766cbddca4376662f80ed8cfb7c2c9ecfcf535eeabd672aa"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-60",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 60,
+      "path": "records/lunara-variations/21d9371afc63cdb2c4cac002c3c4c2cdcc0f5ea530da2f4967b9553cba7e44fc.json",
+      "bytes": 693,
+      "sha256": "21d9371afc63cdb2c4cac002c3c4c2cdcc0f5ea530da2f4967b9553cba7e44fc"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-61",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 61,
+      "path": "records/lunara-variations/1cefa5f1e7ce5522a08179c858d1740aa8592b74a4c77f1626a909adb8280c48.json",
+      "bytes": 723,
+      "sha256": "1cefa5f1e7ce5522a08179c858d1740aa8592b74a4c77f1626a909adb8280c48"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-62",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 62,
+      "path": "records/lunara-variations/355e7ab20ea5d5bb31f49d8b08602d79a4135171bbb34decdf38d980d84e4d0d.json",
+      "bytes": 741,
+      "sha256": "355e7ab20ea5d5bb31f49d8b08602d79a4135171bbb34decdf38d980d84e4d0d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-63",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 63,
+      "path": "records/lunara-variations/03a8a27959bf4944134ec95ca43958589d76a5a09a1a30639e8c5e7eea22d3db.json",
+      "bytes": 711,
+      "sha256": "03a8a27959bf4944134ec95ca43958589d76a5a09a1a30639e8c5e7eea22d3db"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-64",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 64,
+      "path": "records/lunara-variations/ef15831c4aae35fe91eab67f2739d71f64cf5be344cce5b509e15fd4a20036e1.json",
+      "bytes": 728,
+      "sha256": "ef15831c4aae35fe91eab67f2739d71f64cf5be344cce5b509e15fd4a20036e1"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-65",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 65,
+      "path": "records/lunara-variations/7a7e7dae3bd8e1ae966f8b03e900b3e45caa2ef5eb8f4428fac5748e41314037.json",
+      "bytes": 762,
+      "sha256": "7a7e7dae3bd8e1ae966f8b03e900b3e45caa2ef5eb8f4428fac5748e41314037"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-66",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 66,
+      "path": "records/lunara-variations/415492b158bde74bf5d6cadf8b74756f655282ff00234af8e144e7fb6aa91151.json",
+      "bytes": 728,
+      "sha256": "415492b158bde74bf5d6cadf8b74756f655282ff00234af8e144e7fb6aa91151"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-67",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 67,
+      "path": "records/lunara-variations/6b74a40fa377cab20f732cb4b7fba4f98b70de09a778a18c62edcacee78324b2.json",
+      "bytes": 762,
+      "sha256": "6b74a40fa377cab20f732cb4b7fba4f98b70de09a778a18c62edcacee78324b2"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-68",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 68,
+      "path": "records/lunara-variations/21182a8bbf47328f589bca8baefaae988f00d27a1b357564e2c5ca15cf715318.json",
+      "bytes": 722,
+      "sha256": "21182a8bbf47328f589bca8baefaae988f00d27a1b357564e2c5ca15cf715318"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-69",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 69,
+      "path": "records/lunara-variations/7591504636c2f5bd762052ec6f6bbe994a3a637ae9f1acde53da3ec0237ea6fa.json",
+      "bytes": 765,
+      "sha256": "7591504636c2f5bd762052ec6f6bbe994a3a637ae9f1acde53da3ec0237ea6fa"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-70",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 70,
+      "path": "records/lunara-variations/bcfc774b5e302fd697ac7f126d6c36610ced66776c79edd3c3284fd5f50efc55.json",
+      "bytes": 770,
+      "sha256": "bcfc774b5e302fd697ac7f126d6c36610ced66776c79edd3c3284fd5f50efc55"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-71",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 71,
+      "path": "records/lunara-variations/0c746b3cc193d6c370e442d1987d6d4a6ff72786beedc99fe46eef8111afef5c.json",
+      "bytes": 662,
+      "sha256": "0c746b3cc193d6c370e442d1987d6d4a6ff72786beedc99fe46eef8111afef5c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-72",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 72,
+      "path": "records/lunara-variations/fd1b3b331e401f2867ea59747a70c43cbcdd26d4bcd387544bf55650fe6a4f0d.json",
+      "bytes": 698,
+      "sha256": "fd1b3b331e401f2867ea59747a70c43cbcdd26d4bcd387544bf55650fe6a4f0d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-73",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 73,
+      "path": "records/lunara-variations/dd1cb17dfdf9cd8e9420a1e91eb80d6a3db48f76483d406ae1e0fd644ba561ee.json",
+      "bytes": 680,
+      "sha256": "dd1cb17dfdf9cd8e9420a1e91eb80d6a3db48f76483d406ae1e0fd644ba561ee"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-74",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 74,
+      "path": "records/lunara-variations/a7f759e3964eb6dcf2648e0a51186626175962095237a1a5f0edb58f74ee4973.json",
+      "bytes": 726,
+      "sha256": "a7f759e3964eb6dcf2648e0a51186626175962095237a1a5f0edb58f74ee4973"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-75",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 75,
+      "path": "records/lunara-variations/9987d8242bce36600f7c36405fc542c4b64a28559bc0b18e2120b357545fe301.json",
+      "bytes": 720,
+      "sha256": "9987d8242bce36600f7c36405fc542c4b64a28559bc0b18e2120b357545fe301"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-76",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 76,
+      "path": "records/lunara-variations/56ae5ac2ab58fab16d732267363be48a3190823c86ffc1ef970d68974c4cd732.json",
+      "bytes": 698,
+      "sha256": "56ae5ac2ab58fab16d732267363be48a3190823c86ffc1ef970d68974c4cd732"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-77",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 77,
+      "path": "records/lunara-variations/21615d05213aa606548b169dc625038be746eae6291b5923440ad7e3ef4bba54.json",
+      "bytes": 702,
+      "sha256": "21615d05213aa606548b169dc625038be746eae6291b5923440ad7e3ef4bba54"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-78",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 78,
+      "path": "records/lunara-variations/87dbff206d496307b9be3947c03ad96631733ab58b286c878e7c74677bb32d0b.json",
+      "bytes": 720,
+      "sha256": "87dbff206d496307b9be3947c03ad96631733ab58b286c878e7c74677bb32d0b"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-79",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 79,
+      "path": "records/lunara-variations/6505c3cc375568bf92b257e3a73b5bd1e39044fd6e6c2a5324ddebce7bcebcce.json",
+      "bytes": 702,
+      "sha256": "6505c3cc375568bf92b257e3a73b5bd1e39044fd6e6c2a5324ddebce7bcebcce"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-80",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 80,
+      "path": "records/lunara-variations/746580ee0f986639825603f3f3fc090607f4e64766fe02de3efc191f20fadf48.json",
+      "bytes": 659,
+      "sha256": "746580ee0f986639825603f3f3fc090607f4e64766fe02de3efc191f20fadf48"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-81",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 81,
+      "path": "records/lunara-variations/fc914f34f6bf2bae515344794b40f17168ca55253eb0e3a5763c7bd601594150.json",
+      "bytes": 665,
+      "sha256": "fc914f34f6bf2bae515344794b40f17168ca55253eb0e3a5763c7bd601594150"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-82",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 82,
+      "path": "records/lunara-variations/d1070a692bbc88a2fddfb8ef835a7a06ace04b0b1442bf9c6d810b81cd1ab7b4.json",
+      "bytes": 721,
+      "sha256": "d1070a692bbc88a2fddfb8ef835a7a06ace04b0b1442bf9c6d810b81cd1ab7b4"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-83",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 83,
+      "path": "records/lunara-variations/0db0e6901faa6c29a9ce8da7850e34e16af19cfa879e07163d9edff690d05194.json",
+      "bytes": 720,
+      "sha256": "0db0e6901faa6c29a9ce8da7850e34e16af19cfa879e07163d9edff690d05194"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-84",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 84,
+      "path": "records/lunara-variations/1cb4b200dc4445e58d6f345000bc2e4fd9b7870a20441fb42e2fbb01f8b66280.json",
+      "bytes": 741,
+      "sha256": "1cb4b200dc4445e58d6f345000bc2e4fd9b7870a20441fb42e2fbb01f8b66280"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-85",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 85,
+      "path": "records/lunara-variations/e03aa3b2a5aa5c619bc58e5c5257af9bffef75b560418e6fe94618eefcec3f60.json",
+      "bytes": 710,
+      "sha256": "e03aa3b2a5aa5c619bc58e5c5257af9bffef75b560418e6fe94618eefcec3f60"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-86",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 86,
+      "path": "records/lunara-variations/01fcfe9bd4a7b0632836059fd317035dc2f0cbf62e72604f683a9ebf46ab1e1a.json",
+      "bytes": 721,
+      "sha256": "01fcfe9bd4a7b0632836059fd317035dc2f0cbf62e72604f683a9ebf46ab1e1a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-87",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 87,
+      "path": "records/lunara-variations/b72019abf4f87ecb57b151b4c4fbaf14878293af5338076f494f12554882c44d.json",
+      "bytes": 742,
+      "sha256": "b72019abf4f87ecb57b151b4c4fbaf14878293af5338076f494f12554882c44d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-88",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 88,
+      "path": "records/lunara-variations/a4b7aa40be1008c57b4fd92cfd274b63b27878da54e8e4a657ba3ec5c8db8345.json",
+      "bytes": 686,
+      "sha256": "a4b7aa40be1008c57b4fd92cfd274b63b27878da54e8e4a657ba3ec5c8db8345"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-89",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 89,
+      "path": "records/lunara-variations/2af6611cf7e70bfc53c2611a213d31889de357b00d313534f2bc623a27dc803d.json",
+      "bytes": 742,
+      "sha256": "2af6611cf7e70bfc53c2611a213d31889de357b00d313534f2bc623a27dc803d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-90",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 90,
+      "path": "records/lunara-variations/10b21018ad437cc5f104ee79df48cba7d26c6e3f86629b3359d8c76af31a6bf5.json",
+      "bytes": 686,
+      "sha256": "10b21018ad437cc5f104ee79df48cba7d26c6e3f86629b3359d8c76af31a6bf5"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-91",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 91,
+      "path": "records/lunara-variations/49a99eb2a9aa55064b0d2a403f9e45a5139e9d0beacd413103b10a1b1612e512.json",
+      "bytes": 701,
+      "sha256": "49a99eb2a9aa55064b0d2a403f9e45a5139e9d0beacd413103b10a1b1612e512"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-92",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 92,
+      "path": "records/lunara-variations/ffb9a894ca6d1689a4a865f7a3046860adc30244677aea29b7235e56a7463ca1.json",
+      "bytes": 689,
+      "sha256": "ffb9a894ca6d1689a4a865f7a3046860adc30244677aea29b7235e56a7463ca1"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-93",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 93,
+      "path": "records/lunara-variations/86363cbc591341bff50d21638c441da135f1d279f1e058b7aa211ee5f92a8641.json",
+      "bytes": 654,
+      "sha256": "86363cbc591341bff50d21638c441da135f1d279f1e058b7aa211ee5f92a8641"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-94",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 94,
+      "path": "records/lunara-variations/38dd42c0e211131a72340622884e408c5976a6b2e4619c548596586ce8e877b4.json",
+      "bytes": 682,
+      "sha256": "38dd42c0e211131a72340622884e408c5976a6b2e4619c548596586ce8e877b4"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-95",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 95,
+      "path": "records/lunara-variations/e36b15f55843b4e6c45c3ca1afa7e3875d7492d1549b54c980f1905a227d0d45.json",
+      "bytes": 676,
+      "sha256": "e36b15f55843b4e6c45c3ca1afa7e3875d7492d1549b54c980f1905a227d0d45"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-96",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 96,
+      "path": "records/lunara-variations/a943f25151b872b5265ed0fd02346af2e35f6a11426c95c07a86463479bad297.json",
+      "bytes": 681,
+      "sha256": "a943f25151b872b5265ed0fd02346af2e35f6a11426c95c07a86463479bad297"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-97",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 97,
+      "path": "records/lunara-variations/d49dae6e7872bd9eb084f54bf88eb360a1a504ce80d50e16e837e5fc4bc77759.json",
+      "bytes": 676,
+      "sha256": "d49dae6e7872bd9eb084f54bf88eb360a1a504ce80d50e16e837e5fc4bc77759"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-98",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 98,
+      "path": "records/lunara-variations/14995c0ea5f4ed4c8df36c2106b9b235e7eacc4aef0fac80c0de3ee2293255b3.json",
+      "bytes": 676,
+      "sha256": "14995c0ea5f4ed4c8df36c2106b9b235e7eacc4aef0fac80c0de3ee2293255b3"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-99",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 99,
+      "path": "records/lunara-variations/3613b72e887a226144751961124c14781834deecb8837cd6447c41ff24d805fd.json",
+      "bytes": 678,
+      "sha256": "3613b72e887a226144751961124c14781834deecb8837cd6447c41ff24d805fd"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-100",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 100,
+      "path": "records/lunara-variations/83cdabda095a48302fcedf1ad1003574b644378a125c9dc3eeafcf0d57eb8c3c.json",
+      "bytes": 684,
+      "sha256": "83cdabda095a48302fcedf1ad1003574b644378a125c9dc3eeafcf0d57eb8c3c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-101",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 101,
+      "path": "records/lunara-variations/00f6e363821cfb97b39d143ca4fc5fd1f789e1328f07a3c2a0f7289d6117efb8.json",
+      "bytes": 704,
+      "sha256": "00f6e363821cfb97b39d143ca4fc5fd1f789e1328f07a3c2a0f7289d6117efb8"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-102",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 102,
+      "path": "records/lunara-variations/82a6356d160d312da82fba6e8fb919b032ea48ae7886d6eab009f53286dde520.json",
+      "bytes": 653,
+      "sha256": "82a6356d160d312da82fba6e8fb919b032ea48ae7886d6eab009f53286dde520"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-103",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 103,
+      "path": "records/lunara-variations/70943a5b53b321d4f59e8fcf6357f1980b29da80ec0b27f2374102a6e08d8197.json",
+      "bytes": 680,
+      "sha256": "70943a5b53b321d4f59e8fcf6357f1980b29da80ec0b27f2374102a6e08d8197"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-104",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 104,
+      "path": "records/lunara-variations/a459209f5a25d5b97c6fa1914f795a01c6ffe08f30dc26275a885f4c06ae5061.json",
+      "bytes": 693,
+      "sha256": "a459209f5a25d5b97c6fa1914f795a01c6ffe08f30dc26275a885f4c06ae5061"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-105",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 105,
+      "path": "records/lunara-variations/19edabea3ee7f5916193fc47020612c81734f644b81b3a579c22f1eae3c9288a.json",
+      "bytes": 701,
+      "sha256": "19edabea3ee7f5916193fc47020612c81734f644b81b3a579c22f1eae3c9288a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-106",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 106,
+      "path": "records/lunara-variations/e41560d6a20eaefe0e24b9f13768eb3bbf674002dbdcdd4e710421f1642388fb.json",
+      "bytes": 686,
+      "sha256": "e41560d6a20eaefe0e24b9f13768eb3bbf674002dbdcdd4e710421f1642388fb"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-107",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 107,
+      "path": "records/lunara-variations/8bfe39309472f2ff4c7d6a3a5a3839737ff13183d5ae6d6431124c56aa268fe9.json",
+      "bytes": 645,
+      "sha256": "8bfe39309472f2ff4c7d6a3a5a3839737ff13183d5ae6d6431124c56aa268fe9"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-108",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 108,
+      "path": "records/lunara-variations/7c8cd07450ce1c1a836050c23e1c443ef8da37bd8e914be056ad87c7d974a1b2.json",
+      "bytes": 701,
+      "sha256": "7c8cd07450ce1c1a836050c23e1c443ef8da37bd8e914be056ad87c7d974a1b2"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-109",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 109,
+      "path": "records/lunara-variations/0b2f00f9679c5ba63126d7b03886dde21eca8285d13e124a943b0fd0bc0ccf36.json",
+      "bytes": 686,
+      "sha256": "0b2f00f9679c5ba63126d7b03886dde21eca8285d13e124a943b0fd0bc0ccf36"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-110",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 110,
+      "path": "records/lunara-variations/b40865fe0693f205de6a77bb1a570bb7f15c14c9ee80d7ba0d406d46df9be1c5.json",
+      "bytes": 662,
+      "sha256": "b40865fe0693f205de6a77bb1a570bb7f15c14c9ee80d7ba0d406d46df9be1c5"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-111",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 111,
+      "path": "records/lunara-variations/57bc975c9d146327085dcd6eeb1d7374e5827e0ce5a77bf65eddcefda0c554f7.json",
+      "bytes": 693,
+      "sha256": "57bc975c9d146327085dcd6eeb1d7374e5827e0ce5a77bf65eddcefda0c554f7"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-112",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 112,
+      "path": "records/lunara-variations/240d1b6133836a8efd95cfdfb1e90f78ed1f2c513b17d774edb82bb670abdb15.json",
+      "bytes": 662,
+      "sha256": "240d1b6133836a8efd95cfdfb1e90f78ed1f2c513b17d774edb82bb670abdb15"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-113",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 113,
+      "path": "records/lunara-variations/04d2add352e78d40d0ba4ba2a67c921996cf24259df872b0d740f5777301e781.json",
+      "bytes": 679,
+      "sha256": "04d2add352e78d40d0ba4ba2a67c921996cf24259df872b0d740f5777301e781"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-114",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 114,
+      "path": "records/lunara-variations/badca8cf595bede3b31e808bc1abc2105cdc422d8445a73da2d44addd9a930ee.json",
+      "bytes": 739,
+      "sha256": "badca8cf595bede3b31e808bc1abc2105cdc422d8445a73da2d44addd9a930ee"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-115",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 115,
+      "path": "records/lunara-variations/6a5a0d100f8429e99612ec4cf9d54320607b0f8ad02a856f0ed44b95f05b4046.json",
+      "bytes": 714,
+      "sha256": "6a5a0d100f8429e99612ec4cf9d54320607b0f8ad02a856f0ed44b95f05b4046"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-116",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 116,
+      "path": "records/lunara-variations/78053433cc0442e52102bbc2f6364acc96f2957186533e6f929384f8ffd6b71d.json",
+      "bytes": 718,
+      "sha256": "78053433cc0442e52102bbc2f6364acc96f2957186533e6f929384f8ffd6b71d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-117",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 117,
+      "path": "records/lunara-variations/df31ae9ec9cfbc542d3faabaf1af1d9dc0138c65af40c16c7088a67f3dda1348.json",
+      "bytes": 693,
+      "sha256": "df31ae9ec9cfbc542d3faabaf1af1d9dc0138c65af40c16c7088a67f3dda1348"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-118",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 118,
+      "path": "records/lunara-variations/bc213f7ff2e23bbf11c824e073827f65cc8f55bcf09cda84050dcfdc48e0c6a8.json",
+      "bytes": 716,
+      "sha256": "bc213f7ff2e23bbf11c824e073827f65cc8f55bcf09cda84050dcfdc48e0c6a8"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-119",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 119,
+      "path": "records/lunara-variations/22e4c94351263f6517d5eb101d0a9f8887a17957eca3b2a40f464123df71a7fc.json",
+      "bytes": 728,
+      "sha256": "22e4c94351263f6517d5eb101d0a9f8887a17957eca3b2a40f464123df71a7fc"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-120",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 120,
+      "path": "records/lunara-variations/4d2c9dfe36be90faa0c7fdd32e3c747a15bba47e5c19f8ef056e611125f7d525.json",
+      "bytes": 708,
+      "sha256": "4d2c9dfe36be90faa0c7fdd32e3c747a15bba47e5c19f8ef056e611125f7d525"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-121",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 121,
+      "path": "records/lunara-variations/ae2aff0a03b7b17f5103cdcae1ea2f081cf225bfb1e8ecab78c103fc2d2b6019.json",
+      "bytes": 714,
+      "sha256": "ae2aff0a03b7b17f5103cdcae1ea2f081cf225bfb1e8ecab78c103fc2d2b6019"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-122",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 122,
+      "path": "records/lunara-variations/2d2ea69c2d801052a3166b3c17d6fef59e21b6d117bfd4431d7c69b7a6bd9f69.json",
+      "bytes": 714,
+      "sha256": "2d2ea69c2d801052a3166b3c17d6fef59e21b6d117bfd4431d7c69b7a6bd9f69"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-123",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 123,
+      "path": "records/lunara-variations/406184ff65ac8efb836e40303a0d6e76971e8e0f3fafcd92962ca3e677150311.json",
+      "bytes": 707,
+      "sha256": "406184ff65ac8efb836e40303a0d6e76971e8e0f3fafcd92962ca3e677150311"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-124",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 124,
+      "path": "records/lunara-variations/4fecab56ffd4d874204bedc7d15b84d191fdff057c8a7edfe10391b07ba69407.json",
+      "bytes": 739,
+      "sha256": "4fecab56ffd4d874204bedc7d15b84d191fdff057c8a7edfe10391b07ba69407"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-125",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 125,
+      "path": "records/lunara-variations/e0735af6603a4aa4fee2322d9bc0af29e9474977f1c31964e18b99ec389b8d67.json",
+      "bytes": 716,
+      "sha256": "e0735af6603a4aa4fee2322d9bc0af29e9474977f1c31964e18b99ec389b8d67"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-126",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 126,
+      "path": "records/lunara-variations/c2688545fabddf73faa312080367d5a31cc99d18838d1ff229ce1e35bfb34c0e.json",
+      "bytes": 673,
+      "sha256": "c2688545fabddf73faa312080367d5a31cc99d18838d1ff229ce1e35bfb34c0e"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-127",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 127,
+      "path": "records/lunara-variations/55b88db957f2e9a121aa3081f4106c7edbba22c382ba17c42cd2aee0734c3302.json",
+      "bytes": 692,
+      "sha256": "55b88db957f2e9a121aa3081f4106c7edbba22c382ba17c42cd2aee0734c3302"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-128",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 128,
+      "path": "records/lunara-variations/577380478742786b9b64923af3d9669837610d0bca29bfc9bbbc166d9636cb3f.json",
+      "bytes": 707,
+      "sha256": "577380478742786b9b64923af3d9669837610d0bca29bfc9bbbc166d9636cb3f"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-129",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 129,
+      "path": "records/lunara-variations/6977e312e53da97196450614e8564066743fbf6de332a25bc1f5032c0ecdcfa4.json",
+      "bytes": 707,
+      "sha256": "6977e312e53da97196450614e8564066743fbf6de332a25bc1f5032c0ecdcfa4"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-130",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 130,
+      "path": "records/lunara-variations/a35dbe10b145eef1c2669128d7e909c3e47e5ed1dafd99b8bee716f96d07ecd5.json",
+      "bytes": 692,
+      "sha256": "a35dbe10b145eef1c2669128d7e909c3e47e5ed1dafd99b8bee716f96d07ecd5"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-131",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 131,
+      "path": "records/lunara-variations/8e70726ca178dd1fe83598f04df276b9f54d59828e66177b1ebb700032ec0467.json",
+      "bytes": 686,
+      "sha256": "8e70726ca178dd1fe83598f04df276b9f54d59828e66177b1ebb700032ec0467"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-132",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 132,
+      "path": "records/lunara-variations/86c6b16d7a4f56b8a16c055984ff84afe843f9db5082182d76cd56837e0cf56c.json",
+      "bytes": 682,
+      "sha256": "86c6b16d7a4f56b8a16c055984ff84afe843f9db5082182d76cd56837e0cf56c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-133",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 133,
+      "path": "records/lunara-variations/d255441221f7f0f2920cdbfc65bc69463e53047483ec251c7825caca8205ec87.json",
+      "bytes": 682,
+      "sha256": "d255441221f7f0f2920cdbfc65bc69463e53047483ec251c7825caca8205ec87"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-134",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 134,
+      "path": "records/lunara-variations/170b3b8b76224e8cb2bf3bb6745ecdb72f78f2ae50480416a72a175f2b102ce8.json",
+      "bytes": 706,
+      "sha256": "170b3b8b76224e8cb2bf3bb6745ecdb72f78f2ae50480416a72a175f2b102ce8"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-135",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 135,
+      "path": "records/lunara-variations/6b0367b3874a7fd57940411f73382eba1bfc13e48a84515938faae9a05b4b3de.json",
+      "bytes": 789,
+      "sha256": "6b0367b3874a7fd57940411f73382eba1bfc13e48a84515938faae9a05b4b3de"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-136",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 136,
+      "path": "records/lunara-variations/f5a7091cd5b5f4af8085755f2b7bf172f2c3403e5c466eb268a3e1e47af1a4e3.json",
+      "bytes": 686,
+      "sha256": "f5a7091cd5b5f4af8085755f2b7bf172f2c3403e5c466eb268a3e1e47af1a4e3"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-137",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 137,
+      "path": "records/lunara-variations/b645dc52c2b63b72fbe8af1c65c529a7d27946eb15d25dbd2fbf9ca83b6f9bff.json",
+      "bytes": 706,
+      "sha256": "b645dc52c2b63b72fbe8af1c65c529a7d27946eb15d25dbd2fbf9ca83b6f9bff"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-138",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 138,
+      "path": "records/lunara-variations/20e58fcd40b57138d391344190a3442af2926f714d845ec07293105dabb7711d.json",
+      "bytes": 681,
+      "sha256": "20e58fcd40b57138d391344190a3442af2926f714d845ec07293105dabb7711d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-139",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 139,
+      "path": "records/lunara-variations/91de2003d11bc2e91ccfe8eec9856a576803c92ff1828845d591fbdf6406b55d.json",
+      "bytes": 748,
+      "sha256": "91de2003d11bc2e91ccfe8eec9856a576803c92ff1828845d591fbdf6406b55d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-140",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 140,
+      "path": "records/lunara-variations/9f8d944c7c293d185dfcb31d3a29bbb025213f215b18ea0828a5b740ab7d62ec.json",
+      "bytes": 698,
+      "sha256": "9f8d944c7c293d185dfcb31d3a29bbb025213f215b18ea0828a5b740ab7d62ec"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-141",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 141,
+      "path": "records/lunara-variations/4a314562c82a4f58525d54f99772188e66d012f57dfbe506bbbe95a62935618d.json",
+      "bytes": 704,
+      "sha256": "4a314562c82a4f58525d54f99772188e66d012f57dfbe506bbbe95a62935618d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-142",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 142,
+      "path": "records/lunara-variations/6489cdbab2a077e494c37efdbc30d12c3d8165bb8d91d56467d6cddbb23d07c6.json",
+      "bytes": 709,
+      "sha256": "6489cdbab2a077e494c37efdbc30d12c3d8165bb8d91d56467d6cddbb23d07c6"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-143",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 143,
+      "path": "records/lunara-variations/e6fee72ac0e00e1cac03fcd4eb9c2c4fffd919a96259c2cd50c303ce5bfe2945.json",
+      "bytes": 729,
+      "sha256": "e6fee72ac0e00e1cac03fcd4eb9c2c4fffd919a96259c2cd50c303ce5bfe2945"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-144",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 144,
+      "path": "records/lunara-variations/b838eff1ca4f4171236d2df3cf3c1542871b6418195a5e06e58372ddcc9332e4.json",
+      "bytes": 685,
+      "sha256": "b838eff1ca4f4171236d2df3cf3c1542871b6418195a5e06e58372ddcc9332e4"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-145",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 145,
+      "path": "records/lunara-variations/e4fddb4f96fe06ff02777ae54b2151884ce1d88e7dcde424e45159e2fe558799.json",
+      "bytes": 709,
+      "sha256": "e4fddb4f96fe06ff02777ae54b2151884ce1d88e7dcde424e45159e2fe558799"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-146",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 146,
+      "path": "records/lunara-variations/f2f5565cfa8a967b3db87aa3f51cc457975e973c4fb66f05d2755cedb5f6db30.json",
+      "bytes": 704,
+      "sha256": "f2f5565cfa8a967b3db87aa3f51cc457975e973c4fb66f05d2755cedb5f6db30"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-147",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 147,
+      "path": "records/lunara-variations/d317605c6b2f00f89190cebc17003fd58a3e96dbe25187590cbe09560dc6f05d.json",
+      "bytes": 685,
+      "sha256": "d317605c6b2f00f89190cebc17003fd58a3e96dbe25187590cbe09560dc6f05d"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-148",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 148,
+      "path": "records/lunara-variations/046038c56b020a130aabc669cdce25976c2b04c73261ac7ade9a087b3623fb76.json",
+      "bytes": 685,
+      "sha256": "046038c56b020a130aabc669cdce25976c2b04c73261ac7ade9a087b3623fb76"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-149",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 149,
+      "path": "records/lunara-variations/992d2098c5558aab7de24bc7a0e4f44b3333122b714814b931b52f39eaca806c.json",
+      "bytes": 686,
+      "sha256": "992d2098c5558aab7de24bc7a0e4f44b3333122b714814b931b52f39eaca806c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-150",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 150,
+      "path": "records/lunara-variations/010a0a787e540208508e43c9d968f00b346d9b7105e0363b24b4419191d3ae76.json",
+      "bytes": 726,
+      "sha256": "010a0a787e540208508e43c9d968f00b346d9b7105e0363b24b4419191d3ae76"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-151",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 151,
+      "path": "records/lunara-variations/06ad2c2df04d703f59e1029869c6f563734bc60f44a401a8792076e1ab00ca52.json",
+      "bytes": 731,
+      "sha256": "06ad2c2df04d703f59e1029869c6f563734bc60f44a401a8792076e1ab00ca52"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-152",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 152,
+      "path": "records/lunara-variations/234a048f76f3027a7b8023ab981965247cd31b6a0c1199b315e623b4f2f514ee.json",
+      "bytes": 684,
+      "sha256": "234a048f76f3027a7b8023ab981965247cd31b6a0c1199b315e623b4f2f514ee"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-153",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 153,
+      "path": "records/lunara-variations/f7132775331fd501a97cd6a0ba701e61ddcd10c049631af81938875a6d5b54e4.json",
+      "bytes": 731,
+      "sha256": "f7132775331fd501a97cd6a0ba701e61ddcd10c049631af81938875a6d5b54e4"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-154",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 154,
+      "path": "records/lunara-variations/7205fbe5568f0bc43784dd18f2f93e7d6dcda638fa6cff555920885a51133801.json",
+      "bytes": 750,
+      "sha256": "7205fbe5568f0bc43784dd18f2f93e7d6dcda638fa6cff555920885a51133801"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-155",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 155,
+      "path": "records/lunara-variations/3b974f9043c63165e165b58fcfcc8783917f1472739f4845628ce2acd884e5ad.json",
+      "bytes": 734,
+      "sha256": "3b974f9043c63165e165b58fcfcc8783917f1472739f4845628ce2acd884e5ad"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-156",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 156,
+      "path": "records/lunara-variations/ebcbad76996afa7c293af6a9feda0b41f15501530fa751ee7259e54cd331dafd.json",
+      "bytes": 734,
+      "sha256": "ebcbad76996afa7c293af6a9feda0b41f15501530fa751ee7259e54cd331dafd"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-157",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 157,
+      "path": "records/lunara-variations/d4538901dbed6be3c3aae9ac52b92baa0f0224dc9809b11c28ba384bf77d9b13.json",
+      "bytes": 747,
+      "sha256": "d4538901dbed6be3c3aae9ac52b92baa0f0224dc9809b11c28ba384bf77d9b13"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-158",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 158,
+      "path": "records/lunara-variations/8c9a5bde2fc2c03f3ad9c993a21a51086d9203cd2e3475b9f4cb48a128805e4c.json",
+      "bytes": 726,
+      "sha256": "8c9a5bde2fc2c03f3ad9c993a21a51086d9203cd2e3475b9f4cb48a128805e4c"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-159",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 159,
+      "path": "records/lunara-variations/82ceb11157bc20c2e5c74cb0da1fdd973a34d525d5a87905db39b6156907341a.json",
+      "bytes": 750,
+      "sha256": "82ceb11157bc20c2e5c74cb0da1fdd973a34d525d5a87905db39b6156907341a"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-160",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 160,
+      "path": "records/lunara-variations/9b80bae333225979ae4f1135ac4ca5f82ed1ec752424d1eb471bd8a2a5be8831.json",
+      "bytes": 734,
+      "sha256": "9b80bae333225979ae4f1135ac4ca5f82ed1ec752424d1eb471bd8a2a5be8831"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-161",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 161,
+      "path": "records/lunara-variations/7863e2553180505bc17feecf59b2ac340c43f02331abe795429fc9ae2e7a4e94.json",
+      "bytes": 666,
+      "sha256": "7863e2553180505bc17feecf59b2ac340c43f02331abe795429fc9ae2e7a4e94"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-162",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 162,
+      "path": "records/lunara-variations/238a9e7d5bd6ef5d95a0935c85c3eeebbe94f9213a51c8de539809bfc45180a5.json",
+      "bytes": 725,
+      "sha256": "238a9e7d5bd6ef5d95a0935c85c3eeebbe94f9213a51c8de539809bfc45180a5"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-163",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 163,
+      "path": "records/lunara-variations/ee2b30fbfed013e4c4c750c22be6958fdf1b4ef675a7dd1fb2cc86937c8b2429.json",
+      "bytes": 720,
+      "sha256": "ee2b30fbfed013e4c4c750c22be6958fdf1b4ef675a7dd1fb2cc86937c8b2429"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-164",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 164,
+      "path": "records/lunara-variations/6ce196b98344bfe961e70419b82cdab462cd867e2aa4d9535029c54008db8dc4.json",
+      "bytes": 711,
+      "sha256": "6ce196b98344bfe961e70419b82cdab462cd867e2aa4d9535029c54008db8dc4"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-165",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 165,
+      "path": "records/lunara-variations/25fb0f8d15be0d030fc94eea9797321c1e4a2bb59bdefc4ef61c292ddd416052.json",
+      "bytes": 705,
+      "sha256": "25fb0f8d15be0d030fc94eea9797321c1e4a2bb59bdefc4ef61c292ddd416052"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-166",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 166,
+      "path": "records/lunara-variations/c3b8fe1758da9321c03bc6b1a4141ff8c449d0685adfe3a44c9be0aa2a320987.json",
+      "bytes": 726,
+      "sha256": "c3b8fe1758da9321c03bc6b1a4141ff8c449d0685adfe3a44c9be0aa2a320987"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "0-167",
+      "source_parquet": "data/train-00000-of-00017.parquet",
+      "source_row": 167,
+      "path": "records/lunara-variations/c75e6b568796d02407e7a12475182690a527c6b622a87fe431026c956a08a796.json",
+      "bytes": 705,
+      "sha256": "c75e6b568796d02407e7a12475182690a527c6b622a87fe431026c956a08a796"
+    },
+    {
+      "source": "lunara-variations",
+      "source_record_id": "1-0",
+      "source_parquet": "data/train-00001-of-00017.parquet",
+      "source_row": 0,
+      "path": "records/lunara-variations/91ddd7dab731aede1fd9945446c0ebe2a6028be3fb9106da56a65302eefbc3a3.json",
+      "bytes": 716,
+      "sha256": "91ddd7dab731aede1fd9945446c0ebe2a6028be3fb9106da56a65302eefbc3a3"
+    }
+  ],
+  "tables": [
+    {
+      "source": "lunara",
+      "repo": "moonworks/lunara-aesthetic",
+      "revision": "851305085843a2b2d96ea0d44904bc54a670c5f4",
+      "path": "data/train-00000-of-00006.parquet",
+      "source_object_bytes": 494333277,
+      "publisher_lfs_sha256": "d7d4504e08b8baf2a6ff594d2dc4f3278d0748f6977b2b32ef4258d64c49454d",
+      "whole_source_parquet_sha256_verified": false,
+      "source_rows": 334,
+      "selected_record_rows": 1,
+      "selected_row_groups": [
+        0
+      ],
+      "projected_columns": [
+        "image.path",
+        "prompt",
+        "region",
+        "category",
+        "topic"
+      ],
+      "image_byte_columns_requested": [],
+      "range_directory": "ranges/d7d4504e08b8baf2a6ff594d2dc4f3278d0748f6977b2b32ef4258d64c49454d",
+      "ranges": [
+        {
+          "start": 0,
+          "end": 3,
+          "bytes": 4,
+          "kind": "file_header",
+          "column": null,
+          "path": "0-3.bin",
+          "sha256": "fbc62d3b511368ee275ddc74117d8689b430e1427220e25d30816201d89ca7b6"
+        },
+        {
+          "start": 494333269,
+          "end": 494333276,
+          "bytes": 8,
+          "kind": "footer_length_and_magic",
+          "column": null,
+          "path": "494333269-494333276.bin",
+          "sha256": "c18422faa9204e768247d492df9ee8461a7331577c0b2915ab63a19a735f0f62"
+        },
+        {
+          "start": 494328434,
+          "end": 494333268,
+          "bytes": 4835,
+          "kind": "file_metadata_footer",
+          "column": null,
+          "path": "494328434-494333268.bin",
+          "sha256": "70b4c9207b635a5a968b411b9c4cee7508b279a6eb605d387b973522953abc50"
+        },
+        {
+          "start": 146609208,
+          "end": 146611420,
+          "bytes": 2213,
+          "kind": "non_image_column",
+          "column": "image.path",
+          "path": "146609208-146611420.bin",
+          "sha256": "7c938720b403121eefd2e4d63d05a2ba85dfa4738f2a6320f58efd8342594f3e"
+        },
+        {
+          "start": 146611421,
+          "end": 146616654,
+          "bytes": 5234,
+          "kind": "non_image_column",
+          "column": "prompt",
+          "path": "146611421-146616654.bin",
+          "sha256": "afb845dd6c3d7835364f877a4a9c9201c9b80bceffd79f21665b2d2d68cd62e9"
+        },
+        {
+          "start": 146616655,
+          "end": 146616838,
+          "bytes": 184,
+          "kind": "non_image_column",
+          "column": "region",
+          "path": "146616655-146616838.bin",
+          "sha256": "9095722cd2a0eff8c5ecc7a928e20c1d7e29a53621b5aea1d4f936208297636c"
+        },
+        {
+          "start": 146616839,
+          "end": 146617141,
+          "bytes": 303,
+          "kind": "non_image_column",
+          "column": "category",
+          "path": "146616839-146617141.bin",
+          "sha256": "635b312179145bf8bf77f40b2e48358cf587ab73f0e838b8fc95e4f1a6c0bf10"
+        },
+        {
+          "start": 146617142,
+          "end": 146617479,
+          "bytes": 338,
+          "kind": "non_image_column",
+          "column": "topic",
+          "path": "146617142-146617479.bin",
+          "sha256": "25cea660cd9f2b123a559e7f103fdeca0dcfbb5452252fa0cab1397f1a6779f0"
+        }
+      ],
+      "metadata_range_bytes": 13119
+    },
+    {
+      "source": "lunara-variations",
+      "repo": "moonworks/lunara-aesthetic-image-variations",
+      "revision": "a56b15cdd5ef3cf236f3afd7badacfdc15d41003",
+      "path": "data/train-00000-of-00017.parquet",
+      "source_object_bytes": 53521460,
+      "publisher_lfs_sha256": "3d344e3c5898fe95efb8abdacb493305eb862a6bf13df9beb8d0409f7fb148c1",
+      "whole_source_parquet_sha256_verified": false,
+      "source_rows": 168,
+      "selected_record_rows": 168,
+      "selected_row_groups": [
+        0,
+        1
+      ],
+      "projected_columns": [
+        "original_image.path",
+        "variant_image.path",
+        "semantic_category_changes",
+        "base_prompt",
+        "variation_prompt",
+        "variation_set",
+        "prompt_topic"
+      ],
+      "image_byte_columns_requested": [],
+      "range_directory": "ranges/3d344e3c5898fe95efb8abdacb493305eb862a6bf13df9beb8d0409f7fb148c1",
+      "ranges": [
+        {
+          "start": 0,
+          "end": 3,
+          "bytes": 4,
+          "kind": "file_header",
+          "column": null,
+          "path": "0-3.bin",
+          "sha256": "fbc62d3b511368ee275ddc74117d8689b430e1427220e25d30816201d89ca7b6"
+        },
+        {
+          "start": 53521452,
+          "end": 53521459,
+          "bytes": 8,
+          "kind": "footer_length_and_magic",
+          "column": null,
+          "path": "53521452-53521459.bin",
+          "sha256": "96321a1a8ff644bfa1de954c9aff85bdf91e2f207674106524937dc88ea51db2"
+        },
+        {
+          "start": 53515753,
+          "end": 53521451,
+          "bytes": 5699,
+          "kind": "file_metadata_footer",
+          "column": null,
+          "path": "53515753-53521451.bin",
+          "sha256": "28f8a2de83712411a46da418f7ae2c067592847b98ce8b02a0440f47a0308971"
+        },
+        {
+          "start": 5102226,
+          "end": 5103221,
+          "bytes": 996,
+          "kind": "non_image_column",
+          "column": "original_image.path",
+          "path": "5102226-5103221.bin",
+          "sha256": "4980b852b821ec8111d6b8df49118992d19e98434ab8e60f31eeea97940b548f"
+        },
+        {
+          "start": 27100287,
+          "end": 27107213,
+          "bytes": 6927,
+          "kind": "non_image_column",
+          "column": "variant_image.path",
+          "path": "27100287-27107213.bin",
+          "sha256": "f827415c3e07fa6146d0428b5873e02d0023f972380344b848028c45608bff9e"
+        },
+        {
+          "start": 27107214,
+          "end": 27107575,
+          "bytes": 362,
+          "kind": "non_image_column",
+          "column": "semantic_category_changes.list.element",
+          "path": "27107214-27107575.bin",
+          "sha256": "b9bf4da74667c3ec6620bf6dad5a476d3cb6b0da8df82fb8d42f322c97027cc6"
+        },
+        {
+          "start": 27107576,
+          "end": 27108790,
+          "bytes": 1215,
+          "kind": "non_image_column",
+          "column": "base_prompt",
+          "path": "27107576-27108790.bin",
+          "sha256": "39c0fbd4cacfbcc5230fffbc65514fdf999b9b613e16ce2388fdd3ae2d928204"
+        },
+        {
+          "start": 27108791,
+          "end": 27111866,
+          "bytes": 3076,
+          "kind": "non_image_column",
+          "column": "variation_prompt",
+          "path": "27108791-27111866.bin",
+          "sha256": "603227a89a4d92cba524b7f2bd5f697d25e4916a9173c40c56265e21b3d6d1e1"
+        },
+        {
+          "start": 27111867,
+          "end": 27112009,
+          "bytes": 143,
+          "kind": "non_image_column",
+          "column": "variation_set",
+          "path": "27111867-27112009.bin",
+          "sha256": "5b14143e18084174d59fd898083138fda102b3d867f2f1cbf37d9b376ac904c0"
+        },
+        {
+          "start": 27112010,
+          "end": 27112258,
+          "bytes": 249,
+          "kind": "non_image_column",
+          "column": "prompt_topic",
+          "path": "27112010-27112258.bin",
+          "sha256": "1e335bf6a060d630db1f34e0580423522b5838d9f9a2af1f41befccb3211de4c"
+        },
+        {
+          "start": 33556503,
+          "end": 33557204,
+          "bytes": 702,
+          "kind": "non_image_column",
+          "column": "original_image.path",
+          "path": "33556503-33557204.bin",
+          "sha256": "cb5467c1204c8b9c0f9d77dc7e44d86f55455f02617b7cfccdb3a4ba17262693"
+        },
+        {
+          "start": 53507177,
+          "end": 53511938,
+          "bytes": 4762,
+          "kind": "non_image_column",
+          "column": "variant_image.path",
+          "path": "53507177-53511938.bin",
+          "sha256": "6839f23eedefce3baae80c1e81fdae39425a4c7866bb351a3d18a30926f3d880"
+        },
+        {
+          "start": 53511939,
+          "end": 53512243,
+          "bytes": 305,
+          "kind": "non_image_column",
+          "column": "semantic_category_changes.list.element",
+          "path": "53511939-53512243.bin",
+          "sha256": "960b65e0cd18fb54c5d0464831e6555ee4edd07caa05c86215cc11c5965546d7"
+        },
+        {
+          "start": 53512244,
+          "end": 53513199,
+          "bytes": 956,
+          "kind": "non_image_column",
+          "column": "base_prompt",
+          "path": "53512244-53513199.bin",
+          "sha256": "44aeb5610b16ca2422d3ff22eab81937714a466a334783f2d0b65b695eeee23f"
+        },
+        {
+          "start": 53513200,
+          "end": 53515446,
+          "bytes": 2247,
+          "kind": "non_image_column",
+          "column": "variation_prompt",
+          "path": "53513200-53515446.bin",
+          "sha256": "9abfc7fbbe9fadd86be78b24693e4fc7645948d04ff577b1850666ff24fedb20"
+        },
+        {
+          "start": 53515447,
+          "end": 53515563,
+          "bytes": 117,
+          "kind": "non_image_column",
+          "column": "variation_set",
+          "path": "53515447-53515563.bin",
+          "sha256": "1a72821950ed528d5db94cdb465487b30d4290b00541c55f2ed36b60f86cf973"
+        },
+        {
+          "start": 53515564,
+          "end": 53515752,
+          "bytes": 189,
+          "kind": "non_image_column",
+          "column": "prompt_topic",
+          "path": "53515564-53515752.bin",
+          "sha256": "a21cab847e461faa9a2a4491d782471477a9793738ff48b2ba1acbbad9832094"
+        }
+      ],
+      "metadata_range_bytes": 27957
+    },
+    {
+      "source": "lunara-variations",
+      "repo": "moonworks/lunara-aesthetic-image-variations",
+      "revision": "a56b15cdd5ef3cf236f3afd7badacfdc15d41003",
+      "path": "data/train-00001-of-00017.parquet",
+      "source_object_bytes": 97048256,
+      "publisher_lfs_sha256": "d2d5a1fae4d115aac99e6670891985345c1960df3796f79cb47fe8efa4b06586",
+      "whole_source_parquet_sha256_verified": false,
+      "source_rows": 168,
+      "selected_record_rows": 1,
+      "selected_row_groups": [
+        0
+      ],
+      "projected_columns": [
+        "original_image.path",
+        "variant_image.path",
+        "semantic_category_changes",
+        "base_prompt",
+        "variation_prompt",
+        "variation_set",
+        "prompt_topic"
+      ],
+      "image_byte_columns_requested": [],
+      "range_directory": "ranges/d2d5a1fae4d115aac99e6670891985345c1960df3796f79cb47fe8efa4b06586",
+      "ranges": [
+        {
+          "start": 0,
+          "end": 3,
+          "bytes": 4,
+          "kind": "file_header",
+          "column": null,
+          "path": "0-3.bin",
+          "sha256": "fbc62d3b511368ee275ddc74117d8689b430e1427220e25d30816201d89ca7b6"
+        },
+        {
+          "start": 97048248,
+          "end": 97048255,
+          "bytes": 8,
+          "kind": "footer_length_and_magic",
+          "column": null,
+          "path": "97048248-97048255.bin",
+          "sha256": "a341bb7228770086ef1b70cf77592e55fd526c1bcaf00a5e7fa8c010ec654d4f"
+        },
+        {
+          "start": 97042554,
+          "end": 97048247,
+          "bytes": 5694,
+          "kind": "file_metadata_footer",
+          "column": null,
+          "path": "97042554-97048247.bin",
+          "sha256": "36388168ace79d532dfd395d610c5c7ab4f327d8ff493fb14b167e39b59075ec"
+        },
+        {
+          "start": 20348946,
+          "end": 20350008,
+          "bytes": 1063,
+          "kind": "non_image_column",
+          "column": "original_image.path",
+          "path": "20348946-20350008.bin",
+          "sha256": "79ebd5ad17a924fa6bdfc1acb2bdd6da15e7a1df47ce79f9104d22743d0789fd"
+        },
+        {
+          "start": 57665412,
+          "end": 57672294,
+          "bytes": 6883,
+          "kind": "non_image_column",
+          "column": "variant_image.path",
+          "path": "57665412-57672294.bin",
+          "sha256": "5336bb6eccd740598a4da44ce03fd947c3bb92ca0dd67e5402bdd024c20f006c"
+        },
+        {
+          "start": 57672295,
+          "end": 57672650,
+          "bytes": 356,
+          "kind": "non_image_column",
+          "column": "semantic_category_changes.list.element",
+          "path": "57672295-57672650.bin",
+          "sha256": "d8bf1566559ed3e0dd14f78f98835116bf51dd19d571b92956a512d3a863aa18"
+        },
+        {
+          "start": 57672651,
+          "end": 57673915,
+          "bytes": 1265,
+          "kind": "non_image_column",
+          "column": "base_prompt",
+          "path": "57672651-57673915.bin",
+          "sha256": "a9a2d7385f84b43f505b473d874646364e22977ac1cd4154a961879f08a822f7"
+        },
+        {
+          "start": 57673916,
+          "end": 57677177,
+          "bytes": 3262,
+          "kind": "non_image_column",
+          "column": "variation_prompt",
+          "path": "57673916-57677177.bin",
+          "sha256": "4691da731fbdc3f70d350a0db6ccef95581e949d2acc9a96cb54d809465d54ae"
+        },
+        {
+          "start": 57677178,
+          "end": 57677335,
+          "bytes": 158,
+          "kind": "non_image_column",
+          "column": "variation_set",
+          "path": "57677178-57677335.bin",
+          "sha256": "e16896b5d1b3beb586f1cc482343067f98bfbef1c8e55b7feb86ae504277555b"
+        },
+        {
+          "start": 57677336,
+          "end": 57677620,
+          "bytes": 285,
+          "kind": "non_image_column",
+          "column": "prompt_topic",
+          "path": "57677336-57677620.bin",
+          "sha256": "b2da9737215c9e5ca09ed124f2551183a2cbc10b0c3ed5335a87940b24b26960"
+        }
+      ],
+      "metadata_range_bytes": 18978
+    }
+  ],
+  "selected_archived_record_hashes_all_matched": true,
+  "image_byte_columns_requested": [],
+  "whole_parquet_files_downloaded": 0,
+  "raw_material_counters_advanced": false
+}
