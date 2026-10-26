@@ -7,7 +7,8 @@
   "upload_host": "uploads.github.com",
   "observed_error": {
     "status": 401,
-    "message": "Bad credentials"
+    "message": "Bad credentials",
+    "cause": "Undetermined; ordinary API/Git writes work. No repeated upload attempt has been made."
   },
   "connected_github": {
     "account": "jianbaorui07-dot",
@@ -34,7 +35,7 @@
     "retain_existing_files_on_corruption": true,
     "resume_completed_upload_without_reupload": true,
     "pause_collection_until_review": true,
-    "tests_passed": 11
+    "tests_passed": 18
   },
   "next_after_review": [
     "Check current environment credential readiness without displaying values",
@@ -46,5 +47,13 @@
   "material_snapshot": {
     "packages": 50,
     "files": 46503
+  },
+  "last_checked_at": "2026-10-26T08:06:19.398097+00:00",
+  "verified_environment_id": "ccarenv_b64_Y2NhcmVudl83NzdkMzliNjY2ZjA4MTkxYmIyOGY0MWIyYTI5N2M4Nw",
+  "settings_ui": {
+    "environment_display_name": null,
+    "verified_settings_url": null,
+    "verified_field_label": null,
+    "reason": "The supported runtime tools return an environment ID and readiness only; they do not expose a configuration page, field labels, or a review-submission action."
   }
 }

@@ -1,0 +1,213 @@
+{
+  "checked_at": "2026-10-26T08:05:15.495405+00:00",
+  "scope": "Additional aesthetic, human-preference and poster-layout sources requested by user.",
+  "not_imported_counts": true,
+  "raw_material_download_job_started": false,
+  "new_raw_files_added": 0,
+  "existing_verified_github_files": 46503,
+  "existing_pending_cloud_files": 44998,
+  "priority_sources": [
+    {
+      "repo": "ymhao/HPDv2",
+      "url": "https://huggingface.co/datasets/ymhao/HPDv2",
+      "revision": "bb0f2563e451e11c3f376b2ba93615db00e042e1",
+      "dataset_card_license": "apache-2.0",
+      "license_evidence": "The HPDv2 dataset is available under the [Apache license 2.0](https://www.apache.org/licenses/LICENSE-2.0.html).",
+      "published_source_bytes": 35581621179,
+      "published_file_count": 57,
+      "priority": 1,
+      "kind": "human_preference",
+      "published_scale": {
+        "preference_choices_approx": 798000,
+        "images_approx": 430000
+      },
+      "scope": "Official preference labels and corresponding images; retain train/test and generator/source relationships.",
+      "overlap": "HPDv3 reuses a curated HPDv2 subset; track provenance before combining.",
+      "required_adapter_work": [
+        "Bounded streaming TAR ingestion; existing hf_assets adapter must not load multi-GB archives into memory."
+      ],
+      "status": "source_qualified_not_collected",
+      "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance."
+    },
+    {
+      "repo": "Junjun2333/HPDv3-PlusPlus",
+      "url": "https://huggingface.co/datasets/Junjun2333/HPDv3-PlusPlus",
+      "revision": "f129a32b58b0143bd3f9d9a7ed45110b9bfa7923",
+      "dataset_card_license": "apache-2.0",
+      "license_evidence": null,
+      "published_source_bytes": 287543046338,
+      "published_file_count": 66,
+      "priority": 2,
+      "kind": "human_aesthetic_and_text_following_preference",
+      "published_scale": {
+        "ready_split_pair_counts": {
+          "train_aes": 100463,
+          "train_tf": 90908,
+          "test_aes": 5720,
+          "test_tf": 4465
+        },
+        "ready_split_pair_count_sum": 201556,
+        "publisher_summary_approx": 212000,
+        "summary_vs_table_count": "Unresolved until actual selected files are parsed; do not treat these two figures as identical."
+      },
+      "scope": "Only train/train_aes.json, train/train_tf.json, test/test_aes.json, test/test_tf.json and referenced images.",
+      "overlap": "Exclude unlabeled rollout data and stage1_ref references to HPDv3 from new independent preference counts.",
+      "required_adapter_work": [
+        "Selective bounded TAR ingestion for referenced images; preserve preferred path1 convention."
+      ],
+      "status": "source_qualified_not_collected",
+      "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance."
+    },
+    {
+      "repo": "MizzenAI/HPDv3",
+      "url": "https://huggingface.co/datasets/MizzenAI/HPDv3",
+      "revision": "5ac4b5b5f2ef42c4613dec612473170b131552db",
+      "dataset_card_license": "mit",
+      "license_evidence": null,
+      "published_source_bytes": 140803323553,
+      "published_file_count": 35,
+      "priority": 3,
+      "kind": "human_preference",
+      "published_scale": {
+        "text_image_pairs_approx": 1080000,
+        "pairwise_annotations_approx": 1170000
+      },
+      "scope": "Prioritize new HPDv3 annotations; retain choice distributions, confidence, model labels and official splits.",
+      "overlap": "Contains curated HPDv2, plus separate ImageReward/Pick-a-Pic references. all.json and train.json overlap; do not sum them.",
+      "required_adapter_work": [
+        "Multipart compressed TAR reader with bounded buffers; retain prior source identities during deduplication."
+      ],
+      "status": "source_qualified_not_collected",
+      "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance."
+    },
+    {
+      "repo": "omron-sinicx/scipostlayout_v2",
+      "url": "https://huggingface.co/datasets/omron-sinicx/scipostlayout_v2",
+      "revision": "67808fc99dd97a146023fb4ff00b27e9a8dd0468",
+      "dataset_card_license": "cc-by-4.0",
+      "license_evidence": null,
+      "published_source_bytes": 32155135062,
+      "published_file_count": 3,
+      "priority": 4,
+      "kind": "scientific_poster_layout",
+      "published_scale": {
+        "posters_paper_report": 7855,
+        "count_scope": "Paper-reported scale; actual v2 archive count remains unverified."
+      },
+      "scope": "Poster images, manual layout labels and original dev/test relationships.",
+      "overlap": "Check scientific paper/poster identifiers and byte/pixel duplicates against existing layout sources.",
+      "required_adapter_work": [
+        "Inspect ZIP Range support and member structure before selecting a bounded subset."
+      ],
+      "status": "source_qualified_not_collected",
+      "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance."
+    },
+    {
+      "repo": "lica-world/GDB",
+      "url": "https://huggingface.co/datasets/lica-world/GDB",
+      "revision": "f4c0d96a25d0cbaab844bba07ea81035ff6b51e8",
+      "dataset_card_license": "apache-2.0",
+      "license_evidence": null,
+      "published_source_bytes": 17037901988,
+      "published_file_count": 63,
+      "priority": 5,
+      "kind": "derived_evaluation_tasks",
+      "published_scale": {
+        "benchmark_task_sets": 40,
+        "underlying_existing_lica_designs": 1148
+      },
+      "scope": "Useful task/ground-truth metadata for existing designs; preserve design IDs.",
+      "overlap": "Built on the existing 1,148 LICA layouts. Count new task records separately; do not count them as new independent designs.",
+      "required_adapter_work": [
+        "Parquet schema mapping and LICA ID linkage; keep image deduplication enabled."
+      ],
+      "status": "source_qualified_not_collected",
+      "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance."
+    }
+  ],
+  "held_sources": [
+    {
+      "repo": "creative-graphic-design/GenPoster100K",
+      "url": "https://huggingface.co/datasets/creative-graphic-design/GenPoster100K",
+      "revision": "36bb6785b90788d624987bbe6f1e379479890db5",
+      "dataset_card_license": "cc-by-nc-4.0",
+      "license_evidence": "- Dataset card license: `cc-by-nc-4.0`\n- Source disclaimer indicates use is intended for academic purposes, and commercial use may require prior permission from the copyright owner (Freepik): https://www.freepik.com/\n\nAlways verify license compatibility with your intended use before redistribution or deployment.",
+      "published_source_bytes": 487756251751,
+      "published_file_count": 4098,
+      "status": "reference_or_license_review_only",
+      "reason": "CC-BY-NC-4.0 and an academic-use disclaimer; no expansion beyond the existing license constraints."
+    },
+    {
+      "repo": "creative-graphic-design/PosterRewardBench",
+      "url": "https://huggingface.co/datasets/creative-graphic-design/PosterRewardBench",
+      "revision": "b1ba0cf0055942d069bac433108ffcee0eab13b2",
+      "dataset_card_license": "unknown",
+      "license_evidence": "The original model card is marked Apache-2.0, but a dataset-specific license for PosterRewardBench contents was not found in the source repository at the time this loader was created. This dataset card therefore marks the dataset content license as `unknown`.",
+      "published_source_bytes": 2498469483,
+      "published_file_count": 54,
+      "status": "reference_or_license_review_only",
+      "reason": "Model Apache-2.0 license does not establish a dataset content license; dataset card explicitly says unknown."
+    },
+    {
+      "repo": "creative-graphic-design/PosterIQ",
+      "url": "https://huggingface.co/datasets/creative-graphic-design/PosterIQ",
+      "revision": "02bddb802658cb952d693d289af230644401bb26",
+      "dataset_card_license": "other",
+      "license_evidence": "The upstream Hugging Face dataset card declares `non-commercial-research-license` with `license: other`. The upstream `LICENSE` file is empty at the time this loader was created, so users should consult the original dataset page and repository before redistribution or commercial use.",
+      "published_source_bytes": 4912799252,
+      "published_file_count": 116,
+      "status": "reference_or_license_review_only",
+      "reason": "Non-commercial research terms; dataset-specific license text requires verification."
+    },
+    {
+      "repo": "creative-graphic-design/AesEvalBench",
+      "url": "https://huggingface.co/datasets/creative-graphic-design/AesEvalBench",
+      "revision": "f8b493a35f5778148f3902a4df090b8b12d7963c",
+      "dataset_card_license": "unknown",
+      "license_evidence": "The source repository did not declare a license at the time this dataset loader was added, so the dataset license is marked as `unknown`.",
+      "published_source_bytes": 1978523400,
+      "published_file_count": 6,
+      "status": "reference_or_license_review_only",
+      "reason": "Source does not declare a dataset license; do not infer rights from its loader."
+    }
+  ],
+  "loop_plan": {
+    "state": "prepared_blocked_on_archive_authentication",
+    "max_concurrent_collectors": 1,
+    "target_round_minutes": 10,
+    "target_source_slice_minutes": 2,
+    "max_pending_archive_bytes": 8589934592,
+    "min_free_disk_bytes": 6442450944,
+    "steps": [
+      "Select a source with verified access, license, source revision and explicit split.",
+      "Check actual collector PID, archive budget and disk reserve before new downloads.",
+      "Collect one bounded source slice; stream large archives rather than loading them whole.",
+      "Validate schema and image/annotation joins; preserve official votes, null fields and train/test provenance.",
+      "Deduplicate exact file/pixel content, retaining all distinct preference/instruction relationships.",
+      "Upload raw packages to the same-repository Releases, read bytes back and verify SHA-256.",
+      "Only then promote formal catalogs/checkpoints and start the next slice."
+    ],
+    "stop_conditions": [
+      "Authentication failure without new readiness evidence",
+      "Pending archive budget reached",
+      "Disk reserve reached",
+      "Source access or data license unresolved"
+    ],
+    "scheduler_or_daemon_created": false
+  },
+  "archive_blocker": {
+    "host": "uploads.github.com",
+    "observed_status": 401,
+    "error": "Bad credentials",
+    "cause": "Undetermined; ordinary API/Git writes work.",
+    "upload_retried": false,
+    "credentials_or_permissions_changed": false,
+    "configuration_tool_gap": "Runtime tools are read-only and expose no configuration-review submission action.",
+    "verified_environment_id": "ccarenv_b64_Y2NhcmVudl83NzdkMzliNjY2ZjA4MTkxYmIyOGY0MWIyYTI5N2M4Nw",
+    "environment_display_name": null,
+    "verified_settings_url": null,
+    "verified_ui_field_label": null,
+    "settings_evidence_limit": "Current tools do not return an environment display name, settings link, or actual UI field names; these cannot be stated as verified.",
+    "needed_capability": "Supported authentication for same-repository Release asset uploads using the existing authorized GitHub connection, followed by one real small-package upload/readback test."
+  }
+}
