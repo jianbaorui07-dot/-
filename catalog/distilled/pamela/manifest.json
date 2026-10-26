@@ -1,0 +1,243 @@
+{
+  "state": "individual_rating_samples_prepared",
+  "input_fingerprint": "d9c03ddbc81723e549f8c7c6dbcfd446207a97c36ba848d85dc5b12f98b614dd",
+  "inputs": {
+    "catalog": "f8a65a2849c946f0ca230750a36ad6baa88bcc514aebd7a55bcc4ddd8a3e89d3",
+    "builder": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "source_revision": "14ebd68d2a2c34367d41020b62ee60b7504725fb",
+    "metadata": {
+      "annotations/pamela_train.json": "2fb4024750c8195a84ac73f74eb0ec29dbc57751af0f825f15cfc6c6c977cd36",
+      "annotations/pamela_val_seen.json": "fede31a3db28f63f7003b4b6b85d2b2677693589c7f75a38c2d758041c03e606",
+      "annotations/pamela_val_unseen.json": "a4fabc9d1d85c7f012f1379848d379421e90c8b54eece96474e92e4751b42a4f",
+      "annotations/pamela_test_seen.json": "81b9f02ecfec2b62ecb2a7ee4a781f8ff9cd14903cb25b3f12d2bebfd7fcddee",
+      "annotations/pamela_test_unseen.json": "2fa7551e76ecddf5b4b24ef085ea3f66067beffa0259369f4d11a1ca233bd304",
+      "README.md": "18dbade00ee63b4e10587002c821529fd6d033b22e5d7f7376d15021af118e3b"
+    }
+  },
+  "source": {
+    "repo": "pamela-dataset/pamela",
+    "revision": "14ebd68d2a2c34367d41020b62ee60b7504725fb",
+    "annotation_origin": "Publisher-released human participant ratings of generated images",
+    "annotation_license": "CC-BY-4.0",
+    "image_license_scope": "CC-BY-4.0 with upstream generator-output conditions retained",
+    "tables": {
+      "train": {
+        "path": "annotations/pamela_train.json",
+        "sha256": "2fb4024750c8195a84ac73f74eb0ec29dbc57751af0f825f15cfc6c6c977cd36",
+        "archive": "pamela-20261025095624-001.tar",
+        "member": "files/2f/2fb4024750c8195a84ac73f74eb0ec29dbc57751af0f825f15cfc6c6c977cd36.json"
+      },
+      "val_seen": {
+        "path": "annotations/pamela_val_seen.json",
+        "sha256": "fede31a3db28f63f7003b4b6b85d2b2677693589c7f75a38c2d758041c03e606",
+        "archive": "pamela-20261025095624-001.tar",
+        "member": "files/fe/fede31a3db28f63f7003b4b6b85d2b2677693589c7f75a38c2d758041c03e606.json"
+      },
+      "val_unseen": {
+        "path": "annotations/pamela_val_unseen.json",
+        "sha256": "a4fabc9d1d85c7f012f1379848d379421e90c8b54eece96474e92e4751b42a4f",
+        "archive": "pamela-20261025095624-001.tar",
+        "member": "files/a4/a4fabc9d1d85c7f012f1379848d379421e90c8b54eece96474e92e4751b42a4f.json"
+      },
+      "test_seen": {
+        "path": "annotations/pamela_test_seen.json",
+        "sha256": "81b9f02ecfec2b62ecb2a7ee4a781f8ff9cd14903cb25b3f12d2bebfd7fcddee",
+        "archive": "pamela-20261025095624-001.tar",
+        "member": "files/81/81b9f02ecfec2b62ecb2a7ee4a781f8ff9cd14903cb25b3f12d2bebfd7fcddee.json"
+      },
+      "test_unseen": {
+        "path": "annotations/pamela_test_unseen.json",
+        "sha256": "2fa7551e76ecddf5b4b24ef085ea3f66067beffa0259369f4d11a1ca233bd304",
+        "archive": "pamela-20261025095624-001.tar",
+        "member": "files/2f/2fa7551e76ecddf5b4b24ef085ea3f66067beffa0259369f4d11a1ca233bd304.json"
+      }
+    }
+  },
+  "publisher_declared_scale": {
+    "ratings": 69904,
+    "images": 5077,
+    "participants": 199
+  },
+  "summary": {
+    "source_rating_rows": 69904,
+    "rating_samples": 69904,
+    "ratings_by_split": {
+      "train": 50222,
+      "val_seen": 6551,
+      "val_unseen": 926,
+      "test_seen": 9735,
+      "test_unseen": 2470
+    },
+    "train_samples": 50222,
+    "held_out_samples": 19682,
+    "images": 5077,
+    "participants": 199,
+    "users_by_split": {
+      "train": 156,
+      "val_seen": 82,
+      "val_unseen": 16,
+      "test_seen": 82,
+      "test_unseen": 27
+    },
+    "images_by_split": {
+      "train": 3554,
+      "val_seen": 609,
+      "val_unseen": 513,
+      "test_seen": 914,
+      "test_unseen": 914
+    },
+    "score_bounds": {
+      "train": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "val_seen": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "val_unseen": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "test_seen": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "test_unseen": {
+        "min": 1.0,
+        "max": 5.0
+      }
+    },
+    "source_protocol_checks": {
+      "val_seen": {
+        "users_absent_from_train": 0,
+        "image_ids_shared_with_train": 0
+      },
+      "test_seen": {
+        "users_absent_from_train": 0,
+        "image_ids_shared_with_train": 0
+      },
+      "val_unseen": {
+        "users_shared_with_train": 0
+      },
+      "test_unseen": {
+        "users_shared_with_train": 0
+      }
+    },
+    "repeated_split_image_participant_observations_retained": 0,
+    "null_style_rating_rows": 43667,
+    "null_style_images": 3100,
+    "art_prompts_retained_as_source_references": 1977,
+    "official_splits_preserved": true,
+    "individual_scores_preserved": true,
+    "demographics_exported": false
+  },
+  "outputs": [
+    {
+      "name": "ratings-train",
+      "logical_path": "ratings-train.jsonl",
+      "rows": 50222,
+      "files": [
+        {
+          "path": "ratings-train.jsonl",
+          "bytes": 9700490,
+          "sha256": "54920bf427a682ef6dee3f6d01c76c30c7666b22b399b540151d17af046fea82"
+        }
+      ]
+    },
+    {
+      "name": "ratings-val_seen",
+      "logical_path": "ratings-val_seen.jsonl",
+      "rows": 6551,
+      "files": [
+        {
+          "path": "ratings-val_seen.jsonl",
+          "bytes": 1278975,
+          "sha256": "3a55ec69c721c555575e423839509fcf48e8bfae6af6994c5c60009768f3c5d7"
+        }
+      ]
+    },
+    {
+      "name": "ratings-val_unseen",
+      "logical_path": "ratings-val_unseen.jsonl",
+      "rows": 926,
+      "files": [
+        {
+          "path": "ratings-val_unseen.jsonl",
+          "bytes": 182231,
+          "sha256": "637cc6b2802853863d1717b37762ffa774ac29d13329fe937c5c5433f5cb533c"
+        }
+      ]
+    },
+    {
+      "name": "ratings-test_seen",
+      "logical_path": "ratings-test_seen.jsonl",
+      "rows": 9735,
+      "files": [
+        {
+          "path": "ratings-test_seen.jsonl",
+          "bytes": 1910267,
+          "sha256": "4c131481893edee7b000a373b764f39954df625e7f9238a3aad3024de36ae627"
+        }
+      ]
+    },
+    {
+      "name": "ratings-test_unseen",
+      "logical_path": "ratings-test_unseen.jsonl",
+      "rows": 2470,
+      "files": [
+        {
+          "path": "ratings-test_unseen.jsonl",
+          "bytes": 488741,
+          "sha256": "1f84bc7c49116f7975229b5117f765db6a8b7e4f0c024f67b29fca20dbc0b05c"
+        }
+      ]
+    },
+    {
+      "name": "images",
+      "logical_path": "images.jsonl",
+      "rows": 5077,
+      "files": [
+        {
+          "path": "images.jsonl",
+          "bytes": 4532676,
+          "sha256": "4bfa32411ff75967344f33c3b3cfd00093e544ed472e8b0799e586b86d82f069"
+        }
+      ]
+    },
+    {
+      "name": "participants",
+      "logical_path": "participants.jsonl",
+      "rows": 199,
+      "files": [
+        {
+          "path": "participants.jsonl",
+          "bytes": 16740,
+          "sha256": "ac7309bf6207db24e3369cfb3db967d5e81a20830d8e0dae20ad14b0b4959250"
+        }
+      ]
+    },
+    {
+      "name": "source_license_notice",
+      "rows": null,
+      "files": [
+        {
+          "path": "SOURCE_LICENSE.txt",
+          "bytes": 904,
+          "sha256": "549f9e8d469f76924c621729db2c39fd9f4bbcbf74a36fee8d97bd3c546f1d7d"
+        }
+      ]
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "limitations": [
+    "One record is one original rating, not a derived pairwise vote or a newly collected annotation.",
+    "Participant IDs remain dataset-local pseudonyms. Demographics are referenced in the original source and not copied into these targets.",
+    "Scores and ordinal labels are preserved without normalization or aggregation into a universal aesthetic target.",
+    "Seen/unseen and train/validation/test source splits are retained; held-out rows are not promoted to training.",
+    "The publisher traces Art prompts to LAPIS, an existing reference-only source. Art prompt text is not copied into training inputs; its original field and content hash remain traceable through each rating row.",
+    "Images are generated content; annotation rights do not remove the source generator-output conditions."
+  ]
+}
