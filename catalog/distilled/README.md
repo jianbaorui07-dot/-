@@ -14,6 +14,8 @@
 
 [AesMMIT 原始指令候选](aesmmit/README.md)另有 27,113 条指令，关联 1,386 个正式图片引用；保留源角色、题型及重复标注，来源未声明划分，因此尚未分配训练／测试集。
 
+[Radix 配色事实](radix-colors/README.md)另有 252 个色阶、3,024 个原值和 4,092 条不透明 sRGB 对比度计算；透明变体、Display-P3 与来源未声明的用途保持独立，不生成审美投票。
+
 - `taste/preferences.jsonl`：21,570 条由原排名导出的严格偏好，保留评委、评价语境、会话及原表行号。它们来自 3,595 个有效排名会话，不能计作同等数量的独立人工投票。
 - `taste/contexts.jsonl`、`assets.jsonl`、`evaluators.jsonl`：通过 ID 关联提示词、原图归档位置和评委；`panels.jsonl` 保留意见分歧，不用多数票覆盖个人偏好。
 - `taste/quarantine.jsonl`：10 组、80 行歧义排名，涉及源提示词 613 的场景碰撞；不推断配对，也不把重复名次当平票。真实平票单独写入 `ties.jsonl`，本快照为 0 条。

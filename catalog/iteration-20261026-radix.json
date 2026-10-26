@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-10-26T12:25:07.690743+00:00",
+  "baseline_main_commit": "e2c0f1abb4d3620824a5b1247e882ac76756b493",
+  "state": "source_color_knowledge_prepared",
+  "manifest": "catalog/distilled/radix-colors/manifest.json",
+  "summary": {
+    "source_files_verified": 7,
+    "named_color_scales": 252,
+    "original_color_steps": 3024,
+    "scales_by_theme": {
+      "light": 124,
+      "dark": 124,
+      "universal_transparency": 4
+    },
+    "scales_by_color_space": {
+      "srgb": 126,
+      "display-p3": 126
+    },
+    "alpha_scales_preserved": 128,
+    "alpha_variant_steps_with_implicit_opaque_alpha": 140,
+    "opaque_srgb_pair_contrast_facts": 4092,
+    "human_preference_labels_created": 0,
+    "new_raw_material_files": 0,
+    "publisher_step_roles_inferred": 0
+  },
+  "validation": "catalog/distillation-audits/radix-validation-20261026.json",
+  "unit_tests_passed": 85,
+  "metadata_rehydration": {
+    "files": 7,
+    "bytes": 121385,
+    "all_match_formal_source_hashes": true,
+    "source_revision": "dbdb85470547c7d34b9001f48fddb08ded335979"
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "cleveland",
+    "formal_catalog_records": 170,
+    "instruction": "Prepare source-backed artwork retrieval knowledge from existing formal CC0-flagged museum catalog records. Retain title, accession, creator arrays and nulls, date strings and provenance; no aesthetic score, date precision or artist identity inference. Check per-record CC0 status and formal image package pointers. Keep any refreshed API evidence separate from the original archived catalog snapshot; do not download images or change raw counters."
+  }
+}
