@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-10-26T12:53:00.330756+00:00",
+  "baseline_main_commit": "81049f9b15c6699143e0bf9dff289a8b90687f99",
+  "state": "exact_symbol_style_reference_prepared",
+  "manifest": "catalog/distilled/emoji-styles/batch-001/manifest.json",
+  "summary": {
+    "openmoji_source_observations": 4565,
+    "openmoji_formal_vector_references": 4565,
+    "openmoji_hexcode_reference_matches": 3972,
+    "openmoji_hexcode_reference_unmatched_preserved": 593,
+    "openmoji_codepoint_glyph_disagreements_preserved": 359,
+    "openmoji_eligible_exact_identity_rows": 3613,
+    "fluent_profiles": 32,
+    "fluent_direct_formal_graphic_references": 64,
+    "exact_style_groups": 32,
+    "groups_with_both_publishers": 22,
+    "openmoji_observations_reused_without_copy": false,
+    "human_preference_labels_created": 0,
+    "new_graphics_downloaded": 0
+  },
+  "validation": "catalog/distillation-audits/emoji-style-batch-001-validation-20261026.json",
+  "unit_tests_passed": 105,
+  "metadata_rehydration": {
+    "files": 36,
+    "bytes": 2261936,
+    "all_match_formal_archived_sha256": true,
+    "new_graphics_downloaded": 0
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "fluent-emoji",
+    "batch_number": 2,
+    "source_revision": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+    "after_metadata_path": "assets/Articulated lorry/metadata.json",
+    "max_metadata_files": 128,
+    "instruction": "Continue sorted formal top-level assets/*/metadata.json after the saved cursor, retaining only direct assets/<name>/<style>/<file> graphics with verified formal pointers. Rehydrate a bounded metadata slice at the pinned revision and verify every archived SHA/Git blob before building. Save a new source-evidence file, run scripts/distill_emoji_styles.py --source-evidence PATH --reuse-openmoji catalog/distilled/emoji-styles/batch-001 --metadata-cache CACHE; reuse base observations without copying or recounting them as new data. Keep conflicting identities and nested variants unlinked, preserve all source licenses, validate the new profiles/groups and follow normal task-specific PR merge checks. No graphic downloads or raw counter changes."
+  }
+}
