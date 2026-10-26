@@ -1,0 +1,79 @@
+{
+  "state": "source_color_knowledge_prepared",
+  "input_fingerprint": "94ac7c27bdb28f99e555872361ca485498831707de48b2b1a5adf732266c81d7",
+  "inputs": {
+    "catalog": "89f03b2f4efe46774533347444ea3e16c8193754029c4ca63fb6006429856c6f",
+    "source_version": "697effe06afce5aad4ba55202db5d5ad79bd41345875439569bbb80a7d1c7e72",
+    "builder": "58cf6eb78eefa1169f6d65f8681faed40fc681017571ac5e14f1e7aaafe73fd5",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "verification_helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "packages": {
+      "radix-colors-20261025095624-001.tar": "a9cc35451994e7ecfc4c2d0cbe129b129c8106fd2e2ec7a57451cfb9a3a3e8cd"
+    }
+  },
+  "source_repo": "radix-ui/colors",
+  "source_revision": "dbdb85470547c7d34b9001f48fddb08ded335979",
+  "summary": {
+    "source_files_verified": 7,
+    "named_color_scales": 252,
+    "original_color_steps": 3024,
+    "scales_by_theme": {
+      "light": 124,
+      "dark": 124,
+      "universal_transparency": 4
+    },
+    "scales_by_color_space": {
+      "srgb": 126,
+      "display-p3": 126
+    },
+    "alpha_scales_preserved": 128,
+    "alpha_variant_steps_with_implicit_opaque_alpha": 140,
+    "opaque_srgb_pair_contrast_facts": 4092,
+    "human_preference_labels_created": 0,
+    "new_raw_material_files": 0,
+    "publisher_step_roles_inferred": 0
+  },
+  "outputs": [
+    {
+      "path": "SOURCE_LICENSE.txt",
+      "bytes": 1102,
+      "sha256": "d981bc30e0d78b9ffc8f279fcaa274ea0444ff51d983548a609397d5c8a42dc2"
+    },
+    {
+      "path": "SOURCE_README.md",
+      "bytes": 1067,
+      "sha256": "22066005e877371b7b99963a54f7907d1ce417d82d02b4b62694f82b71fbf1f4"
+    },
+    {
+      "path": "color-scales.jsonl",
+      "bytes": 927103,
+      "sha256": "597bed1701913876799f3f5acd71ee53b0e5db909b064172b65039fda1755a47"
+    },
+    {
+      "path": "opaque-srgb-contrast.jsonl",
+      "bytes": 1540256,
+      "sha256": "6e731befe22b4f8575411d1332873ab78eedccd11295b282d0c7afb9ba1f75d2"
+    }
+  ],
+  "license": "MIT",
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "contrast_formula": {
+    "reference": "https://www.w3.org/TR/WCAG22/#dfn-relative-luminance",
+    "srgb_linear_breakpoint": 0.04045,
+    "linear_weights": [
+      0.2126,
+      0.7152,
+      0.0722
+    ],
+    "ratio": "(max(L1,L2)+0.05)/(min(L1,L2)+0.05)",
+    "rounding_before_threshold_comparison": false
+  },
+  "limitations": [
+    "Original values, source export namespace and token names are kept separately; identical tokens in dark/light exports are not collapsed.",
+    "Display-P3 and alpha scales are preserved without gamut conversion or an assumed compositing background; no sRGB contrast is assigned to them.",
+    "Computed ratios describe opaque color pairs only. They do not establish general accessibility, readable font sizes, semantic UI roles, aesthetic quality or human preference.",
+    "The archived source README does not document per-step usage roles; none are invented or derived from scale order.",
+    "Source files were rehydrated and match formal archive hashes. Original material archive bytes were not re-downloaded."
+  ]
+}
