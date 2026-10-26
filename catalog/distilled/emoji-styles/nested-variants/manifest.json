@@ -1,0 +1,91 @@
+{
+  "state": "source_variant_attribute_references_prepared",
+  "input_fingerprint": "049609b7b2f60b1ab905f8913396cae6e5dac74f50c16c26d639dc35339d38e4",
+  "inputs": {
+    "catalog": "8638fa6dd33c0f2b22b490f1ed6b019480bc22596a13366ea378d4e8c7596615",
+    "openmoji_catalog": "9b94cf0a54430b08fab5e25c8e9abdf9358b5785f0729be196ded30f26e51ef1",
+    "source_evidence": "6c20651fc8ae9a8a12e24e59c7571f4387e0997242277ca93c5370258be09597",
+    "unicode_reference": "bd090cf9156f087a2c2b4075cec70a4fdf9c87bb608201d43f0324461586544d",
+    "shared_openmoji_manifest": "a3d7fd8a6f31c17a817131abc8fb81763422e7deb055d29c19f3b27a45a243e2",
+    "builder": "6516eeca60d28477eb735d45f7d65fa8e799a95df5a796932a7aa1a301eeb632",
+    "style_helper": "663ab036aa6bdf235ba559d8d7753acd9f7834cb7c3dc52dd2a7667a8a11fe34",
+    "catalog_io": "19d070b43833ae81590af4e9974796c6bd5f900f72abbdd6d64a563a2d59dc87",
+    "fluent_license": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "verification_helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "material_gate": "56f1b0d8236e3c5ef4631260b03342c8f2b448674b9eb2a3dae3698ae2911ea4",
+    "packages": {
+      "fluent-emoji-20261025095624-001.tar": "e35dcdb4abf8ca7fb8e6c414f73465654fb204486bb30f3e376d60350331f5b0",
+      "fluent-emoji-20261025095624-002.tar": "390289fba50ec0b224d022012781ad81930fb4a7c5ca4e95de601da633918b6d"
+    }
+  },
+  "summary": {
+    "source_metadata_profiles": 310,
+    "explicit_source_variant_observations": 1860,
+    "formal_nested_graphic_candidate_references": 3720,
+    "source_identity_conflict_families": 1,
+    "quarantined_variant_observations": 6,
+    "quarantined_graphic_candidate_references": 12,
+    "eligible_variant_identity_groups": 1854,
+    "groups_with_both_publishers": 1833,
+    "new_graphics_downloaded": 0,
+    "human_preference_labels_created": 0
+  },
+  "outputs": [
+    {
+      "path": "FLUENT_LICENSE.txt",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    {
+      "path": "OPENMOJI_LICENSE.txt",
+      "bytes": 20137,
+      "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+    },
+    {
+      "path": "OPENMOJI_README.md",
+      "bytes": 6255,
+      "sha256": "615dced330c529a6cb064b3ba8d7485ade23ec5cc09dabae753d21d71cae7c0f"
+    },
+    {
+      "path": "UNICODE_LICENSE.txt",
+      "bytes": 1995,
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+    },
+    {
+      "path": "exact-style-groups.jsonl",
+      "bytes": 4202152,
+      "sha256": "a8fe7d1865e626f79f64499ebfad6b3dee589f4e3c7dd570919243e77def17ad"
+    },
+    {
+      "path": "quarantine.jsonl",
+      "bytes": 3528,
+      "sha256": "64054f38918a67c408ca51a13a4e7e37b44b923ba4f58c2720755f791d93474b"
+    },
+    {
+      "path": "source-profiles.jsonl",
+      "bytes": 496906,
+      "sha256": "af34b7f15b5d54b372a8464d2a47d1a537075fb577ef1c3188a17af2154a7ea0"
+    },
+    {
+      "path": "variant-observations.jsonl",
+      "bytes": 3752375,
+      "sha256": "2ef265656b4979857f7542b69c9ccc07c529569b71bd2cc123d96814a402093d"
+    }
+  ],
+  "source_revision": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+  "shared_openmoji": {
+    "base": "catalog/distilled/emoji-styles/batch-001",
+    "manifest_sha256": "a3d7fd8a6f31c17a817131abc8fb81763422e7deb055d29c19f3b27a45a243e2"
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Variant sequences and original array indices are explicit publisher metadata; array order is not used to identify tone folders.",
+    "The folder binding is a derived attribute association using publisher folder schema and exact Unicode modifier component names. It is not an embedded tag read from graphics or independent visual verification.",
+    "Default requires a unique explicit entry exactly equal to base unicode with no modifiers; other folders require one unique allowed sequence with one modifier value. Mixed or ambiguous candidates remain unlinked.",
+    "A base unicode/glyph disagreement quarantines every variant of that source family. Both original fields, explicit variants and candidate graphic locators remain available.",
+    "Only the original Color SVG and 3D PNG collection scope is linked. Other publisher styles are not claimed as collected.",
+    "Fluent-derived metadata/graphics retain MIT; OpenMoji members retain CC-BY-SA-4.0 and source author attribution in the shared base; Unicode reference retains Unicode-3.0. No source license is replaced.",
+    "No source code was executed, graphic downloaded, pixel reread, human preference inferred or model trained. Source documents and program text were parsed as data."
+  ]
+}

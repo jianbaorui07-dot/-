@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-10-26T13:36:28.400113+00:00",
+  "baseline_main_commit": "b2c19f4ab1e7aa851a3da2c1be7c86afd33ac551",
+  "state": "source_variant_attribute_references_prepared",
+  "manifest": "catalog/distilled/emoji-styles/nested-variants/manifest.json",
+  "summary": {
+    "source_metadata_profiles": 310,
+    "explicit_source_variant_observations": 1860,
+    "formal_nested_graphic_candidate_references": 3720,
+    "source_identity_conflict_families": 1,
+    "quarantined_variant_observations": 6,
+    "quarantined_graphic_candidate_references": 12,
+    "eligible_variant_identity_groups": 1854,
+    "groups_with_both_publishers": 1833,
+    "new_graphics_downloaded": 0,
+    "human_preference_labels_created": 0
+  },
+  "validation": "catalog/distillation-audits/fluent-nested-variants-validation-20261026.json",
+  "unit_tests_passed": 113,
+  "metadata_rehydration": {
+    "formal_metadata_files": 310,
+    "bytes": 164208,
+    "source_schema_evidence_files": 2,
+    "source_schema_evidence_bytes": 2686,
+    "all_archived_metadata_sha256_matched": true
+  },
+  "cumulative_fluent": {
+    "metadata_profiles_prepared": 1595,
+    "direct_profiles": 1285,
+    "nested_profiles": 310,
+    "graphic_candidate_references_retained": 6290,
+    "eligible_identity_groups": 3139,
+    "groups_with_both_publishers": 2781,
+    "quarantined_source_families": 1,
+    "quarantined_variants": 6,
+    "quarantined_graphic_candidates": 12
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "sources": [
+      "lunara",
+      "lunara-variations"
+    ],
+    "formal_records": {
+      "lunara": 1,
+      "lunara-variations": 169
+    },
+    "source_revisions": {
+      "lunara": "851305085843a2b2d96ea0d44904bc54a670c5f4",
+      "lunara-variations": "a56b15cdd5ef3cf236f3afd7badacfdc15d41003"
+    },
+    "instruction": "Inspect original collector record.json serialization and existing caches first. Evaluate a bounded metadata-only dataset-viewer recovery of the already formally archived Lunara annotations, never full Parquet/image downloads. Reconstruct only original non-binary metadata plus the existing formal asset placeholders and require byte-exact archived record.json SHA matches before promoting recovered relationships. Retain source split/row provenance, self/duplicate pairs and generated-annotation origin; variation direction is not human preference. Verify dataset license cards at their pinned revisions. If exact metadata recovery cannot be validated, keep it unpromoted and continue another eligible existing metadata source such as Polyhaven with its credit requirements, without retrying unchanged Release authentication."
+  }
+}
