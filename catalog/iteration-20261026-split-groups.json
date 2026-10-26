@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-10-26T10:29:03.696203+00:00",
+  "baseline_main_commit": "8f08c0f431fe9b713e64963bff9091fe5cfa4ae6",
+  "state": "split_group_index_prepared",
+  "source_thread": "01a17267-d265-7512-bd85-03ac071c80ea",
+  "problem": "TASTE contexts reuse the same comparison images, and LICA designs share source templates. Random row/context splitting can leak these relationships across downstream train/test sets.",
+  "manifest": "catalog/distilled/split-groups/manifest.json",
+  "summary": {
+    "connected_groups": 619,
+    "taste_groups": 160,
+    "lica_groups": 459,
+    "cross_source_groups": 0,
+    "taste_contexts": 721,
+    "taste_assets": 644,
+    "lica_designs": 1148,
+    "preference_relations_checked": 21570,
+    "tied_relations_checked": 0,
+    "quarantined_rank_rows_grouped": 80,
+    "split_assigned": false,
+    "quarantined_labels_promoted": false
+  },
+  "validation": {
+    "unit_tests_passed": 34,
+    "independent_graph_reconstruction": "catalog/distillation-audits/split-groups-validation-20261026.json",
+    "original_ranking_rows_checked": 14460,
+    "entity_memberships_checked": 2513,
+    "repeat_run": "unchanged_after_checksum_verification"
+  },
+  "scope": "Small connected-component indexes from previously verified metadata; no new raw material download and no train/test assignment.",
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "original_pending_queue_rechecked": false,
+  "release_upload_retried": false,
+  "next_steps": [
+    "Use split_group_id when assigning future train/evaluation datasets, retaining original labels and source split policy.",
+    "Continue verified source and annotation increments via the existing continuation; do not regenerate unchanged artifacts.",
+    "Resume raw collection only when original queue files/checkpoints and authenticated Release transport can be verified."
+  ]
+}

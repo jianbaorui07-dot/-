@@ -33,6 +33,7 @@
     "user_confirmed_scope": "Traceable training samples, preference relationships and source-backed aesthetic knowledge; no model-weight training is implied.",
     "builder": "scripts/prepare_distillation.py",
     "manifest": "catalog/distilled/manifest.json",
+    "split_group_manifest": "catalog/distilled/split-groups/manifest.json",
     "repeat_policy": "Verify input/output hashes and keep unchanged results without creating duplicate activity. Use a new build directory when inputs change."
   },
   "pull_request_policy": {

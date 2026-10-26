@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "state": "split_groups_prepared",
+  "input_fingerprint": "f783946cc85a40bf501d81bfa72356b5dc4e22691b30c71fbd295822eea2948c",
+  "inputs": {
+    "distilled_manifest": "974e031130ae849176d6769ab58594afd89d1bdb29b60f386b64e0c765ca9421",
+    "lica_designs": "9f5f34609b7135024ac1d62a562b3e988c278b886bcd638c2f68756c26814d96",
+    "lica_catalog": "f5084ef2f7e9b5ac3a85de302560ccc3309c5aec2ca45cb35e2682d08e125733",
+    "builder": "b8252a78419b0a3594c627b2c59251140d623900b34c61981d0793a60a31f601"
+  },
+  "outputs": [
+    {
+      "path": "taste-contexts.jsonl",
+      "rows": 721,
+      "bytes": 107160,
+      "sha256": "e89632a7d56eb1899af24dcda79cee4037b02a2a969a54432b8dba3bfc5e7ae3"
+    },
+    {
+      "path": "taste-assets.jsonl",
+      "rows": 644,
+      "bytes": 146724,
+      "sha256": "8ae1aa5e0c4cae6b77cfcf68aacc1819bd79ed1a20ccbd9445910d6aa670e2d0"
+    },
+    {
+      "path": "lica-designs.jsonl",
+      "rows": 1148,
+      "bytes": 229600,
+      "sha256": "336a7d0a821ce504c6a49693458b3cb4f9bbfe64e465d1bad37e8030bcf1e379"
+    },
+    {
+      "path": "groups.jsonl",
+      "rows": 619,
+      "bytes": 112382,
+      "sha256": "4644409044213a076930efe671d0c529203336172ae9e237abecb8771c3bde4c"
+    }
+  ],
+  "summary": {
+    "connected_groups": 619,
+    "taste_groups": 160,
+    "lica_groups": 459,
+    "cross_source_groups": 0,
+    "taste_contexts": 721,
+    "taste_assets": 644,
+    "lica_designs": 1148,
+    "preference_relations_checked": 21570,
+    "tied_relations_checked": 0,
+    "quarantined_rank_rows_grouped": 80,
+    "split_assigned": false,
+    "quarantined_labels_promoted": false
+  },
+  "policy": [
+    "Keep all members of each connected group in one downstream split.",
+    "Connections use original prompts, exact and normalized-pixel hashes, comparisons, and LICA template IDs.",
+    "Quarantined rows only constrain grouping; their preference labels stay quarantined.",
+    "No train/test labels are assigned or official source splits rewritten.",
+    "This conservative index covers the two indexed sources; it does not prove absence of near-duplicates elsewhere."
+  ],
+  "model_training": "not_performed",
+  "raw_material_counters_advanced": false
+}
