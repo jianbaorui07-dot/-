@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-10-26T14:33:52.533554+00:00",
+  "baseline_main_commit": "66a2cba0058e1611d09b00c6a4a8fe8fdfe4aec8",
+  "state": "source_variation_references_prepared",
+  "manifest": "catalog/distilled/lunara/manifest.json",
+  "summary": {
+    "generated_image_prompt_references": 1,
+    "source_variation_rows": 169,
+    "available_variation_contexts": 17,
+    "identity_baseline_rows_retained": 17,
+    "nonidentical_change_target_candidates": 152,
+    "source_image_references": 339,
+    "unique_source_image_contents": 170,
+    "source_splits": {
+      "train": 170
+    },
+    "variation_review_flags": {},
+    "source_declared_change_labels": {
+      "mood_atmosphere": 65,
+      "object_composition": 62,
+      "weather_atmosphere": 87,
+      "color_tone": 54,
+      "illumination_time": 69,
+      "viewpoint_camera": 43
+    },
+    "human_preference_labels_created": 0,
+    "new_images_downloaded": 0,
+    "training_rows_assigned": 0
+  },
+  "validation": "catalog/distillation-audits/lunara-validation-20261026.json",
+  "unit_tests_passed": 127,
+  "metadata_recovery": {
+    "archived_json_records": 170,
+    "metadata_range_bytes": 60054,
+    "source_tables": 3,
+    "image_byte_column_payload_ranges_read": 0,
+    "whole_parquet_files_downloaded": 0,
+    "whole_source_parquet_sha256_verified": false,
+    "all_record_json_sha256_matched": true
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "polyhaven",
+    "formal_catalog_records": 2387,
+    "scope": "Production asset reference facts from existing metadata and formal previews, without downloading native 3D/HDRI/texture binaries.",
+    "instruction": "Check publisher asset/API licensing and preserve the existing Powered by Poly Haven credit. Derive searchable facts from original per-record metadata, keeping type/category/attributes/authors/nulls and raw numeric units as declared. Verify the archived metadata JSON hash using original collector serialization before exporting. A preview and archived files.json are not evidence that native model, texture, HDRI or every dependency binary was acquired; explicitly distinguish them, avoid quality judgments and source-unit guesses, and retain all formal pointers. Validate, process the task-related PR normally, and continue to another eligible source after delivery."
+  }
+}

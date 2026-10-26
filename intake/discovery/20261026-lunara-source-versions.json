@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-10-26T14:16:58.782058+00:00",
+  "catalogs": {
+    "lunara": "catalog/aesthetics/curated-generated-style/lunara.jsonl",
+    "lunara-variations": "catalog/aesthetics/style-variation-studies/lunara-variations.jsonl"
+  },
+  "tables": [
+    {
+      "source": "lunara",
+      "repo": "moonworks/lunara-aesthetic",
+      "revision": "851305085843a2b2d96ea0d44904bc54a670c5f4",
+      "path": "data/train-00000-of-00006.parquet",
+      "bytes": 494333277,
+      "publisher_lfs_sha256": "d7d4504e08b8baf2a6ff594d2dc4f3278d0748f6977b2b32ef4258d64c49454d"
+    },
+    {
+      "source": "lunara-variations",
+      "repo": "moonworks/lunara-aesthetic-image-variations",
+      "revision": "a56b15cdd5ef3cf236f3afd7badacfdc15d41003",
+      "path": "data/train-00000-of-00017.parquet",
+      "bytes": 53521460,
+      "publisher_lfs_sha256": "3d344e3c5898fe95efb8abdacb493305eb862a6bf13df9beb8d0409f7fb148c1"
+    },
+    {
+      "source": "lunara-variations",
+      "repo": "moonworks/lunara-aesthetic-image-variations",
+      "revision": "a56b15cdd5ef3cf236f3afd7badacfdc15d41003",
+      "path": "data/train-00001-of-00017.parquet",
+      "bytes": 97048256,
+      "publisher_lfs_sha256": "d2d5a1fae4d115aac99e6670891985345c1960df3796f79cb47fe8efa4b06586"
+    }
+  ],
+  "source_cards": [
+    {
+      "source": "lunara",
+      "repo": "moonworks/lunara-aesthetic",
+      "revision": "851305085843a2b2d96ea0d44904bc54a670c5f4",
+      "source_path": "README.md",
+      "cache_filename": "lunara-README.md",
+      "bytes": 6150,
+      "sha256": "028ead926acbc3f77b71a50e6b35dbfc9c2a43983300b2491ce1de98ab0a60f3",
+      "declared_license": "Apache-2.0"
+    },
+    {
+      "source": "lunara-variations",
+      "repo": "moonworks/lunara-aesthetic-image-variations",
+      "revision": "a56b15cdd5ef3cf236f3afd7badacfdc15d41003",
+      "source_path": "README.md",
+      "cache_filename": "lunara-variations-README.md",
+      "bytes": 5881,
+      "sha256": "6a037328e77528c475eb1f8dd609ded65d38ee4488ce50a7342018a1619a1269",
+      "declared_license": "Apache-2.0"
+    }
+  ],
+  "metadata_recovery": "Read file header/footer and only non-image Parquet columns, including original image.path values, at immutable revisions. Recreate the original collector JSON serialization with existing formal binary placeholders; every recovered record must match exact archived bytes and SHA.",
+  "image_byte_columns_allowed": false,
+  "whole_source_parquet_hashes_verified": false,
+  "scope": "Only 1 formal Lunara record and 169 formal variation records; retain original train/file/row provenance and raw publisher fields. Source variants are not human preference votes or universal aesthetic rules."
+}
