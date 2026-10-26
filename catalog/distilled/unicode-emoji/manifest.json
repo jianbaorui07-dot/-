@@ -1,0 +1,54 @@
+{
+  "state": "symbol_identity_reference_prepared",
+  "input_fingerprint": "30557c7d5572d49d4849d67a6024fc7fcdf206a6a2f603cd0c5599c5f9821790",
+  "inputs": {
+    "annotation": "8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a",
+    "data_license": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
+    "source_evidence": "9ac4f7f69529d0999d42db1761efbca39fd5b47327c1dc07f51683721a97f980",
+    "builder": "3ace3cd0f8c945ea9430a3be750ece5feba7079ddff9fb29e3b4923ebdfa058f",
+    "verification_helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36"
+  },
+  "summary": {
+    "exact_sequences": 5244,
+    "source_status_counts": {
+      "fully-qualified": 3963,
+      "unqualified": 243,
+      "minimally-qualified": 1029,
+      "component": 9
+    },
+    "source_groups": 10,
+    "source_subgroups": 100,
+    "rows_containing_zwj": 2667,
+    "rows_containing_vs16": 1272,
+    "rows_containing_skin_tone_modifier": 2920,
+    "codepoint_sequences_normalized_or_collapsed": 0,
+    "human_preference_labels_created": 0,
+    "image_files_downloaded": 0
+  },
+  "source_url": "https://www.unicode.org/Public/emoji/latest/emoji-test.txt",
+  "source_version": "18.0",
+  "source_channel": "mutable latest URL captured as a content-hash-pinned snapshot",
+  "release_status": "not_independently_verified",
+  "source_annotation": "intake/annotations/unicode-emoji/emoji-test-18.0.txt",
+  "source_license": "Unicode-3.0",
+  "outputs": [
+    {
+      "path": "SOURCE_LICENSE.txt",
+      "bytes": 1995,
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+    },
+    {
+      "path": "exact-sequences.jsonl",
+      "bytes": 3735092,
+      "sha256": "bd090cf9156f087a2c2b4075cec70a4fdf9c87bb608201d43f0324461586544d"
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "The captured latest URL is mutable; this artifact pins exact source bytes and declared version, not an independently verified release designation.",
+    "Every code point and source qualification status is preserved. Variation selectors, ZWJ, modifiers and components are not removed or equated by name.",
+    "Names, introduced-version strings and illustrative source groups are Unicode reference data, not human aesthetic judgments or image content verification.",
+    "No image, vector artwork, style correspondence or preference pair was collected or inferred in this increment. Later style links must verify exact source identities and retain each artwork license."
+  ]
+}

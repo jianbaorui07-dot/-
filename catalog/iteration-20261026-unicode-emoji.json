@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-10-26T12:38:17.919692+00:00",
+  "baseline_main_commit": "63d86de684f3a742b5795da58978dcd2b1f70f12",
+  "state": "symbol_identity_reference_prepared",
+  "manifest": "catalog/distilled/unicode-emoji/manifest.json",
+  "summary": {
+    "exact_sequences": 5244,
+    "source_status_counts": {
+      "fully-qualified": 3963,
+      "unqualified": 243,
+      "minimally-qualified": 1029,
+      "component": 9
+    },
+    "source_groups": 10,
+    "source_subgroups": 100,
+    "rows_containing_zwj": 2667,
+    "rows_containing_vs16": 1272,
+    "rows_containing_skin_tone_modifier": 2920,
+    "codepoint_sequences_normalized_or_collapsed": 0,
+    "human_preference_labels_created": 0,
+    "image_files_downloaded": 0
+  },
+  "validation": "catalog/distillation-audits/unicode-emoji-validation-20261026.json",
+  "unit_tests_passed": 97,
+  "new_source_metadata": {
+    "data_files": 1,
+    "license_files": 1,
+    "bytes": 673650,
+    "terms_evidence_bytes": 17115,
+    "declared_version": "18.0",
+    "release_status": "not_independently_verified"
+  },
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "next_work": {
+    "source": "emoji-style-reference",
+    "sources": [
+      "openmoji",
+      "fluent-emoji"
+    ],
+    "instruction": "Rehydrate only small source metadata/license files that match already formal assets. Verify exact OpenMoji hexcode/glyph associations against the pinned Unicode reference and retain author/license metadata. For Fluent Emoji, begin with one bounded metadata slice and only direct source-documented glyph/Unicode identities; skin-tone/ZWJ variants lacking exact source mapping stay unlinked. SVG native assets must remain distinct from raster image validations. Keep every artwork license separate, unmatched/private-use symbols explicit, and do not infer aesthetic preferences or download graphics."
+  }
+}

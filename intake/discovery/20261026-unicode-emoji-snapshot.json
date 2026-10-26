@@ -1,0 +1,46 @@
+{
+  "source": "unicode-emoji-test",
+  "captured_at": "2026-10-26T12:34:35.706747+00:00",
+  "source_url": "https://www.unicode.org/Public/emoji/latest/emoji-test.txt",
+  "source_channel": "mutable latest URL captured as a content-hash-pinned snapshot",
+  "declared_version": "18.0",
+  "declared_date": "2026-04-30, 22:40:18 GMT",
+  "release_status": "not_independently_verified",
+  "annotation": {
+    "path": "intake/annotations/unicode-emoji/emoji-test-18.0.txt",
+    "bytes": 671655,
+    "sha256": "8f3735cda1f92a779d78af67cf86066bb1f07143dc22f2ac29394d9bc57ab21a"
+  },
+  "license": {
+    "spdx_id": "Unicode-3.0",
+    "url": "https://www.unicode.org/license.txt",
+    "path": "intake/licenses/Unicode-3.0.txt",
+    "bytes": 1995,
+    "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+  },
+  "terms_evidence": {
+    "url": "https://www.unicode.org/terms_of_use.html",
+    "bytes": 17115,
+    "sha256": "9f83fb0a046180c87d22c2678e79300475125611ac8dfc2da303db6c6b347251",
+    "quote": "“Unicode Data Files” or \"Data Files\" include all computer data files under the following directories: https://www.unicode.org/Public/",
+    "quote_character_range_after_html_strip_entity_decode_whitespace_collapse": [
+      1498,
+      1631
+    ],
+    "data_license_quote": "All Unicode Data Files and Unicode Software are subject to the terms and conditions of the free and open-source Unicode License v3 , unless otherwise indicated by specific restriction, permission, or license identified at the point of release or in such software, data file, or other documentation.",
+    "data_license_quote_character_range": [
+      2995,
+      3293
+    ]
+  },
+  "retrieval_bound_bytes": {
+    "annotation": 750000,
+    "license": 16384,
+    "terms_evidence": 131072
+  },
+  "collected_annotation_and_license_bytes": 673650,
+  "state": "metadata_only_source_snapshot",
+  "new_raw_image_files": 0,
+  "raw_archive_queue_changed": false,
+  "purpose": "Exact symbol identity references for linking already archived emoji style assets. Preserve qualification status and every code point; no name-based equivalence or human preference labels."
+}
