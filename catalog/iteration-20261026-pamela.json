@@ -1,0 +1,98 @@
+{
+  "checked_at": "2026-10-26T10:44:32.496403+00:00",
+  "baseline_main_commit": "81d3e494ddb926ab332b6cc79e30e503a26b38a4",
+  "state": "individual_rating_samples_prepared",
+  "manifest": "catalog/distilled/pamela/manifest.json",
+  "summary": {
+    "source_rating_rows": 69904,
+    "rating_samples": 69904,
+    "ratings_by_split": {
+      "train": 50222,
+      "val_seen": 6551,
+      "val_unseen": 926,
+      "test_seen": 9735,
+      "test_unseen": 2470
+    },
+    "train_samples": 50222,
+    "held_out_samples": 19682,
+    "images": 5077,
+    "participants": 199,
+    "users_by_split": {
+      "train": 156,
+      "val_seen": 82,
+      "val_unseen": 16,
+      "test_seen": 82,
+      "test_unseen": 27
+    },
+    "images_by_split": {
+      "train": 3554,
+      "val_seen": 609,
+      "val_unseen": 513,
+      "test_seen": 914,
+      "test_unseen": 914
+    },
+    "score_bounds": {
+      "train": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "val_seen": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "val_unseen": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "test_seen": {
+        "min": 1.0,
+        "max": 5.0
+      },
+      "test_unseen": {
+        "min": 1.0,
+        "max": 5.0
+      }
+    },
+    "source_protocol_checks": {
+      "val_seen": {
+        "users_absent_from_train": 0,
+        "image_ids_shared_with_train": 0
+      },
+      "test_seen": {
+        "users_absent_from_train": 0,
+        "image_ids_shared_with_train": 0
+      },
+      "val_unseen": {
+        "users_shared_with_train": 0
+      },
+      "test_unseen": {
+        "users_shared_with_train": 0
+      }
+    },
+    "repeated_split_image_participant_observations_retained": 0,
+    "null_style_rating_rows": 43667,
+    "null_style_images": 3100,
+    "art_prompts_retained_as_source_references": 1977,
+    "official_splits_preserved": true,
+    "individual_scores_preserved": true,
+    "demographics_exported": false
+  },
+  "validation": "catalog/distillation-audits/pamela-validation-20261026.json",
+  "unit_tests_passed": 42,
+  "metadata_rehydration": {
+    "source_repo": "pamela-dataset/pamela",
+    "revision": "14ebd68d2a2c34367d41020b62ee60b7504725fb",
+    "annotation_files": 5,
+    "readme_files": 1,
+    "bytes": 55427656,
+    "all_match_existing_archived_sha256": true,
+    "new_corpus_files": 0
+  },
+  "rights_boundary": "LAPIS-derived Art prompt text retained only by original field/hash references, without copying into training inputs. Human-rating targets and PAMELA image references retain the original source terms.",
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "original_pending_queue_rechecked": false,
+  "release_upload_retried": false,
+  "loop_policy": "Immediately select the next eligible source or annotation slice after verified archival, not treating one PR merge as the overall goal completion.",
+  "next_work": "Collect/verify the small ImageReward publisher metadata at its existing fixed revision and distill only relations whose material availability and official split can be established."
+}
