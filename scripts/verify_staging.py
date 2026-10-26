@@ -55,6 +55,12 @@ def verify_queue(*, output_dir=None):
             for sha, archive, member, size in new_assets:
                 if members.get((archive, member)) != (sha, size):
                     raise ValueError("Queued asset reference mismatch: " + sha)
+            image_properties = [(sha, json.loads(properties)) for sha, properties in db.execute(
+                "SELECT a.sha,a.properties FROM assets a LEFT JOIN formal.assets f ON f.sha=a.sha WHERE f.sha IS NULL AND a.role='image'")]
+            invalid_images = [sha for sha, properties in image_properties
+                              if not (properties.get("width", 0) > 0 and properties.get("height", 0) > 0 and properties.get("pixel_sha"))]
+            if invalid_images:
+                raise ValueError("Queued images failed decode checks: " + str(len(invalid_images)))
             new_rows = db.execute("SELECT r.source,r.identity,r.data FROM records r LEFT JOIN formal.records f ON f.source=r.source AND f.identity=r.identity WHERE f.identity IS NULL ORDER BY r.rowid").fetchall()
             canonical = {sha: (archive, member, size) for sha, archive, member, size in db.execute("SELECT sha,archive,member,bytes FROM assets")}
             new_shas = {a[0] for a in new_assets}
@@ -76,6 +82,9 @@ def verify_queue(*, output_dir=None):
                 raise ValueError("Queue status counts differ from the database")
             if sum(a[3] for a in new_assets) != status["additional_unique_bytes"]:
                 raise ValueError("Queue byte count differs from the database")
+            source_ids = {row[0] for row in new_rows}
+            source_states = {source: json.loads(data) for source, data in db.execute("SELECT id,data FROM source_state")
+                             if source in source_ids}
         finally:
             db.close()
 
@@ -105,6 +114,8 @@ def verify_queue(*, output_dir=None):
             "additional_records": len(new_rows), "additional_unique_bytes": sum(a[3] for a in new_assets),
             "pending_packages": len(packages), "queued_package_bytes": sum(p["bytes"] for p in packages),
             "member_checksums_verified": len(members), "source_records": source_totals,
+            "image_decode_properties_checked": len(image_properties), "image_decode_failures": len(invalid_images),
+            "cloud_source_checkpoints": source_states,
             "linked_pending_crello_designs": derived_count, "errors": [],
             "note": "Only pending metadata is published to GitHub. These raw packages remain in this cloud environment; formal corpus counters and cursors are unchanged.",
             "human_visual_review": "not_performed", "model_training": "not_performed"}

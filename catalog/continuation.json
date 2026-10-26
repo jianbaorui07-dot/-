@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-10-26T06:55:43.149490+00:00",
-  "phase": "cloud_staging_only",
-  "active_collection_processes": 1,
+  "updated_at": "2026-10-26T07:23:19.409400+00:00",
+  "phase": "cloud_queue_verified_at_capacity",
+  "active_collection_processes": 0,
   "completed_source_scopes": [
     "openmoji",
     "open-peeps",
@@ -204,39 +204,167 @@
     "automatic_resume_scheduled": false,
     "resume_policy": "Resume in this existing task after the user returns; do not start further collection during this pause.",
     "previous_phase": "awaiting_release_credential_review",
-    "staging_runner": "Validated by 17 offline tests and real first-batch member checksums; the queue remains separate from the formal corpus.",
+    "staging_runner": "Resumed, 18 offline tests passed; all new queued bytes and cross-references verified; no collector is currently active.",
     "ended_at": "2026-10-26T06:48:21.767371+00:00",
     "ended_by_user_request": "继续执行命令"
   },
   "cloud_queue": {
-    "status": "collecting",
+    "status": "verified_at_capacity",
     "uploaded": false,
     "max_archive_bytes": 8589934592,
+    "queued_archive_bytes": 8570173440,
+    "remaining_archive_allowance_bytes": 19761152,
     "min_free_bytes": 6442450944,
+    "disk_free_bytes_at_checkpoint": 15548661760,
+    "pending_records": 20489,
+    "pending_unique_files": 44998,
+    "pending_unique_bytes": 8535396378,
+    "pending_packages": 44,
+    "new_raw_packages_uploaded_to_github": 0,
     "verification": "catalog/pending/summary.json",
-    "pending_records": 1880,
-    "pending_unique_files": 13617,
-    "pending_bytes": 2110849191,
-    "pending_packages": 10,
-    "verified_at": "2026-10-26T06:53:40.557995+00:00",
-    "note": "Only pending metadata is being synced to GitHub; raw queue files remain on this cloud instance.",
-    "last_verified_snapshot": "catalog/pending/summary.json",
-    "log": "/workspace/scratch/staging-20261026-round2.log",
-    "pid": 882,
-    "args": [
-      ".venv/bin/python",
-      "-u",
-      "scripts/stage_collection.py",
-      "--sources",
-      "lunara,lunara-variations,imagereward,aesmmit,cleveland,crello",
-      "--minutes",
-      "11",
-      "--source-minutes",
-      "1.5",
-      "--max-staged-mib",
-      "8192",
-      "--min-free-mib",
-      "6144"
-    ]
+    "quality": "catalog/pending/quality.json",
+    "verified_at": "2026-10-26T07:15:54.907662+00:00",
+    "source_checkpoints": {
+      "lunara-variations": {
+        "id": "lunara-variations",
+        "status": "in_progress",
+        "cursor": {
+          "file": 2,
+          "row": 129
+        },
+        "records": 465,
+        "unique_files": 930,
+        "duplicate_references": 465,
+        "images": 465,
+        "vectors": 0,
+        "native_files": 0,
+        "videos": 0,
+        "bytes": 165809539,
+        "updated_at": "2026-10-26T06:59:12.369005+00:00"
+      },
+      "cleveland": {
+        "id": "cleveland",
+        "status": "in_progress",
+        "cursor": 746,
+        "records": 746,
+        "unique_files": 746,
+        "duplicate_references": 0,
+        "images": 746,
+        "vectors": 0,
+        "native_files": 0,
+        "videos": 0,
+        "bytes": 224449471,
+        "updated_at": "2026-10-26T07:03:44.939506+00:00"
+      },
+      "crello": {
+        "id": "crello",
+        "status": "in_progress",
+        "cursor": {
+          "file": 5,
+          "row": 1
+        },
+        "records": 2601,
+        "unique_files": 30729,
+        "duplicate_references": 1657,
+        "images": 28128,
+        "vectors": 0,
+        "native_files": 0,
+        "videos": 0,
+        "bytes": 2081810414,
+        "updated_at": "2026-10-26T07:05:37.965953+00:00"
+      },
+      "imagereward": {
+        "id": "imagereward",
+        "status": "in_progress",
+        "cursor": {
+          "file": 2,
+          "entry": 800
+        },
+        "records": 2157,
+        "unique_files": 2149,
+        "duplicate_references": 8,
+        "images": 2145,
+        "vectors": 0,
+        "native_files": 0,
+        "videos": 0,
+        "bytes": 942640389,
+        "updated_at": "2026-10-26T07:07:35.027050+00:00"
+      },
+      "lunara": {
+        "id": "lunara",
+        "status": "complete",
+        "cursor": {
+          "file": 6,
+          "row": 0
+        },
+        "records": 2000,
+        "unique_files": 4000,
+        "duplicate_references": 0,
+        "images": 2000,
+        "vectors": 0,
+        "native_files": 0,
+        "videos": 0,
+        "bytes": 2970609471,
+        "updated_at": "2026-10-26T07:07:51.043451+00:00"
+      },
+      "google-fonts": {
+        "id": "google-fonts",
+        "status": "complete",
+        "cursor": 10768,
+        "records": 10768,
+        "unique_files": 10010,
+        "duplicate_references": 758,
+        "images": 0,
+        "vectors": 0,
+        "native_files": 3904,
+        "videos": 0,
+        "bytes": 2458175078,
+        "updated_at": "2026-10-26T07:10:01.426751+00:00"
+      },
+      "aesmmit": {
+        "id": "aesmmit",
+        "status": "in_progress",
+        "cursor": {
+          "file": 2,
+          "entry": 6484
+        },
+        "records": 6486,
+        "unique_files": 6481,
+        "duplicate_references": 5,
+        "images": 6479,
+        "vectors": 0,
+        "native_files": 0,
+        "videos": 0,
+        "bytes": 1152776878,
+        "updated_at": "2026-10-26T07:13:27.939204+00:00"
+      }
+    },
+    "note": "Pending catalogs are synced to GitHub. Raw archives and the pending SQLite queue exist only in this cloud environment; formal corpus counters and cursors are unchanged.",
+    "next_action": "Repair and review existing same-repository Releases upload authentication, validate one new small package with a download/SHA check, then archive and promote the queue before more bulk collection."
+  },
+  "remaining_after_queue": {
+    "unfinished_sources": [
+      "crello",
+      "aesmmit",
+      "imagereward",
+      "lunara-variations",
+      "cleveland"
+    ],
+    "source_scopes_collected_in_cloud_but_not_archived": [
+      "lunara",
+      "google-fonts"
+    ],
+    "blocker": "The bounded cloud queue is nearly full; same-repository Releases authentication has not been restored.",
+    "supported_tools_gap": "GitHub connector exposes no Release asset upload action; cloud environment tools expose runtime reads but no configuration review submission action. CLI upload previously returned 401 at uploads.github.com; ordinary API and Git writes work.",
+    "minimum_user_step": "Review the existing GitHub upload identity in this task cloud-environment configuration. Use intake/release-upload-review.json; do not assume that repository write permission is the missing cause.",
+    "resume_order_after_verified_archive": [
+      "crello",
+      "imagereward",
+      "aesmmit",
+      "lunara-variations",
+      "cleveland"
+    ],
+    "permissions_or_credentials_changed": false,
+    "failed_release_upload_repeated": false
   }
 }

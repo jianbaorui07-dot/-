@@ -1,0 +1,32 @@
+{
+  "updated_at": "2026-10-26T07:15:36.985528+00:00",
+  "catalog_state": "pending_material_upload",
+  "material_uploaded": false,
+  "annotation_tables": {
+    "metadata-test.parquet": 2720,
+    "metadata-train.parquet": 49943,
+    "metadata-validation.parquet": 2584
+  },
+  "annotation_rows": 55247,
+  "unique_annotation_image_paths": 55247,
+  "unique_prompt_ids": 8878,
+  "collected_image_records": 2153,
+  "linked_image_records": 2153,
+  "missing_annotation_image_ids": [],
+  "classifications_for_collected_images": {
+    "Food": 31,
+    "Artifacts": 110,
+    "People": 894,
+    "Outdoor Scenes": 243,
+    "Animals": 100,
+    "Arts": 597,
+    "Vehicles": 50,
+    "Indoor Scenes": 55,
+    "World Knowledge": 13,
+    "Abstract": 24,
+    "Plants": 12,
+    "Illustrations": 24
+  },
+  "human_visual_review": "not_performed",
+  "model_training": "not_performed"
+}

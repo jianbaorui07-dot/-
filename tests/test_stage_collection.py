@@ -138,6 +138,22 @@ class CloudQueueTests(unittest.TestCase):
         self.assertEqual(exported.read_bytes(), previous)
         self.assert_formal_untouched()
 
+    def test_preference_tables_do_not_advance_image_cursor_or_count_twice(self):
+        self.source.update(id="imagereward", adapter="hf_assets", hf_repo="example/preferences")
+        with patch.object(collect, "hf_files", return_value=["images/test.zip", "metadata-test.parquet"]), \
+             patch.object(collect, "hf_asset_bytes", return_value=b"preference table") as downloads, \
+             patch.object(collect, "source_items", self.items) as images:
+            first = stage_collection.stage_sources([self.source], minutes=1, min_free_mib=0,
+                                                    build_design_index=False, annotations_only=True)
+            self.assertIsNone(first["sources"]["imagereward"]["cursor"])
+            self.assertNotEqual(first["sources"]["imagereward"]["status"], "complete")
+            self.assertEqual(first["additional_records"], 1)
+            second = self.run_queue(0.1)
+            self.assertEqual(second["additional_records"], 4)
+            self.assertEqual(second["additional_unique_files"], 3)
+            self.assertEqual(downloads.call_count, 1)
+        self.assert_formal_untouched()
+
 
 if __name__ == "__main__":
     unittest.main()

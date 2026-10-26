@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-10-26T06:53:40.557995+00:00",
+  "verified_at": "2026-10-26T07:15:54.907662+00:00",
   "scope": "cloud_staging_only",
   "material_uploaded": false,
   "formal_checkpoint_unchanged": true,
@@ -9,17 +9,139 @@
     "records": 36845,
     "asset_bytes": 6767486902
   },
-  "additional_unique_files": 13617,
-  "additional_records": 1880,
-  "additional_unique_bytes": 2110849191,
-  "pending_packages": 10,
-  "queued_package_bytes": 2121349120,
-  "member_checksums_verified": 13617,
+  "additional_unique_files": 44998,
+  "additional_records": 20489,
+  "additional_unique_bytes": 8535396378,
+  "pending_packages": 44,
+  "queued_package_bytes": 8570173440,
+  "member_checksums_verified": 44998,
   "source_records": {
-    "crello": 986,
-    "lunara": 894
+    "crello": 2107,
+    "lunara": 1999,
+    "lunara-variations": 296,
+    "imagereward": 1387,
+    "aesmmit": 5098,
+    "cleveland": 576,
+    "google-fonts": 9026
   },
-  "linked_pending_crello_designs": 986,
+  "image_decode_properties_checked": 32155,
+  "image_decode_failures": 0,
+  "cloud_source_checkpoints": {
+    "lunara-variations": {
+      "id": "lunara-variations",
+      "status": "in_progress",
+      "cursor": {
+        "file": 2,
+        "row": 129
+      },
+      "records": 465,
+      "unique_files": 930,
+      "duplicate_references": 465,
+      "images": 465,
+      "vectors": 0,
+      "native_files": 0,
+      "videos": 0,
+      "bytes": 165809539,
+      "updated_at": "2026-10-26T06:59:12.369005+00:00"
+    },
+    "cleveland": {
+      "id": "cleveland",
+      "status": "in_progress",
+      "cursor": 746,
+      "records": 746,
+      "unique_files": 746,
+      "duplicate_references": 0,
+      "images": 746,
+      "vectors": 0,
+      "native_files": 0,
+      "videos": 0,
+      "bytes": 224449471,
+      "updated_at": "2026-10-26T07:03:44.939506+00:00"
+    },
+    "crello": {
+      "id": "crello",
+      "status": "in_progress",
+      "cursor": {
+        "file": 5,
+        "row": 1
+      },
+      "records": 2601,
+      "unique_files": 30729,
+      "duplicate_references": 1657,
+      "images": 28128,
+      "vectors": 0,
+      "native_files": 0,
+      "videos": 0,
+      "bytes": 2081810414,
+      "updated_at": "2026-10-26T07:05:37.965953+00:00"
+    },
+    "imagereward": {
+      "id": "imagereward",
+      "status": "in_progress",
+      "cursor": {
+        "file": 2,
+        "entry": 800
+      },
+      "records": 2157,
+      "unique_files": 2149,
+      "duplicate_references": 8,
+      "images": 2145,
+      "vectors": 0,
+      "native_files": 0,
+      "videos": 0,
+      "bytes": 942640389,
+      "updated_at": "2026-10-26T07:07:35.027050+00:00"
+    },
+    "lunara": {
+      "id": "lunara",
+      "status": "complete",
+      "cursor": {
+        "file": 6,
+        "row": 0
+      },
+      "records": 2000,
+      "unique_files": 4000,
+      "duplicate_references": 0,
+      "images": 2000,
+      "vectors": 0,
+      "native_files": 0,
+      "videos": 0,
+      "bytes": 2970609471,
+      "updated_at": "2026-10-26T07:07:51.043451+00:00"
+    },
+    "google-fonts": {
+      "id": "google-fonts",
+      "status": "complete",
+      "cursor": 10768,
+      "records": 10768,
+      "unique_files": 10010,
+      "duplicate_references": 758,
+      "images": 0,
+      "vectors": 0,
+      "native_files": 3904,
+      "videos": 0,
+      "bytes": 2458175078,
+      "updated_at": "2026-10-26T07:10:01.426751+00:00"
+    },
+    "aesmmit": {
+      "id": "aesmmit",
+      "status": "in_progress",
+      "cursor": {
+        "file": 2,
+        "entry": 6484
+      },
+      "records": 6486,
+      "unique_files": 6481,
+      "duplicate_references": 5,
+      "images": 6479,
+      "vectors": 0,
+      "native_files": 0,
+      "videos": 0,
+      "bytes": 1152776878,
+      "updated_at": "2026-10-26T07:13:27.939204+00:00"
+    }
+  },
+  "linked_pending_crello_designs": 2107,
   "errors": [],
   "note": "Only pending metadata is published to GitHub. These raw packages remain in this cloud environment; formal corpus counters and cursors are unchanged.",
   "human_visual_review": "not_performed",

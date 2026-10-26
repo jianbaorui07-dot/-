@@ -5,6 +5,7 @@ import fcntl
 import hashlib
 import json
 import math
+import re
 import shutil
 import signal
 import sqlite3
@@ -46,7 +47,7 @@ class CloudQueuePackage(BasePackage):
 
 
 def stage_sources(sources, *, minutes=8, source_minutes=2, max_staged_mib=2048,
-                  min_free_mib=6144, build_design_index=True):
+                  min_free_mib=6144, build_design_index=True, annotations_only=False):
     for value in (minutes, source_minutes, max_staged_mib, min_free_mib):
         if not math.isfinite(value) or value < 0:
             raise ValueError("Queue limits must be finite nonnegative numbers")
@@ -143,9 +144,25 @@ def stage_sources(sources, *, minutes=8, source_minutes=2, max_staged_mib=2048,
                     response.iter_content = guarded_blocks
                 return response
 
+            def prioritized_items(source, cursor):
+                # Preference tables are small and useful before all image ZIPs finish.
+                # They keep the primary image cursor unchanged and use the same IDs
+                # as normal collection, so later traversal cannot count them twice.
+                if source["id"] == "imagereward" and source.get("adapter") == "hf_assets":
+                    for path in collect.hf_files(source["hf_repo"], source.get("revision")):
+                        if not re.match(r"^metadata-.*\.parquet$", path):
+                            continue
+                        if collector.db.execute("SELECT 1 FROM records WHERE source=? AND identity=?", (source["id"], path)).fetchone():
+                            continue
+                        yield collect.file_item(path, path, collect.hf_asset_bytes(source, path),
+                                                {"url": collect.hf_url(source["hf_repo"], path, source.get("revision"))}, cursor)
+                    if annotations_only:
+                        return
+                yield from original["source_items"](source, cursor)
+
             def bounded_items(source, cursor):
                 nonlocal consumed, stop_reason
-                iterator = original["source_items"](source, cursor)
+                iterator = prioritized_items(source, cursor)
                 try:
                     while can_continue():
                         try:
@@ -234,6 +251,7 @@ def main():
     parser.add_argument("--max-staged-mib", type=float, default=2048)
     parser.add_argument("--min-free-mib", type=float, default=6144)
     parser.add_argument("--skip-design-index", action="store_true")
+    parser.add_argument("--annotations-only", action="store_true", help="Read ImageReward preference tables without reading more image ZIPs")
     args = parser.parse_args()
     requested = list(dict.fromkeys(args.sources.split(",")))
     available = {s["id"]: s for s in json.loads((collect.ROOT / "intake/sources.json").read_text())
@@ -244,7 +262,7 @@ def main():
     print("CLOUD STAGING ONLY: no material upload and no formal checkpoint update", flush=True)
     stage_sources(sources, minutes=args.minutes, source_minutes=args.source_minutes,
                   max_staged_mib=args.max_staged_mib, min_free_mib=args.min_free_mib,
-                  build_design_index=not args.skip_design_index)
+                  build_design_index=not args.skip_design_index, annotations_only=args.annotations_only)
 
 
 if __name__ == "__main__":

@@ -320,7 +320,8 @@ def hf_parquet_items(source, cursor):
     yield {"complete": True}
 
 def repo_archive_items(source, cursor):
-    url = "https://codeload.github.com/" + source["repo"] + "/tar.gz/refs/heads/" + source.get("branch", "main")
+    revision = source.get("revision") or "refs/heads/" + source.get("branch", "main")
+    url = "https://codeload.github.com/" + source["repo"] + "/tar.gz/" + revision
     start = int(cursor or 0)
     include = re.compile(source["include"], re.I)
     with request(url, stream=True) as response:
