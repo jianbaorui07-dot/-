@@ -27,10 +27,15 @@ def link_pending():
         splits = {}
         prompt_ids = set()
         tables = {}
+        source_revision = None
         for record in records:
             name = record["source_record_id"]
             if not (name.startswith("metadata-") and name.endswith(".parquet")):
                 continue
+            revision = record["metadata"].get("source_revision")
+            if not revision or (source_revision is not None and revision != source_revision):
+                raise ValueError("Preference tables must share a pinned source revision")
+            source_revision = revision
             asset = record["assets"][0]
             with tarfile.open(collect.WORK / asset["archive"]) as archive:
                 data = archive.extractfile(asset["member"]).read()
@@ -64,13 +69,22 @@ def link_pending():
                                "annotation": row, "assets": {"image": image, "annotation_table": tables[name]},
                                "source_url": record["source_url"], "license": record["license"]})
         collect.write_jsonl(output / "imagereward-preferences.jsonl", (json.dumps(r, ensure_ascii=False) for r in linked))
+        present_paths = {r["image_id"] for r in linked}
+        unique_contents = {r["assets"]["image"]["sha256"] for r in linked}
         report = {"updated_at": collect.now(), "catalog_state": "pending_material_upload", "material_uploaded": False,
+                  "annotation_source_repo": "zai-org/ImageRewardDB", "annotation_source_revision": source_revision,
                   "annotation_tables": splits, "annotation_rows": sum(splits.values()),
                   "unique_annotation_image_paths": len(annotations), "unique_prompt_ids": len(prompt_ids),
                   "collected_image_records": images, "linked_image_records": len(linked),
+                  "annotation_paths_with_collected_images": len(present_paths),
+                  "annotation_paths_without_collected_images": len(annotations) - len(present_paths),
+                  "duplicate_annotation_image_paths": 0,
+                  "unique_collected_image_contents": len(unique_contents),
+                  "duplicate_image_content_references": len(linked) - len(unique_contents),
+                  "table_sha256": {name: asset["sha256"] for name, asset in tables.items()},
                   "missing_annotation_image_ids": missing,
                   "classifications_for_collected_images": dict(collections.Counter(r["annotation"]["classification"] for r in linked)),
-                  "human_visual_review": "not_performed", "model_training": "not_performed"}
+                  "errors": [], "human_visual_review": "not_performed", "model_training": "not_performed"}
         collect.jwrite(output / "imagereward-summary.json", report)
         return report
 

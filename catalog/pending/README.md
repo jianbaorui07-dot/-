@@ -18,7 +18,7 @@ Lunara 的 2,000 条、Google Fonts 选定的 10,768 个来源文件已在云端
 
 [Crello 逐设计关联](derived/crello-designs.index.json)：新增 2,107 套设计，含成图、布局参数与上游描述。
 
-[ImageReward 图片与偏好关联](derived/imagereward-preferences.jsonl)：2,153 条已采图片记录全部匹配标注；三份原始表共 55,247 行、8,878 个提示词 ID。
+[ImageReward 图片与偏好关联](derived/imagereward-preferences.jsonl)：2,153 条已采图片记录全部匹配标注；三份原始表共 55,247 行、8,878 个提示词 ID；其中 2,153 个标注图像路径已有图片记录，53,094 个路径的图片尚未采到，标注路径重复 0、已采图片缺失标注 0。去重只合并相同内容，保留每条偏好关系。来源版本与图片内容重复数见 [关联审计](derived/imagereward-summary.json)。
 
 [图片解码、字体签名与文件校验](quality.json) · [完整统计及独立断点](summary.json)
 

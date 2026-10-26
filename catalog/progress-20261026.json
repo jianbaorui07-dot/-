@@ -192,5 +192,50 @@
     ],
     "permissions_or_credentials_changed": false,
     "failed_release_upload_repeated": false
+  },
+  "imagereward_association_audit": {
+    "updated_at": "2026-10-26T07:27:58.360925+00:00",
+    "catalog_state": "pending_material_upload",
+    "material_uploaded": false,
+    "annotation_source_repo": "zai-org/ImageRewardDB",
+    "annotation_source_revision": "c493721e19e296eb615420036f2a2eed08412bb4",
+    "annotation_tables": {
+      "metadata-test.parquet": 2720,
+      "metadata-train.parquet": 49943,
+      "metadata-validation.parquet": 2584
+    },
+    "annotation_rows": 55247,
+    "unique_annotation_image_paths": 55247,
+    "unique_prompt_ids": 8878,
+    "collected_image_records": 2153,
+    "linked_image_records": 2153,
+    "annotation_paths_with_collected_images": 2153,
+    "annotation_paths_without_collected_images": 53094,
+    "duplicate_annotation_image_paths": 0,
+    "unique_collected_image_contents": 2145,
+    "duplicate_image_content_references": 8,
+    "table_sha256": {
+      "metadata-test.parquet": "318b071eb7a53565138ccc215d6cfeaf513b31ee7c03bda89efb590b2b7cd072",
+      "metadata-train.parquet": "0dbadccb812ea20f7072b4dbe76f103c36740c9acdcf07eaccabb6ae110cb3d2",
+      "metadata-validation.parquet": "c022eff66ce7241c8f5eaf8a1314b9fdbf36a562655b1a69a3c8668452c6d3db"
+    },
+    "missing_annotation_image_ids": [],
+    "classifications_for_collected_images": {
+      "Food": 31,
+      "Artifacts": 110,
+      "People": 894,
+      "Outdoor Scenes": 243,
+      "Animals": 100,
+      "Arts": 597,
+      "Vehicles": 50,
+      "Indoor Scenes": 55,
+      "World Knowledge": 13,
+      "Abstract": 24,
+      "Plants": 12,
+      "Illustrations": 24
+    },
+    "errors": [],
+    "human_visual_review": "not_performed",
+    "model_training": "not_performed"
   }
 }
