@@ -15,6 +15,21 @@ ROOT = Path(__file__).resolve().parents[1]
 CRITERIA = ("style_preference", "visual_coherence", "text_image_alignment")
 
 
+def verify_source_object(data, source):
+    if len(data) != source['bytes'] or hashlib.sha256(data).hexdigest() != source['sha256']:
+        raise ValueError('Source annotation checksum mismatch')
+    if source.get('lfs_sha256'):
+        if not source['path'].endswith('.json') or source['lfs_sha256'] != source['sha256']:
+            raise ValueError('LFS JSON payload differs from the publisher SHA-256')
+        pointer = ('version https://git-lfs.github.com/spec/v1\n'
+                   'oid sha256:' + source['lfs_sha256'] + '\nsize ' + str(len(data)) + '\n').encode()
+        expected = hashlib.sha1(b'blob ' + str(len(pointer)).encode() + b'\0' + pointer).hexdigest()
+    else:
+        expected = hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
+    if expected != source['git_blob']:
+        raise ValueError('Source differs from the pinned Git object')
+
+
 def winner_indices(values):
     if not all(isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v) for v in values):
         return None
@@ -93,6 +108,14 @@ def main():
     parser.add_argument("--batch-spec", type=Path, default=ROOT / "intake/discovery/20261026-rapidata-annotation-batch-001.json")
     parser.add_argument("--output", type=Path, default=ROOT / "catalog/distilled/rapidata/batch-001")
     args = parser.parse_args()
+    # Preserve exact fingerprints and offline reproducibility of existing v1 batches.
+    legacy = Path(__file__).with_name('distill_rapidata_v1.py')
+    if args.output.exists() and legacy.exists():
+        previous = json.loads((args.output / 'manifest.json').read_text())
+        if previous.get('inputs', {}).get('builder') == digest(legacy):
+            from distill_rapidata_v1 import main as legacy_main
+            legacy_main()
+            return
     spec = json.loads(args.batch_spec.read_text())
     if spec["new_metadata_bytes"] + spec["reserved_packaging_bytes"] > spec["conservative_metadata_ceiling_from_last_verified_queue_bytes"]:
         raise ValueError("New metadata exceeds the conservative cached-annotation allowance")
@@ -121,10 +144,7 @@ def main():
         seen.add(identity)
         path = cached(entry["cache_file"])
         data = path.read_bytes()
-        if len(data) != entry["bytes"] or hashlib.sha256(data).hexdigest() != entry["sha256"]:
-            raise ValueError("Source annotation checksum mismatch")
-        if hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest() != entry["git_blob"]:
-            raise ValueError("Source bytes differ from the pinned Git blob")
+        verify_source_object(data, entry)
         sources.append({**entry, "source_id": "rapidata-source-" + hashlib.sha256(encoded(identity).encode()).hexdigest()[:24]})
     if sum(s["bytes"] for s in sources) != spec["new_metadata_bytes"]:
         raise ValueError("Source batch byte total differs")

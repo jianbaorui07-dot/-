@@ -40,7 +40,12 @@ def validate(base, batch, cache):
         require(path.is_relative_to(cache.resolve()), 'Cache path leaves metadata cache')
         data = path.read_bytes()
         require(len(data) == source['bytes'] and hashlib.sha256(data).hexdigest() == source['sha256'], 'Source byte length/SHA mismatch')
-        require(hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest() == source['git_blob'], 'Pinned Git blob mismatch')
+        object_bytes = data
+        if source.get('lfs_sha256'):
+            require(source['path'].endswith('.json') and hashlib.sha256(data).hexdigest() == source['lfs_sha256'], 'Publisher LFS JSON SHA mismatch')
+            object_bytes = ('version https://git-lfs.github.com/spec/v1\n'
+                            f"oid sha256:{source['lfs_sha256']}\nsize {len(data)}\n").encode()
+        require(hashlib.sha1(b'blob ' + str(len(object_bytes)).encode() + b'\0' + object_bytes).hexdigest() == source['git_blob'], 'Pinned Git blob mismatch')
         sources[source['source_id']] = source
         documents[source['source_id']] = json.loads(data)
     seen_ids, positions = set(), collections.defaultdict(set)

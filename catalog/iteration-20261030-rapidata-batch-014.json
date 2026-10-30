@@ -1,0 +1,35 @@
+{
+  "state": "new_fixed_revision_rapidata_annotation_slices_prepared",
+  "manifest": "catalog/distilled/rapidata/batch-014/manifest.json",
+  "new_manifests": [
+    "catalog/distilled/rapidata/batch-006/manifest.json",
+    "catalog/distilled/rapidata/batch-007/manifest.json",
+    "catalog/distilled/rapidata/batch-008/manifest.json",
+    "catalog/distilled/rapidata/batch-009/manifest.json",
+    "catalog/distilled/rapidata/batch-010/manifest.json",
+    "catalog/distilled/rapidata/batch-011/manifest.json",
+    "catalog/distilled/rapidata/batch-012/manifest.json",
+    "catalog/distilled/rapidata/batch-013/manifest.json",
+    "catalog/distilled/rapidata/batch-014/manifest.json"
+  ],
+  "new_criterion_records": 51426,
+  "new_original_vote_observations": 847790,
+  "validation_reports": [
+    "catalog/distillation-audits/rapidata-batch-006-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-007-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-008-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-009-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-010-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-011-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-012-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-013-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-014-validation-20261030.json"
+  ],
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "scope": "All 27 qualified raw JSON files are processed. Reconcile their image keys, counts, criteria and prompts with original fixed-revision official Parquet non-image columns and source row/split metadata, using bounded HTTP ranges only. Verify raw-route versus official coverage without adding overlapping observations or downloading image-byte columns. Preserve all original media-unavailable and Release boundaries."
+  },
+  "qualified_json_route_validation": "catalog/distillation-audits/rapidata-qualified-json-route-validation-20261030.json"
+}
