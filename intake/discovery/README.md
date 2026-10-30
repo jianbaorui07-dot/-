@@ -97,3 +97,11 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 019](../../catalog/distilled/font-knowledge/source-only-batch-019/manifest.json)：Racing Sans One、Lexend Deca，补充 12 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 批次 019 只包含已核验的 Racing Sans One 与 Lexend Deca：Life Savers 的 GitHub blob 读取返回 503，未提升缺失内容；它保留为下一批首项，不把整个候选批次算作完成。
+
+[字体元数据批次 020](../../catalog/distilled/font-knowledge/source-only-batch-020/manifest.json)：Life Savers、Lancelot、Fraunces，补充 18 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+批次 020 已按同一固定版本成功核验 Life Savers，补齐先前 503 中断项；其引用只计入本批，批次 019 的历史部分完成记录与产物保持不变。
+
+[字体元数据批次 021](../../catalog/distilled/font-knowledge/source-only-batch-021/manifest.json)：Libre Franklin、IBM Plex Serif、Russo One，补充 17 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 022](../../catalog/distilled/font-knowledge/source-only-batch-022/manifest.json)：Caveat、Pathway Gothic One、Quattrocento，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
