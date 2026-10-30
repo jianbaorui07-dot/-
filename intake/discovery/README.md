@@ -71,3 +71,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 006](../../catalog/distilled/font-knowledge/source-only-batch-006/manifest.json)：Libre Baskerville、Francois One、Pacifico，补充 63 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 007](../../catalog/distilled/font-knowledge/source-only-batch-007/manifest.json)：Fredoka、JetBrains Mono、Rubik，补充 52 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 008](../../catalog/distilled/font-knowledge/source-only-batch-008/manifest.json)：Playpen Sans、Lilita One、DM Sans，补充 48 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 009](../../catalog/distilled/font-knowledge/source-only-batch-009/manifest.json)：Gaegu、Tenor Sans、Comfortaa，补充 44 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 010](../../catalog/distilled/font-knowledge/source-only-batch-010/manifest.json)：Space Mono、Cantarell、Dosis，补充 40 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
