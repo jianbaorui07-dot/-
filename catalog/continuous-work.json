@@ -1,6 +1,6 @@
 {
   "created_at": "2026-10-26T08:21:08.534255+00:00",
-  "title": "接续设计资料采集",
+  "title": "\u63a5\u7eed\u8bbe\u8ba1\u8d44\u6599\u91c7\u96c6",
   "enabled": true,
   "timing_mode": "condition_watch",
   "schedule": "BEGIN:VEVENT\nDTSTART:20261026T082208Z\nRRULE:FREQ=HOURLY\nEND:VEVENT",
@@ -48,7 +48,8 @@
     "emoji_style_batch_001_manifest": "catalog/distilled/emoji-styles/batch-001/manifest.json",
     "emoji_style_manifest_index": "catalog/distilled/emoji-styles/README.md",
     "fluent_variant_manifest": "catalog/distilled/emoji-styles/nested-variants/manifest.json",
-    "lunara_variation_manifest": "catalog/distilled/lunara/manifest.json"
+    "lunara_variation_manifest": "catalog/distilled/lunara/manifest.json",
+    "polyhaven_asset_reference_manifest": "catalog/distilled/polyhaven/manifest.json"
   },
   "pull_request_policy": {
     "user_requested": true,
@@ -60,5 +61,13 @@
       "Verify the merged state and resulting default-branch contents."
     ],
     "unreadable_rules": "Record access limitations accurately; missing rule visibility or absent CI checks is not evidence that all checks passed."
+  },
+  "takeover": {
+    "thread": "01a18c7a-e728-7027-97a7-e623bd8be020",
+    "automation_title": "\u63a5\u7eed\u6d77\u62a5\u91c7\u96c6\u4e0e\u84b8\u998f",
+    "old_automation_paused": true,
+    "enabled": true,
+    "frequency": "hourly",
+    "constant_collector_running": false
   }
 }
