@@ -1,0 +1,44 @@
+{
+  "state": "source_only_font_knowledge_and_exact_design_links_prepared",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "builder_sha256": "8936c84d58255d147b97505d7dc3b92258042d745498531c27e82f3241ae6382",
+  "parser_helper_sha256": "76d96dcf17da4a47ac69cdb0ad252d3cef92a8d33031a56c5d8c94a94163a930",
+  "gfmetadata_version": "0.2.5",
+  "protobuf_version": "7.36.2",
+  "inputs": {
+    "ofl/poppins/METADATA.pb": "8121646e47a90cbcd2f4664e0df036944880035522b4f25ec51cb9465428b346",
+    "ofl/poppins/OFL.txt": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+    "ofl/montserrat/METADATA.pb": "c48dbcaee013b8f6a33e7e6a79191adbf098a36839367d9750598594ff664e5f",
+    "ofl/montserrat/OFL.txt": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+    "ofl/opensans/METADATA.pb": "50305d75a1b32bc4b5f59a037a71b0db45be509479519f7fded5b9cfa86217e8",
+    "ofl/opensans/OFL.txt": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602"
+  },
+  "prior_source_only_manifest_sha256": {},
+  "prior_reference_manifest_sha256": "6b03bb7db5fa8af8d1034b05d4c45538c2c03d124ee2eac6b557d6621fc21384",
+  "prior_reference_sha256": "d14362fcef1237d9a26fa140548a7f6574064be57699d139bc88817b957537be",
+  "source_family_profiles": 3,
+  "declared_variants": 22,
+  "new_source_only_design_family_links": 900,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "raw_material_counters_advanced": false,
+  "human_preference_labels_created": 0,
+  "outputs": [
+    {
+      "path": "family-profiles.jsonl",
+      "bytes": 8366,
+      "sha256": "668af08b482c62df8dd3e7bb456727bfe106452a36e9c8ef8b34823b891c06dc"
+    },
+    {
+      "path": "design-source-links.jsonl",
+      "bytes": 464535,
+      "sha256": "6adf6e5baab1b01e06d242ac704877b7979a29356f7b30f042b612057afd4396"
+    }
+  ],
+  "limitations": [
+    "Family and weight-suffix references do not resolve native variants, inspect glyph coverage or establish font pairing quality.",
+    "Existing formal profiles and original match states remain unchanged.",
+    "Publisher metadata and adjacent family notice evidence are not independent visual or legal review."
+  ]
+}

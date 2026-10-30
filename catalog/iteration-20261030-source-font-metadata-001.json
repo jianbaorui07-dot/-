@@ -1,0 +1,25 @@
+{
+  "state": "source_only_family_profiles_and_exact_reference_links_prepared",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-001/manifest.json",
+  "source_family_profiles": 3,
+  "source_only_design_reference_links": 900,
+  "existing_designs_referenced": 566,
+  "new_native_fonts": 0,
+  "raw_material_counters_advanced": false,
+  "formal_profile_promotions": 0,
+  "loop_continues": true,
+  "next_work": {
+    "source": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "candidate_directories": [
+      "ofl/leaguespartan",
+      "ofl/roboto",
+      "ofl/lato"
+    ],
+    "collector": "scripts/collect_source_font_metadata.py",
+    "builder": "scripts/distill_source_font_metadata.py",
+    "cache": ".collection-work/source-checks/font-metadata-002",
+    "output": "catalog/distilled/font-knowledge/source-only-batch-002",
+    "scope": "Continue the next three frequent exact unmatched families from original references. Reuse previously verified source metadata and notices; verify fixed blobs and family-specific license text. Exclude already linked reference rows from new-link counts across source-only batches; retain source-name/weight suffix and distinguish native/formal assets. Verify existing outputs unchanged; do not re-download or promote font binaries."
+  }
+}
