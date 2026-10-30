@@ -77,3 +77,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 009](../../catalog/distilled/font-knowledge/source-only-batch-009/manifest.json)：Gaegu、Tenor Sans、Comfortaa，补充 44 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 010](../../catalog/distilled/font-knowledge/source-only-batch-010/manifest.json)：Space Mono、Cantarell、Dosis，补充 40 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 011](../../catalog/distilled/font-knowledge/source-only-batch-011/manifest.json)：Roboto Condensed、Cinzel、League Gothic，补充 37 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 012](../../catalog/distilled/font-knowledge/source-only-batch-012/manifest.json)：Questrial、Great Vibes、Pinyon Script，补充 28 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 013](../../catalog/distilled/font-knowledge/source-only-batch-013/manifest.json)：Lora、Courier Prime、DM Serif Display，补充 27 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
