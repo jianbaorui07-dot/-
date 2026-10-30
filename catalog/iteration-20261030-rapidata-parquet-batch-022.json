@@ -1,0 +1,34 @@
+{
+  "state": "official_parquet_metadata_supplements_prepared",
+  "manifest": "catalog/distilled/rapidata/parquet-batch-022/manifest.json",
+  "new_manifests": [
+    "catalog/distilled/rapidata/parquet-batch-020/manifest.json",
+    "catalog/distilled/rapidata/parquet-batch-021/manifest.json",
+    "catalog/distilled/rapidata/parquet-batch-022/manifest.json"
+  ],
+  "validation_reports": [
+    "catalog/distillation-audits/rapidata-parquet-batch-020-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-parquet-batch-021-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-parquet-batch-022-validation-20261030.json"
+  ],
+  "new_criterion_records": 8264,
+  "new_original_vote_observations": 216882,
+  "image_payload_ranges_read": 0,
+  "whole_parquet_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "next_train_shard_candidate": 22,
+    "scope": "Inspect actual reader processes and durable range/projection receipts before starting another intake. Continue the next unfinished qualified train shard group, reconcile with all prior JSON and official batches, independently validate, and archive only real increments. Keep source alias ambiguities held, original train references and media-unavailable state. Never read image byte columns or count known logical pairs as new. Use distill_rapidata_parquet_v2.py for new outputs; use the builder matching each original manifest fingerprint to verify historical outputs.",
+    "builder": "scripts/distill_rapidata_parquet_v2.py"
+  },
+  "source_format_change": {
+    "first_observed_shard": 21,
+    "field": "detailed_results.votes",
+    "representation": "List or bounded Python literal string; parsed with ast.literal_eval, never executed. Original detailed field remains hash referenced.",
+    "v1_builder_preserved_unchanged": true,
+    "existing_json_relations_in_batch_022": 2560,
+    "existing_relations_counted_as_new": false
+  }
+}

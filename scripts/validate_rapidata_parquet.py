@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Independently audit official annotation supplements against cached source rows."""
 import argparse
+import ast
 import collections
 import hashlib
 import json
@@ -17,6 +18,19 @@ def require(condition, message):
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def original_document(row):
+    document=json.loads(row['detailed_results'])
+    require(isinstance(document,dict),'Invalid source detail object')
+    votes=document.get('votes')
+    if isinstance(votes,str):
+        require(len(votes.encode())<=1024**2,'Source literal exceeds byte bound')
+        tree=ast.parse(votes,mode='eval')
+        require(sum(1 for _ in ast.walk(tree))<=50000,'Source literal exceeds node bound')
+        votes=ast.literal_eval(tree)
+    require(isinstance(votes,list) and all(isinstance(v,dict) for v in votes),'Invalid source vote sequence')
+    return document,votes
 
 
 def validate(batch, cache):
@@ -48,7 +62,7 @@ def validate(batch, cache):
         confirmations=collections.defaultdict(set)
         for row in rows:
             paths=[row['image1_path'],row['image2_path']];models=[row['model1'],row['model2']]
-            for vote in json.loads(row['detailed_results'])['votes']:
+            for vote in original_document(row)[1]:
                 parts=PurePosixPath(vote['votedFor']).parts
                 if len(parts)!=2:continue
                 prefix,filename=parts
@@ -80,7 +94,7 @@ def validate(batch, cache):
             require(isinstance(index,int) and not isinstance(index,bool) and index>=0,'Invalid source row index')
             require(index not in positions[key] and record['record_id'] not in ids,'Duplicate source position or record ID')
             positions[key].add(index);ids.add(record['record_id'])
-            original=source_rows[key][index];document=json.loads(original['detailed_results']);votes=document['votes']
+            original=source_rows[key][index];document,votes=original_document(original)
             require(record['source_detailed_results_sha256']==sha(original['detailed_results'].encode()),'Source detailed-field hash reference changed')
             paths=[original['image1_path'],original['image2_path']];models=[original['model1'],original['model2']]
             logical=[]
