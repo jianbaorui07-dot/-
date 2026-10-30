@@ -55,3 +55,5 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [科学海报原站抽查](20261030-scipostlayout-origin-review.json)：两个指定原站页面均返回 403，未取得许可 HTML，保持数据内声明与原站核实状态分离；不重复请求或改终点绕过拒绝。
 
 [六个 jsMath 字体家族的固定版本来源复核](../../catalog/distilled/font-knowledge/jsmath-source-review/manifest.json)：当前 family 目录缺少许可文本，上游报告亦确认。保留 APACHE2 发布者元数据声明和已有正式缺口，不把来源报告当作独立许可结论。六条数学字体用途、设计者和 MetaFont/mftrace 来源均标为发布者报告声明，未检查字体二进制，也未执行报告中的构建相关文字。
+
+[jsMath 历史家族许可关联](../../catalog/distilled/font-knowledge/jsmath-historical-notices/manifest.json)：固定历史提交中的真实路径含 `apache/` 前缀，六个家族均有相邻 `COPYRIGHT.txt`；内容是相同的 Apache 2.0 通知，其 SHA 与已有正式通知相同，按一份内容关联六个家族。六个历史 TTF 与当前固定版本的 Git blob 和大小均一致，未下载字体。当前目录通知缺失与历史来源通知存在分别记录，不改写旧产物，也不推进正式原文件或归档关联状态。

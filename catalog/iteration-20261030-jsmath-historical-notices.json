@@ -1,0 +1,22 @@
+{
+  "state": "historical_jsmath_font_notice_associations_verified",
+  "manifest": "catalog/distilled/font-knowledge/jsmath-historical-notices/manifest.json",
+  "existing_family_associations": 6,
+  "unique_notice_contents": 1,
+  "notice_content_already_in_formal_archive": true,
+  "new_raw_files": 0,
+  "formal_archive_associations_promoted": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "scope": "Prioritize unmatched design font references Poppins, Montserrat and Open Sans using pinned upstream family METADATA.pb and family-specific notice evidence only. Verify original blob hashes, exact family names and declared designers/categories/axes. Link exact normalized family keys and preserve source --weight suffix separately; no fuzzy matching, font binary download, variant/visual verification, preference-label invention or formal material promotion. These are source-only metadata references, distinct from the existing formally archived family profiles.",
+    "candidate_directories": [
+      "ofl/poppins",
+      "ofl/montserrat",
+      "ofl/opensans"
+    ],
+    "input_references": "catalog/distilled/font-knowledge/design-font-references.jsonl",
+    "old_profile_manifest": "catalog/distilled/font-knowledge/manifest.json"
+  }
+}
