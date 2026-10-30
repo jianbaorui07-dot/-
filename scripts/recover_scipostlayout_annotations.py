@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Recover only allowlisted small annotation JSON members, without image payloads."""
+import argparse
 import binascii
 import fcntl
 import hashlib
@@ -15,7 +16,7 @@ ALLOWED={f'scipostlayout/poster/png/{split}.json' for split in ('dev','test')}
 MAX_JSON=12*1024**2
 
 
-def decompress_annotation(data,member):
+def decompress_annotation(data,member,require_object=True):
     if member['compression_method']!=8 or member['uncompressed_bytes']>MAX_JSON:
         raise ValueError('Unsupported compression or unbounded annotation member')
     decoder=zlib.decompressobj(-15)
@@ -24,8 +25,14 @@ def decompress_annotation(data,member):
         raise ValueError('Annotation compressed size/stream mismatch')
     if f'{binascii.crc32(value)&0xffffffff:08x}'!=member['crc32']:
         raise ValueError('Annotation member CRC mismatch')
-    document=json.loads(value)
-    if not isinstance(document,dict):raise ValueError('Expected annotation JSON object')
+    try:
+        document=json.loads(value)
+    except json.JSONDecodeError:
+        if require_object:raise
+        document=[json.loads(line) for line in value.splitlines() if line.strip()]
+        if not document or not all(isinstance(row,dict) for row in document):raise ValueError('Invalid metadata JSONL rows')
+    if require_object and not isinstance(document,dict):raise ValueError('Expected annotation JSON object')
+    if not isinstance(document,(dict,list)):raise ValueError('Expected metadata JSON container')
     return value
 
 
@@ -52,13 +59,13 @@ def verified_directory(directory):
     return report,entries
 
 
-def recover(directory,cache):
+def recover(directory,cache,allowlist=ALLOWED,require_object=True):
     report,entries=verified_directory(directory);identity=report['source']
     if identity['repo']!='omron-sinicx/scipostlayout_v2' or identity['revision']!='67808fc99dd97a146023fb4ff00b27e9a8dd0468':
         raise ValueError('Unexpected source identity')
     remote=DurableRangeSource(identity,[4*1024**2],cache);remote.allowed=[];outputs=[]
-    selected=[e for e in entries if e['path'] in ALLOWED]
-    if len(selected)!=2:raise ValueError('Missing/duplicate allowlisted split member')
+    selected=[e for e in entries if e['path'] in allowlist]
+    if len(selected)!=len(allowlist):raise ValueError('Missing/duplicate allowlisted split member')
     for member in selected:
         start=member['local_header_offset'];remote.allowed.append((start,start+29))
         header=remote.read(start,start+29,'annotation_local_header')
@@ -75,7 +82,7 @@ def recover(directory,cache):
         remote.allowed.append((payload_start,payload_end))
         compressed_data=b''.join(remote.read(left,min(payload_end,left+MAX_RANGE-1),'annotation_json_payload')
                                  for left in range(payload_start,payload_end+1,MAX_RANGE))
-        data=decompress_annotation(compressed_data,member);path=cache/Path(member['path']).name
+        data=decompress_annotation(compressed_data,member,require_object);path=cache/Path(member['path']).name
         if path.exists() and path.read_bytes()!=data:raise ValueError('Existing original annotation changed')
         path.write_bytes(data)
         outputs.append(dict(member,sha256=hashlib.sha256(data).hexdigest(),compressed_sha256=hashlib.sha256(compressed_data).hexdigest(),local_path=path.name))
@@ -88,8 +95,12 @@ def recover(directory,cache):
 
 
 if __name__=='__main__':
-    cache=ROOT/'.collection-work/metadata-cache/scipostlayout-annotations';cache.mkdir(parents=True,exist_ok=True)
-    if shutil.disk_usage(ROOT).free<6*1024**3+2*MAX_JSON:raise RuntimeError('Disk reserve reached')
+    parser=argparse.ArgumentParser();parser.add_argument('--provenance',action='store_true');args=parser.parse_args()
+    allowlist=({'scipostlayout/poster/pdf/meta.json','scipostlayout/paper/meta_license_ok_with_paper_dev.json',
+                'scipostlayout/paper/meta_license_ok_with_paper_test.json'} if args.provenance else ALLOWED)
+    cache=ROOT/'.collection-work/metadata-cache'/('scipostlayout-provenance' if args.provenance else 'scipostlayout-annotations')
+    cache.mkdir(parents=True,exist_ok=True)
+    if shutil.disk_usage(ROOT).free<6*1024**3+len(allowlist)*MAX_JSON:raise RuntimeError('Disk reserve reached')
     with (ROOT/'.collection-work/metadata-cache/rapidata-parquet-reconcile/intake.lock').open('w') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        recover(ROOT/'.collection-work/metadata-cache/scipostlayout-zip-directory',cache)
+        recover(ROOT/'.collection-work/metadata-cache/scipostlayout-zip-directory',cache,allowlist,not args.provenance)

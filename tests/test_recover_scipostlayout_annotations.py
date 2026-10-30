@@ -24,3 +24,10 @@ class AnnotationRecoveryTests(unittest.TestCase):
         value,data,m=self.fixture()
         for member in [dict(m,uncompressed_bytes=MAX_JSON+1),dict(m,uncompressed_bytes=len(value)-1)]:
             with self.assertRaises(ValueError):decompress_annotation(data,member)
+
+    def test_provenance_jsonl_keeps_exact_bytes_and_default_rejects(self):
+        value=b'{"id":1}\n{"id":2}\n'
+        c=zlib.compressobj(wbits=-15);data=c.compress(value)+c.flush()
+        m={'compression_method':8,'uncompressed_bytes':len(value),'crc32':f'{binascii.crc32(value)&0xffffffff:08x}'}
+        self.assertEqual(decompress_annotation(data,m,False),value)
+        with self.assertRaises(ValueError):decompress_annotation(data,m)
