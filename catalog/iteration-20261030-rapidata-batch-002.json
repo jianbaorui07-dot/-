@@ -1,0 +1,45 @@
+{
+  "state": "new_fixed_revision_rapidata_annotation_subset_prepared",
+  "manifest": "catalog/distilled/rapidata/batch-002/manifest.json",
+  "summary": {
+    "criterion_relations": 12500,
+    "original_vote_observations": 75831,
+    "distinct_visual_pair_keys": 8352,
+    "image_filename_references": 4212,
+    "source_annotation_files": 3,
+    "per_criterion": {
+      "style_preference": {
+        "relations": 4148,
+        "original_vote_observations": 25186,
+        "raw_count_ties": 961,
+        "raw_vs_weighted_winner_set_differences": 967,
+        "distinct_visual_pair_keys": 4148
+      },
+      "visual_coherence": {
+        "relations": 4148,
+        "original_vote_observations": 25201,
+        "raw_count_ties": 1117,
+        "raw_vs_weighted_winner_set_differences": 1133,
+        "distinct_visual_pair_keys": 4148
+      },
+      "text_image_alignment": {
+        "relations": 4204,
+        "original_vote_observations": 25444,
+        "raw_count_ties": 1057,
+        "raw_vs_weighted_winner_set_differences": 1061,
+        "distinct_visual_pair_keys": 4204
+      }
+    },
+    "verified_raw_images_added": 0,
+    "training_eligible_relations": 0
+  },
+  "validation": "catalog/distillation-audits/rapidata-batch-002-validation-20261030.json",
+  "raw_material_counters_advanced": false,
+  "new_annotation_metadata_files": 3,
+  "new_metadata_bytes": 13510490,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "scope": "Select another bounded set of previously unprocessed qualified raw JSON annotations using all batch manifests for source/hash deduplication. Maintain image availability and training eligibility restrictions; do not repeat already processed source files."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-10-30T11:27:01.339522+00:00",
+  "kind": "bounded_annotation_metadata_subset",
+  "sources": [
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "path": "raw_files/imagen-3-vs-midjourney-5.2-preference-image-comparison_results.json",
+      "git_blob": "45eb0accc955c93cdc3421a29f4b412b7d4990fb",
+      "sha256": "46c4842ddac0f7e7a9ff814da275fad9d91765d35d2b182b3e7ee17a720f1ebe",
+      "bytes": 4350753,
+      "criterion": "style_preference",
+      "cache_file": "style_preference.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "path": "raw_files/imagen-3-vs-midjourney-5.2-coherence-image-comparison_results.json",
+      "git_blob": "434c18bbd0032feb93ece04ba496beaf83f51b41",
+      "sha256": "ac2a7662f725a5ae67d82978d84cb75e3c2f8e56c73b726c77d798d5c44f862e",
+      "bytes": 4353261,
+      "criterion": "visual_coherence",
+      "cache_file": "visual_coherence.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    },
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "path": "raw_files/flux-1.1-pro_stable-diffusion-3_alignment.json",
+      "git_blob": "fa8a5fdf8b64b3340eb6ee22aafefb7a8d9098f7",
+      "sha256": "649cf0d79654a2f9a65f1cdcf2c38a0396b39e480353ade53dc634fc271590d5",
+      "bytes": 4806476,
+      "criterion": "text_image_alignment",
+      "cache_file": "text_image_alignment.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    }
+  ],
+  "new_metadata_bytes": 13510490,
+  "conservative_metadata_ceiling_from_last_verified_queue_bytes": 19761152,
+  "reserved_packaging_bytes": 327680,
+  "metadata_budget_scope": "Separate current-workspace metadata cache; no package added to or promotion of the historical unavailable raw queue.",
+  "original_queue_currently_reverified": false,
+  "raw_images_downloaded": 0,
+  "license_text": {
+    "repo": "spdx/license-list-data",
+    "path": "text/CDLA-Permissive-2.0.txt",
+    "git_blob": "cc0f954b59ba22a5c892e9833b0013aa281f5838",
+    "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868",
+    "cache_file": "CDLA-Permissive-2.0.txt"
+  },
+  "source_identity_deduplication": "Compared repo, fixed revision and path against all previous Rapidata batch manifests before fetching."
+}
