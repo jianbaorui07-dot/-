@@ -1,0 +1,45 @@
+{
+  "state": "new_fixed_revision_rapidata_annotation_subset_prepared",
+  "manifest": "catalog/distilled/rapidata/batch-003/manifest.json",
+  "summary": {
+    "criterion_relations": 12844,
+    "original_vote_observations": 130280,
+    "distinct_visual_pair_keys": 8496,
+    "image_filename_references": 3266,
+    "source_annotation_files": 3,
+    "per_criterion": {
+      "style_preference": {
+        "relations": 4348,
+        "original_vote_observations": 52612,
+        "raw_count_ties": 506,
+        "raw_vs_weighted_winner_set_differences": 535,
+        "distinct_visual_pair_keys": 4348
+      },
+      "visual_coherence": {
+        "relations": 4348,
+        "original_vote_observations": 52507,
+        "raw_count_ties": 677,
+        "raw_vs_weighted_winner_set_differences": 711,
+        "distinct_visual_pair_keys": 4348
+      },
+      "text_image_alignment": {
+        "relations": 4148,
+        "original_vote_observations": 25161,
+        "raw_count_ties": 977,
+        "raw_vs_weighted_winner_set_differences": 983,
+        "distinct_visual_pair_keys": 4148
+      }
+    },
+    "verified_raw_images_added": 0,
+    "training_eligible_relations": 0
+  },
+  "validation": "catalog/distillation-audits/rapidata-batch-003-validation-20261030.json",
+  "raw_material_counters_advanced": false,
+  "new_annotation_metadata_files": 3,
+  "new_metadata_bytes": 19009118,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "scope": "Continue remaining qualified fixed-revision raw annotation JSON files, using all prior manifests to avoid repeat source acquisition or repeat record accounting. Keep bounded metadata intake and explicit source image-unavailable state; use scripts/validate_rapidata_batch.py to compare every vote and optional field with source before promotion. Select only files fitting the remaining metadata budget."
+  }
+}
