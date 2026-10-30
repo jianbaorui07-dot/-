@@ -1,0 +1,51 @@
+{
+  "state": "source_only_font_knowledge_and_exact_design_links_prepared",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "builder_sha256": "8936c84d58255d147b97505d7dc3b92258042d745498531c27e82f3241ae6382",
+  "parser_helper_sha256": "76d96dcf17da4a47ac69cdb0ad252d3cef92a8d33031a56c5d8c94a94163a930",
+  "gfmetadata_version": "0.2.5",
+  "protobuf_version": "7.36.2",
+  "inputs": {
+    "ofl/fredoka/METADATA.pb": "17f260d0faf7c588c9331a9a1b720b55c2b871563423f42704c8cbb0953a574a",
+    "ofl/fredoka/OFL.txt": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab",
+    "ofl/jetbrainsmono/METADATA.pb": "220f22dd4d2a3d9c77183fbbcb250779267725d90d9be673b403dc6bcfada0af",
+    "ofl/jetbrainsmono/OFL.txt": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+    "ofl/rubik/METADATA.pb": "2e81cc9a038e89bcf9a14cd4e2d4513c1b5959e8b9189b835d4ecf4af11968a6",
+    "ofl/rubik/OFL.txt": "472cbe7c25441df63e9c7864b43eb3c0f4b3df950c66a76224e6cfe1eae843fb"
+  },
+  "prior_source_only_manifest_sha256": {
+    "catalog/distilled/font-knowledge/source-only-batch-001/manifest.json": "bf2d151fd7a23ad8d545e2b88e650749d1e7da9849f19c0c5036c31d59127e9c",
+    "catalog/distilled/font-knowledge/source-only-batch-002/manifest.json": "bf73d8fd84ff4f686661e1b0a779f09773b48beaa85729128b5808a9ede16db2",
+    "catalog/distilled/font-knowledge/source-only-batch-003/manifest.json": "c359abeb5767eb3174504df7443eacc38207f2b6c66446d203362d835608f12c",
+    "catalog/distilled/font-knowledge/source-only-batch-004/manifest.json": "87b89c86b2299d482a9a25cd2b320f3d8dded343aad66cf70ebc8585a9660385",
+    "catalog/distilled/font-knowledge/source-only-batch-005/manifest.json": "34360967616a8630faeaa2696330f1c754e95c3424c71b69cea98470d5e30127",
+    "catalog/distilled/font-knowledge/source-only-batch-006/manifest.json": "787aa8c64511db18806de38551543216be743758c6257d23e1c0065fc4db6de8"
+  },
+  "prior_reference_manifest_sha256": "6b03bb7db5fa8af8d1034b05d4c45538c2c03d124ee2eac6b557d6621fc21384",
+  "prior_reference_sha256": "d14362fcef1237d9a26fa140548a7f6574064be57699d139bc88817b957537be",
+  "source_family_profiles": 3,
+  "declared_variants": 5,
+  "new_source_only_design_family_links": 52,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "raw_material_counters_advanced": false,
+  "human_preference_labels_created": 0,
+  "outputs": [
+    {
+      "path": "family-profiles.jsonl",
+      "bytes": 4851,
+      "sha256": "1c1e5b9171f7bb88c1360ce275e689d2e5126f822b435ca728977bec8733391b"
+    },
+    {
+      "path": "design-source-links.jsonl",
+      "bytes": 26861,
+      "sha256": "98f7b33d1587e45e8fe18d82da4bf74479dd695f55d5ac9480f864fac56cf8ef"
+    }
+  ],
+  "limitations": [
+    "Family and weight-suffix references do not resolve native variants, inspect glyph coverage or establish font pairing quality.",
+    "Existing formal profiles and original match states remain unchanged.",
+    "Publisher metadata and adjacent family notice evidence are not independent visual or legal review."
+  ]
+}
