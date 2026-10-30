@@ -23,4 +23,14 @@ Use `python scripts/collect_rapidata_metadata.py --batch batch-NNN` to acquire t
 
 `python scripts/validate_rapidata_batch.py --batch /path/to/batch --metadata-cache /path/to/pinned-json-cache --report /path/to/report.json` independently checks complete source-row coverage, vote sequences, optional aggregates, missing/null fields, pinned source Git blobs, output hashes and earlier batch identities.
 
-[Official Parquet metadata supplement 001](parquet-batch-001/manifest.json) adds 3,609 non-overlapping criterion records and preserves 94,428 original vote observations from the first train shard of each source. It reads only eight non-image annotation columns. Original model/path references and vote strings are retained; legacy vote aliases are constrained by same-row filenames across the source file and checked against aggregate counts. Full file SHA-256 and media acquisition are not claimed. Historical cache ranges without earlier checksum receipts remain explicitly marked.
+## Official Parquet metadata supplements
+
+Only selected non-image columns are read. Source train references, prompts, original vote strings, userScore null/presence and publisher metadata are preserved. Legacy model aliases require consistent same-row filename/model evidence; exact flat raw-JSON identifiers remain literal. Logical keys establish source references, not image-content identity. No image-byte columns are read and whole-Parquet SHA-256 verification is not claimed.
+
+- [parquet-batch-001](parquet-batch-001/manifest.json): 3 train shards, 3,609 source records, 3,609 additional non-overlapping criterion records, 94,428 additional original vote observations.
+- [parquet-batch-002](parquet-batch-002/manifest.json): 3 train shards, 3,609 source records, 3,609 additional non-overlapping criterion records, 94,500 additional original vote observations.
+- [parquet-batch-003](parquet-batch-003/manifest.json): 3 train shards, 3,609 source records, 3,609 additional non-overlapping criterion records, 94,479 additional original vote observations.
+
+Per-request range receipts are persisted atomically; byte fragments are reused and only missing selected metadata bytes are fetched. Historical cache ranges recovered without prior checksum manifests stay explicitly marked. Identical builds verify stored fingerprints, source/output checksums and prior manifests without regenerating records.
+
+Use `scripts/validate_rapidata_parquet.py` to independently compare every original vote, score-presence flag, alias target, prompt, publisher field, source position and prior relationship. Zero records are eligible for training until source media and applicable downstream conditions are verified. Raw corpus counters and the historical pending raw queue are unchanged.
