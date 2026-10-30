@@ -35,3 +35,9 @@ Rapidata 的 style/coherence/alignment 三组来源均声明 CDLA-Permissive-2.0
 MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许可直接套到数据上；第三方图片的具体来源和许可仍需随记录保留。父项目和数据组件中的 ZIP 哈希相同，按一份资料处理。DesignSense 和 DesignPref 暂列官方数据访问/许可待核对。
 
 [本轮证据与清洗规则](../../catalog/discovery-round-20261026-rapidata-msc.json) · [Rapidata 源卡/文件清单](20261026-rapidata-evidence.json) · [MSC 项目、组件许可与文件哈希](20261026-msc-evidence.json)
+
+## 2026-10-30 科学海报结构标注核对
+
+[SciPostLayoutTree 固定版本与许可证据](20261030-scipostlayouttree-evidence.json)：新增的是既有 SciPostLayout 海报的阅读顺序、父子关系与区域类别标注，不能再计约 8,000 个独立设计。数据卡仅声明 `cc`，未指定许可版本；论文与代码许可不能替代数据许可，因此保持待核对，未下载标注或图片。许可明确的基础 SciPostLayout v2 与 CDLA 偏好来源分别按现有边界继续。
+
+本页早期数量与运行状态属于历史轮次；最新蒸馏成果、实际断点及候选工作以 [handoff](../../catalog/handoff-20261026.json) 所指迭代和 [Rapidata 增量索引](../../catalog/distilled/rapidata/README.md) 为准。
