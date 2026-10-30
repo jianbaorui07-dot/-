@@ -1,0 +1,27 @@
+{
+  "state": "traceable_ordinal_rating_histograms_prepared",
+  "manifest": "catalog/distilled/msc/ratings-001/manifest.json",
+  "annotation_samples": 10426,
+  "aggregate_rating_count": 1042600,
+  "individual_ballot_records_available": false,
+  "source_undetermined_peak_rows": 471,
+  "validation": "catalog/distillation-audits/msc-ratings-001-validation-20261030.json",
+  "raw_material_counters_advanced": false,
+  "training_eligible_samples": 0,
+  "scipostlayout_origin_review": "intake/discovery/20261030-scipostlayout-origin-review.json",
+  "loop_continues": true,
+  "next_work": {
+    "source": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "scope": "Review the six existing jsMath font-family profiles whose license notices are missing from the current formal catalog. Inspect pinned upstream family-directory listings and small notice files only; verify Git blob and SHA where available, distinguish publisher license metadata from actual notice text, preserve formal material counters and old profiles. Do not download font binaries, invent missing licenses or upgrade formal archived assets.",
+    "input_manifest": "catalog/distilled/font-knowledge/manifest.json",
+    "candidate_metadata_paths": [
+      "apache/jsmathcmbx10/METADATA.pb",
+      "apache/jsmathcmex10/METADATA.pb",
+      "apache/jsmathcmmi10/METADATA.pb",
+      "apache/jsmathcmr10/METADATA.pb",
+      "apache/jsmathcmsy10/METADATA.pb",
+      "apache/jsmathcmti10/METADATA.pb"
+    ]
+  }
+}

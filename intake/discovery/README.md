@@ -47,3 +47,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [固定版本 ZIP 范围读取与 CRC/SHA 证据](20261030-scipostlayout-annotations-evidence.json) · [1,000 份官方 dev/test 布局引用](../../catalog/distilled/scipostlayout/eval-layouts-001/manifest.json)：共 24,384 个原始区域，保留 9 类（包括 Unknown）、源 ID、原始框与归一化框；7 个源几何异常保留并标记。只读取目录和选定 JSON，未取得图片、PDF 或完整 ZIP，也不验证整个 ZIP 的发布哈希。原标注与分割字段留在云缓存，通过成员 SHA 与规范化源标注哈希追溯；Git 中保存派生关联和分类样本。官方 dev/test 不改作训练，图片 license=0 尚未解析为具体权利。
 
 [海报来源与论文关系增量](../../catalog/distilled/scipostlayout/provenance-001/manifest.json)：核实 7,855 个唯一发布者元数据 ID，其中全部 1,000 份布局引用精确关联到原 poster idx；另有 100 条论文—海报关系。源海报许可声明包含 CC BY 3.0（5,048 条）与 CC BY 4.0（2,807 条）；这是数据内的发布者声明，尚未独立回原站核实，也不等于论文许可或 COCO 数字 license=0 的映射。无新增独立图片或原文件验收。
+
+## MSC 原始评分直方图增量
+
+[固定 OSF 文件版本与范围读取证据](20261030-msc-annotation-evidence.json) · [10,426 条可追溯评分样本](../../catalog/distilled/msc/ratings-001/manifest.json)：五档票数合计 1,042,600，每行 100；保留 471 行未确定峰值、原始空单元格、截断直方图拟合参数和可重叠修改角色。四行多层 CSV 表头按位置读取，不能用重复空表头的 DictReader 折叠字段。原档与 data component 共用同一发布 SHA，只读目录及一个小 CSV，不重复取图；无逐人投票明细、原图或训练资格。数据节点 CC0 不替代第三方图片来源许可，也不同于论文许可。
+
+[科学海报原站抽查](20261030-scipostlayout-origin-review.json)：两个指定原站页面均返回 403，未取得许可 HTML，保持数据内声明与原站核实状态分离；不重复请求或改终点绕过拒绝。
