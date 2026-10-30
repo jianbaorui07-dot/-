@@ -1,0 +1,100 @@
+{
+  "state": "publisher_provenance_declarations_linked_not_origin_verified",
+  "builder_sha256": "e5bf047034c976e359d1740b3da055a324867e1bd47cc4e79ce140a4506e30ec",
+  "inputs": {
+    "scipostlayout/paper/meta_license_ok_with_paper_dev.json": "db1ce747d1a45fbf0b6c80ad29445c09c46d8333888fcfcd1f511bc7151acfea",
+    "scipostlayout/paper/meta_license_ok_with_paper_test.json": "affa289ab4834001eac8c7ad4fc8dd21f1b5c648f46ae01fd063e635bdbf76db",
+    "scipostlayout/poster/pdf/meta.json": "582de08afc10f34a70553d3dd5578deaac39e1afdf4387a5a628a6a11ea08380",
+    "catalog/distilled/scipostlayout/eval-layouts-001/manifest.json": "867f0ab8db6bc6d9c94a12978bbf347800595bf060877643233b6468611051a6"
+  },
+  "source": {
+    "repo": "omron-sinicx/scipostlayout_v2",
+    "revision": "67808fc99dd97a146023fb4ff00b27e9a8dd0468",
+    "path": "scipostlayout.zip",
+    "bytes": 32155131695,
+    "publisher_lfs_sha256": "695d13891d706a375822c3ae002b6fc804970c59f04a4ce0bc1d6b602117d52e"
+  },
+  "source_members": [
+    {
+      "path": "scipostlayout/paper/meta_license_ok_with_paper_dev.json",
+      "compressed_bytes": 4903,
+      "uncompressed_bytes": 24613,
+      "local_header_offset": 621796488,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "9f586d62",
+      "sha256": "db1ce747d1a45fbf0b6c80ad29445c09c46d8333888fcfcd1f511bc7151acfea",
+      "compressed_sha256": "fa3f4fe30ee09dc074991c7213f9ce1cda345e1eb757f62483e2569dc1f82792",
+      "local_path": "meta_license_ok_with_paper_dev.json"
+    },
+    {
+      "path": "scipostlayout/paper/meta_license_ok_with_paper_test.json",
+      "compressed_bytes": 4503,
+      "uncompressed_bytes": 23697,
+      "local_header_offset": 621801476,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "06c0da06",
+      "sha256": "affa289ab4834001eac8c7ad4fc8dd21f1b5c648f46ae01fd063e635bdbf76db",
+      "compressed_sha256": "0c1545019b229929c612e3dddd0c37c5f0dd6f060f29d003da8b3b74649ed4f5",
+      "local_path": "meta_license_ok_with_paper_test.json"
+    },
+    {
+      "path": "scipostlayout/poster/pdf/meta.json",
+      "compressed_bytes": 373922,
+      "uncompressed_bytes": 1791633,
+      "local_header_offset": 1427351477,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "3754f29c",
+      "sha256": "582de08afc10f34a70553d3dd5578deaac39e1afdf4387a5a628a6a11ea08380",
+      "compressed_sha256": "52bc8d430ccb2272b1089e082e8986ea310ed37f69437876b3d3281c01f92fff",
+      "local_path": "meta.json"
+    }
+  ],
+  "split_counts": {
+    "dev": {
+      "layout_records_linked": 500,
+      "paper_relations": 50,
+      "publisher_poster_license_declarations": {
+        "http://creativecommons.org/licenses/by/3.0/": 315,
+        "http://creativecommons.org/licenses/by/4.0/": 185
+      }
+    },
+    "test": {
+      "layout_records_linked": 500,
+      "paper_relations": 50,
+      "publisher_poster_license_declarations": {
+        "http://creativecommons.org/licenses/by/3.0/": 307,
+        "http://creativecommons.org/licenses/by/4.0/": 193
+      }
+    }
+  },
+  "layout_records_linked": 1000,
+  "metadata_license": "CC-BY-4.0",
+  "attribution": "Shohei Tanaka, Hao Wang, Yoshitaka Ushiku. SciPostLayout, 2024. https://arxiv.org/abs/2407.19787",
+  "raw_material_counters_advanced": false,
+  "training_eligible_samples": 0,
+  "limitations": [
+    "Poster license strings are publisher metadata declarations, not independent origin checks.",
+    "Paper link does not establish paper rights.",
+    "COCO license=0 has no license table here; provenance declaration does not resolve that numeric mapping."
+  ],
+  "outputs": [
+    {
+      "path": "dev.jsonl",
+      "bytes": 640417,
+      "sha256": "4daabc64de34bf9cf960cee88fe96a93cb65aa837743e41b3e16dac9371b1c9f"
+    },
+    {
+      "path": "test.jsonl",
+      "bytes": 640910,
+      "sha256": "62c2afe786bfa980b568c65374a537bd46b6af52493a2c7a0b94442e613e5dc2"
+    },
+    {
+      "path": "source-coverage.json",
+      "bytes": 296,
+      "sha256": "060559473668b46ccf06ebf136037a59f865dc7e1eee0f2a4f51498a29f71a46"
+    }
+  ]
+}

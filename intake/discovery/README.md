@@ -45,3 +45,5 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 ## 科学海报布局标注增量
 
 [固定版本 ZIP 范围读取与 CRC/SHA 证据](20261030-scipostlayout-annotations-evidence.json) · [1,000 份官方 dev/test 布局引用](../../catalog/distilled/scipostlayout/eval-layouts-001/manifest.json)：共 24,384 个原始区域，保留 9 类（包括 Unknown）、源 ID、原始框与归一化框；7 个源几何异常保留并标记。只读取目录和选定 JSON，未取得图片、PDF 或完整 ZIP，也不验证整个 ZIP 的发布哈希。原标注与分割字段留在云缓存，通过成员 SHA 与规范化源标注哈希追溯；Git 中保存派生关联和分类样本。官方 dev/test 不改作训练，图片 license=0 尚未解析为具体权利。
+
+[海报来源与论文关系增量](../../catalog/distilled/scipostlayout/provenance-001/manifest.json)：核实 7,855 个唯一发布者元数据 ID，其中全部 1,000 份布局引用精确关联到原 poster idx；另有 100 条论文—海报关系。源海报许可声明包含 CC BY 3.0（5,048 条）与 CC BY 4.0（2,807 条）；这是数据内的发布者声明，尚未独立回原站核实，也不等于论文许可或 COCO 数字 license=0 的映射。无新增独立图片或原文件验收。

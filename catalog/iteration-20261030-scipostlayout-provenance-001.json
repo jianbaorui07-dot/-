@@ -1,0 +1,18 @@
+{
+  "state": "publisher_provenance_relationships_prepared",
+  "manifest": "catalog/distilled/scipostlayout/provenance-001/manifest.json",
+  "existing_layout_records_linked": 1000,
+  "paper_poster_relations": 100,
+  "unique_poster_metadata_ids_verified": 7855,
+  "new_independent_designs_acquired": 0,
+  "raw_material_counters_advanced": false,
+  "training_eligible_samples": 0,
+  "loop_continues": true,
+  "next_work": {
+    "source": "scipostlayout-origin-license-review",
+    "scope": "Independently inspect a bounded representative sample of linked publisher poster HTML pages for explicit license and attribution evidence, without media downloads or treating article/code licenses as poster rights. Record the exact subset checked; do not imply all 1000 or 7855 origins are verified. Retain prior dataset-only declarations and unresolved COCO license ID. Continue other licensed small metadata when a publisher origin is blocked.",
+    "candidate_index": "catalog/distilled/scipostlayout/provenance-001/manifest.json",
+    "deferred_rapidata_train_shard": 25,
+    "large_train_annotation_deferred": true
+  }
+}

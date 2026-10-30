@@ -1,0 +1,136 @@
+{
+  "state": "annotation_members_crc_and_sha256_verified",
+  "source": {
+    "repo": "omron-sinicx/scipostlayout_v2",
+    "revision": "67808fc99dd97a146023fb4ff00b27e9a8dd0468",
+    "path": "scipostlayout.zip",
+    "bytes": 32155131695,
+    "publisher_lfs_sha256": "695d13891d706a375822c3ae002b6fc804970c59f04a4ce0bc1d6b602117d52e"
+  },
+  "data_license": "CC-BY-4.0",
+  "directory_sha256": "daebfc60a1ab2f6a4ba66d5476b11b2cb1cb4d9571b49de643c0d584d9dde4f6",
+  "members": [
+    {
+      "path": "scipostlayout/paper/meta_license_ok_with_paper_dev.json",
+      "compressed_bytes": 4903,
+      "uncompressed_bytes": 24613,
+      "local_header_offset": 621796488,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "9f586d62",
+      "sha256": "db1ce747d1a45fbf0b6c80ad29445c09c46d8333888fcfcd1f511bc7151acfea",
+      "compressed_sha256": "fa3f4fe30ee09dc074991c7213f9ce1cda345e1eb757f62483e2569dc1f82792",
+      "local_path": "meta_license_ok_with_paper_dev.json"
+    },
+    {
+      "path": "scipostlayout/paper/meta_license_ok_with_paper_test.json",
+      "compressed_bytes": 4503,
+      "uncompressed_bytes": 23697,
+      "local_header_offset": 621801476,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "06c0da06",
+      "sha256": "affa289ab4834001eac8c7ad4fc8dd21f1b5c648f46ae01fd063e635bdbf76db",
+      "compressed_sha256": "0c1545019b229929c612e3dddd0c37c5f0dd6f060f29d003da8b3b74649ed4f5",
+      "local_path": "meta_license_ok_with_paper_test.json"
+    },
+    {
+      "path": "scipostlayout/poster/pdf/meta.json",
+      "compressed_bytes": 373922,
+      "uncompressed_bytes": 1791633,
+      "local_header_offset": 1427351477,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "3754f29c",
+      "sha256": "582de08afc10f34a70553d3dd5578deaac39e1afdf4387a5a628a6a11ea08380",
+      "compressed_sha256": "52bc8d430ccb2272b1089e082e8986ea310ed37f69437876b3d3281c01f92fff",
+      "local_path": "meta.json"
+    }
+  ],
+  "range_receipts": [
+    {
+      "start": 1427351477,
+      "end": 1427351506,
+      "bytes": 30,
+      "kind": "annotation_local_header",
+      "column": null,
+      "path": "1427351477-1427351506.bin",
+      "sha256": "57a5e8f3ad1049db627b931819472764709ceedde43b6abd7708fb13f1034726"
+    },
+    {
+      "start": 1427351507,
+      "end": 1427351540,
+      "bytes": 34,
+      "kind": "annotation_local_name_extra",
+      "column": null,
+      "path": "1427351507-1427351540.bin",
+      "sha256": "3101988de43cc0a0dc64c95cdb0e22fb9498e16383e8530eb7cab0a59ff1580a"
+    },
+    {
+      "start": 1427351541,
+      "end": 1427725462,
+      "bytes": 373922,
+      "kind": "annotation_json_payload",
+      "column": null,
+      "path": "1427351541-1427725462.bin",
+      "sha256": "52bc8d430ccb2272b1089e082e8986ea310ed37f69437876b3d3281c01f92fff"
+    },
+    {
+      "start": 621796488,
+      "end": 621796517,
+      "bytes": 30,
+      "kind": "annotation_local_header",
+      "column": null,
+      "path": "621796488-621796517.bin",
+      "sha256": "08cf035a90ef78c8151ad6f9c5a2bb9ed893dfc33b440bf38d87f55322e72c30"
+    },
+    {
+      "start": 621796518,
+      "end": 621796572,
+      "bytes": 55,
+      "kind": "annotation_local_name_extra",
+      "column": null,
+      "path": "621796518-621796572.bin",
+      "sha256": "45464a78bd70218ae9f23ff2bb27afedc177b3a94072528d3df2beeb027a975f"
+    },
+    {
+      "start": 621796573,
+      "end": 621801475,
+      "bytes": 4903,
+      "kind": "annotation_json_payload",
+      "column": null,
+      "path": "621796573-621801475.bin",
+      "sha256": "fa3f4fe30ee09dc074991c7213f9ce1cda345e1eb757f62483e2569dc1f82792"
+    },
+    {
+      "start": 621801476,
+      "end": 621801505,
+      "bytes": 30,
+      "kind": "annotation_local_header",
+      "column": null,
+      "path": "621801476-621801505.bin",
+      "sha256": "cd013e8a919c54a1fa4903c0dabc104a37d1b9bea647bcbf5d7eb1d067f05135"
+    },
+    {
+      "start": 621801506,
+      "end": 621801561,
+      "bytes": 56,
+      "kind": "annotation_local_name_extra",
+      "column": null,
+      "path": "621801506-621801561.bin",
+      "sha256": "ab0cca1df4356fa6acd7480e57a68867541aaa26834d4dd9c3f5c4c7547f21a3"
+    },
+    {
+      "start": 621801562,
+      "end": 621806064,
+      "bytes": 4503,
+      "kind": "annotation_json_payload",
+      "column": null,
+      "path": "621801562-621806064.bin",
+      "sha256": "0c1545019b229929c612e3dddd0c37c5f0dd6f060f29d003da8b3b74649ed4f5"
+    }
+  ],
+  "image_payload_bytes_read": 0,
+  "whole_archive_sha256_verified": false,
+  "raw_material_counters_advanced": false
+}
