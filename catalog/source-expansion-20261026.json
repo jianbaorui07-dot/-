@@ -164,10 +164,13 @@
       "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
       "priority": 6,
       "annotation_subset": {
-        "manifest": "catalog/distilled/rapidata/batch-001/manifest.json",
-        "source_files": 2,
-        "criterion_records": 8196,
-        "original_vote_observations": 37677,
+        "manifests": [
+          "catalog/distilled/rapidata/batch-001/manifest.json",
+          "catalog/distilled/rapidata/batch-002/manifest.json"
+        ],
+        "source_files": 3,
+        "criterion_records": 12344,
+        "original_vote_observations": 62863,
         "raw_image_files_collected": 0,
         "full_source_coverage": false
       }
@@ -212,10 +215,13 @@
       "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
       "priority": 7,
       "annotation_subset": {
-        "manifest": "catalog/distilled/rapidata/batch-001/manifest.json",
-        "source_files": 2,
-        "criterion_records": 8196,
-        "original_vote_observations": 37639,
+        "manifests": [
+          "catalog/distilled/rapidata/batch-001/manifest.json",
+          "catalog/distilled/rapidata/batch-002/manifest.json"
+        ],
+        "source_files": 3,
+        "criterion_records": 12344,
+        "original_vote_observations": 62840,
         "raw_image_files_collected": 0,
         "full_source_coverage": false
       }
@@ -260,10 +266,13 @@
       "raw_route_coverage": "Raw JSON coverage must be checked against the declared Parquet rows and prior Rapidata sources before calling it a complete replacement.",
       "priority": 8,
       "annotation_subset": {
-        "manifest": "catalog/distilled/rapidata/batch-001/manifest.json",
-        "source_files": 1,
-        "criterion_records": 3992,
-        "original_vote_observations": 12171,
+        "manifests": [
+          "catalog/distilled/rapidata/batch-001/manifest.json",
+          "catalog/distilled/rapidata/batch-002/manifest.json"
+        ],
+        "source_files": 2,
+        "criterion_records": 8196,
+        "original_vote_observations": 37615,
         "raw_image_files_collected": 0,
         "full_source_coverage": false
       }
