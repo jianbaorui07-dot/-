@@ -1,0 +1,16 @@
+{
+  "state": "official_parquet_metadata_supplement_prepared",
+  "manifest": "catalog/distilled/rapidata/parquet-batch-001/manifest.json",
+  "validation": "catalog/distillation-audits/rapidata-parquet-batch-001-validation-20261030.json",
+  "new_criterion_records": 3609,
+  "new_original_vote_observations": 94428,
+  "source_train_shards": 3,
+  "image_payload_ranges_read": 0,
+  "whole_parquet_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "scope": "Continue the next unprocessed official train shards with the durable metadata-only range reader, then reconcile by criterion and declared model/filename keys with all prior JSON and official metadata batches. Verify receipts after every request, retain source vote aliases and counts, keep ambiguous mappings held, and do not read image byte columns or count existing observations as new."
+  }
+}
