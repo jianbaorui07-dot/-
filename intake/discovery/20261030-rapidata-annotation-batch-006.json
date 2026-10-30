@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-10-30T19:39:38.463592+08:00",
+  "kind": "bounded_annotation_metadata_subset",
+  "sources": [
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "path": "raw_files/imagen-3-vs-dalle-3-coherence-image-comparison_results.json",
+      "criterion": "visual_coherence",
+      "git_blob": "89c54cd36feece577571fd88814d5c87e660a1d5",
+      "bytes": 7688892,
+      "sha256": "81532d9401db61087276b7639175def76e2f6f8c5e8acda4228ff961933464bf",
+      "cache_file": "c28960128c690700aaf5aa4c9a3ca21b6f62c22805c550059cbefc3d3939b2b5.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    },
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "path": "raw_files/imagen-3-vs-dalle-3-preference-image-comparison_results.json",
+      "criterion": "style_preference",
+      "git_blob": "6e08867b5bdbdc2ab4b88127d1412b272e9b0e9e",
+      "bytes": 7690608,
+      "sha256": "bce518e97a3da399a037df1286138fbcf5dad61fe8eb7726664b98aef2fa5d41",
+      "cache_file": "84bdae97c57d5331bc7787b7e5653442abbce12a8aaa4105dd8a0e5e46378d40.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    }
+  ],
+  "new_metadata_bytes": 15379500,
+  "conservative_metadata_ceiling_from_last_verified_queue_bytes": 19761152,
+  "reserved_packaging_bytes": 327680,
+  "metadata_budget_scope": "Current-workspace metadata cache only; historical unavailable raw queue not modified or promoted.",
+  "original_queue_currently_reverified": false,
+  "raw_images_downloaded": 0,
+  "license_text": {
+    "repo": "spdx/license-list-data",
+    "path": "text/CDLA-Permissive-2.0.txt",
+    "git_blob": "cc0f954b59ba22a5c892e9833b0013aa281f5838",
+    "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868",
+    "cache_file": "CDLA-Permissive-2.0.txt"
+  },
+  "source_identity_deduplication": "All previous batch specs, repo/revision/path and same-criterion Git blob."
+}

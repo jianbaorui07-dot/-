@@ -1,13 +1,33 @@
 import copy
+import hashlib
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from distill_rapidata import project_votes
+from distill_rapidata import project_votes, verify_source_object
 
 
 class RapidataDistillationTests(unittest.TestCase):
+    def test_git_lfs_payload_and_pointer_are_both_verified(self):
+        data = b'{"results": []}'
+        digest = hashlib.sha256(data).hexdigest()
+        pointer = f'version https://git-lfs.github.com/spec/v1\noid sha256:{digest}\nsize {len(data)}\n'.encode()
+        blob = hashlib.sha1(b'blob ' + str(len(pointer)).encode() + b'\0' + pointer).hexdigest()
+        source = {'path': 'raw_files/example.json', 'bytes': len(data), 'sha256': digest,
+                  'lfs_sha256': digest, 'git_blob': blob}
+        verify_source_object(data, source)
+        wrong = dict(source, git_blob=hashlib.sha1(b'blob ' + str(len(data)).encode()+b'\0'+data).hexdigest())
+        with self.assertRaisesRegex(ValueError, 'pinned Git object'):
+            verify_source_object(data, wrong)
+
+    def test_lfs_scope_and_publisher_digest_cannot_be_substituted(self):
+        data = b'{"results": []}'
+        source = {'path': 'images.zip', 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest(),
+                  'lfs_sha256': '0'*64, 'git_blob': 'unused'}
+        with self.assertRaisesRegex(ValueError, 'publisher SHA'):
+            verify_source_object(data, source)
+
     def fixture(self):
         row = {"aggregatedResults": {"a.jpg": 2, "b.jpg": 1},
                "aggregatedResultsRatios": {"a.jpg": 0.6667, "b.jpg": 0.3333},

@@ -29,7 +29,7 @@ def fetch(url, maximum):
     return data
 
 
-def select(candidates, seen, seen_blobs, maximum, max_files):
+def select(candidates, seen, seen_blobs, maximum, max_files, allow_lfs=False):
     if not 0 < maximum <= CEILING - PACKAGING_RESERVE or not 0 < max_files <= 3:
         raise ValueError('Invalid metadata intake bound')
     eligible = []
@@ -40,7 +40,7 @@ def select(candidates, seen, seen_blobs, maximum, max_files):
             raise ValueError('Duplicate candidate identity')
         identities.add(identity)
         if (identity in seen or (item['criterion'], item['git_blob']) in seen_blobs
-                or item.get('lfs') or not 0 < item['bytes'] <= 12 * 1024 ** 2):
+                or (item.get('lfs') and not allow_lfs) or not 0 < item['bytes'] <= 12 * 1024 ** 2):
             continue
         eligible.append(item)
     chosen, size, chosen_blobs = [], 0, set()
@@ -56,7 +56,7 @@ def select(candidates, seen, seen_blobs, maximum, max_files):
     return chosen
 
 
-def run(root, batch, maximum, max_files):
+def run(root, batch, maximum, max_files, allow_lfs=False):
     if re.fullmatch(r'batch-[0-9]{3}', batch) is None:
         raise ValueError('Invalid batch name')
     work = root / '.collection-work'
@@ -96,7 +96,7 @@ def run(root, batch, maximum, max_files):
                     candidates.append({'repo': source['repo'], 'revision': source['revision'],
                         'path': item['path'], 'criterion': source['criterion'], 'git_blob': item['oid'],
                         'bytes': item['size'], 'lfs': item.get('lfs')})
-            chosen = select(candidates, seen, seen_blobs, maximum, max_files)
+            chosen = select(candidates, seen, seen_blobs, maximum, max_files, allow_lfs)
             if not chosen:
                 return {'state': 'no_unprocessed_qualified_file_fits_bound', 'new_source_files': 0}
         if shutil.disk_usage(root).free < 6 * 1024 ** 3 + sum(s['bytes'] for s in chosen) * 3:
@@ -106,6 +106,10 @@ def run(root, batch, maximum, max_files):
             identity = (item['repo'], item['revision'], item['path'])
             if identity in seen or (item['criterion'], item['git_blob']) in seen_blobs:
                 raise ValueError('Source file or same-criterion Git blob was processed previously')
+            lfs_sha = item.get('lfs_sha256') or (item.get('lfs') or {}).get('oid')
+            if lfs_sha and (not allow_lfs or not item['path'].endswith('.json')
+                            or re.fullmatch('[0-9a-f]{64}', lfs_sha) is None):
+                raise ValueError('LFS intake requires an explicitly selected bounded JSON source')
             name = item.get('cache_file') or hashlib.sha256(json.dumps(identity).encode()).hexdigest() + '.json'
             if Path(name).name != name:
                 raise ValueError('Cache filename leaves metadata cache')
@@ -115,10 +119,16 @@ def run(root, batch, maximum, max_files):
             else:
                 url = 'https://huggingface.co/datasets/' + item['repo'] + '/resolve/' + item['revision'] + '/' + urllib.parse.quote(item['path'])
                 data = fetch(url, item['bytes'])
-            git_blob = hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
+            object_bytes = data
+            if lfs_sha:
+                object_bytes = ('version https://git-lfs.github.com/spec/v1\n'
+                                'oid sha256:' + lfs_sha + '\nsize ' + str(item['bytes']) + '\n').encode()
+            git_blob = hashlib.sha1(b'blob ' + str(len(object_bytes)).encode() + b'\0' + object_bytes).hexdigest()
             digest = hashlib.sha256(data).hexdigest()
             if len(data) != item['bytes'] or git_blob != item['git_blob'] or item.get('sha256', digest) != digest:
                 raise ValueError('Pinned metadata Git blob, SHA or byte length mismatch')
+            if lfs_sha and (digest != lfs_sha or (item.get('lfs') or {}).get('size', len(data)) != len(data)):
+                raise ValueError('LFS annotation bytes differ from the publisher SHA/size')
             if not isinstance(json.loads(data).get('results'), list):
                 raise ValueError('Unsupported source annotation document')
             if not target.exists():
@@ -127,6 +137,9 @@ def run(root, batch, maximum, max_files):
             entries.append({**entry, 'sha256': digest, 'cache_file': name, 'data_license': 'CDLA-Permissive-2.0',
                 'license_evidence': 'intake/discovery/20261026-rapidata-evidence.json',
                 'status': 'annotation_metadata_cached_only_images_not_downloaded'})
+            if lfs_sha:
+                entries[-1]['lfs_sha256'] = lfs_sha
+                entries[-1]['source_storage'] = 'git_lfs_json'
         original = json.loads((root / 'intake/discovery/20261026-rapidata-annotation-batch-001.json').read_text())
         notice = original['license_text']
         data = (root / 'catalog/distilled/rapidata/batch-001/CDLA-Permissive-2.0.txt').read_bytes()
@@ -155,5 +168,6 @@ if __name__ == '__main__':
     parser.add_argument('--batch', required=True)
     parser.add_argument('--max-bytes', type=int, default=CEILING - PACKAGING_RESERVE)
     parser.add_argument('--max-files', type=int, default=3)
+    parser.add_argument('--include-lfs-json', action='store_true', help='Also allow bounded qualified JSON payloads verified by LFS SHA and pointer Git blob')
     args = parser.parse_args()
-    print(json.dumps(run(ROOT, args.batch, args.max_bytes, args.max_files), indent=2))
+    print(json.dumps(run(ROOT, args.batch, args.max_bytes, args.max_files, args.include_lfs_json), indent=2))

@@ -1,0 +1,112 @@
+{
+  "state": "annotation_subset_prepared_media_unavailable",
+  "input_fingerprint": "4440ab228f02d5f4662c6d26d20fe96aa865baf787a2ab41ecdbd798ebd14efb",
+  "inputs": {
+    "batch_spec": "beca732857c48360415d15b0c71009db4c08539b74dd8f2dd17345f831f19d12",
+    "builder": "e76ab05b5363f0b02bfdda9136f77ec9cfec5bd5071d41b3c0817620653be11c",
+    "helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "qualified_source_pins": {
+      "Rapidata/human-alignment-preferences-images": {
+        "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+        "criterion": "text_image_alignment",
+        "data_license": "cdla-permissive-2.0"
+      }
+    },
+    "source_hashes": {
+      "rapidata-source-ced5c58c0480c800f077553b": "858e6b8046292b0535a24bd8ea263de156ae86498691823a5affdfd70425c9dc"
+    },
+    "license": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+  },
+  "sources": [
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "path": "raw_files/imagen-3-vs-flux-1.1-pro-alignment-image-comparison_results.json",
+      "criterion": "text_image_alignment",
+      "git_blob": "6736570f9769dd2954011201545d2513a59a8470",
+      "bytes": 11320748,
+      "sha256": "858e6b8046292b0535a24bd8ea263de156ae86498691823a5affdfd70425c9dc",
+      "cache_file": "e90d8e6294b3384629e5ec03b2ce45ac0b2fda55015970d1e283af208347fac0.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "lfs_sha256": "858e6b8046292b0535a24bd8ea263de156ae86498691823a5affdfd70425c9dc",
+      "source_storage": "git_lfs_json",
+      "source_id": "rapidata-source-ced5c58c0480c800f077553b",
+      "publisher_file_info": {
+        "createdAt": "2024-11-29T15:05:43.767866+00:00",
+        "version": "3.0.0"
+      }
+    }
+  ],
+  "summary": {
+    "criterion_relations": 4264,
+    "original_vote_observations": 83743,
+    "distinct_visual_pair_keys": 4264,
+    "image_filename_references": 2146,
+    "source_annotation_files": 1,
+    "per_criterion": {
+      "style_preference": {
+        "distinct_visual_pair_keys": 0
+      },
+      "visual_coherence": {
+        "distinct_visual_pair_keys": 0
+      },
+      "text_image_alignment": {
+        "relations": 4264,
+        "original_vote_observations": 83743,
+        "raw_count_ties": 419,
+        "raw_vs_weighted_winner_set_differences": 487,
+        "distinct_visual_pair_keys": 4264
+      }
+    },
+    "verified_raw_images_added": 0,
+    "training_eligible_relations": 0
+  },
+  "outputs": [
+    {
+      "path": "style_preference.jsonl",
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "visual_coherence.jsonl",
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "text_image_alignment.jsonl",
+      "rows": 4264,
+      "bytes": 4265938,
+      "sha256": "89c6cc909497e435cfa56e5fe22b9a72d3959d47a0dc0c64ebbacb4cc1e77a5d"
+    },
+    {
+      "path": "image-references.jsonl",
+      "rows": 2146,
+      "bytes": 198758,
+      "sha256": "d04dadf23080f6e401a9f129c41e4e1fdfc849821b881055aa0fa16d232b88ea"
+    },
+    {
+      "path": "CDLA-Permissive-2.0.txt",
+      "rows": null,
+      "bytes": 2354,
+      "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+    }
+  ],
+  "data_license": "CDLA-Permissive-2.0",
+  "raw_metadata_archived_to_user_release": false,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "This is a bounded raw-annotation subset, not complete coverage of the published Parquet datasets.",
+    "Criterion-specific observations remain separate even when their logical image pair keys match.",
+    "Images and their content hashes have not been collected or verified; no row is eligible for training yet.",
+    "Raw vote counts, publisher rounded ratios/weight sums and each detailed vote are retained separately without reweighting.",
+    "userScore is retained as the publisher field, not renamed as an aesthetic rating; individual voter identities are not available.",
+    "Country/language metadata is left in the source; detailed-vote indices retain traceability without copying those attributes.",
+    "Missing source prompts and null fields stay distinct; no prompt is borrowed from another criterion.",
+    "Raw-file to official Parquet row/split mapping and cross-source overlap still need verification before corpus promotion."
+  ]
+}

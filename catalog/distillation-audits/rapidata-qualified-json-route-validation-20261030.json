@@ -1,0 +1,52 @@
+{
+  "state": "all_27_qualified_json_annotations_prepared_not_full_dataset_coverage",
+  "source_coverage": [
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "qualified_raw_json_files_verified": 9,
+      "criterion_records": 38130,
+      "distinct_logical_pair_keys": 38130,
+      "original_vote_observations": 447648,
+      "official_parquet_row_coverage_verified": false,
+      "raw_media_collected": false
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "qualified_raw_json_files_verified": 9,
+      "criterion_records": 38130,
+      "distinct_logical_pair_keys": 38130,
+      "original_vote_observations": 452038,
+      "official_parquet_row_coverage_verified": false,
+      "raw_media_collected": false
+    },
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "qualified_raw_json_files_verified": 9,
+      "criterion_records": 38130,
+      "distinct_logical_pair_keys": 38130,
+      "original_vote_observations": 463160,
+      "official_parquet_row_coverage_verified": false,
+      "raw_media_collected": false
+    }
+  ],
+  "criterion_records": 114390,
+  "original_vote_observations": 1362846,
+  "all_output_checksums_reverified": true,
+  "cross_batch_same_criterion_pair_overlap_row_counts": {},
+  "all_record_ids_unique": true,
+  "human_preference_criterion_records_not_unique_raw_images": true,
+  "new_verified_raw_images": 0,
+  "raw_material_counters_advanced": false,
+  "tests": {
+    "metadata_intake": 7,
+    "annotation_projector": 8,
+    "independent_validator": 4
+  },
+  "legacy_builder_sha256": "a88c9f5acf5be8da71f2b99ab1485d0df422ffb7b66e83111775d565b8886c34",
+  "old_builder_repeat_build": "batch-012 verified unchanged through automatic legacy dispatch",
+  "new_lfs_batches": "Both publisher SHA-256 and canonical pointer Git object verified; batches 013 and 014 repeat unchanged",
+  "model_training": "not_performed"
+}

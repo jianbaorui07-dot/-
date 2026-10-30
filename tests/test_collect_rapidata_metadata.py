@@ -25,6 +25,10 @@ class RapidataIntakeTest(unittest.TestCase):
         rows = select([self.candidate('a', lfs={'oid': 'x'}), self.candidate('b', 13*1024**2)], set(), set(), 1000, 3)
         self.assertEqual(rows, [])
 
+    def test_lfs_metadata_can_be_explicitly_selected_with_same_limits(self):
+        row = self.candidate('metadata.json', lfs={'oid': 'a'*64, 'size': 100})
+        self.assertEqual(select([row], set(), set(), 1000, 3, allow_lfs=True), [row])
+
     def test_duplicate_candidate_identity_rejected(self):
         row = self.candidate('a')
         with self.assertRaisesRegex(ValueError, 'Duplicate candidate'):

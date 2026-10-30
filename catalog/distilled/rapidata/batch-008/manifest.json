@@ -1,0 +1,137 @@
+{
+  "state": "annotation_subset_prepared_media_unavailable",
+  "input_fingerprint": "dc7707113548699e2c110ce49116721ff52def160df152c185577a9d78045878",
+  "inputs": {
+    "batch_spec": "e75890e26df8472ef5d7af8a21c6136e5aa0f452671b7b0053a622253b0c057e",
+    "builder": "a88c9f5acf5be8da71f2b99ab1485d0df422ffb7b66e83111775d565b8886c34",
+    "helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "qualified_source_pins": {
+      "Rapidata/human-alignment-preferences-images": {
+        "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+        "criterion": "text_image_alignment",
+        "data_license": "cdla-permissive-2.0"
+      }
+    },
+    "source_hashes": {
+      "rapidata-source-d7bb8bcafc81f220e8ab8234": "5f18074642c9e7e20691b25826e82b0641b79fdd0b636bddf72634b0ff9c7076",
+      "rapidata-source-22d1dedb2281f3984b7cb86c": "601218fd916392de5adad5204ddb9dd4d449bea1e2fc4e8befa383e8e95c963a"
+    },
+    "license": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+  },
+  "sources": [
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "path": "raw_files/imagen-3-vs-dalle-3-alignment-image-comparison_results.json",
+      "criterion": "text_image_alignment",
+      "git_blob": "33256fd55b9c21d7a65a9689653324f563205c1a",
+      "bytes": 8414022,
+      "sha256": "5f18074642c9e7e20691b25826e82b0641b79fdd0b636bddf72634b0ff9c7076",
+      "cache_file": "e328891575da5372a37720fbd0d25e6324f8a4f4f533ce32c9852eaadc3d8f6f.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "source_id": "rapidata-source-d7bb8bcafc81f220e8ab8234",
+      "publisher_file_info": {
+        "createdAt": "2024-11-29T15:06:50.348499+00:00",
+        "version": "3.0.0"
+      }
+    },
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "path": "raw_files/flux-1.1-pro_flux-1-pro_alignment.json",
+      "criterion": "text_image_alignment",
+      "git_blob": "bf0153cd986ccc202aeec5abc7e58e43ff7d02c7",
+      "bytes": 8633196,
+      "sha256": "601218fd916392de5adad5204ddb9dd4d449bea1e2fc4e8befa383e8e95c963a",
+      "cache_file": "9c6a3cacf21efaa80a6dc8977017ffb48f7d3d7b7e55f23555542803b46beb75.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "source_id": "rapidata-source-22d1dedb2281f3984b7cb86c",
+      "publisher_file_info": {
+        "aggregatorType": "SimpleMatchup",
+        "workflowType": "SimpleWorkflow",
+        "refereeName": "NaiveReferee",
+        "refereeConfigurations": {
+          "refereeType": "NaiveRefereeConfig",
+          "guessesRequired": 14
+        },
+        "resultType": "CompareResult",
+        "createdAt": "2024-11-22T12:56:30.122924",
+        "version": "3.0.0"
+      }
+    }
+  ],
+  "summary": {
+    "criterion_relations": 8610,
+    "original_vote_observations": 123963,
+    "distinct_visual_pair_keys": 8610,
+    "image_filename_references": 4347,
+    "source_annotation_files": 2,
+    "per_criterion": {
+      "style_preference": {
+        "distinct_visual_pair_keys": 0
+      },
+      "visual_coherence": {
+        "distinct_visual_pair_keys": 0
+      },
+      "text_image_alignment": {
+        "relations": 8610,
+        "original_vote_observations": 123963,
+        "raw_count_ties": 1130,
+        "raw_vs_weighted_winner_set_differences": 1211,
+        "distinct_visual_pair_keys": 8610
+      }
+    },
+    "verified_raw_images_added": 0,
+    "training_eligible_relations": 0
+  },
+  "outputs": [
+    {
+      "path": "style_preference.jsonl",
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "visual_coherence.jsonl",
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "text_image_alignment.jsonl",
+      "rows": 8610,
+      "bytes": 7974825,
+      "sha256": "1f7b3ede71e7d6ecab964e350ded334297a370084476fbb0f3cbeb97db749337"
+    },
+    {
+      "path": "image-references.jsonl",
+      "rows": 4347,
+      "bytes": 399562,
+      "sha256": "3db1387d97b099912b9ae30bec20729724d838b6e810c7355d101e900f745f44"
+    },
+    {
+      "path": "CDLA-Permissive-2.0.txt",
+      "rows": null,
+      "bytes": 2354,
+      "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+    }
+  ],
+  "data_license": "CDLA-Permissive-2.0",
+  "raw_metadata_archived_to_user_release": false,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "This is a bounded raw-annotation subset, not complete coverage of the published Parquet datasets.",
+    "Criterion-specific observations remain separate even when their logical image pair keys match.",
+    "Images and their content hashes have not been collected or verified; no row is eligible for training yet.",
+    "Raw vote counts, publisher rounded ratios/weight sums and each detailed vote are retained separately without reweighting.",
+    "userScore is retained as the publisher field, not renamed as an aesthetic rating; individual voter identities are not available.",
+    "Country/language metadata is left in the source; detailed-vote indices retain traceability without copying those attributes.",
+    "Missing source prompts and null fields stay distinct; no prompt is borrowed from another criterion.",
+    "Raw-file to official Parquet row/split mapping and cross-source overlap still need verification before corpus promotion."
+  ]
+}
