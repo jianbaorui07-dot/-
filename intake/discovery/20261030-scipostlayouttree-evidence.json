@@ -1,0 +1,52 @@
+{
+  "source": "omron-sinicx/scipostlayouttree",
+  "revision": "0aa2cde9e27fe75c054acbccf783db21805f6263",
+  "state": "held_data_license_variant_unspecified",
+  "evidence": {
+    "dataset_api_url": "https://huggingface.co/api/datasets/omron-sinicx/scipostlayouttree",
+    "dataset_api_sha256": "07a927e9576ad991525b68e4444594c51cc4a6ad3b269afd44bf196496794545",
+    "readme_url": "https://huggingface.co/datasets/omron-sinicx/scipostlayouttree/raw/0aa2cde9e27fe75c054acbccf783db21805f6263/README.md",
+    "readme_sha256": "dea2b00a700f85b2d2d2142c69a1619a5fb4b2fd2db825d7a1091d84a82e0130",
+    "readme_git_blob": "038cc43c8ec5d8f3bbe1ab04ad27a33f5ed5d931",
+    "paper_url": "https://arxiv.org/html/2511.18329",
+    "paper_html_sha256": "cb70b398c883705ed6065cb3767fd613d22148f230c8860caff0a94d232dd932",
+    "official_code_repository": "https://github.com/omron-sinicx/scipostlayouttree"
+  },
+  "data_license": {
+    "card_value": "cc",
+    "resolved_variant": null,
+    "decision": "Do not acquire annotation files until dataset-specific terms identify an applicable license. Article CC BY 4.0 and project code Apache-2.0 do not establish the annotation data license."
+  },
+  "source_relationship": {
+    "base_dataset": "omron-sinicx/scipostlayout_v2",
+    "kind": "structural_annotation_overlay",
+    "publisher_claimed_posters_approximate": 8000,
+    "new_independent_designs_verified": 0,
+    "reason": "Publisher states extension of SciPostLayout; reading order and parent-child trees are additional relationships on existing poster corpus."
+  },
+  "declared_categories": [
+    "Title",
+    "Author Info",
+    "Section",
+    "Text",
+    "List",
+    "Figure",
+    "Table",
+    "Caption"
+  ],
+  "original_split_paths": [
+    "dev_tree.json",
+    "dev_tree_ocr.json",
+    "test_tree.json",
+    "test_tree_ocr.json",
+    "train_tree.json",
+    "train_tree_ocr.json"
+  ],
+  "material_state": {
+    "annotation_files_downloaded": 0,
+    "poster_images_downloaded": 0,
+    "raw_material_counters_advanced": false,
+    "training_eligibility_established": false
+  },
+  "next_action": "Continue the separately licensed base SciPostLayout annotation qualification and existing CDLA preference annotations; reconsider this overlay only with explicit data-license evidence."
+}
