@@ -49,9 +49,12 @@ Only selected non-image columns are read. Source train references, prompts, orig
 - [parquet-batch-020](parquet-batch-020/manifest.json): 3 train shards, 3,608 source records, 3,608 additional non-overlapping criterion records, 94,659 additional original vote observations.
 - [parquet-batch-021](parquet-batch-021/manifest.json): 3 train shards, 3,608 source records, 3,608 additional non-overlapping criterion records, 94,723 additional original vote observations.
 - [parquet-batch-022](parquet-batch-022/manifest.json): 3 train shards, 3,608 source records, 1,048 additional non-overlapping criterion records, 27,500 additional original vote observations.
+- [parquet-batch-023](parquet-batch-023/manifest.json): 3 train shards, 3,608 source records, 0 additional non-overlapping criterion records, 0 additional original vote observations.
+- [parquet-batch-024](parquet-batch-024/manifest.json): 3 train shards, 3,608 source records, 0 additional non-overlapping criterion records, 0 additional original vote observations.
+- [parquet-batch-025](parquet-batch-025/manifest.json): 3 train shards, 3,608 source records, 0 additional non-overlapping criterion records, 0 additional original vote observations.
 
 Per-request range receipts are persisted atomically; byte fragments are reused and only missing selected metadata bytes are fetched. Historical cache ranges recovered without prior checksum manifests stay explicitly marked. Identical builds verify stored fingerprints, source/output checksums and prior manifests without regenerating records.
 
 Use `scripts/validate_rapidata_parquet.py` to independently compare every original vote, score-presence flag, alias target, prompt, publisher field, source position and prior relationship. Zero records are eligible for training until source media and applicable downstream conditions are verified. Raw corpus counters and the historical pending raw queue are unchanged.
 
-For new official projections from batch 022 onward, use `scripts/distill_rapidata_parquet_v2.py`. The original builder remains unchanged for historical fingerprint verification. Some publisher vote lists are strings containing Python literals: the new reader accepts only bounded literal lists, executes no expressions, and retains the original detailed-field hash. Batch 022 links 2,560 existing raw-JSON relations instead of counting them again.
+Use `scripts/distill_rapidata_parquet_v2.py` for new official outputs from batch 022 onward; retain the original builder for historical fingerprints. Batches 023–025 link 10,824 existing JSON relations to pinned official train positions and add zero new preferences or votes. Further Rapidata candidate shard 25 is deferred while independent poster layout/provenance metadata is available.

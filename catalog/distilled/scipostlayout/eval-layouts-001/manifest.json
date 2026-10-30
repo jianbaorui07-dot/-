@@ -1,0 +1,71 @@
+{
+  "state": "traceable_evaluation_layout_references_media_unavailable",
+  "source": {
+    "repo": "omron-sinicx/scipostlayout_v2",
+    "revision": "67808fc99dd97a146023fb4ff00b27e9a8dd0468",
+    "path": "scipostlayout.zip",
+    "bytes": 32155131695,
+    "publisher_lfs_sha256": "695d13891d706a375822c3ae002b6fc804970c59f04a4ce0bc1d6b602117d52e"
+  },
+  "source_members": [
+    {
+      "path": "scipostlayout/poster/png/dev.json",
+      "compressed_bytes": 933487,
+      "uncompressed_bytes": 9077060,
+      "local_header_offset": 9648476250,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "8336f87b",
+      "sha256": "a7c24ad027813856289977e0cfdfbfe8b8bf1b4c96ca92b96bc7b58e3ad9ec80",
+      "compressed_sha256": "ed8a267b0d28d1b5d685dd32ed49734545dd66e0a5b0fb68fa06e682badc1d07",
+      "local_path": "dev.json"
+    },
+    {
+      "path": "scipostlayout/poster/png/test.json",
+      "compressed_bytes": 942500,
+      "uncompressed_bytes": 9165992,
+      "local_header_offset": 11077407971,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "ba045955",
+      "sha256": "126364477cc99ff9c3dc6105024793663853a613c6bcf092f764ef5f62a6a114",
+      "compressed_sha256": "f278f9d804d8bc546eca98353465296571af0a65c11d63f5d8439c0a1180eee5",
+      "local_path": "test.json"
+    }
+  ],
+  "builder_sha256": "8273d0908f0aa709d967088ead2b4a54e38b052daed312821ce0d5d30bfed27b",
+  "annotation_data_license": "CC-BY-4.0",
+  "attribution": "Shohei Tanaka, Hao Wang, Yoshitaka Ushiku. SciPostLayout, 2024. https://arxiv.org/abs/2407.19787",
+  "changes": "Normalized xywh geometry and per-poster category counts derived from publisher annotations. Original source IDs, geometry and split retained; segmentation and other original fields remain recoverable by member and canonical annotation hashes.",
+  "split_counts": {
+    "dev": {
+      "poster_annotation_samples": 500,
+      "original_regions": 12141
+    },
+    "test": {
+      "poster_annotation_samples": 500,
+      "original_regions": 12243
+    }
+  },
+  "image_payloads_acquired": 0,
+  "whole_archive_sha256_verified": false,
+  "training_eligible_samples": 0,
+  "raw_material_counters_advanced": false,
+  "outputs": [
+    {
+      "path": "dev.jsonl",
+      "bytes": 5211638,
+      "sha256": "37a83fe0ba0a982d6c6c1e00dba23428ce2482ac321203d88e411221012c78d8"
+    },
+    {
+      "path": "test.jsonl",
+      "bytes": 5264148,
+      "sha256": "3be0f0abaeb9b756631eb77b9311785614f74359869e89a453493bb4bc70b90f"
+    },
+    {
+      "path": "taxonomy.json",
+      "bytes": 730,
+      "sha256": "2f2c86902ac552a447849deae68c15e4152c62cf947d8303d24d5bc1780a84c9"
+    }
+  ]
+}
