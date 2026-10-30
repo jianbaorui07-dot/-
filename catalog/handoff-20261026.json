@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-10-30T11:55:29Z",
+  "checked_at": "2026-10-30T12:20:01.410994+00:00",
   "source_thread": "01a17267-d265-7512-bd85-03ac071c80ea",
   "repository": "jianbaorui07-dot/-",
   "baseline_main_commit": "7e43b28527c75eb143e34c47aaccbf9fb3f180ab",
   "phase": "traceable_training_data_prepared",
-  "latest_iteration": "catalog/iteration-20261030-rapidata-parquet-probe.json",
+  "latest_iteration": "catalog/iteration-20261030-rapidata-parquet-batch-001.json",
   "attached_workspace": {
     "original_pending_archives_available": false,
     "original_pending_sqlite_available": false,
@@ -60,14 +60,11 @@
     "old_automation_paused": true
   },
   "current_execution": {
-    "state": "executor_transport_unavailable",
-    "last_merged_main_commit": "668ddd8daff57bc5af35b0c4ed11711b7325a580",
-    "cloud_runtime_status": "reported_running_but_exec_endpoint_disconnected",
-    "actual_active_processes": null,
-    "cache_availability": "unknown",
+    "state": "executor_access_restored_metadata_intake_resumed",
+    "cloud_cache_recovered": true,
     "historical_raw_queue_reverified": false,
     "completed_work_safe_on_github": true,
     "hourly_continuation_retained": true,
-    "checkpoint": "intake/discovery/20261030-rapidata-parquet-probe.json"
+    "current_work": "Bounded official Parquet non-image metadata intake and annotation reconciliation; original pending raw queue unchanged."
   }
 }
