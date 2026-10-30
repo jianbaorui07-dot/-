@@ -1,0 +1,62 @@
+{
+  "state": "source_only_font_knowledge_and_exact_design_links_prepared",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "builder_sha256": "8936c84d58255d147b97505d7dc3b92258042d745498531c27e82f3241ae6382",
+  "parser_helper_sha256": "76d96dcf17da4a47ac69cdb0ad252d3cef92a8d33031a56c5d8c94a94163a930",
+  "gfmetadata_version": "0.2.5",
+  "protobuf_version": "7.36.2",
+  "inputs": {
+    "ofl/sanchez/METADATA.pb": "e0979fe300a0e4a4d9e3903baa090a8f45015ac13663d539d0fb4406912f33f1",
+    "ofl/sanchez/OFL.txt": "5f8ff4a3f951c104e99245bdb952be08c73369222048bbf19fa3bf7170d10949",
+    "ofl/ptsans/METADATA.pb": "9a3eccc9a5d01c95b9262adb208fc40bfac4d9e465a80ad3bfaf634528434ab8",
+    "ofl/ptsans/OFL.txt": "2758cf7a872827f39661cf8cc24188113c030447aefb5ca7145993650076ca8c",
+    "ofl/righteous/METADATA.pb": "bff2ea4eb25ab6a2b5f9f00ef0109c1d20f75827233420e97c45b95f54fe9b6a",
+    "ofl/righteous/OFL.txt": "1c5bc055869d5e9151ec7774082727db720ec4293c65be67f91a4bdcaeb02998"
+  },
+  "prior_source_only_manifest_sha256": {
+    "catalog/distilled/font-knowledge/source-only-batch-001/manifest.json": "bf2d151fd7a23ad8d545e2b88e650749d1e7da9849f19c0c5036c31d59127e9c",
+    "catalog/distilled/font-knowledge/source-only-batch-002/manifest.json": "bf73d8fd84ff4f686661e1b0a779f09773b48beaa85729128b5808a9ede16db2",
+    "catalog/distilled/font-knowledge/source-only-batch-003/manifest.json": "c359abeb5767eb3174504df7443eacc38207f2b6c66446d203362d835608f12c",
+    "catalog/distilled/font-knowledge/source-only-batch-004/manifest.json": "87b89c86b2299d482a9a25cd2b320f3d8dded343aad66cf70ebc8585a9660385",
+    "catalog/distilled/font-knowledge/source-only-batch-005/manifest.json": "34360967616a8630faeaa2696330f1c754e95c3424c71b69cea98470d5e30127",
+    "catalog/distilled/font-knowledge/source-only-batch-006/manifest.json": "787aa8c64511db18806de38551543216be743758c6257d23e1c0065fc4db6de8",
+    "catalog/distilled/font-knowledge/source-only-batch-007/manifest.json": "944ef0f610aca20a1717b29a6d0718bce3e5cf0c6d4c830dfbf3af4b24bcee49",
+    "catalog/distilled/font-knowledge/source-only-batch-008/manifest.json": "02b1651b4b19c7d11ad2d0a7f288f1c4cc0f5e430c9b6f8b75b785d31b32f8ae",
+    "catalog/distilled/font-knowledge/source-only-batch-009/manifest.json": "01e8f462610d2b3fc6a5e30f1e4dc18581353d3be22a9aa7c570c283d8ce2288",
+    "catalog/distilled/font-knowledge/source-only-batch-010/manifest.json": "5f0bd05c0ef5912c0ed0678070929a822058844aeafcb1f56c2a3ecad4d0492b",
+    "catalog/distilled/font-knowledge/source-only-batch-011/manifest.json": "b11f22bb8ac7db7a658b93a7a1f959106c0929ecc85a5473b581b92c7b6548d4",
+    "catalog/distilled/font-knowledge/source-only-batch-012/manifest.json": "bf96cbe9bf79170461e1d260194d3f28fdc2acff2b917c331d31432fc76c0e24",
+    "catalog/distilled/font-knowledge/source-only-batch-013/manifest.json": "0d7b7ecea23c04d15bf416be9147db02d245e1d987fbcf41a64b4dcd0f1c03a2",
+    "catalog/distilled/font-knowledge/source-only-batch-014/manifest.json": "02fc45e69e80826832aaf6b5f3972e0cfe73a4e4057e95fe2f026aa8a053dcff",
+    "catalog/distilled/font-knowledge/source-only-batch-015/manifest.json": "33a1b837934bba9a7452ee26f8f93ee7299f83d14a1caaf571f29e646cf01196",
+    "catalog/distilled/font-knowledge/source-only-batch-016/manifest.json": "4c6d82fd00c62c1cb28c3cd0c74854746fb505295d1e74d8db23cd3e509f647e",
+    "catalog/distilled/font-knowledge/source-only-batch-017/manifest.json": "b8a3d4da4cfd0a131ba19d8eaf19a5eaa9aa297aa5c50523572dc60a4aae178a"
+  },
+  "prior_reference_manifest_sha256": "6b03bb7db5fa8af8d1034b05d4c45538c2c03d124ee2eac6b557d6621fc21384",
+  "prior_reference_sha256": "d14362fcef1237d9a26fa140548a7f6574064be57699d139bc88817b957537be",
+  "source_family_profiles": 3,
+  "declared_variants": 7,
+  "new_source_only_design_family_links": 19,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "raw_material_counters_advanced": false,
+  "human_preference_labels_created": 0,
+  "outputs": [
+    {
+      "path": "family-profiles.jsonl",
+      "bytes": 4783,
+      "sha256": "7490d34550d4d687c85953f321883059490df232b270621ffee41385c3c1bceb"
+    },
+    {
+      "path": "design-source-links.jsonl",
+      "bytes": 9751,
+      "sha256": "98718ca97b0bf9807e88a898761435c48e7d8be3542b1cb5e4be332de277748f"
+    }
+  ],
+  "limitations": [
+    "Family and weight-suffix references do not resolve native variants, inspect glyph coverage or establish font pairing quality.",
+    "Existing formal profiles and original match states remain unchanged.",
+    "Publisher metadata and adjacent family notice evidence are not independent visual or legal review."
+  ]
+}
