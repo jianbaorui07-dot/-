@@ -59,3 +59,5 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [jsMath 历史家族许可关联](../../catalog/distilled/font-knowledge/jsmath-historical-notices/manifest.json)：固定历史提交中的真实路径含 `apache/` 前缀，六个家族均有相邻 `COPYRIGHT.txt`；内容是相同的 Apache 2.0 通知，其 SHA 与已有正式通知相同，按一份内容关联六个家族。六个历史 TTF 与当前固定版本的 Git blob 和大小均一致，未下载字体。当前目录通知缺失与历史来源通知存在分别记录，不改写旧产物，也不推进正式原文件或归档关联状态。
 
 [固定版本字体家族元数据增量](../../catalog/distilled/font-knowledge/source-only-batch-001/manifest.json)：Poppins、Montserrat、Open Sans 三份家族资料含设计者、类别、轴和 22 个声明变体；以精确规范化家族名关联 900 条原有设计字体引用（566 个已有设计），保留字重后缀但不解析成已验证变体。六个小型 METADATA/OFL 文件经 blob/大小/SHA 核对，复核无新增下载。源资料与现有正式家族档案分开，未下载字体或提升原文件/正式许可状态；不把引用次数当作独立设计、字体偏好或字体文件数。
+
+[字体元数据第二批](../../catalog/distilled/font-knowledge/source-only-batch-002/manifest.json)：League Spartan、Roboto、Lato 三个家族补充 299 条未重复的既有设计字体引用；与第一批来源关联交叉去重，原始字重后缀及正式档案状态保持。只读取小型家族元数据和相邻 OFL 通知。
