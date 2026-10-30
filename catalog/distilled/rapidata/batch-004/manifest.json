@@ -1,0 +1,146 @@
+{
+  "state": "annotation_subset_prepared_media_unavailable",
+  "input_fingerprint": "1fb0ccd641e2d3cf48cee2a753445e74d00228230d7235c23265b3ba2ec3be14",
+  "inputs": {
+    "batch_spec": "eab437457175dd0c93c3c8fb1d3c7ebac4f9d9e4b15275a8d2812f8993feb179",
+    "builder": "a88c9f5acf5be8da71f2b99ab1485d0df422ffb7b66e83111775d565b8886c34",
+    "helper": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+    "qualified_source_pins": {
+      "Rapidata/human-style-preferences-images": {
+        "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+        "criterion": "style_preference",
+        "data_license": "cdla-permissive-2.0"
+      },
+      "Rapidata/human-coherence-preferences-images": {
+        "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+        "criterion": "visual_coherence",
+        "data_license": "cdla-permissive-2.0"
+      }
+    },
+    "source_hashes": {
+      "rapidata-source-e7949cc427bfe382dac8d81a": "e9005d3a5a6b1abd481af9c2153aca44cd9b27c7f442c5280c8ea4f34263d63f",
+      "rapidata-source-b88d2dce4737c81af102b56c": "20cb0c4172942574c59641c6755d2de134b7a1e3b8ea3b3da7f5b67a60d956dc"
+    },
+    "license": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+  },
+  "sources": [
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "path": "raw_files/flux-1.1-pro_dalle-3_preference.json",
+      "git_blob": "40a790cd89cb7d212dab22742af5ee41aa36daea",
+      "sha256": "e9005d3a5a6b1abd481af9c2153aca44cd9b27c7f442c5280c8ea4f34263d63f",
+      "bytes": 7162604,
+      "criterion": "style_preference",
+      "cache_file": "style_preference.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "source_id": "rapidata-source-e7949cc427bfe382dac8d81a",
+      "publisher_file_info": {
+        "aggregatorType": "SimpleMatchup",
+        "workflowType": "SimpleWorkflow",
+        "refereeName": "NaiveReferee",
+        "refereeConfigurations": {
+          "refereeType": "NaiveRefereeConfig",
+          "guessesRequired": 13
+        },
+        "resultType": "CompareResult",
+        "createdAt": "2024-11-21T17:22:46.918981",
+        "version": "3.0.0"
+      }
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "path": "raw_files/flux-1.1-pro-vs-dalle-3-coherence-image-comparison_results.json",
+      "git_blob": "c5200b7e87a85e2582f9581e6065bfee337bb679",
+      "sha256": "20cb0c4172942574c59641c6755d2de134b7a1e3b8ea3b3da7f5b67a60d956dc",
+      "bytes": 7774565,
+      "criterion": "visual_coherence",
+      "cache_file": "visual_coherence.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded",
+      "source_id": "rapidata-source-b88d2dce4737c81af102b56c",
+      "publisher_file_info": {
+        "createdAt": "2024-11-29T19:25:27.741791+00:00",
+        "version": "3.0.0"
+      }
+    }
+  ],
+  "summary": {
+    "criterion_relations": 8592,
+    "original_vote_observations": 112535,
+    "distinct_visual_pair_keys": 4296,
+    "image_filename_references": 2182,
+    "source_annotation_files": 2,
+    "per_criterion": {
+      "style_preference": {
+        "relations": 4296,
+        "original_vote_observations": 56247,
+        "raw_count_ties": 39,
+        "raw_vs_weighted_winner_set_differences": 190,
+        "distinct_visual_pair_keys": 4296
+      },
+      "visual_coherence": {
+        "relations": 4296,
+        "original_vote_observations": 56288,
+        "raw_count_ties": 41,
+        "raw_vs_weighted_winner_set_differences": 217,
+        "distinct_visual_pair_keys": 4296
+      },
+      "text_image_alignment": {
+        "distinct_visual_pair_keys": 0
+      }
+    },
+    "verified_raw_images_added": 0,
+    "training_eligible_relations": 0
+  },
+  "outputs": [
+    {
+      "path": "style_preference.jsonl",
+      "rows": 4296,
+      "bytes": 3395237,
+      "sha256": "fa0b24a27453d2a6acf3e18d3d7365a54b03cc427674e2e10a0635247fb62a2a"
+    },
+    {
+      "path": "visual_coherence.jsonl",
+      "rows": 4296,
+      "bytes": 3396379,
+      "sha256": "58135090fbbc22683f2a9d23d76831fb51e7a2d9e64051bcff4dcd3f6202cd46"
+    },
+    {
+      "path": "text_image_alignment.jsonl",
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "image-references.jsonl",
+      "rows": 2182,
+      "bytes": 201064,
+      "sha256": "dc5a81908cd164617a36a3e23fd5db84dfa4ea7e5b8ee9eb42e24c1cc04099df"
+    },
+    {
+      "path": "CDLA-Permissive-2.0.txt",
+      "rows": null,
+      "bytes": 2354,
+      "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+    }
+  ],
+  "data_license": "CDLA-Permissive-2.0",
+  "raw_metadata_archived_to_user_release": false,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "This is a bounded raw-annotation subset, not complete coverage of the published Parquet datasets.",
+    "Criterion-specific observations remain separate even when their logical image pair keys match.",
+    "Images and their content hashes have not been collected or verified; no row is eligible for training yet.",
+    "Raw vote counts, publisher rounded ratios/weight sums and each detailed vote are retained separately without reweighting.",
+    "userScore is retained as the publisher field, not renamed as an aesthetic rating; individual voter identities are not available.",
+    "Country/language metadata is left in the source; detailed-vote indices retain traceability without copying those attributes.",
+    "Missing source prompts and null fields stay distinct; no prompt is borrowed from another criterion.",
+    "Raw-file to official Parquet row/split mapping and cross-source overlap still need verification before corpus promotion."
+  ]
+}
