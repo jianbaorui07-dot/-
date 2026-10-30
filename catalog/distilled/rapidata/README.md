@@ -43,6 +43,9 @@ Only selected non-image columns are read. Source train references, prompts, orig
 - [parquet-batch-014](parquet-batch-014/manifest.json): 3 train shards, 3,609 source records, 3,609 additional non-overlapping criterion records, 94,464 additional original vote observations.
 - [parquet-batch-015](parquet-batch-015/manifest.json): 3 train shards, 3,609 source records, 3,609 additional non-overlapping criterion records, 99,934 additional original vote observations.
 - [parquet-batch-016](parquet-batch-016/manifest.json): 3 train shards, 3,608 source records, 3,608 additional non-overlapping criterion records, 100,358 additional original vote observations.
+- [parquet-batch-017](parquet-batch-017/manifest.json): 3 train shards, 3,608 source records, 3,608 additional non-overlapping criterion records, 99,783 additional original vote observations.
+- [parquet-batch-018](parquet-batch-018/manifest.json): 3 train shards, 3,608 source records, 3,608 additional non-overlapping criterion records, 98,380 additional original vote observations.
+- [parquet-batch-019](parquet-batch-019/manifest.json): 3 train shards, 3,608 source records, 3,608 additional non-overlapping criterion records, 94,576 additional original vote observations.
 
 Per-request range receipts are persisted atomically; byte fragments are reused and only missing selected metadata bytes are fetched. Historical cache ranges recovered without prior checksum manifests stay explicitly marked. Identical builds verify stored fingerprints, source/output checksums and prior manifests without regenerating records.
 
