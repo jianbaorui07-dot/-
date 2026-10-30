@@ -1,0 +1,21 @@
+{
+  "batch": "parquet-batch-022",
+  "source_rows_checked": 3608,
+  "original_vote_observations_checked": 66010,
+  "new_criterion_relations_checked": 1048,
+  "new_annotation_vote_observations_checked": 27500,
+  "logical_pair_relationship_counts": {
+    "new_logical_pair_for_criterion": 1048,
+    "existing_json_annotation": 2560
+  },
+  "all_source_rows_covered_exactly_once": true,
+  "all_record_ids_unique": true,
+  "all_source_prompts_counts_original_vote_strings_scores_presence_and_publisher_metadata_equal": true,
+  "each_vote_target_checked_using_independent_alias_evidence": true,
+  "all_saved_range_projection_prior_annotation_and_output_checksums_verified": true,
+  "whole_parquet_sha256_verified": false,
+  "image_payload_ranges_read": 0,
+  "training_eligible_relations": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed"
+}
