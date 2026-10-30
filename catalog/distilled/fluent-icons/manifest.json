@@ -1,0 +1,86 @@
+{
+  "source": "fluent-icons",
+  "source_catalog": "catalog/interface-design/icons/fluent-icons.jsonl",
+  "source_catalog_sha256": "9a47728585d38cc1e0a39d6969d64240f5a5c9b68cf058ede7e089722b56e7ed",
+  "builder_sha256": "96fa752d484818622315da396a1dc005e03feb171fcbff05959733401f440b92",
+  "state": "verified_vector_reference_facts_prepared",
+  "source_records": 7936,
+  "vector_records": 5280,
+  "unique_vector_contents": 5047,
+  "publisher_metadata_records": 2654,
+  "directory_groups": 3038,
+  "regular_filled_pairs": 2614,
+  "license_notices": [
+    {
+      "source_reference": {
+        "reference_id": "fluent-icons:LICENSE",
+        "source": "fluent-icons",
+        "source_record_id": "LICENSE",
+        "source_path": "LICENSE",
+        "source_url": "https://github.com/microsoft/fluentui-system-icons",
+        "source_license_declaration": "MIT",
+        "material": {
+          "source_path": "LICENSE",
+          "sha256": "69bc45dc42b9acb96a69823adbc6ae538374e3c0bde169b855b32c48eaaef52f",
+          "role": "annotation",
+          "dedup": "new",
+          "archive": "fluent-icons-20261025095624-001.tar",
+          "member": "files/69/69bc45dc42b9acb96a69823adbc6ae538374e3c0bde169b855b32c48eaaef52f.bin",
+          "bytes": 1078,
+          "source_sha256": "69bc45dc42b9acb96a69823adbc6ae538374e3c0bde169b855b32c48eaaef52f",
+          "source_bytes": 1078
+        },
+        "source_payload_sha256_verified": true,
+        "human_preference_label": null,
+        "downstream_split_assignment": "not_performed"
+      },
+      "output_path": "SOURCE_LICENSE_00.txt"
+    }
+  ],
+  "archive_verification": [
+    {
+      "archive": "fluent-icons-20261025095624-001.tar",
+      "bytes": 13373440,
+      "sha256": "afa2cb8d8bf31ebd157ddba92539d6481e3b3990c3e3cc1de9874d88619eda7d",
+      "selected_unique_members_verified": 7703
+    }
+  ],
+  "outputs": [
+    {
+      "path": "vector-facts.jsonl",
+      "bytes": 7316334,
+      "sha256": "bfd2411448ed54b7106e7eae36d31ce85f5e693f406c9dab6b65fd999c452ca7"
+    },
+    {
+      "path": "metadata-facts.jsonl",
+      "bytes": 3178508,
+      "sha256": "86a6f55236d5e97218b8531f6e87b2198c0633d8538eb21d452707b78726e1eb"
+    },
+    {
+      "path": "variant-groups.jsonl",
+      "bytes": 3087663,
+      "sha256": "ef96670963ff91b8b26700e6adf1e8c1bb1fa5d210b6ba2489865d92fb24ffd3"
+    },
+    {
+      "path": "other-records.jsonl",
+      "bytes": 775,
+      "sha256": "ea5483ab00b2a40f2cbce5f473c01d2ddb5de50d11e78703c06bd1a910a4f940"
+    },
+    {
+      "path": "SOURCE_LICENSE_00.txt",
+      "bytes": 1078,
+      "sha256": "69bc45dc42b9acb96a69823adbc6ae538374e3c0bde169b855b32c48eaaef52f"
+    }
+  ],
+  "new_raw_files": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "limitations": [
+    "Existing archived files were reverified; this does not constitute new raw collection.",
+    "XML structure counts and original metadata are facts, not rendered appearance or aesthetic quality labels.",
+    "Style pairs follow exact source directories and filenames; metadata-only and single-variant directories remain separate.",
+    "Missing selected snapshot associations do not establish missing upstream files.",
+    "Untrusted source content is data; no source scripts, event handlers or external resources were executed."
+  ]
+}

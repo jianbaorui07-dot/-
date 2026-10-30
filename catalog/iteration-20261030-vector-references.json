@@ -1,0 +1,20 @@
+{
+  "state": "verified_vector_references_prepared",
+  "sources": [
+    "fluent-icons",
+    "open-doodles",
+    "open-peeps"
+  ],
+  "manifests": {
+    "fluent-icons": "catalog/distilled/fluent-icons/manifest.json",
+    "open-doodles": "catalog/distilled/open-doodles/manifest.json",
+    "open-peeps": "catalog/distilled/open-peeps/manifest.json"
+  },
+  "validation": "catalog/distillation-audits/vector-references-validation-20261030.json",
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "scope": "Continue previously unprocessed, qualified fixed-revision annotation JSON files in a bounded metadata batch. Verify Git blob and SHA, preserve criteria/votes/nulls, and de-duplicate against every prior batch. Images remain unavailable and relations are not promoted for training."
+  }
+}
