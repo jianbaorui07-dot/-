@@ -83,3 +83,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 012](../../catalog/distilled/font-knowledge/source-only-batch-012/manifest.json)：Questrial、Great Vibes、Pinyon Script，补充 28 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 013](../../catalog/distilled/font-knowledge/source-only-batch-013/manifest.json)：Lora、Courier Prime、DM Serif Display，补充 27 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 014](../../catalog/distilled/font-knowledge/source-only-batch-014/manifest.json)：Manrope、Knewave、Cormorant Garamond，补充 25 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 015](../../catalog/distilled/font-knowledge/source-only-batch-015/manifest.json)：Tomorrow、Radio Canada Big、Cormorant Infant，补充 23 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 016](../../catalog/distilled/font-knowledge/source-only-batch-016/manifest.json)：Fjalla One、Graduate、Oleo Script，补充 21 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
