@@ -1,0 +1,1104 @@
+{
+  "state": "official_annotation_metadata_reconciled_media_unavailable",
+  "inputs": {
+    "Rapidata/human-coherence-preferences-images:data/train-00022-of-00053.parquet": "0f634b6d1401e3d59785679fedd04b2711d31a1a034611c64d28c6a30c799909",
+    "Rapidata/human-alignment-preferences-images:data/train-00022-of-00053.parquet": "9a0b15e2ed3c00210c8d627970e60585e2f893b956848fd5470b872935143b6c",
+    "Rapidata/human-style-preferences-images:data/train-00022-of-00053.parquet": "b2a4df5393cc85394dc1f976d9f919f9581bb674cb12adca9a88dc8caf66ec09"
+  },
+  "data_license": "CDLA-Permissive-2.0",
+  "prior_annotation_manifest_sha256": {
+    "catalog/distilled/rapidata/batch-001/manifest.json": "7b9d2b44adafb5514a7241187e70286d7a09dc5aeed65c757d7a93ca2a7c906b",
+    "catalog/distilled/rapidata/batch-002/manifest.json": "60265053cf33bda95f37d2b54f8ee428af2ebde5eac191f0b4074d371669307a",
+    "catalog/distilled/rapidata/batch-003/manifest.json": "8d2dc016c42a4f751db9dc67426b4c2a60f968a8150ade92736ae6b7f80787cc",
+    "catalog/distilled/rapidata/batch-004/manifest.json": "abadd51b1980d6b6452245c47daa2ad224cbb6712084ef9260bfcb41b83f24ad",
+    "catalog/distilled/rapidata/batch-005/manifest.json": "8c9f89de60fc8c894c66731b59906e4ca1517b3efb143a47204673989bd2f3c2",
+    "catalog/distilled/rapidata/batch-006/manifest.json": "ea7a3812bd601176cc58299939692a65e9b17bfe1c1c1610d3b4fd89a554310e",
+    "catalog/distilled/rapidata/batch-007/manifest.json": "b6ee8b5b61cb1fc9b93daf87d1f8c279368994c1bfbb65dde986fbfcbd6547c9",
+    "catalog/distilled/rapidata/batch-008/manifest.json": "52936b23ac8ba9c4261a8768ec04799366cfeaaa22cb8c56441acd4b24feae85",
+    "catalog/distilled/rapidata/batch-009/manifest.json": "100ed591642a4a2b55208b66ece64d5f991b303d69f6ddf009b0eb0b573cde93",
+    "catalog/distilled/rapidata/batch-010/manifest.json": "a6d325434da640e371cb94551678d8d88e2c5cdc56aa29ec9687519ba3c4e0f9",
+    "catalog/distilled/rapidata/batch-011/manifest.json": "d76e30f34aaba6db401c2e696cb007b19da44b2984797fcaffc88d6aef63680a",
+    "catalog/distilled/rapidata/batch-012/manifest.json": "3e3efd479cd38e69b83f9be12145ab3eaa124072e32d261fa5ae2bd4d4b0df29",
+    "catalog/distilled/rapidata/batch-013/manifest.json": "eb73b5fc3c418e7f27a1d276f5712540506d4140b25aa2f58c9405a2fd850dea",
+    "catalog/distilled/rapidata/batch-014/manifest.json": "7ec309a4c449dff93f34bada3f81b07c1497c217ed57f99d730f950562b4dd1c",
+    "catalog/distilled/rapidata/parquet-batch-001/manifest.json": "a34b49b301ef549efaf830ad89ed2f22ce684d42e36631369fd59afbde2af76e",
+    "catalog/distilled/rapidata/parquet-batch-002/manifest.json": "fa19809b18342b8c2c3f1549c70ff66ddd0208bd554b525cc980d4595c6cb14a",
+    "catalog/distilled/rapidata/parquet-batch-003/manifest.json": "7c55bd5ff54f295891f761142d3d81ca750e60cee11e6a7a36768a8dd73024e1",
+    "catalog/distilled/rapidata/parquet-batch-004/manifest.json": "6b39b0b8b9104b7a2b4fe6db4707cc9b7dc4e0cbb6aba5aac870b9d720eb374e",
+    "catalog/distilled/rapidata/parquet-batch-005/manifest.json": "80c524ffddc01656bafb47c09f3eca8b873774910096100566550bf6be560eb1",
+    "catalog/distilled/rapidata/parquet-batch-006/manifest.json": "be80c772c69992ac8df7ddcc4a04de85e6c3285edcc04a86d04c9940c0f1745a",
+    "catalog/distilled/rapidata/parquet-batch-007/manifest.json": "c62c9ebe3cac3caf6d57380d1b69d8d18ca76c11e8e4743e2a5a2073577dfba3",
+    "catalog/distilled/rapidata/parquet-batch-008/manifest.json": "3e0c27a0a27e2958e5e254df41ae4f3cc2177c10b65ce92a531cdc5ee8efee26",
+    "catalog/distilled/rapidata/parquet-batch-009/manifest.json": "a86fe2472ea893dc78b1cbf0ff6c7713fc27a854ec025031db395c0bf779e9ff",
+    "catalog/distilled/rapidata/parquet-batch-010/manifest.json": "995ec07078d734a06679e006113292da5c57e8e527643206a230119fc5c78a43",
+    "catalog/distilled/rapidata/parquet-batch-011/manifest.json": "d0d88178bb658053a75d6859630e262330582ad13eb2ebfb259028b280d9018b",
+    "catalog/distilled/rapidata/parquet-batch-012/manifest.json": "1918acd04cde9c21b422012c04e9393a698cbfd0a75fa017ced5626f1bd1af83",
+    "catalog/distilled/rapidata/parquet-batch-013/manifest.json": "4f3e02c048dbc7df5386c03aafe1a603695e8e8abedd441db630734a64ac3996",
+    "catalog/distilled/rapidata/parquet-batch-014/manifest.json": "96d09576a70466017cdcb131620486332554d8ceba3b2ebaa91ba6a9add8505c",
+    "catalog/distilled/rapidata/parquet-batch-015/manifest.json": "0bdd57392656a639e7b3e8aaddd684a177a24db6f12dac2b0f24041675de98a3",
+    "catalog/distilled/rapidata/parquet-batch-016/manifest.json": "0d54bad81fe904d4a0706ae4fe4228d84f48a110b822cfb19db0864f4dfbe92b",
+    "catalog/distilled/rapidata/parquet-batch-017/manifest.json": "23d5d4855d907cbf924dfd7f3eee2395e3916a248faabb089bc395a38400ad75",
+    "catalog/distilled/rapidata/parquet-batch-018/manifest.json": "f2acd1cfcfd4cfd43467027772f7ad3ae06cce8c17a1c2945422ec41e371d1c9",
+    "catalog/distilled/rapidata/parquet-batch-019/manifest.json": "acf24d5ea20a5b7fbb097f48ecc19fe7c01a955e6292a7b5c2f746fb7fff2f3b",
+    "catalog/distilled/rapidata/parquet-batch-020/manifest.json": "c1188274c291b105b956ee19329735edaff3d987d5db7308df73bb41d98bf7df",
+    "catalog/distilled/rapidata/parquet-batch-021/manifest.json": "30fecce07cb71947b67c303d507b352378c40b1832e446751ffe257fe673373f",
+    "catalog/distilled/rapidata/parquet-batch-022/manifest.json": "722eaa31a39b5f9a5fb19d6790b62d0529b11a94150655870df4ca8cae72200f"
+  },
+  "reader_sha256": "02cf721ec3bc490e716cdc8f40af07f5a57d037bc6b2fb3a101e2fe92a54e464",
+  "range_helper_sha256": "46d4960b6928b59d7ff63b9c6b8383e5486b0a76e1d1743a7015a550bedf3735",
+  "encoding_helper_sha256": "11fbacd444c94f733561bd4ca371fbf333a9f3003ab2f4699e10dcea51883b36",
+  "builder_sha256": "700e197d9f44765e64adf9caa704a4de530ac94e53e105ddc0a2f9530731b4c3",
+  "sources": [
+    {
+      "identity": {
+        "repo": "Rapidata/human-coherence-preferences-images",
+        "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+        "path": "data/train-00022-of-00053.parquet",
+        "bytes": 401169640,
+        "publisher_lfs_sha256": "9ea42f6dd28cb663fd65ca1c021fad1f5886a9a2107100815a3071f2e64d23f3"
+      },
+      "criterion": "visual_coherence",
+      "projection_receipt": {
+        "identity": {
+          "repo": "Rapidata/human-coherence-preferences-images",
+          "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+          "path": "data/train-00022-of-00053.parquet",
+          "bytes": 401169640,
+          "publisher_lfs_sha256": "9ea42f6dd28cb663fd65ca1c021fad1f5886a9a2107100815a3071f2e64d23f3"
+        },
+        "rows": 1203,
+        "row_groups": 13,
+        "source_split": "train",
+        "selected_non_image_columns": [
+          "prompt",
+          "votes_image1",
+          "votes_image2",
+          "model1",
+          "model2",
+          "detailed_results",
+          "image1_path",
+          "image2_path"
+        ],
+        "decoded_projection_sha256": "0f634b6d1401e3d59785679fedd04b2711d31a1a034611c64d28c6a30c799909",
+        "decoded_projection_bytes": 2776992,
+        "total_cached_range_bytes": 531433,
+        "recovered_ranges_without_prior_checksum_manifest": 0,
+        "image_payload_ranges_read": 0,
+        "whole_parquet_sha256_verified": false,
+        "raw_material_counters_advanced": false
+      },
+      "range_receipts": {
+        "identity": {
+          "repo": "Rapidata/human-coherence-preferences-images",
+          "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+          "path": "data/train-00022-of-00053.parquet",
+          "bytes": 401169640,
+          "publisher_lfs_sha256": "9ea42f6dd28cb663fd65ca1c021fad1f5886a9a2107100815a3071f2e64d23f3"
+        },
+        "whole_file_sha256_verified": false,
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3,
+            "bytes": 4,
+            "kind": "file_header",
+            "column": null,
+            "path": "0-3.bin",
+            "sha256": "fbc62d3b511368ee275ddc74117d8689b430e1427220e25d30816201d89ca7b6"
+          },
+          {
+            "start": 4,
+            "end": 6593,
+            "bytes": 6590,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "4-6593.bin",
+            "sha256": "b3ce3310c49b4ea278a449f95553e14fdfe6092e6ce548d152a5b2e55e87a3a2"
+          },
+          {
+            "start": 32909641,
+            "end": 32948316,
+            "bytes": 38676,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "32909641-32948316.bin",
+            "sha256": "d5061e16fae55b0396413ed4da99430871d4c26b6962321b631083dff1159bfb"
+          },
+          {
+            "start": 64791665,
+            "end": 64829958,
+            "bytes": 38294,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "64791665-64829958.bin",
+            "sha256": "12b4f193fd6041eb2c1fdedf324852b2fc887cd9fdd9b20bf26072d1d2034a58"
+          },
+          {
+            "start": 98233119,
+            "end": 98271205,
+            "bytes": 38087,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "98233119-98271205.bin",
+            "sha256": "2fe38f7bf1b85f4b7de0a736c25f29dc14fdaac6640770219390e496b1f6ad92"
+          },
+          {
+            "start": 132710067,
+            "end": 132747915,
+            "bytes": 37849,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "132710067-132747915.bin",
+            "sha256": "50604253b6cdb843c7d6dea2dbe1ba492dbbbee006897355f76b864d0dcf7c46"
+          },
+          {
+            "start": 165671564,
+            "end": 165709623,
+            "bytes": 38060,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "165671564-165709623.bin",
+            "sha256": "b87db4bb72777fca4a2a1eee94e9243e92f9c5423dbb93e9f6458ae1804de977"
+          },
+          {
+            "start": 199304915,
+            "end": 199341633,
+            "bytes": 36719,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "199304915-199341633.bin",
+            "sha256": "471ca113bccb0ea9d8483eb64089bb060cfe617b02c1cceabee024570fc40b60"
+          },
+          {
+            "start": 230670863,
+            "end": 230708431,
+            "bytes": 37569,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "230670863-230708431.bin",
+            "sha256": "477b6824c147882de7e06d528a549822209bc1ba30893967ab8dcd73517b4d3c"
+          },
+          {
+            "start": 264392454,
+            "end": 264429342,
+            "bytes": 36889,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "264392454-264429342.bin",
+            "sha256": "44b43d8a771c7f6eead8b9bd555bacb629658206e06e1256dab737bc29df055a"
+          },
+          {
+            "start": 297856143,
+            "end": 297893434,
+            "bytes": 37292,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "297856143-297893434.bin",
+            "sha256": "b14da6bf0f39763d9b745246fa041a54f6dfe13125bfd813397d3ad6495f1a13"
+          },
+          {
+            "start": 333273662,
+            "end": 333311893,
+            "bytes": 38232,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "333273662-333311893.bin",
+            "sha256": "32512b4a13614935cad2c6f3bcf01036d745301e65855fd5d9a35a92751ee445"
+          },
+          {
+            "start": 364756055,
+            "end": 364794721,
+            "bytes": 38667,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "364756055-364794721.bin",
+            "sha256": "09f6b63a93c47e27ae4e07963ed766f2d39706dc81353b1b82b667072b9b6fc6"
+          },
+          {
+            "start": 400093292,
+            "end": 400125430,
+            "bytes": 32139,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "400093292-400125430.bin",
+            "sha256": "b2f78b3d26e9cf164a783dc0a34a2e0914208d940900436808d59fb18afa5d1c"
+          },
+          {
+            "start": 401093274,
+            "end": 401098960,
+            "bytes": 5687,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "401093274-401098960.bin",
+            "sha256": "253f95f0422714e0f2c2a6693d37b45c540f78b9034f6bca6248765bfd2e3210"
+          },
+          {
+            "start": 401098961,
+            "end": 401169631,
+            "bytes": 70671,
+            "kind": "file_metadata_footer",
+            "column": null,
+            "path": "401098961-401169631.bin",
+            "sha256": "b633a5e2bbb4e5946cc4a7da266b374bc05128d7823a7db5cc0d019037ad740e"
+          },
+          {
+            "start": 401169632,
+            "end": 401169639,
+            "bytes": 8,
+            "kind": "footer_length_and_magic",
+            "column": null,
+            "path": "401169632-401169639.bin",
+            "sha256": "5fc6b27814ff0fb8a7d8502833094b46fd730d0fb24c0f94c09039586f2092f0"
+          }
+        ]
+      },
+      "source_alias_evidence": {},
+      "summary": {
+        "source_rows": 1203,
+        "original_vote_observations": 21771,
+        "existing_json_annotation": 1203,
+        "held_for_source_review_rows": 0
+      }
+    },
+    {
+      "identity": {
+        "repo": "Rapidata/human-alignment-preferences-images",
+        "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+        "path": "data/train-00022-of-00053.parquet",
+        "bytes": 729006331,
+        "publisher_lfs_sha256": "cdb7717c5da7366c5204665fe28bbb5dacef0ff18b62e0a5f8f2b380e768d273"
+      },
+      "criterion": "text_image_alignment",
+      "projection_receipt": {
+        "identity": {
+          "repo": "Rapidata/human-alignment-preferences-images",
+          "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+          "path": "data/train-00022-of-00053.parquet",
+          "bytes": 729006331,
+          "publisher_lfs_sha256": "cdb7717c5da7366c5204665fe28bbb5dacef0ff18b62e0a5f8f2b380e768d273"
+        },
+        "rows": 1202,
+        "row_groups": 13,
+        "source_split": "train",
+        "selected_non_image_columns": [
+          "prompt",
+          "votes_image1",
+          "votes_image2",
+          "model1",
+          "model2",
+          "detailed_results",
+          "image1_path",
+          "image2_path"
+        ],
+        "decoded_projection_sha256": "9a0b15e2ed3c00210c8d627970e60585e2f893b956848fd5470b872935143b6c",
+        "decoded_projection_bytes": 2278700,
+        "total_cached_range_bytes": 441523,
+        "recovered_ranges_without_prior_checksum_manifest": 0,
+        "image_payload_ranges_read": 0,
+        "whole_parquet_sha256_verified": false,
+        "raw_material_counters_advanced": false
+      },
+      "range_receipts": {
+        "identity": {
+          "repo": "Rapidata/human-alignment-preferences-images",
+          "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+          "path": "data/train-00022-of-00053.parquet",
+          "bytes": 729006331,
+          "publisher_lfs_sha256": "cdb7717c5da7366c5204665fe28bbb5dacef0ff18b62e0a5f8f2b380e768d273"
+        },
+        "whole_file_sha256_verified": false,
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3,
+            "bytes": 4,
+            "kind": "file_header",
+            "column": null,
+            "path": "0-3.bin",
+            "sha256": "fbc62d3b511368ee275ddc74117d8689b430e1427220e25d30816201d89ca7b6"
+          },
+          {
+            "start": 4,
+            "end": 6437,
+            "bytes": 6434,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "4-6437.bin",
+            "sha256": "33a38a8004030ae2bc7e797081d1f656ac7709a35039141e67511e34a1e075ab"
+          },
+          {
+            "start": 57998641,
+            "end": 58030105,
+            "bytes": 31465,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "57998641-58030105.bin",
+            "sha256": "3e41619c4ca193748d001511033a2f68d906a3221ffc4b637c47342c263b86bf"
+          },
+          {
+            "start": 119001399,
+            "end": 119032769,
+            "bytes": 31371,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "119001399-119032769.bin",
+            "sha256": "3d8eec2dcfb97817e7754d2b3e7505e750b47d68e55aeeffa6c4fa996b439b77"
+          },
+          {
+            "start": 178196380,
+            "end": 178226793,
+            "bytes": 30414,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "178196380-178226793.bin",
+            "sha256": "b6e6b81b3dacb7f05b801073a6156799035e513aab3099689bfe6431ed5b4cd3"
+          },
+          {
+            "start": 235110906,
+            "end": 235142590,
+            "bytes": 31685,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "235110906-235142590.bin",
+            "sha256": "80d8e617f713bcdcaa48d5b1a09c3fbb1dad6a1ad02d911e9e9c02ad6f658752"
+          },
+          {
+            "start": 296919958,
+            "end": 296951026,
+            "bytes": 31069,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "296919958-296951026.bin",
+            "sha256": "b7152c566a145b84f9280203920393889753091b441a14a7cb788735e6d41544"
+          },
+          {
+            "start": 356075488,
+            "end": 356107103,
+            "bytes": 31616,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "356075488-356107103.bin",
+            "sha256": "5de38ef0453120e14b2f6c15fa5262fe08926601c1ccabe06e93bcf07eea25a2"
+          },
+          {
+            "start": 417845270,
+            "end": 417877174,
+            "bytes": 31905,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "417845270-417877174.bin",
+            "sha256": "a6e7e8e481138ddc2059c3ffa504ba3a7efa96b16e90b969eb27525e7cd36b60"
+          },
+          {
+            "start": 479056974,
+            "end": 479088455,
+            "bytes": 31482,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "479056974-479088455.bin",
+            "sha256": "2c02c7429f9307a7b9abe782ad8c18cf49910b43bec4f22faf52f03ba7139dbe"
+          },
+          {
+            "start": 541728730,
+            "end": 541760553,
+            "bytes": 31824,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "541728730-541760553.bin",
+            "sha256": "15b560907fa85a97ba10dfbf1c598dc06d1c07a6301c5557a792603bb5c6d2ee"
+          },
+          {
+            "start": 601130717,
+            "end": 601161977,
+            "bytes": 31261,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "601130717-601161977.bin",
+            "sha256": "832cadade55390f3a6dd0af615cadd68c13937e3106a883fa709916a90972eb6"
+          },
+          {
+            "start": 663931169,
+            "end": 663962966,
+            "bytes": 31798,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "663931169-663962966.bin",
+            "sha256": "532bbd9606cbbcf45013815d31a800b34b28aefdee55e7cf3006f77a91e44815"
+          },
+          {
+            "start": 727972637,
+            "end": 727998142,
+            "bytes": 25506,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "727972637-727998142.bin",
+            "sha256": "4ad2ad495ce9ec19ec8d155b0a1f73c82d938f76097b5aaa7b1b5e68f8173e50"
+          },
+          {
+            "start": 728942642,
+            "end": 728947120,
+            "bytes": 4479,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "728942642-728947120.bin",
+            "sha256": "b651d3bd67c10689ff36f3c6e96fb355d4abd24dd757c04aec7d49caad6c692c"
+          },
+          {
+            "start": 728947121,
+            "end": 729006322,
+            "bytes": 59202,
+            "kind": "file_metadata_footer",
+            "column": null,
+            "path": "728947121-729006322.bin",
+            "sha256": "f5e0ac52dbde0d682ddc9b632c90e436615f391cfb29d4b2ff3f4ce21b0f66ce"
+          },
+          {
+            "start": 729006323,
+            "end": 729006330,
+            "bytes": 8,
+            "kind": "footer_length_and_magic",
+            "column": null,
+            "path": "729006323-729006330.bin",
+            "sha256": "7ab89bb87b1ee6c3d7add9138f0dcc22e6ea9ec9a46ae7c2cde68c8deacaa52c"
+          }
+        ]
+      },
+      "source_alias_evidence": {},
+      "summary": {
+        "source_rows": 1202,
+        "original_vote_observations": 16916,
+        "existing_json_annotation": 1202,
+        "held_for_source_review_rows": 0
+      }
+    },
+    {
+      "identity": {
+        "repo": "Rapidata/human-style-preferences-images",
+        "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+        "path": "data/train-00022-of-00053.parquet",
+        "bytes": 638297745,
+        "publisher_lfs_sha256": "e621452121b2682fe8684c36d1ba66018abf9c1c67e46e36c7e02e4a254853a2"
+      },
+      "criterion": "style_preference",
+      "projection_receipt": {
+        "identity": {
+          "repo": "Rapidata/human-style-preferences-images",
+          "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+          "path": "data/train-00022-of-00053.parquet",
+          "bytes": 638297745,
+          "publisher_lfs_sha256": "e621452121b2682fe8684c36d1ba66018abf9c1c67e46e36c7e02e4a254853a2"
+        },
+        "rows": 1203,
+        "row_groups": 13,
+        "source_split": "train",
+        "selected_non_image_columns": [
+          "prompt",
+          "votes_image1",
+          "votes_image2",
+          "model1",
+          "model2",
+          "detailed_results",
+          "image1_path",
+          "image2_path"
+        ],
+        "decoded_projection_sha256": "b2a4df5393cc85394dc1f976d9f919f9581bb674cb12adca9a88dc8caf66ec09",
+        "decoded_projection_bytes": 2115158,
+        "total_cached_range_bytes": 418364,
+        "recovered_ranges_without_prior_checksum_manifest": 0,
+        "image_payload_ranges_read": 0,
+        "whole_parquet_sha256_verified": false,
+        "raw_material_counters_advanced": false
+      },
+      "range_receipts": {
+        "identity": {
+          "repo": "Rapidata/human-style-preferences-images",
+          "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+          "path": "data/train-00022-of-00053.parquet",
+          "bytes": 638297745,
+          "publisher_lfs_sha256": "e621452121b2682fe8684c36d1ba66018abf9c1c67e46e36c7e02e4a254853a2"
+        },
+        "whole_file_sha256_verified": false,
+        "ranges": [
+          {
+            "start": 0,
+            "end": 3,
+            "bytes": 4,
+            "kind": "file_header",
+            "column": null,
+            "path": "0-3.bin",
+            "sha256": "fbc62d3b511368ee275ddc74117d8689b430e1427220e25d30816201d89ca7b6"
+          },
+          {
+            "start": 4,
+            "end": 7434,
+            "bytes": 7431,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "4-7434.bin",
+            "sha256": "7fa3e83325e3415a39c91e11729ff7411fdf5b84dfc82656f8237f22dfaecb14"
+          },
+          {
+            "start": 54299326,
+            "end": 54329313,
+            "bytes": 29988,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "54299326-54329313.bin",
+            "sha256": "8c8e4b50bcba83ca8e0a6daae90bdeead4f884dcf91eb5a7d15088db640b6bdf"
+          },
+          {
+            "start": 108676613,
+            "end": 108706330,
+            "bytes": 29718,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "108676613-108706330.bin",
+            "sha256": "f8b523460d09a7c722fe36e9422ca355a272638cbae4609fe880d92d58a8f150"
+          },
+          {
+            "start": 160245929,
+            "end": 160274939,
+            "bytes": 29011,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "160245929-160274939.bin",
+            "sha256": "36700cb943b3a8170ad6cc2ae90cc64551366858013d2bad2c28c882f6e52fbe"
+          },
+          {
+            "start": 212061544,
+            "end": 212090677,
+            "bytes": 29134,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "212061544-212090677.bin",
+            "sha256": "f6212b3473f8adcfe40cb9ae866a24df49398601c85fc9be49e6b312d4e76eec"
+          },
+          {
+            "start": 263553087,
+            "end": 263583167,
+            "bytes": 30081,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "263553087-263583167.bin",
+            "sha256": "bb403cd5822b4984f72561e31d04f3fdb7510ef74d10e1bed66d115566b0c831"
+          },
+          {
+            "start": 315510420,
+            "end": 315540432,
+            "bytes": 30013,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "315510420-315540432.bin",
+            "sha256": "42212b21196c990dab85b7ab3384a2634a37a15e403db68ac6917c61a135f820"
+          },
+          {
+            "start": 370627517,
+            "end": 370657106,
+            "bytes": 29590,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "370627517-370657106.bin",
+            "sha256": "3cff79a6d657fbba2429b01f0c62955ad1626325348938e51c53972cd1941b2b"
+          },
+          {
+            "start": 422241911,
+            "end": 422271100,
+            "bytes": 29190,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "422241911-422271100.bin",
+            "sha256": "f2040f1284fabdd16e09638bc8ab61ec84ec95a0e71a280c90b07b39d45a6b37"
+          },
+          {
+            "start": 473908414,
+            "end": 473938393,
+            "bytes": 29980,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "473908414-473938393.bin",
+            "sha256": "69039354b2318ab639af510875f4c8ef5eea36b384389452a1366e6e86b35518"
+          },
+          {
+            "start": 528062797,
+            "end": 528091843,
+            "bytes": 29047,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "528062797-528091843.bin",
+            "sha256": "e7864b51c2a01bd7fc67061a19c77af7bb4e603c292689228b58cad44d0928bc"
+          },
+          {
+            "start": 579891417,
+            "end": 579921333,
+            "bytes": 29917,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "579891417-579921333.bin",
+            "sha256": "c9c88700639e74b708bd69e522707ee61a6c87a58760ed27266818a40ae6ff80"
+          },
+          {
+            "start": 636309499,
+            "end": 636334195,
+            "bytes": 24697,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "636309499-636334195.bin",
+            "sha256": "61eb83b3ba7c13b6dd7cae994bf33888ab15f4989535c8b758c48433cb152b21"
+          },
+          {
+            "start": 638237182,
+            "end": 638241602,
+            "bytes": 4421,
+            "kind": "selected_non_image_annotation_columns",
+            "column": [
+              "prompt",
+              "votes_image1",
+              "votes_image2",
+              "model1",
+              "model2",
+              "detailed_results",
+              "image1_path",
+              "image2_path"
+            ],
+            "path": "638237182-638241602.bin",
+            "sha256": "23e5f702f3d06c671bfc034eeba62ccdac8c2973021d468dc98d54cd6d0f8acf"
+          },
+          {
+            "start": 638241603,
+            "end": 638297736,
+            "bytes": 56134,
+            "kind": "file_metadata_footer",
+            "column": null,
+            "path": "638241603-638297736.bin",
+            "sha256": "4717f522891c8103a6fd58021d2a3b37ac8e8005a4f932ff22fd33439b117ed7"
+          },
+          {
+            "start": 638297737,
+            "end": 638297744,
+            "bytes": 8,
+            "kind": "footer_length_and_magic",
+            "column": null,
+            "path": "638297737-638297744.bin",
+            "sha256": "524d142275754da48a7a576b6e43300ff18dae8936490880fe0bc03ba63405e5"
+          }
+        ]
+      },
+      "source_alias_evidence": {},
+      "summary": {
+        "source_rows": 1203,
+        "original_vote_observations": 15726,
+        "existing_json_annotation": 1203,
+        "held_for_source_review_rows": 0
+      }
+    }
+  ],
+  "summary": {
+    "source_rows": 3608,
+    "original_vote_observations": 54413,
+    "existing_json_annotation": 3608,
+    "held_for_source_review_rows": 0
+  },
+  "outputs": [
+    {
+      "path": "style_preference.jsonl",
+      "bytes": 2483554,
+      "sha256": "f2bc9405644f434189ad650f82c3238cc6b0f38e5600754a35e64db0a0130a1a"
+    },
+    {
+      "path": "visual_coherence.jsonl",
+      "bytes": 2702835,
+      "sha256": "2e17fa798bf14aad05c95029106469856093f54e4252e940b28e1e81da3331de"
+    },
+    {
+      "path": "text_image_alignment.jsonl",
+      "bytes": 2571393,
+      "sha256": "36e791c5d3fb33f0da2ccfcb6d69ffcbf95e71af2ce9c87eb664694f10c8aff4"
+    },
+    {
+      "path": "CDLA-Permissive-2.0.txt",
+      "bytes": 2354,
+      "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "new_verified_raw_images": 0,
+  "training_eligible_relations": 0,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "limitations": [
+    "Partial fixed-revision metadata columns, not full Parquet-file SHA verification or image acquisition.",
+    "Recovered same-workspace cache ranges without old checksum receipts are explicitly identified in provenance.",
+    "Model/filename aliases are source-row constraints; logical keys do not establish image-content identity.",
+    "Official train membership is retained; no downstream split or training eligibility is assigned.",
+    "Original vote strings, userScore presence/nulls and publisher metadata are retained separately; no new aesthetic score is invented."
+  ]
+}

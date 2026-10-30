@@ -1,0 +1,27 @@
+{
+  "state": "official_train_source_associations_verified_no_new_preferences",
+  "manifest": "catalog/distilled/rapidata/parquet-batch-025/manifest.json",
+  "new_manifests": [
+    "catalog/distilled/rapidata/parquet-batch-023/manifest.json",
+    "catalog/distilled/rapidata/parquet-batch-024/manifest.json",
+    "catalog/distilled/rapidata/parquet-batch-025/manifest.json"
+  ],
+  "validation_reports": [
+    "catalog/distillation-audits/rapidata-parquet-batch-023-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-parquet-batch-024-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-parquet-batch-025-validation-20261030.json"
+  ],
+  "new_criterion_records": 0,
+  "new_original_vote_observations": 0,
+  "image_payload_ranges_read": 0,
+  "whole_parquet_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "omron-sinicx/scipostlayout_v2",
+    "scope": "Inspect only bounded ZIP directory bytes at pinned revision before choosing exact small annotation JSON members; preserve CC-BY-4.0 attribution and original train/dev/test. No whole ZIP or image payload download. Rapidata metadata candidate shard 25 remains unprocessed; shards 22\u201324 added official source relationships only, so prioritize independent poster layout annotations.",
+    "rapidata_resume_candidate": 25,
+    "rapidata_builder": "scripts/distill_rapidata_parquet_v2.py"
+  },
+  "existing_json_relations_linked": 10824
+}

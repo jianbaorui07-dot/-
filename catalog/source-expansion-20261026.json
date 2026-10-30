@@ -99,8 +99,20 @@
       "required_adapter_work": [
         "Inspect ZIP Range support and member structure before selecting a bounded subset."
       ],
-      "status": "source_qualified_not_collected",
-      "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance."
+      "status": "bounded_dev_test_annotation_references_prepared_media_unavailable",
+      "license_scope": "Publisher dataset-card declaration; retain attribution and original provenance.",
+      "annotation_metadata_delivery": {
+        "manifest": "catalog/distilled/scipostlayout/eval-layouts-001/manifest.json",
+        "poster_annotation_samples": 1000,
+        "source_regions": 24384,
+        "source_splits": {
+          "dev": 500,
+          "test": 500
+        },
+        "images_acquired_or_verified": 0,
+        "source_geometry_flags": 7,
+        "evidence": "intake/discovery/20261030-scipostlayout-annotations-evidence.json"
+      }
     },
     {
       "repo": "lica-world/GDB",
@@ -206,13 +218,16 @@
           "catalog/distilled/rapidata/parquet-batch-019/manifest.json",
           "catalog/distilled/rapidata/parquet-batch-020/manifest.json",
           "catalog/distilled/rapidata/parquet-batch-021/manifest.json",
-          "catalog/distilled/rapidata/parquet-batch-022/manifest.json"
+          "catalog/distilled/rapidata/parquet-batch-022/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-023/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-024/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-025/manifest.json"
         ],
-        "official_train_shards_decoded": 22,
-        "official_metadata_rows": 26466,
+        "official_train_shards_decoded": 25,
+        "official_metadata_rows": 30075,
         "additional_non_overlapping_criterion_records": 25622,
         "additional_original_vote_observations": 674543,
-        "rows_overlapping_raw_json": 844,
+        "rows_overlapping_raw_json": 4453,
         "held_for_source_review_rows": 0,
         "images_acquired_or_verified": 0,
         "whole_parquet_sha256_verified": false,
@@ -301,13 +316,16 @@
           "catalog/distilled/rapidata/parquet-batch-019/manifest.json",
           "catalog/distilled/rapidata/parquet-batch-020/manifest.json",
           "catalog/distilled/rapidata/parquet-batch-021/manifest.json",
-          "catalog/distilled/rapidata/parquet-batch-022/manifest.json"
+          "catalog/distilled/rapidata/parquet-batch-022/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-023/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-024/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-025/manifest.json"
         ],
-        "official_train_shards_decoded": 22,
-        "official_metadata_rows": 26466,
+        "official_train_shards_decoded": 25,
+        "official_metadata_rows": 30075,
         "additional_non_overlapping_criterion_records": 25617,
         "additional_original_vote_observations": 692029,
-        "rows_overlapping_raw_json": 848,
+        "rows_overlapping_raw_json": 4457,
         "held_for_source_review_rows": 1,
         "images_acquired_or_verified": 0,
         "whole_parquet_sha256_verified": false,
@@ -395,13 +413,16 @@
           "catalog/distilled/rapidata/parquet-batch-019/manifest.json",
           "catalog/distilled/rapidata/parquet-batch-020/manifest.json",
           "catalog/distilled/rapidata/parquet-batch-021/manifest.json",
-          "catalog/distilled/rapidata/parquet-batch-022/manifest.json"
+          "catalog/distilled/rapidata/parquet-batch-022/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-023/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-024/manifest.json",
+          "catalog/distilled/rapidata/parquet-batch-025/manifest.json"
         ],
-        "official_train_shards_decoded": 22,
-        "official_metadata_rows": 26459,
+        "official_train_shards_decoded": 25,
+        "official_metadata_rows": 30065,
         "additional_non_overlapping_criterion_records": 25591,
         "additional_original_vote_observations": 672678,
-        "rows_overlapping_raw_json": 868,
+        "rows_overlapping_raw_json": 4474,
         "held_for_source_review_rows": 0,
         "images_acquired_or_verified": 0,
         "whole_parquet_sha256_verified": false,

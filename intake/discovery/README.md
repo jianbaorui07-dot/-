@@ -41,3 +41,7 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [SciPostLayoutTree 固定版本与许可证据](20261030-scipostlayouttree-evidence.json)：新增的是既有 SciPostLayout 海报的阅读顺序、父子关系与区域类别标注，不能再计约 8,000 个独立设计。数据卡仅声明 `cc`，未指定许可版本；论文与代码许可不能替代数据许可，因此保持待核对，未下载标注或图片。许可明确的基础 SciPostLayout v2 与 CDLA 偏好来源分别按现有边界继续。
 
 本页早期数量与运行状态属于历史轮次；最新蒸馏成果、实际断点及候选工作以 [handoff](../../catalog/handoff-20261026.json) 所指迭代和 [Rapidata 增量索引](../../catalog/distilled/rapidata/README.md) 为准。
+
+## 科学海报布局标注增量
+
+[固定版本 ZIP 范围读取与 CRC/SHA 证据](20261030-scipostlayout-annotations-evidence.json) · [1,000 份官方 dev/test 布局引用](../../catalog/distilled/scipostlayout/eval-layouts-001/manifest.json)：共 24,384 个原始区域，保留 9 类（包括 Unknown）、源 ID、原始框与归一化框；7 个源几何异常保留并标记。只读取目录和选定 JSON，未取得图片、PDF 或完整 ZIP，也不验证整个 ZIP 的发布哈希。原标注与分割字段留在云缓存，通过成员 SHA 与规范化源标注哈希追溯；Git 中保存派生关联和分类样本。官方 dev/test 不改作训练，图片 license=0 尚未解析为具体权利。

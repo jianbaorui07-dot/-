@@ -1,0 +1,25 @@
+{
+  "state": "poster_layout_annotation_references_prepared",
+  "manifests": [
+    "catalog/distilled/scipostlayout/eval-layouts-001/manifest.json"
+  ],
+  "poster_annotation_samples": 1000,
+  "source_regions": 24384,
+  "original_splits_preserved": true,
+  "raw_material_counters_advanced": false,
+  "training_eligible_samples": 0,
+  "rapidata_source_association_iteration": "catalog/iteration-20261030-rapidata-parquet-batch-025.json",
+  "rapidata_new_relations_this_iteration": 0,
+  "loop_continues": true,
+  "next_work": {
+    "source": "omron-sinicx/scipostlayout_v2",
+    "scope": "Inspect the three remaining small per-poster/paper provenance JSON members listed in the directory evidence, via bounded range extraction and CRC/SHA verification. Link exact poster identifiers and retain source rights declarations as evidence rather than infer image rights from dataset/code licenses. Do not fetch images, PDFs, nested train.zip, or the 126 MB train annotation member while independent small provenance work remains. Existing dev/test builder output must verify unchanged.",
+    "candidate_members": [
+      "scipostlayout/poster/pdf/meta.json",
+      "scipostlayout/paper/meta_license_ok_with_paper_dev.json",
+      "scipostlayout/paper/meta_license_ok_with_paper_test.json"
+    ],
+    "rapidata_deferred_candidate_shard": 25,
+    "rapidata_reason": "Last three groups only linked known raw JSON annotations; prioritize independent layout/provenance knowledge."
+  }
+}

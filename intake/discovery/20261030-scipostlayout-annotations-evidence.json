@@ -1,0 +1,204 @@
+{
+  "source": {
+    "repo": "omron-sinicx/scipostlayout_v2",
+    "revision": "67808fc99dd97a146023fb4ff00b27e9a8dd0468",
+    "path": "scipostlayout.zip",
+    "bytes": 32155131695,
+    "publisher_lfs_sha256": "695d13891d706a375822c3ae002b6fc804970c59f04a4ce0bc1d6b602117d52e"
+  },
+  "data_license": "CC-BY-4.0",
+  "data_license_basis": "Pinned publisher dataset card in intake/discovery/20261026-source-evidence.json; annotation-derived references only. Per-image license=0 remains unresolved.",
+  "directory": {
+    "start": 32153492657,
+    "bytes": 1638940,
+    "entries": 17275,
+    "sha256": "daebfc60a1ab2f6a4ba66d5476b11b2cb1cb4d9571b49de643c0d584d9dde4f6"
+  },
+  "directory_range_receipts": [
+    {
+      "start": 32155131653,
+      "end": 32155131672,
+      "bytes": 20,
+      "kind": "zip64_locator",
+      "column": null,
+      "path": "32155131653-32155131672.bin",
+      "sha256": "7bae62354639d19e4ff2b5c241888354677a94841d3baa0e17f5b868f099bd66"
+    },
+    {
+      "start": 32155131673,
+      "end": 32155131694,
+      "bytes": 22,
+      "kind": "zip_footer",
+      "column": null,
+      "path": "32155131673-32155131694.bin",
+      "sha256": "91e84b96306d5f4973b80d5fcd697e06bf301c32fa4dff57d1b53df3f1e84b97"
+    },
+    {
+      "start": 32155131597,
+      "end": 32155131652,
+      "bytes": 56,
+      "kind": "zip64_footer",
+      "column": null,
+      "path": "32155131597-32155131652.bin",
+      "sha256": "17ba7de7b53ea7fe391e1c2c9ea78b545de75061e829c446e13ee6b05b7bf730"
+    },
+    {
+      "start": 32153492657,
+      "end": 32154541232,
+      "bytes": 1048576,
+      "kind": "zip_central_directory",
+      "column": null,
+      "path": "32153492657-32154541232.bin",
+      "sha256": "9daa048ea08f0b6fd61dab10caaad0183ea124bbc73fa5ca8a210248b35b8ee1"
+    },
+    {
+      "start": 32154541233,
+      "end": 32155131596,
+      "bytes": 590364,
+      "kind": "zip_central_directory",
+      "column": null,
+      "path": "32154541233-32155131596.bin",
+      "sha256": "13b2c8a0a84d3c7b075c363c3a65a64eea6767aa050a740c25e81d1eb0184094"
+    }
+  ],
+  "framing_note": "ZIP64 locator total-disks field may be 0 or 1; all disk references must be zero and exact EOCD/directory byte boundaries and entry counts must agree.",
+  "annotation_recovery": {
+    "state": "annotation_members_crc_and_sha256_verified",
+    "source": {
+      "repo": "omron-sinicx/scipostlayout_v2",
+      "revision": "67808fc99dd97a146023fb4ff00b27e9a8dd0468",
+      "path": "scipostlayout.zip",
+      "bytes": 32155131695,
+      "publisher_lfs_sha256": "695d13891d706a375822c3ae002b6fc804970c59f04a4ce0bc1d6b602117d52e"
+    },
+    "data_license": "CC-BY-4.0",
+    "directory_sha256": "daebfc60a1ab2f6a4ba66d5476b11b2cb1cb4d9571b49de643c0d584d9dde4f6",
+    "members": [
+      {
+        "path": "scipostlayout/poster/png/dev.json",
+        "compressed_bytes": 933487,
+        "uncompressed_bytes": 9077060,
+        "local_header_offset": 9648476250,
+        "compression_method": 8,
+        "flags": 0,
+        "crc32": "8336f87b",
+        "sha256": "a7c24ad027813856289977e0cfdfbfe8b8bf1b4c96ca92b96bc7b58e3ad9ec80",
+        "compressed_sha256": "ed8a267b0d28d1b5d685dd32ed49734545dd66e0a5b0fb68fa06e682badc1d07",
+        "local_path": "dev.json"
+      },
+      {
+        "path": "scipostlayout/poster/png/test.json",
+        "compressed_bytes": 942500,
+        "uncompressed_bytes": 9165992,
+        "local_header_offset": 11077407971,
+        "compression_method": 8,
+        "flags": 0,
+        "crc32": "ba045955",
+        "sha256": "126364477cc99ff9c3dc6105024793663853a613c6bcf092f764ef5f62a6a114",
+        "compressed_sha256": "f278f9d804d8bc546eca98353465296571af0a65c11d63f5d8439c0a1180eee5",
+        "local_path": "test.json"
+      }
+    ],
+    "range_receipts": [
+      {
+        "start": 9648476250,
+        "end": 9648476279,
+        "bytes": 30,
+        "kind": "annotation_local_header",
+        "column": null,
+        "path": "9648476250-9648476279.bin",
+        "sha256": "e948f8654978c26f20d62808940c570c77a2f343c5749708cf5f1daf11bfc391"
+      },
+      {
+        "start": 9648476280,
+        "end": 9648476312,
+        "bytes": 33,
+        "kind": "annotation_local_name_extra",
+        "column": null,
+        "path": "9648476280-9648476312.bin",
+        "sha256": "287aaeef228ccfabb9e3a16454e83c179c0bddc052a65ef1a802113614357d11"
+      },
+      {
+        "start": 9648476313,
+        "end": 9649409799,
+        "bytes": 933487,
+        "kind": "annotation_json_payload",
+        "column": null,
+        "path": "9648476313-9649409799.bin",
+        "sha256": "ed8a267b0d28d1b5d685dd32ed49734545dd66e0a5b0fb68fa06e682badc1d07"
+      },
+      {
+        "start": 11077407971,
+        "end": 11077408000,
+        "bytes": 30,
+        "kind": "annotation_local_header",
+        "column": null,
+        "path": "11077407971-11077408000.bin",
+        "sha256": "919912071e44199ad468a4c011ec4e9b75a9916c346ad87a829c4e926e56fc15"
+      },
+      {
+        "start": 11077408001,
+        "end": 11077408034,
+        "bytes": 34,
+        "kind": "annotation_local_name_extra",
+        "column": null,
+        "path": "11077408001-11077408034.bin",
+        "sha256": "792c64824583864d778e607bd62b1aad0bc58ad3012f6d1f4f385c72c71d2d58"
+      },
+      {
+        "start": 11077408035,
+        "end": 11078350534,
+        "bytes": 942500,
+        "kind": "annotation_json_payload",
+        "column": null,
+        "path": "11077408035-11078350534.bin",
+        "sha256": "f278f9d804d8bc546eca98353465296571af0a65c11d63f5d8439c0a1180eee5"
+      }
+    ],
+    "image_payload_bytes_read": 0,
+    "whole_archive_sha256_verified": false,
+    "raw_material_counters_advanced": false
+  },
+  "image_payload_bytes_read": 0,
+  "whole_archive_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "publisher_scale_is_not_verified_media_count": true,
+  "uncollected_annotation_candidates": [
+    {
+      "path": "scipostlayout/paper/meta_license_ok_with_paper_dev.json",
+      "compressed_bytes": 4903,
+      "uncompressed_bytes": 24613,
+      "local_header_offset": 621796488,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "9f586d62"
+    },
+    {
+      "path": "scipostlayout/paper/meta_license_ok_with_paper_test.json",
+      "compressed_bytes": 4503,
+      "uncompressed_bytes": 23697,
+      "local_header_offset": 621801476,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "06c0da06"
+    },
+    {
+      "path": "scipostlayout/poster/pdf/meta.json",
+      "compressed_bytes": 373922,
+      "uncompressed_bytes": 1791633,
+      "local_header_offset": 1427351477,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "3754f29c"
+    },
+    {
+      "path": "scipostlayout/poster/png/train.json",
+      "compressed_bytes": 12921785,
+      "uncompressed_bytes": 126053401,
+      "local_header_offset": 12540808257,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "a2d99c2c"
+    }
+  ]
+}
