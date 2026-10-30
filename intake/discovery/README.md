@@ -53,3 +53,5 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [固定 OSF 文件版本与范围读取证据](20261030-msc-annotation-evidence.json) · [10,426 条可追溯评分样本](../../catalog/distilled/msc/ratings-001/manifest.json)：五档票数合计 1,042,600，每行 100；保留 471 行未确定峰值、原始空单元格、截断直方图拟合参数和可重叠修改角色。四行多层 CSV 表头按位置读取，不能用重复空表头的 DictReader 折叠字段。原档与 data component 共用同一发布 SHA，只读目录及一个小 CSV，不重复取图；无逐人投票明细、原图或训练资格。数据节点 CC0 不替代第三方图片来源许可，也不同于论文许可。
 
 [科学海报原站抽查](20261030-scipostlayout-origin-review.json)：两个指定原站页面均返回 403，未取得许可 HTML，保持数据内声明与原站核实状态分离；不重复请求或改终点绕过拒绝。
+
+[六个 jsMath 字体家族的固定版本来源复核](../../catalog/distilled/font-knowledge/jsmath-source-review/manifest.json)：当前 family 目录缺少许可文本，上游报告亦确认。保留 APACHE2 发布者元数据声明和已有正式缺口，不把来源报告当作独立许可结论。六条数学字体用途、设计者和 MetaFont/mftrace 来源均标为发布者报告声明，未检查字体二进制，也未执行报告中的构建相关文字。
