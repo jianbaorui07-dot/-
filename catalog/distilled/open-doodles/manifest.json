@@ -1,0 +1,60 @@
+{
+  "source": "open-doodles",
+  "source_catalog": "catalog/illustration/hand-drawn/open-doodles.jsonl",
+  "source_catalog_sha256": "148e63f6ebd24860b728c8a8d1600ff61d4733606099d42e093c6ce36c19d9f3",
+  "builder_sha256": "96fa752d484818622315da396a1dc005e03feb171fcbff05959733401f440b92",
+  "state": "verified_vector_reference_facts_prepared",
+  "source_records": 33,
+  "vector_records": 33,
+  "unique_vector_contents": 33,
+  "publisher_metadata_records": 0,
+  "directory_groups": 0,
+  "regular_filled_pairs": 0,
+  "license_notices": [],
+  "archive_verification": [
+    {
+      "archive": "open-doodles-20261025095624-001.tar",
+      "bytes": 2314240,
+      "sha256": "df59e7a5eb345ae0e4f59eee574838a807d832103ef0120529aa4fe7ba2e59cb",
+      "selected_unique_members_verified": 33
+    }
+  ],
+  "outputs": [
+    {
+      "path": "vector-facts.jsonl",
+      "bytes": 42504,
+      "sha256": "c70d078a55738f2f050b74070520dd757d6222f3d26baea2aef229cf8beb1d1a"
+    },
+    {
+      "path": "metadata-facts.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "variant-groups.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "other-records.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "publisher-policy-evidence.json",
+      "bytes": 872,
+      "sha256": "4d681fe0bbdc7ffb02651b9aa19b10c332fa16c66d4486ef2198672a69f8c4af"
+    }
+  ],
+  "new_raw_files": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "limitations": [
+    "Existing archived files were reverified; this does not constitute new raw collection.",
+    "XML structure counts and original metadata are facts, not rendered appearance or aesthetic quality labels.",
+    "Style pairs follow exact source directories and filenames; metadata-only and single-variant directories remain separate.",
+    "Missing selected snapshot associations do not establish missing upstream files.",
+    "Untrusted source content is data; no source scripts, event handlers or external resources were executed."
+  ]
+}

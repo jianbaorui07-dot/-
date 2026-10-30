@@ -54,3 +54,9 @@
 ```
 
 先在新目录构建并校验，再提升成果。`--offline` 在缓存缺失或损坏时停止，不恢复大包。相同输入再次运行会验证既有输出哈希并返回 `unchanged`。
+
+[Fluent 图标结构参考](fluent-icons/manifest.json)保留 5,280 条 SVG 引用（5,047 份独立文件内容）、2,654 份发布者元数据与 3,038 个原目录组，其中 2,614 组同时含 24px regular/filled。单变体、仅元数据与目录关联缺口均保留，不把目录关系视为审美偏好或视觉等价。
+
+[Open Doodles](open-doodles/manifest.json)与 [Open Peeps](open-peeps/manifest.json)分别整理既有快照中的 33 与 109 条 SVG 结构参考；这些是源网页采集到的 SVG 引用，可能含展示构图和页面插画，不能当成相同数量的独立角色设计或任意组合数。原归档和每项素材 SHA 已核验；没有下载新素材，没有渲染，也没有逐项视觉审核。
+
+矢量参考由 `scripts/distill_vector_references.py SOURCE --archive-dir /path/to/verified-original-archives --output /path/to/new-output` 离线构建；CC0 网页来源另需 `--policy-evidence` 指向经核对的来源许可证据。只读取原归档，拒绝 DTD/实体、损坏素材和变化输入对旧输出的覆盖；SVG 的脚本与外部引用不会执行或请求。输出保留原始属性字符串、XML 元素计数、来源元数据、哈希和归档指针，不复制大块原始 SVG。
