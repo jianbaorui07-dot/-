@@ -1,0 +1,17 @@
+{
+  "state": "parquet_reconciliation_interrupted_by_unavailable_executor",
+  "evidence": "intake/discovery/20261030-rapidata-parquet-probe.json",
+  "completed_annotation_route": "catalog/iteration-20261030-rapidata-batch-014.json",
+  "completed_annotation_totals": {
+    "qualified_raw_json_files": 27,
+    "criterion_records": 114390,
+    "original_vote_observations": 1362846
+  },
+  "official_parquet_rows_imported": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "scope": "Restore verified executor access, inspect the existing probe process/cache, persist completed range receipts, and reconcile official fixed-revision Parquet non-image annotations with the prepared JSON records. Never infer process termination, cache loss, full dataset coverage or additional imported votes from this interruption. If the executor remains unavailable, avoid repeated unchanged status writes or notifications; retain the existing hourly continuation."
+  }
+}

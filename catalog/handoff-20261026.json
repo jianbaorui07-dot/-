@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-10-26T10:19:43.752933+00:00",
+  "checked_at": "2026-10-30T11:55:29Z",
   "source_thread": "01a17267-d265-7512-bd85-03ac071c80ea",
   "repository": "jianbaorui07-dot/-",
   "baseline_main_commit": "7e43b28527c75eb143e34c47aaccbf9fb3f180ab",
   "phase": "traceable_training_data_prepared",
-  "latest_iteration": "catalog/iteration-20261030-rapidata-batch-014.json",
+  "latest_iteration": "catalog/iteration-20261030-rapidata-parquet-probe.json",
   "attached_workspace": {
     "original_pending_archives_available": false,
     "original_pending_sqlite_available": false,
@@ -58,5 +58,16 @@
     "disk_free_bytes": 31660036096,
     "new_automation_title": "接续海报采集与蒸馏",
     "old_automation_paused": true
+  },
+  "current_execution": {
+    "state": "executor_transport_unavailable",
+    "last_merged_main_commit": "668ddd8daff57bc5af35b0c4ed11711b7325a580",
+    "cloud_runtime_status": "reported_running_but_exec_endpoint_disconnected",
+    "actual_active_processes": null,
+    "cache_availability": "unknown",
+    "historical_raw_queue_reverified": false,
+    "completed_work_safe_on_github": true,
+    "hourly_continuation_retained": true,
+    "checkpoint": "intake/discovery/20261030-rapidata-parquet-probe.json"
   }
 }

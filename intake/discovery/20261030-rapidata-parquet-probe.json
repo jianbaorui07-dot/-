@@ -1,0 +1,89 @@
+{
+  "state": "partial_official_parquet_annotation_probe_interrupted",
+  "checked_at_utc": "2026-10-30 11:55:29 UTC",
+  "repo": "Rapidata/human-style-preferences-images",
+  "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+  "source_file": "data/train-00000-of-00053.parquet",
+  "source_file_bytes": 128321710,
+  "publisher_lfs_sha256": "cfab1433d5682bbc80511131dd2e307d8fc85b07f8136a9c6c1cc4b58ea72285",
+  "whole_parquet_sha256_verified": false,
+  "source_split": "train",
+  "footer_rows": 1203,
+  "footer_row_groups": 13,
+  "selected_non_image_columns": [
+    "prompt",
+    "votes_image1",
+    "votes_image2",
+    "model1",
+    "model2",
+    "image1_path",
+    "image2_path"
+  ],
+  "metadata_range_bytes_reported_by_completed_first_file_probe": 121220,
+  "image_payload_ranges_read_in_completed_probe": 0,
+  "sample_rows": [
+    {
+      "source_row": 0,
+      "model1": "dalle-3",
+      "model2": "flux-1-pro",
+      "image1_path": "dalle-3/155_0.jpg",
+      "image2_path": "flux-1-pro/155_0.jpg",
+      "votes_image1": 6,
+      "votes_image2": 20
+    },
+    {
+      "source_row": 1,
+      "model1": "dalle-3",
+      "model2": "flux-1-pro",
+      "image1_path": "dalle-3/155_2.jpg",
+      "image2_path": "flux-1-pro/155_1.jpg",
+      "votes_image1": 10,
+      "votes_image2": 16
+    }
+  ],
+  "findings": [
+    "The official Parquet sample includes a model comparison with no corresponding comparison file in the current 27-file qualified raw JSON list.",
+    "Whether and how these Parquet records overlap prior raw JSON records still requires a pair-key and criterion reconciliation; do not assume they are all new.",
+    "Each criterion has 38,130 processed qualified raw JSON records; the dataset-card train counts are larger. This is a scope discrepancy, not evidence that any official rows have been newly imported."
+  ],
+  "publisher_declared_train_rows": [
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "rows": 63752,
+      "count_scope": "dataset_card_not_independently_summed_from_all_parquet_footers"
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "rows": 63748,
+      "count_scope": "dataset_card_not_independently_summed_from_all_parquet_footers"
+    },
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "rows": 63721,
+      "count_scope": "dataset_card_not_independently_summed_from_all_parquet_footers"
+    }
+  ],
+  "raw_json_route": "catalog/distillation-audits/rapidata-qualified-json-route-validation-20261030.json",
+  "completed_source_file_probes": 1,
+  "other_two_source_probe_completion": "not_observed",
+  "receipts_persisted_to_github": false,
+  "range_receipt_status": "Per-range files and receipts were in the cloud recovery cache; no complete receipt artifact was committed before execution transport disconnected.",
+  "execution_interruption": {
+    "attached_environment_context": "unavailable",
+    "observed_exec_error": "Failed to create unified exec process: exec-server transport disconnected",
+    "runtime_status_tool_report": "running/connected; disagrees with the unavailable execution endpoint",
+    "probe_process_state_after_disconnect": "unknown",
+    "cloud_cache_availability": "unknown_until_executor_access_is_restored"
+  },
+  "new_raw_files": 0,
+  "new_training_eligible_relations": 0,
+  "raw_material_counters_advanced": false,
+  "next_steps": [
+    "Verify executor access and actual processes first; do not start a second probe if the previous one remains active.",
+    "If the same cache is accessible, inspect the existing partial ranges and any completed receipts instead of reacquiring verified metadata.",
+    "Persist authenticated fixed-revision range receipts and non-image rows after each completed source-file probe, not only after the entire three-source run.",
+    "Coalesce adjacent metadata-only columns to reduce requests, proving that every coalesced interval excludes image byte-column ranges.",
+    "Reconcile exact image keys, criterion, source row and vote values against the 27 JSON files before counting or promoting any additional annotation.",
+    "Do not download whole Parquet shards or image-byte columns; preserve media-unavailable, original split and raw-corpus accounting boundaries."
+  ]
+}
