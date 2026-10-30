@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-10-30T11:34:59.889736+00:00",
+  "kind": "bounded_annotation_metadata_subset",
+  "sources": [
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "path": "raw_files/flux-1.1-pro_dalle-3_preference.json",
+      "git_blob": "40a790cd89cb7d212dab22742af5ee41aa36daea",
+      "sha256": "e9005d3a5a6b1abd481af9c2153aca44cd9b27c7f442c5280c8ea4f34263d63f",
+      "bytes": 7162604,
+      "criterion": "style_preference",
+      "cache_file": "style_preference.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "path": "raw_files/flux-1.1-pro-vs-dalle-3-coherence-image-comparison_results.json",
+      "git_blob": "c5200b7e87a85e2582f9581e6065bfee337bb679",
+      "sha256": "20cb0c4172942574c59641c6755d2de134b7a1e3b8ea3b3da7f5b67a60d956dc",
+      "bytes": 7774565,
+      "criterion": "visual_coherence",
+      "cache_file": "visual_coherence.json",
+      "data_license": "CDLA-Permissive-2.0",
+      "license_evidence": "intake/discovery/20261026-rapidata-evidence.json",
+      "status": "annotation_metadata_cached_only_images_not_downloaded"
+    }
+  ],
+  "new_metadata_bytes": 14937169,
+  "conservative_metadata_ceiling_from_last_verified_queue_bytes": 19761152,
+  "reserved_packaging_bytes": 327680,
+  "metadata_budget_scope": "Separate current-workspace metadata cache; no package added to or promotion of the historical unavailable raw queue.",
+  "original_queue_currently_reverified": false,
+  "raw_images_downloaded": 0,
+  "license_text": {
+    "repo": "spdx/license-list-data",
+    "path": "text/CDLA-Permissive-2.0.txt",
+    "git_blob": "cc0f954b59ba22a5c892e9833b0013aa281f5838",
+    "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868",
+    "cache_file": "CDLA-Permissive-2.0.txt"
+  },
+  "source_identity_deduplication": "Compared repo, fixed revision and path against all previous Rapidata batch manifests before fetching."
+}

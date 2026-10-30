@@ -1,0 +1,20 @@
+{
+  "state": "new_fixed_revision_rapidata_annotation_slices_prepared",
+  "manifest": "catalog/distilled/rapidata/batch-005/manifest.json",
+  "new_manifests": [
+    "catalog/distilled/rapidata/batch-004/manifest.json",
+    "catalog/distilled/rapidata/batch-005/manifest.json"
+  ],
+  "new_criterion_records": 17236,
+  "new_original_vote_observations": 221458,
+  "validation_reports": [
+    "catalog/distillation-audits/rapidata-batch-004-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-batch-005-validation-20261030.json"
+  ],
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "scope": "Continue unprocessed qualified fixed-revision raw annotation JSON slices using scripts/collect_rapidata_metadata.py, scripts/distill_rapidata.py and scripts/validate_rapidata_batch.py. Compare all prior specs and manifests; preserve raw votes, optional fields and unavailable-image state. After selected JSON is exhausted, independently reconcile raw-route records and criteria with the declared official Parquet schema/rows before any coverage or split promotion; only bounded metadata/schema reads, no whole image columns or image archives."
+  }
+}
