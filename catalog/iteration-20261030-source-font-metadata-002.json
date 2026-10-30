@@ -1,0 +1,24 @@
+{
+  "state": "source_only_family_profiles_and_exact_reference_links_prepared",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-002/manifest.json",
+  "source_family_profiles": 3,
+  "source_only_design_reference_links": 299,
+  "existing_designs_referenced": 228,
+  "prior_reference_duplicates": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "candidate_directories": [
+      "ofl/inter",
+      "ofl/josefinsans",
+      "ofl/raleway"
+    ],
+    "collector": "scripts/collect_source_font_metadata.py",
+    "builder": "scripts/distill_source_font_metadata.py",
+    "cache": ".collection-work/source-checks/font-metadata-003",
+    "output": "catalog/distilled/font-knowledge/source-only-batch-003",
+    "scope": "Continue the next frequent exact unmatched families. Verify source blob/size/SHA and family notice, preserve source designer/category/axis facts and weight suffixes, exclude prior source-only profile/reference identities. No font binaries, native variant resolution or formal asset promotion. Verify stored outputs unchanged."
+  }
+}

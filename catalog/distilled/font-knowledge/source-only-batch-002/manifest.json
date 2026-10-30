@@ -1,0 +1,46 @@
+{
+  "state": "source_only_font_knowledge_and_exact_design_links_prepared",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "builder_sha256": "8936c84d58255d147b97505d7dc3b92258042d745498531c27e82f3241ae6382",
+  "parser_helper_sha256": "76d96dcf17da4a47ac69cdb0ad252d3cef92a8d33031a56c5d8c94a94163a930",
+  "gfmetadata_version": "0.2.5",
+  "protobuf_version": "7.36.2",
+  "inputs": {
+    "ofl/leaguespartan/METADATA.pb": "ad4295bf28684a54794868de936452391b82b6401983b009792b986913366044",
+    "ofl/leaguespartan/OFL.txt": "41c9980cacc325ccd1afa6553bcae038cc6c74fa519aff60bacb99e3854292ce",
+    "ofl/roboto/METADATA.pb": "6fef19da54fb62d152f0c7b21710e6849950db7ecf852ea29511c593dad462f0",
+    "ofl/roboto/OFL.txt": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+    "ofl/lato/METADATA.pb": "b01e6d38725c22f991321800baf7a71af2dca3a381184eb80557c5308d5e34c5",
+    "ofl/lato/OFL.txt": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+  },
+  "prior_source_only_manifest_sha256": {
+    "catalog/distilled/font-knowledge/source-only-batch-001/manifest.json": "bf2d151fd7a23ad8d545e2b88e650749d1e7da9849f19c0c5036c31d59127e9c"
+  },
+  "prior_reference_manifest_sha256": "6b03bb7db5fa8af8d1034b05d4c45538c2c03d124ee2eac6b557d6621fc21384",
+  "prior_reference_sha256": "d14362fcef1237d9a26fa140548a7f6574064be57699d139bc88817b957537be",
+  "source_family_profiles": 3,
+  "declared_variants": 21,
+  "new_source_only_design_family_links": 299,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "raw_material_counters_advanced": false,
+  "human_preference_labels_created": 0,
+  "outputs": [
+    {
+      "path": "family-profiles.jsonl",
+      "bytes": 7731,
+      "sha256": "90f324f5f5b6eece1b871c3571b2e0d4689b56f57dc2dbec7478ce6f0ec2bbef"
+    },
+    {
+      "path": "design-source-links.jsonl",
+      "bytes": 152938,
+      "sha256": "dcfe1a3e9ff8c44c9a20755d6bb9db3464b07116ce1b860742571992c35f5211"
+    }
+  ],
+  "limitations": [
+    "Family and weight-suffix references do not resolve native variants, inspect glyph coverage or establish font pairing quality.",
+    "Existing formal profiles and original match states remain unchanged.",
+    "Publisher metadata and adjacent family notice evidence are not independent visual or legal review."
+  ]
+}
