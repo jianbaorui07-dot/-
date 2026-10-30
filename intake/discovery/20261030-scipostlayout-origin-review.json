@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-10-30T16:46:58.377432+00:00",
+  "scope": "Two selected publisher-origin HTML URLs, one per dataset-declared license version; no media or alternate endpoints requested.",
+  "checks": [
+    {
+      "layout_record_id": "scipostlayout-d60f771c63773af8dec34e26",
+      "poster_idx": 120146,
+      "source_url": "https://f1000research.com/posters/1096158",
+      "publisher_declared_license": "http://creativecommons.org/licenses/by/3.0/",
+      "media_downloaded": false,
+      "origin_license_verified": false,
+      "http_status": 403,
+      "final_url": "https://f1000research.com/posters/1096158",
+      "content_type": "application/json",
+      "state": "origin_unavailable_or_not_html"
+    },
+    {
+      "layout_record_id": "scipostlayout-9e59e94ce70ad59bb4a16ed4",
+      "poster_idx": 10362,
+      "source_url": "https://f1000research.com/posters/6-368",
+      "publisher_declared_license": "http://creativecommons.org/licenses/by/4.0/",
+      "media_downloaded": false,
+      "origin_license_verified": false,
+      "http_status": 403,
+      "final_url": "https://f1000research.com/posters/6-368",
+      "content_type": "application/json",
+      "state": "origin_unavailable_or_not_html"
+    }
+  ],
+  "origin_poster_licenses_verified": 0,
+  "image_rights_or_training_status_advanced": false,
+  "next_action": "Keep publisher declarations distinct from origin-verified rights. Do not repeat unchanged denied requests or try alternate endpoints to evade the denial; continue independent qualified source metadata."
+}

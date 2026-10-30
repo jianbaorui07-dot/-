@@ -1,0 +1,137 @@
+{
+  "source": {
+    "repo": "osf:zgsvj",
+    "revision": "1",
+    "path": "MSC_database.zip",
+    "bytes": 1022157930,
+    "publisher_lfs_sha256": "00559fd4621246275b6bed41156be0530d232250c84d790f0bc5b83e3332ed5d",
+    "provider": "OSF",
+    "osf_file_id": "689732d55b06941ffacd8ed6",
+    "download_url": "https://osf.io/download/esabz/?revision=1",
+    "hash_semantics": "Publisher OSF archive SHA256; reused cache identity slot is not a Git LFS assertion."
+  },
+  "data_license": "CC0-1.0",
+  "license_scope": "Current public OSF dataset node license; article NC-ND license and third-party image rights are separate.",
+  "metadata_api_evidence": [
+    {
+      "path": ".collection-work/source-checks/msc/files.json",
+      "sha256": "6f3e083e6e920bf5804dde8900388658a4c6654aa6c79a331364186dc478c978",
+      "bytes": 2241
+    },
+    {
+      "path": ".collection-work/source-checks/msc/license.json",
+      "sha256": "852c5c07ec6c25ae6d8e89a120d3133a53371b6c5f043cee1f86d4ef8fe9468c",
+      "bytes": 6681
+    },
+    {
+      "path": ".collection-work/source-checks/msc/node.json",
+      "sha256": "8f02d31ca6fd9bf8a2a9695a8df3ec68ffcdc86ae6208b11ce8b7f92e6590c9f",
+      "bytes": 8405
+    },
+    {
+      "path": ".collection-work/source-checks/msc/versions.json",
+      "sha256": "0f6f8e350052489bb964a0cb1ac99d8fd4ac1be4256143ab4e2e92c465b39d3c",
+      "bytes": 652
+    }
+  ],
+  "directory": {
+    "start": 1021101186,
+    "bytes": 1056722,
+    "entries": 10428,
+    "sha256": "f5c10b35292b3b08b271326b67d7777aeb18415e82f2cf0da0ef756c45548ab7"
+  },
+  "directory_range_receipts": [
+    {
+      "start": 1022157908,
+      "end": 1022157929,
+      "bytes": 22,
+      "kind": "zip_footer",
+      "column": null,
+      "path": "1022157908-1022157929.bin",
+      "sha256": "e434500a6c5dff60b9f9053e37c274e4579c18da3cd45c67e501c49a5cb5a3b8"
+    },
+    {
+      "start": 1021101186,
+      "end": 1022149761,
+      "bytes": 1048576,
+      "kind": "zip_central_directory",
+      "column": null,
+      "path": "1021101186-1022149761.bin",
+      "sha256": "d86d51799fea7949709b1545cf7e8858ed4b54074cb8beb2d5e18630f0704180"
+    },
+    {
+      "start": 1022149762,
+      "end": 1022157907,
+      "bytes": 8146,
+      "kind": "zip_central_directory",
+      "column": null,
+      "path": "1022149762-1022157907.bin",
+      "sha256": "c5bc31d01fac6f686b50d1af0b08ba36b76ac0c212f96c6b04ebfcf10bea2e4b"
+    }
+  ],
+  "csv_recovery": {
+    "source": {
+      "repo": "osf:zgsvj",
+      "revision": "1",
+      "path": "MSC_database.zip",
+      "bytes": 1022157930,
+      "publisher_lfs_sha256": "00559fd4621246275b6bed41156be0530d232250c84d790f0bc5b83e3332ed5d",
+      "provider": "OSF",
+      "osf_file_id": "689732d55b06941ffacd8ed6",
+      "download_url": "https://osf.io/download/esabz/?revision=1",
+      "hash_semantics": "Publisher OSF archive SHA256; reused cache identity slot is not a Git LFS assertion."
+    },
+    "member": {
+      "path": "MSC_database_info.csv",
+      "compressed_bytes": 255825,
+      "uncompressed_bytes": 908650,
+      "local_header_offset": 1020845310,
+      "compression_method": 8,
+      "flags": 0,
+      "crc32": "641607be",
+      "sha256": "37f830465b06b6931ed4143c87c142706a6bef8b91a067607bd8429039c5f859",
+      "compressed_sha256": "3c12c60d84916c642d3c493e1833604634207be54edde40943eebeaa56e6d625"
+    },
+    "directory_sha256": "f5c10b35292b3b08b271326b67d7777aeb18415e82f2cf0da0ef756c45548ab7",
+    "range_receipts": [
+      {
+        "start": 1020845310,
+        "end": 1020845339,
+        "bytes": 30,
+        "kind": "csv_member_header",
+        "column": null,
+        "path": "1020845310-1020845339.bin",
+        "sha256": "28850bcfb34d7f3492a8370b6c77192e133c51e57acec87b9d27ca5d356430eb"
+      },
+      {
+        "start": 1020845340,
+        "end": 1020845360,
+        "bytes": 21,
+        "kind": "csv_member_name",
+        "column": null,
+        "path": "1020845340-1020845360.bin",
+        "sha256": "fc2bf2207d65f513ebbcfaa2d152393ab6dd6761c3d7a5678f2c4c57e7f0ee36"
+      },
+      {
+        "start": 1020845361,
+        "end": 1021101185,
+        "bytes": 255825,
+        "kind": "csv_rating_payload",
+        "column": null,
+        "path": "1020845361-1021101185.bin",
+        "sha256": "3c12c60d84916c642d3c493e1833604634207be54edde40943eebeaa56e6d625"
+      }
+    ],
+    "data_license": "CC0-1.0",
+    "source_rows": 10426,
+    "physical_csv_rows": 10430,
+    "preamble_rows": 4,
+    "image_payload_bytes_read": 0,
+    "whole_archive_sha256_verified": false,
+    "raw_material_counters_advanced": false
+  },
+  "image_payload_bytes_read": 0,
+  "whole_archive_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "root_and_component_share_same_publisher_archive_hash": true
+}

@@ -447,18 +447,28 @@
       },
       "license_scope": "Project/data-component CC0 declaration; preserve original per-image provenance and licensing rather than relicensing third-party images.",
       "published_scale": {
-        "image_count": "Unverified until source archive/CSV inspection"
+        "image_count_publisher_claim": 10426,
+        "actual_csv_data_rows_verified": 10426,
+        "image_payloads_verified": 0
       },
       "published_source_bytes": 1022157930,
       "published_file_count": 1,
-      "status": "source_qualified_pending_per_image_provenance",
+      "status": "ordinal_histogram_annotations_prepared_media_unavailable",
       "scope": "MSC image pool, source/provenance metadata, aesthetic ratings and supplied visual-feature metrics.",
       "overlap": "Parent project and data component expose the same ZIP size and SHA-256; count/download it once.",
       "evidence": "intake/discovery/20261026-msc-evidence.json",
       "required_adapter_work": [
         "Inspect source ZIP/CSV schema and per-image provenance before ingestion."
       ],
-      "priority": 9
+      "priority": 9,
+      "metadata_delivery": {
+        "manifest": "catalog/distilled/msc/ratings-001/manifest.json",
+        "original_aggregate_rating_count": 1042600,
+        "individual_ballot_records_available": false,
+        "source_undetermined_peak_rows": 471,
+        "csv_preamble_rows": 4,
+        "evidence": "intake/discovery/20261030-msc-annotation-evidence.json"
+      }
     }
   ],
   "held_sources": [
