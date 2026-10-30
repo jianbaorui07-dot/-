@@ -62,3 +62,5 @@
 矢量参考由 `scripts/distill_vector_references.py SOURCE --archive-dir /path/to/verified-original-archives --output /path/to/new-output` 离线构建；CC0 网页来源另需 `--policy-evidence` 指向经核对的来源许可证据。只读取原归档，拒绝 DTD/实体、损坏素材和变化输入对旧输出的覆盖；SVG 的脚本与外部引用不会执行或请求。输出保留原始属性字符串、XML 元素计数、来源元数据、哈希和归档指针，不复制大块原始 SVG。
 
 [Rapidata 标注批次索引](rapidata/README.md)新增第 002 批：3 份固定版本 JSON、12,500 条分维度关系与 75,831 次原始投票记录。原票数、权重、平票、空值和原行定位分别保留；没有下载或核验对应图片，不提升为可训练样本。
+
+Rapidata 第 003 批新增 3 份固定版本 JSON、12,844 条分维度关系和 130,280 次原始投票记录。全部源行及可选原始聚合字段经独立校验，和先前批次无同维度图片对重复；图片仍未采集，原始素材计数保持不变。
