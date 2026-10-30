@@ -1,0 +1,25 @@
+{
+  "state": "official_parquet_metadata_supplements_prepared",
+  "manifest": "catalog/distilled/rapidata/parquet-batch-009/manifest.json",
+  "new_manifests": [
+    "catalog/distilled/rapidata/parquet-batch-007/manifest.json",
+    "catalog/distilled/rapidata/parquet-batch-008/manifest.json",
+    "catalog/distilled/rapidata/parquet-batch-009/manifest.json"
+  ],
+  "validation_reports": [
+    "catalog/distillation-audits/rapidata-parquet-batch-007-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-parquet-batch-008-validation-20261030.json",
+    "catalog/distillation-audits/rapidata-parquet-batch-009-validation-20261030.json"
+  ],
+  "new_criterion_records": 10827,
+  "new_original_vote_observations": 285275,
+  "image_payload_ranges_read": 0,
+  "whole_parquet_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "rapidata",
+    "next_train_shard_candidate": 9,
+    "scope": "Inspect actual reader processes and durable range/projection receipts before starting another intake. Continue the next unfinished qualified train shard group, reconcile with all prior JSON and official batches, independently validate, and archive only real increments. Keep source alias ambiguities held, original train references and media-unavailable state. Never read image byte columns or count known logical pairs as new."
+  }
+}
