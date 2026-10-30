@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-10-30T11:08:07.539686+00:00",
+  "asset_policy": {
+    "url": "https://polyhaven.com/license",
+    "response_sha256": "6f4f617c936d14d5a80db6a2ebec145c79277a760672501eef51bff7a0d4cbba",
+    "finding": "Asset CC0 declaration excludes other site content such as example renders and text/copy."
+  },
+  "api_policy": {
+    "url": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+    "response_sha256": "909a50da34e70cfeb2951fe195002dcc0c57cb342a37b13c869eb2d5dd678abd",
+    "finding": "Sections 2.1-2.3 permit using API data in products; 2.4 requires identifying requests; 2.5 requires visible credit for live API use; 3 reserves API-data rights. Do not blanket-label API text CC0."
+  },
+  "scope": "Reference facts from already archived catalog metadata. No new API asset requests or binary downloads."
+}

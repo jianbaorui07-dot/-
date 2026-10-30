@@ -1,0 +1,29 @@
+{
+  "state": "publisher_asset_references_prepared",
+  "source_catalog": "catalog/production-assets/models-materials-hdri/polyhaven.jsonl",
+  "source_catalog_sha256": "73415ff8c5ec4df02cdf22f5a198fb17b4b34b9eaaea55053b36372261415a72",
+  "builder_sha256": "1a7c039ce1f7a64f2dc0c303c630e2bfb661f857ec31ce24d9a049e086a41f97",
+  "records": 2387,
+  "metadata_hashes_verified": 2387,
+  "publisher_type_counts": {
+    "2": 521,
+    "0": 997,
+    "1": 869
+  },
+  "output": {
+    "path": "asset-references.jsonl",
+    "bytes": 8366757,
+    "sha256": "fd4a9dd9d863eff4ece9c6d0a043e366bddd68efad4f56753303e9aedfef6a53"
+  },
+  "new_raw_files": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "credit": "Powered by Poly Haven",
+  "limitations": [
+    "API data terms and CC0 asset licensing are distinct; records are reference facts, not unrestricted training text.",
+    "Preview and files.json pointers do not establish acquisition of native binaries or dependencies.",
+    "Metadata bytes are reconstructed and matched to historical hashes; archive payloads were not downloaded again.",
+    "No inferred numeric units, quality judgments, preference labels or train/evaluation splits."
+  ]
+}
