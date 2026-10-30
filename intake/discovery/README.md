@@ -63,3 +63,5 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据第二批](../../catalog/distilled/font-knowledge/source-only-batch-002/manifest.json)：League Spartan、Roboto、Lato 三个家族补充 299 条未重复的既有设计字体引用；与第一批来源关联交叉去重，原始字重后缀及正式档案状态保持。只读取小型家族元数据和相邻 OFL 通知。
 
 [字体元数据批次 003](../../catalog/distilled/font-knowledge/source-only-batch-003/manifest.json)：Inter、Josefin Sans、Raleway，补充 298 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 004](../../catalog/distilled/font-knowledge/source-only-batch-004/manifest.json)：Nunito Sans、Playfair Display、Quicksand，补充 144 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
