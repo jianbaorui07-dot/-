@@ -1,0 +1,92 @@
+{
+  "state": "documented_theme_scope_overlay_and_conditional_original_guidance_prepared_offline",
+  "source_repo": "uswds/uswds-site",
+  "source_revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "license": "CC0-1.0",
+  "attribution": "U.S. Web Design System documentation project and contributors; no government endorsement is implied.",
+  "plan": "intake/discovery/20261031-uswds-theme-scope-overlay-plan.json",
+  "selection": "intake/discovery/20261031-uswds-theme-guidance-spans.json",
+  "parent_manifest": "catalog/distilled/uswds/colour-metadata-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "66b04cdeaa0252aed5152d58174c33f63d6d357e9e6df8637ef83d02e54d16b9",
+    "selection_sha256": "6c23ca327aed27bd8c85f82238d2664370d4f6b2ec44ac937a6b88754872284c",
+    "parent_manifest_sha256": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+    "source_text_sha256": "91771a7664da1792d9b4539cf23aad9774f6d26758c5901e195d9e2cb1d100be",
+    "scripts": {
+      "distill_uswds_theme_scope.py": "81737cc017f35cf8abc95f0b1d717e8830ae587916ac33fd3f7bfff4cc29decb",
+      "distill_uswds_colours.py": "a755801b509e5a093cfdfdf8652344977cf87f174dbbe525bc872c7e3feda575",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "sources": {
+    "pages/design-tokens/color/theme-tokens.md": {
+      "git_blob_sha": "97b28a236e2b63feea6acc254a2df4e445f467e3",
+      "bytes": 10427,
+      "sha256": "91771a7664da1792d9b4539cf23aad9774f6d26758c5901e195d9e2cb1d100be",
+      "connected_read_and_cached": true
+    }
+  },
+  "counts": {
+    "new_documented_theme_source_scope_relationships": 30,
+    "new_original_guidance_samples": 6,
+    "selected_guidance_occurrences": 6,
+    "literal_topic_hit_records": 6,
+    "theme_rows_with_own_value_and_default_preserved": 1,
+    "theme_references_with_multiple_parent_scope_values": 2,
+    "new_colour_rows": 0,
+    "new_rgb_values": 0,
+    "new_human_preference_votes": 0
+  },
+  "new_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Original non-base proportion, neutral-base exception, optional grades and false settings are retained in complete original paragraphs; source claims are not universal rules or independently certified.",
+    "Thirty theme defaults receive separate source-reference evidence. Frozen parent candidates, gray-90 scope differences, own values/defaults, RGB aliases and state/basic relationships remain unchanged.",
+    "This documentary scope does not verify Sass/runtime resolution, precedence, rendering, native font/image rights or human preference votes. No source instructions or templates are executed."
+  ],
+  "outputs": [
+    {
+      "path": "guidance-knowledge.jsonl",
+      "bytes": 4923,
+      "sha256": "eebfcab2f37faea0698de236417d8af5bb4e89b7392bb20b2be566f28cdf14a0"
+    },
+    {
+      "path": "guidance-occurrences.jsonl",
+      "bytes": 3107,
+      "sha256": "532dc168bfa0930abe27c14c08b117e1c4a90352970d9d18da1b7953381329f3"
+    },
+    {
+      "path": "theme-scope-overlay.jsonl",
+      "bytes": 37801,
+      "sha256": "e8be412c3d23be64e95087200e3136eee071e519885ca2e7ab234f1f1c807731"
+    },
+    {
+      "path": "guidance-context.jsonl",
+      "bytes": 1105,
+      "sha256": "2ae01817f1ad4741463d84232e95957deb1f1b8bdb818c6ac32c5bb6c5f1f34a"
+    },
+    {
+      "path": "topic-index.jsonl",
+      "bytes": 2603,
+      "sha256": "a3c8dba967bb873f824bc7976c719a81e1cad608b79e8a11a9c823053ac2d575"
+    },
+    {
+      "path": "SOURCE_LICENSE.md",
+      "bytes": 1327,
+      "sha256": "3b2d52ce75f04547eb3fccf52992c57f98760326b6fb255ca18a6b65c29d6e64"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 281,
+      "sha256": "20870ea172b25178d6131dafc3824f89ac11259b81fad64276714dd5b77ffd0f"
+    }
+  ]
+}
