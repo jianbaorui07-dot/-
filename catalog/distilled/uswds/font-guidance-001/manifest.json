@@ -1,0 +1,104 @@
+{
+  "state": "original_cc0_font_family_weight_prose_and_literal_metadata_group_refs_prepared",
+  "source_repo": "uswds/uswds-site",
+  "source_revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "license": "CC0-1.0",
+  "attribution": "U.S. Web Design System documentation project and contributors; no government endorsement is implied.",
+  "plan": "intake/discovery/20261031-uswds-font-guidance-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "8d5107d3e5a3ce7c4e1ac79df86b390bae10f832b82d555e0fcb600686097336",
+    "selection_sha256": "32b7b3340b4a3325479308d6fcf3fafd15611cd469479686ea172eab5d8367de",
+    "font_metadata_parent_manifest_sha256": "5f15c5c498dd14bebe05ca62c88d7a9ea4ce516664da36cc3d1707404c2a7fcc",
+    "prior_guidance_manifests": {
+      "catalog/distilled/uswds/type-spacing-001/manifest.json": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+      "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+      "catalog/distilled/uswds/theme-scope-001/manifest.json": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9",
+      "catalog/distilled/uswds/layout-grid-001/manifest.json": "133c685c5bc5042199ec0aba5b260babc13fc4111a45f946068aa4fd1d81e799",
+      "catalog/distilled/uswds/responsive-scope-001/manifest.json": "b10ab89b039361e2497de7916ded3ccdf03812369479d0f2862ce51653b21f35"
+    },
+    "source_file_sha256": {
+      "pages/design-tokens/typesetting/font-family.md": "260a27ba2d43422c5b9e673822bf579194e70cfbb9b833a62f96bcabcc1c9379",
+      "pages/design-tokens/typesetting/font-weight.md": "70e0b06bdc6029c73e64b90f3f5501e50a221e6e14baf8b6b2d06de6a8e55bcf"
+    },
+    "grant_sha256": "3b2d52ce75f04547eb3fccf52992c57f98760326b6fb255ca18a6b65c29d6e64",
+    "scripts": {
+      "distill_uswds_font_guidance.py": "a9803ba1cdb90fa051968ad346b719fa6293aaf2c12ef91230d5826cfa7c24bd",
+      "uswds_font_guidance_evidence.py": "e9bc24d8dccdc44d045c1ebc625387a0980b586cd86f38e4d5a0a527580d8405",
+      "distill_uswds_layout_grid.py": "33600261173f44b67da8babf7baf5d0411b2ad38117f0cd018c10b07bd572eed",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "new_unique_original_guidance_samples": 14,
+    "new_original_prose_occurrences": 14,
+    "new_literal_template_source_fragments": 5,
+    "existing_font_metadata_row_refs": 37,
+    "new_literal_topic_hits": 4,
+    "excluded_source_scope_records": 3,
+    "new_font_metadata_rows": 0
+  },
+  "source_text_bytes_reused": 19149,
+  "new_source_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "formal_font_profiles_promoted": false,
+  "template_or_font_installation_instructions_executed": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Only the fourteen reviewed original prose/lead spans are guidance samples; every source heading/UTF8 span and literal link/code expression stays original and inert.",
+    "Five source dynamic tables link to thirty-seven existing native metadata array rows; no table is rendered, token default executed or font/JS/CSS installed.",
+    "Prose alternate and original token alt are not silently equated or rewritten. First/Then order, unused-type false condition and original 2-4 projects/nine system-token guidance remain source-attributed.",
+    "The original CC0 documentation grant does not license external font files/services, imply government endorsement, certify independent font metrics or prove visual training readiness.",
+    "Old metadata rows and guidance remain immutable hash-bound references; no new native fonts, images, source candidates, raw archive cursors, human votes or student-model weights."
+  ],
+  "outputs": [
+    {
+      "path": "guidance-knowledge.jsonl",
+      "bytes": 7950,
+      "sha256": "598ad905795f7153f0953b63a219729e3c63d99c708baa6f1a305bdc7cfbc5b1"
+    },
+    {
+      "path": "guidance-occurrences.jsonl",
+      "bytes": 17257,
+      "sha256": "ed767453da75379b945677e51eb18201633dee32cbfc21e8db6387b25a35fb83"
+    },
+    {
+      "path": "literal-template-scope.jsonl",
+      "bytes": 7945,
+      "sha256": "38d5ba7190bf44a0adc6558c8e36d044ffaf262550d9a85dfa51fb5cc92d1146"
+    },
+    {
+      "path": "existing-metadata-group-links.jsonl",
+      "bytes": 37321,
+      "sha256": "9f9fc1b095bd899bcdbc1410def29a50f141e0234cabaad65ff5ba4a9042cf5e"
+    },
+    {
+      "path": "excluded-source-scopes.jsonl",
+      "bytes": 1114,
+      "sha256": "264cea713b7eb6b4f82481b04b002cab87856716f830506314ba645efe9d1454"
+    },
+    {
+      "path": "topic-index.jsonl",
+      "bytes": 2684,
+      "sha256": "9f9837a355b8c37e68f5fc40927695fdca51c7973bd57b4b32a9896de5e7a153"
+    },
+    {
+      "path": "SOURCE_LICENSE.md",
+      "bytes": 1327,
+      "sha256": "3b2d52ce75f04547eb3fccf52992c57f98760326b6fb255ca18a6b65c29d6e64"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 281,
+      "sha256": "20870ea172b25178d6131dafc3824f89ac11259b81fad64276714dd5b77ffd0f"
+    }
+  ]
+}
