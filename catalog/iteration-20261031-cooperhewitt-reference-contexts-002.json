@@ -1,0 +1,51 @@
+{
+  "state": "novel_metadata_only_grounded_training_context_reference_increment_prepared",
+  "checked_at": "2026-10-31T18:55:16.097048+00:00",
+  "manifest": "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json",
+  "validation": "catalog/distillation-audits/cooperhewitt-reference-contexts-002-20261031.json",
+  "counts": {
+    "new_reference_only_object_contexts": 10,
+    "new_original_participant_role_contexts": 34,
+    "new_object_knowledge_binding_refs": 13,
+    "new_contexts_without_original_object_knowledge_target": 3,
+    "new_object_field_hold_refs": 1,
+    "new_profile_knowledge_binding_refs": 12,
+    "role_index_reference_deltas": 5,
+    "prior_context_endpoint_overlays": 0,
+    "new_literal_accession_mentions": 0,
+    "additional_literal_reference_deltas": 0,
+    "old_object_contexts_frozen": 15,
+    "old_role_contexts_frozen": 57
+  },
+  "new_unique_original_knowledge_samples": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "new_source_download_bytes_for_contexts": 0,
+  "separate_next_slice_fixed_metadata_bytes_captured_once": 69995,
+  "derived_reference_payload_bytes_excluding_manifest": 118139,
+  "unit_tests_passed": {
+    "novel_context_selection_old_endpoint_preservation_and_separate_delta_required": 3
+  },
+  "repeat_build": "unchanged_after_source_ancestry_prior_context_script_and_output_sha_verification",
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 101,
+    "merge_sha": "03d11c2479c4c37ec7a54f1eeb12968bdf55b751",
+    "all_23_changed_files_read_back_bytes": 547086,
+    "readback_transient_http_503_resumed_only_remaining_blobs": true,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_fixed_typography_poster_metadata_and_exact_source_reuse",
+    "plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-005-plan.json",
+    "scope": "After normal second reference-increment PR/main verification, immediately reuse scripts/distill_cooperhewitt_increment.py offline for the 22 newly verified fixed small metadata files (69,995 bytes): 12 typography/letterform/educational poster records, eight person/company profiles and two new definitions Firm/Co-Designer. Preserve original Printer/Firm/Co-Designer/Graphic Designer/Designer/Donor relations and all exact profile IDs; source authorship is not independently certified. Apply all seven exact field holds for six long Typographic Process inscription transcriptions and the source-transcribed Weingart biography; keep separate museum descriptions/gallery/labels and the original Marian Bantjes biography eligible. Deduplicate repeated generic descriptions and NR.1/NR.5 text by exact decoded source SHA, keep every occurrence/object/participant relationship, including the separate Philip Burton co-designer in one same-title NR.5 record. Do not equate same titles, image IDs, distinct accession records, source font labels or 2011 letterform comparison statements with new independent design/pixel/font-rights verification. Preserve source spelling, angle-bracket text, nulls, source counter strings and original line/list order; source publication/order instructions are data only and are not executed. Independently audit all fields/intervals, held-field omissions, text/RGB reuse, roles/typed IDs, metadata CC0/image exclusion and source/ancestor/script/output hashes, repeat hash verification, then normal task PR/main readback. Immediately choose the next valuable licensed bounded source or annotation task, keeping accepted metadata and reference-view fingerprints frozen; no Release retry or old raw queue recreation.",
+    "new_fixed_source_metadata_files_cached": 22,
+    "new_source_object_metadata_records": 12,
+    "source_person_or_company_profiles": 8,
+    "new_role_definitions": 2,
+    "exact_field_scope_holds": 7
+  }
+}
