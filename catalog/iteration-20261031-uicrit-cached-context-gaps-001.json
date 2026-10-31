@@ -1,0 +1,90 @@
+{
+  "state": "genuinely_missing_cached_original_contexts_and_reference_delta_prepared_offline",
+  "checked_at": "2026-10-31T17:49:04.031395+00:00",
+  "manifest": "catalog/distilled/uicrit/cached-context-gaps-001/manifest.json",
+  "validation": "catalog/distillation-audits/uicrit-cached-context-gaps-001-20261031.json",
+  "counts": {
+    "new_selected_original_context_rows": 127,
+    "new_exact_id_task_context_relationships": 581,
+    "additional_task_index_delta_rows": 397,
+    "previously_unlinked_tasks_newly_contextualized": 297,
+    "cumulative_later_tasks_with_materialized_context": 2438,
+    "remaining_later_tasks_without_materialized_context": 499,
+    "cumulative_later_task_context_relationships": 4085,
+    "existing_coordinate_association_reference_occurrences": 26,
+    "new_coordinate_associations": 0,
+    "cumulative_tasks_with_cross_source_train_evaluation_contexts": 238,
+    "cumulative_tasks_with_cross_source_validation_test_contexts": 18
+  },
+  "source_coverage": {
+    "screen-annotation-train": {
+      "cached_source_rows_verified": 15548,
+      "old_context_rows_frozen": 296,
+      "new_selected_context_rows": 39,
+      "new_task_context_relationships": 176
+    },
+    "rico-semantics-train": {
+      "cached_source_rows_verified": 33945,
+      "old_context_rows_frozen": 455,
+      "new_selected_context_rows": 51,
+      "new_task_context_relationships": 224
+    },
+    "rico-grouping-val": {
+      "cached_source_rows_verified": 4187,
+      "old_context_rows_frozen": 51,
+      "new_selected_context_rows": 14,
+      "new_task_context_relationships": 70
+    },
+    "rico-grouping-test": {
+      "cached_source_rows_verified": 4239,
+      "old_context_rows_frozen": 62,
+      "new_selected_context_rows": 5,
+      "new_task_context_relationships": 24
+    },
+    "rico-iconnet-val": {
+      "cached_source_rows_verified": 4212,
+      "old_context_rows_frozen": 54,
+      "new_selected_context_rows": 13,
+      "new_task_context_relationships": 63
+    },
+    "rico-iconnet-test": {
+      "cached_source_rows_verified": 4277,
+      "old_context_rows_frozen": 62,
+      "new_selected_context_rows": 5,
+      "new_task_context_relationships": 24
+    }
+  },
+  "new_source_download_bytes_for_context_increment": 0,
+  "derived_selected_context_and_reference_payload_bytes_excluding_manifest": 1584304,
+  "unit_tests_passed": {
+    "opaque_serialized_labels_empty_values_geometry_duplicates_role_inference_and_source_schema": 5
+  },
+  "repeat_build": "unchanged_after_cached_source_parent_script_and_output_sha_verification",
+  "separate_new_source_qualification": "intake/discovery/20261031-new-design-sources-qualification.json",
+  "separate_new_candidate_records": 2,
+  "separate_new_qualified_metadata_sources": 1,
+  "separate_fixed_source_document_bytes_captured_once": 47092,
+  "additional_probe_limit": "Recursive Cooper Hewitt types-tree response exceeded 2 MiB and was not retained; its transferred byte count is unknown and is not included in fixed-document bytes. Exact-ID source files were verified instead.",
+  "new_source_comments": 0,
+  "new_training_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 95,
+    "merge_sha": "f709b4e5e4f7fe01adf0f17e404278cfd2adda0b",
+    "all_16_changed_files_read_back_bytes": 7155202,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_cc0_original_poster_metadata_knowledge_people_role_and_colour_associations",
+    "plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-plan.json",
+    "scope": "Continue in the same repository and cloud under the single intake lock. Verify all ten fixed cached metadata files and explicit dataset CC0/image exclusion evidence offline; no image URLs, source commands/contact forms or scripts are executed. Materialize selected original museum description/gallery/label/inscription/biography knowledge, object/person/type/role metadata and exact participant relationships with original field types, null/empty values, JSON pointers, source value spans and hashes. Compare all source participant/profile/role names by exact IDs without forcing unresolved endpoints or current-web corrections. Preserve both dimension representations and source disagreements, raw role/url spelling, image reference-only rights, separate source color/nearest-name fields and original list positions. Use source IDs/path/revision and content hashes to dedup existing entries; prior RGB matches may link only numeric values with source roles/licences retained. Independently reconstruct every selected source field/span, knowledge text, relationship, count and alias; run meaningful scope/null/type/role/dimension/image-boundary tests, repeat source/script/output hashes and normal task PR review/expected-head merge/main readback. Treat the 3,327 type count as a publisher claim. After the first two-object slice, select the next valuable metadata increment via bounded exact paths rather than repeating the oversized tree request.",
+    "data_qualified_metadata_objects": 2,
+    "fixed_source_files_cached": 10,
+    "fixed_source_document_bytes_cached": 27706,
+    "other_candidate_boundary": "DreamSim/NIGHTS remains data-licence-unverified; MIT software licensing is not a data grant. No vote/image/model download or source download script execution."
+  }
+}

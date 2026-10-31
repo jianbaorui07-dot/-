@@ -1,0 +1,402 @@
+{
+  "state": "genuinely_missing_cached_original_contexts_and_reference_delta_prepared_offline",
+  "plan": "intake/discovery/20261031-uicrit-cached-context-gap-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "1c8005747042c51de9e15e5b9a36d4473870c625c5123a6d94cc3a21d1802ef4",
+    "backfill_manifest_sha256": "cd179249141d468ff80f8f140890744da9609320a5a030d4fbed48fbdf53a595",
+    "source_and_task_manifest_sha256": {
+      "catalog/distilled/uicrit/source-training-candidates-001/manifest.json": "3752cc92e7d7bb3e74666abff8d45cff46a0f67eb0829f0ba4ba6dc609f115c4",
+      "catalog/distilled/uicrit/marker-variants-001/manifest.json": "fefeefd9a31d015b56b191b21ed3e8815976b874bbe072f0e6a3de799d6718c1",
+      "catalog/distilled/uicrit/marker-variants-002/manifest.json": "0ebc018b663105eba2bd94ad46e7eb48a7d28a2908483f1e0741af5889cefbcb",
+      "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+      "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943",
+      "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json": "b77ab5feb7b944fb2fe57c512b17c9272f0e9bf9006cfb0812c0097a5f02a88f",
+      "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json": "77b4bb7ade348fac05b0f3c1e849ae74d07f09505934eb0e3dedb6de665a4275",
+      "catalog/distilled/rico-annotation-context/train-001/manifest.json": "f7e2bfee2d48e86ba35ba0716d44016ad57151c035e21b143d97c6c727dfe314",
+      "catalog/distilled/rico-grouping/context-001/manifest.json": "260af9c62a8f31bd14b5d297048a280fb25d07d6385dba5e16c1ec9f1b349bdf",
+      "catalog/distilled/rico-iconnet/context-001/manifest.json": "787be1bb499631927bf4175968b770b17a7bdb1f6aa71ee4d4a73d59b2e084db",
+      "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+      "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a"
+    },
+    "cached_source_file_sha256": {
+      ".collection-work/source-checks/screen-annotation-train-001/a95bdd4812c1af7b29eed7817f62063d1a5ffe04": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9",
+      ".collection-work/source-checks/screen-annotation-train-001/b3fcd1c56048ca8dc64c39fc735037b13886ec1d": "b72f4e217eefb4be19a7df3843faface942978d037b6505cd4a9a93d4aac1690",
+      ".collection-work/source-checks/rico-semantics-train-001/38d8c64ba7084630b554c3eba4aa6002bfd0d1d7": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b",
+      ".collection-work/source-checks/rico-semantics-train-001/e100aff6acc25dad98b144f76c4903419c5e99c1": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742",
+      ".collection-work/source-checks/rico-semantics-train-001/0f3ac3aa1c7b7142a6772d31610028a542b72276": "4e12a31dbe796d4366e39381affe17da7de345bc34919b8a736d386c1d12f669",
+      ".collection-work/source-checks/rico-grouping-eval-001/38d8c64ba7084630b554c3eba4aa6002bfd0d1d7": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b",
+      ".collection-work/source-checks/rico-grouping-eval-001/e100aff6acc25dad98b144f76c4903419c5e99c1": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742",
+      ".collection-work/source-checks/rico-grouping-eval-001/fd318f8250bf7d9923203835445563d54d1c91ee": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50",
+      ".collection-work/source-checks/rico-grouping-eval-001/f26a7b38d6b5022c96ad1ed15c009cb6b634a26a": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618",
+      ".collection-work/source-checks/rico-iconnet-eval-001/38d8c64ba7084630b554c3eba4aa6002bfd0d1d7": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b",
+      ".collection-work/source-checks/rico-iconnet-eval-001/e100aff6acc25dad98b144f76c4903419c5e99c1": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742",
+      ".collection-work/source-checks/rico-iconnet-eval-001/cae0eaae20ae3406291871f237cf147662da0375": "540f92e57a45edff39916e1809f5665b6a0da9b0aa73dff52bff71dee3308697",
+      ".collection-work/source-checks/rico-iconnet-eval-001/48931f778b66a26c28d31da0a32327f548c8db99": "9404d798afcb88bdf7bca58c7c0a66b509945cb6153fbd80432877e36ba1be59"
+    },
+    "scripts": {
+      "materialize_uicrit_cached_contexts.py": "63ddfad07101a91d37a1d7ba9145cb1b6b64d81eeebf03ad448f471faf6bde67",
+      "uicrit_cached_context_rows.py": "df1779e6dbb85f9d9a68ac8e5a38d10c05548cfe2be61fc9e6bb469d939d01c0",
+      "link_uicrit_existing_contexts.py": "4d40fe9022015fc0d4b1e69d2f6d26ec87b3fade1cea9ee5b8392588f79e4932",
+      "uicrit_context_refs.py": "f47ce246718175893804ec431a28a91fe2689d0e0bcf4b4f4a2f421900f8cecd",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+      "distill_rico_train_context.py": "ccaf4c5418396c1c3cde8f916854d8c77775a8472417b98085962de4ef01b9a1",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "sources": [
+    {
+      "key": "screen-annotation-train",
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "data_license": "CC-BY-4.0",
+      "cache": ".collection-work/source-checks/screen-annotation-train-001",
+      "annotation_path": "train.csv",
+      "parent_manifest": "catalog/distilled/rico-annotation-context/train-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/screen_annotation",
+          "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+          "path": "README.md",
+          "git_blob_sha": "a95bdd4812c1af7b29eed7817f62063d1a5ffe04",
+          "bytes": 2191,
+          "sha256": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9"
+        },
+        {
+          "repo": "google-research-datasets/screen_annotation",
+          "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+          "path": "train.csv",
+          "git_blob_sha": "b3fcd1c56048ca8dc64c39fc735037b13886ec1d",
+          "bytes": 16993478,
+          "sha256": "b72f4e217eefb4be19a7df3843faface942978d037b6505cd4a9a93d4aac1690"
+        }
+      ]
+    },
+    {
+      "key": "rico-semantics-train",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-semantics-train-001",
+      "annotation_path": "data/semantics/train.json",
+      "parent_manifest": "catalog/distilled/rico-annotation-context/train-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/semantics/train.json",
+          "git_blob_sha": "0f3ac3aa1c7b7142a6772d31610028a542b72276",
+          "bytes": 14131244,
+          "sha256": "4e12a31dbe796d4366e39381affe17da7de345bc34919b8a736d386c1d12f669"
+        }
+      ]
+    },
+    {
+      "key": "rico-grouping-val",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-grouping-eval-001",
+      "annotation_path": "data/grouping/val.json",
+      "parent_manifest": "catalog/distilled/rico-grouping/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/val.json",
+          "git_blob_sha": "fd318f8250bf7d9923203835445563d54d1c91ee",
+          "bytes": 7612718,
+          "sha256": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/test.json",
+          "git_blob_sha": "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a",
+          "bytes": 7616926,
+          "sha256": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618"
+        }
+      ]
+    },
+    {
+      "key": "rico-grouping-test",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-grouping-eval-001",
+      "annotation_path": "data/grouping/test.json",
+      "parent_manifest": "catalog/distilled/rico-grouping/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/val.json",
+          "git_blob_sha": "fd318f8250bf7d9923203835445563d54d1c91ee",
+          "bytes": 7612718,
+          "sha256": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/test.json",
+          "git_blob_sha": "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a",
+          "bytes": 7616926,
+          "sha256": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618"
+        }
+      ]
+    },
+    {
+      "key": "rico-iconnet-val",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-iconnet-eval-001",
+      "annotation_path": "data/iconnet/val.json",
+      "parent_manifest": "catalog/distilled/rico-iconnet/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/val.json",
+          "git_blob_sha": "cae0eaae20ae3406291871f237cf147662da0375",
+          "bytes": 6802205,
+          "sha256": "540f92e57a45edff39916e1809f5665b6a0da9b0aa73dff52bff71dee3308697"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/test.json",
+          "git_blob_sha": "48931f778b66a26c28d31da0a32327f548c8db99",
+          "bytes": 6947097,
+          "sha256": "9404d798afcb88bdf7bca58c7c0a66b509945cb6153fbd80432877e36ba1be59"
+        }
+      ]
+    },
+    {
+      "key": "rico-iconnet-test",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-iconnet-eval-001",
+      "annotation_path": "data/iconnet/test.json",
+      "parent_manifest": "catalog/distilled/rico-iconnet/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/val.json",
+          "git_blob_sha": "cae0eaae20ae3406291871f237cf147662da0375",
+          "bytes": 6802205,
+          "sha256": "540f92e57a45edff39916e1809f5665b6a0da9b0aa73dff52bff71dee3308697"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/test.json",
+          "git_blob_sha": "48931f778b66a26c28d31da0a32327f548c8db99",
+          "bytes": 6947097,
+          "sha256": "9404d798afcb88bdf7bca58c7c0a66b509945cb6153fbd80432877e36ba1be59"
+        }
+      ]
+    }
+  ],
+  "source_coverage": {
+    "screen-annotation-train": {
+      "cached_source_rows_verified": 15548,
+      "old_context_rows_frozen": 296,
+      "new_selected_context_rows": 39,
+      "new_task_context_relationships": 176
+    },
+    "rico-semantics-train": {
+      "cached_source_rows_verified": 33945,
+      "old_context_rows_frozen": 455,
+      "new_selected_context_rows": 51,
+      "new_task_context_relationships": 224
+    },
+    "rico-grouping-val": {
+      "cached_source_rows_verified": 4187,
+      "old_context_rows_frozen": 51,
+      "new_selected_context_rows": 14,
+      "new_task_context_relationships": 70
+    },
+    "rico-grouping-test": {
+      "cached_source_rows_verified": 4239,
+      "old_context_rows_frozen": 62,
+      "new_selected_context_rows": 5,
+      "new_task_context_relationships": 24
+    },
+    "rico-iconnet-val": {
+      "cached_source_rows_verified": 4212,
+      "old_context_rows_frozen": 54,
+      "new_selected_context_rows": 13,
+      "new_task_context_relationships": 63
+    },
+    "rico-iconnet-test": {
+      "cached_source_rows_verified": 4277,
+      "old_context_rows_frozen": 62,
+      "new_selected_context_rows": 5,
+      "new_task_context_relationships": 24
+    }
+  },
+  "backfill_manifest": "catalog/distilled/uicrit/existing-context-backfill-001/manifest.json",
+  "counts": {
+    "new_selected_original_context_rows": 127,
+    "new_exact_id_task_context_relationships": 581,
+    "additional_task_index_delta_rows": 397,
+    "previously_unlinked_tasks_newly_contextualized": 297,
+    "cumulative_later_tasks_with_materialized_context": 2438,
+    "remaining_later_tasks_without_materialized_context": 499,
+    "cumulative_later_task_context_relationships": 4085,
+    "existing_coordinate_association_reference_occurrences": 26,
+    "new_coordinate_associations": 0,
+    "cumulative_tasks_with_cross_source_train_evaluation_contexts": 238,
+    "cumulative_tasks_with_cross_source_validation_test_contexts": 18
+  },
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": {
+    "uicrit": "UICrit, Google Research dataset release; UIST 2024, DOI 10.1145/3654777.3676381",
+    "screen_annotation": "Baechler et al., ScreenAI, 2024, arXiv:2402.04615",
+    "rico_semantics": "Sunkara et al., Towards Better Semantic Understanding of Mobile Interfaces, 2022, arXiv:2210.02663"
+  },
+  "license_scope": "Cross-source context/reference derivative; selected source rows retain explicit CC BY or CC BY-SA annotation licences, with UICrit task/source attribution kept separate.",
+  "mandatory_uicrit_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "new_source_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_source_comments": 0,
+  "new_training_candidates": 0,
+  "old_context_rows_regenerated": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Only 127 exact-ID rows absent from each frozen source/task/split context set are materialized from already hash-verified caches. Complete raw CSV/JSON files stay ignored and are not downloaded again.",
+    "Original serialized strings, empty/list values, row/element order, duplicate elements, unusual geometry and separate source splits/licences are retained. No group membership or semantic function is inferred from labels.",
+    "Existing global coordinate associations are referenced by record SHA; none are regenerated. Their exact-coordinate documentary scope does not prove cross-file pair IDs or pixels.",
+    "The 581 new relationships and 397 task-index deltas preserve earlier graph records, null UICrit splits, uncertain authorship and unavailable visual training context. Remaining unmatched tasks do not establish source absence.",
+    "No images, deferred grouping/iconnet train files, raw archive queue promotion, preference votes or model weights."
+  ],
+  "outputs": [
+    {
+      "path": "screen-annotation-train-contexts-000.jsonl",
+      "bytes": 85579,
+      "sha256": "41daeb6b1206f838a1a63fa81b2e7192f96d515d6509107000adda5e266fe0d2"
+    },
+    {
+      "path": "rico-semantics-train-contexts-000.jsonl",
+      "bytes": 86333,
+      "sha256": "996b8b04feaa8f4dd01be09beb0e1649ad8c71754cc4b8622c140dddf7761cf8"
+    },
+    {
+      "path": "rico-grouping-val-contexts-000.jsonl",
+      "bytes": 68666,
+      "sha256": "d31af6404f1d610dc4c5479d12fb6e31d7b9252db83f4e88d8f706472ca4ef38"
+    },
+    {
+      "path": "rico-grouping-test-contexts-000.jsonl",
+      "bytes": 24414,
+      "sha256": "3ddafee068bf1b2ba28d3fc48b3a8ecbabf6b48aca246a60e0433316f70f5ba0"
+    },
+    {
+      "path": "rico-iconnet-val-contexts-000.jsonl",
+      "bytes": 53147,
+      "sha256": "ef55994591d701d9b92d15cd4026e795ffbb309a31623ea6ffbc80b3876f1c79"
+    },
+    {
+      "path": "rico-iconnet-test-contexts-000.jsonl",
+      "bytes": 21488,
+      "sha256": "c563fbe6910a06b96dcf46fa8d99bd84e6b9960165e70c135bbcd98704aa00a6"
+    },
+    {
+      "path": "task-context-links-000.jsonl",
+      "bytes": 683286,
+      "sha256": "67955a64cfca57dda6e3964255262ba6f87945e64f7f0925b826388f8f2370fd"
+    },
+    {
+      "path": "task-context-index-delta-000.jsonl",
+      "bytes": 561391,
+      "sha256": "d0cfb0608593c335f3cd5101e7cb738b46c70c615cdaf2fdd9eb88aa0d299eb3"
+    }
+  ]
+}
