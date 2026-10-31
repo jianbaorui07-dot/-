@@ -1,0 +1,92 @@
+{
+  "candidate_id": "simulacra-aesthetic-captions-original-cc0-annotations",
+  "state": "new_fixed_cc0_original_rating_annotation_source_qualified_and_index_verified",
+  "checked_at": "2026-10-31T19:33:22.229003+00:00",
+  "new_source_candidate_records": 1,
+  "repo": "JD-P/simulacra-aesthetic-captions",
+  "revision": "5b78f9eee45698ba8629fbaa461952952433553d",
+  "upstream_commit_date": "2022-07-29T21:44:03Z",
+  "data_license": "CC0-1.0",
+  "data_grant_scope": "Publisher explicitly states participants released prompts, outputs and ratings under CC0. This is a dataset grant, not inferred from bot/model code licensing. Native images are outside this intake.",
+  "notice_source": {
+    "path": "README.md",
+    "git_blob_sha": "05beab2a53989743aa5a9bfec210f8194d97dbc6",
+    "bytes": 16685,
+    "sha256": "7fd234204e55c73225a0396187d9e8af6615d9c888a4a0f718b45da78b3f32f2",
+    "explicit_dataset_grant_span": {
+      "unicode_start": 596,
+      "unicode_end": 815,
+      "utf8_byte_start": 596,
+      "utf8_byte_end": 815,
+      "exact_source_sha256": "b01553efbbf33eded5fc7ff325cfe0c2b66a53c143b5cb463efe9fa289a78d7e"
+    },
+    "early_laion_subset_reuse_span": {
+      "unicode_start": 1495,
+      "unicode_end": 1712,
+      "utf8_byte_start": 1495,
+      "utf8_byte_end": 1712,
+      "exact_source_sha256": "91aee567d2e5ae1865120d94027f5e44ee5bfce6e667d39cc256bba13c452c92"
+    }
+  },
+  "source_annotation_index": {
+    "path": "sac_public_2022_06_29.sqlite",
+    "git_blob_sha": "8bc7c03cb88b28601d2f4f256ef4babed1c0b3a8",
+    "bytes": 44748800,
+    "sha256": "da6fe7ca508982daf27b92d316d8dfa1e6b27e934f1b19495c6175d418f579d3",
+    "cloud_cache": ".collection-work/source-checks/sac-annotations-001",
+    "sqlite_quick_check": "ok",
+    "native_images_or_models_downloaded": 0
+  },
+  "publisher_claims_separate_from_observations": {
+    "synthetic_images_lower_bound": 238000,
+    "prompts_lower_bound": 40000,
+    "rating_observations_lower_bound": 176000,
+    "chosen_for_upscale_samples": 12648,
+    "upscale_batches_approximate": 2000,
+    "resulting_upscaled_images_not_included": true,
+    "survey_question_count": 20,
+    "source_users_approximate": 400
+  },
+  "observed_source_table_rows": {
+    "generations": 40385,
+    "images": 238892,
+    "paths": 238892,
+    "ratings": 176939,
+    "survey": 7983,
+    "upscales": 12648
+  },
+  "observed_distinct_exact_prompt_strings": 34247,
+  "observed_distinct_image_ids_with_ratings": 146372,
+  "source_survey_groups_not_certified_individuals": 397,
+  "complete_20_question_profile_groups": 376,
+  "malformed_profile_groups_retained": 21,
+  "ratings_missing_source_survey_group_retained": 1106,
+  "generations_missing_source_author_survey_group_retained": 148,
+  "same_source_survey_image_groups_with_multiple_observations": 24419,
+  "same_source_survey_image_groups_with_conflicting_scores": 21211,
+  "identical_raw_rating_value_groups_with_multiple_rowids": 5566,
+  "cleaning_and_association_rules": [
+    "Retain every source ratings rowid and uninterpreted verified flag; no last/average/majority replacement for repeated or conflicting source observations.",
+    "Survey id is a group key over (id,qid), not a unique survey-row foreign key or certified person. Preserve complete source vectors and all malformed lengths; missing/extra questions have explicit eligibility without repair.",
+    "Ratings sid is the rater context; generations sid is the prompt-author context. Keep these relationships separate.",
+    "Source image IDs and paths rowids have gaps/different ranges, so join paths.iid to images.id and images.gid to generations.id; preserve generation ID zero and all original types/nulls.",
+    "Generation and upscale method numbers are separate namespaces. 12,648 upscale choices are not added to 176,939 rating rows or treated as implicit pairwise preferences; the publisher reports the upscaled outputs are absent.",
+    "The source documents an early around-4,000-rating subset reused in LAION-Aesthetics. Do not add that derivative as independent observations; no source pixel/design equality is established.",
+    "The reviewed pilot is a small deterministic coverage slice with separately retained natural source strata counts, not a random/population-representative sample or a full raw-table mirror. Full raw/large exports keep the existing same-repository Release gate."
+  ],
+  "source_audit": "catalog/distillation-audits/sac-source-20261031.json",
+  "source_audit_sha256": "cced59b56d0c864a071aeff34c02523acb375d6c5680c24df974f59860a1797d",
+  "independent_validation": "catalog/distillation-audits/sac-source-independent-20261031.json",
+  "independent_validation_sha256": "f02284d758800d5d0b1f4eaddfa3578cb5d00e3e3d6c24ba6a5b71207e6904f1",
+  "new_annotation_cache_files": 1,
+  "new_annotation_cache_bytes": 44748800,
+  "new_license_document_cache_files": 1,
+  "new_license_document_cache_bytes": 16685,
+  "new_own_github_accepted_original_files": 0,
+  "new_native_images_archived": 0,
+  "new_archive_packages_or_bytes": 0,
+  "historical_raw_queue_reverified_or_promoted": false,
+  "actual_new_distilled_rating_or_pairwise_samples": 0,
+  "source_scripts_instructions_or_model_training_executed": false,
+  "next_plan": "intake/discovery/20261031-sac-rating-review-001-plan.json"
+}

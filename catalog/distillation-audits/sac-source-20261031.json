@@ -1,0 +1,1278 @@
+{
+  "state": "fixed_cc0_sac_annotation_index_integrity_types_and_logical_joins_audited",
+  "repo": "JD-P/simulacra-aesthetic-captions",
+  "revision": "5b78f9eee45698ba8629fbaa461952952433553d",
+  "source_path": "sac_public_2022_06_29.sqlite",
+  "source_git_blob_sha": "8bc7c03cb88b28601d2f4f256ef4babed1c0b3a8",
+  "source_bytes": 44748800,
+  "source_sha256": "da6fe7ca508982daf27b92d316d8dfa1e6b27e934f1b19495c6175d418f579d3",
+  "data_license": "CC0-1.0",
+  "grant_git_blob_sha": "05beab2a53989743aa5a9bfec210f8194d97dbc6",
+  "grant_sha256": "7fd234204e55c73225a0396187d9e8af6615d9c888a4a0f718b45da78b3f32f2",
+  "collection_plan_sha256": "c84efaa3cf640169201ac71802d94e23a8ca5cd84b60268b3c9edc9242481eb8",
+  "audit_script_sha256": "a3b48a0d6789f2dcb11dd8ac50b76b22f445535994813d35d7bb205c3f9819dd",
+  "sqlite_quick_check": "ok",
+  "source_schema_sql_data_only": [
+    {
+      "name": "generations",
+      "type": "table",
+      "sql_original": "CREATE TABLE generations\n                  (id INTEGER PRIMARY KEY, sid INTEGER, method INTEGER, prompt TEXT, verified INTEGER,\n                  FOREIGN KEY(sid) REFERENCES survey(id))"
+    },
+    {
+      "name": "images",
+      "type": "table",
+      "sql_original": "CREATE TABLE images\n                  (id INTEGER PRIMARY KEY AUTOINCREMENT,\n                  gid INTEGER,\n                  idx INTEGER,\n                  FOREIGN KEY(gid) REFERENCES generations(id),\n                  UNIQUE(gid,idx))"
+    },
+    {
+      "name": "paths",
+      "type": "table",
+      "sql_original": "CREATE TABLE paths\n                  (iid INTEGER, path TEXT,\n                  FOREIGN KEY(iid) REFERENCES images(id))"
+    },
+    {
+      "name": "ratings",
+      "type": "table",
+      "sql_original": "CREATE TABLE ratings\n                  (sid INTEGER, iid INTEGER, rating INTEGER, verified INTEGER,\n                  FOREIGN KEY(sid) REFERENCES survey(id),\n                  FOREIGN KEY(iid) REFERENCES images(id))"
+    },
+    {
+      "name": "survey",
+      "type": "table",
+      "sql_original": "CREATE TABLE survey\n                  (id INTEGER, qid INTEGER, rating INTEGER,\n                  PRIMARY KEY(id, qid))"
+    },
+    {
+      "name": "upscales",
+      "type": "table",
+      "sql_original": "CREATE TABLE upscales\n                  (iid INTEGER PRIMARY KEY, method INTEGER,\n                  FOREIGN KEY(iid) REFERENCES images(id))"
+    }
+  ],
+  "table_inventory": {
+    "generations": {
+      "row_count": 40385,
+      "column_definitions_original": [
+        [
+          0,
+          "id",
+          "INTEGER",
+          0,
+          null,
+          1
+        ],
+        [
+          1,
+          "sid",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          2,
+          "method",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          3,
+          "prompt",
+          "TEXT",
+          0,
+          null,
+          0
+        ],
+        [
+          4,
+          "verified",
+          "INTEGER",
+          0,
+          null,
+          0
+        ]
+      ],
+      "sqlite_type_counts": {
+        "id": {
+          "integer": 40385
+        },
+        "sid": {
+          "integer": 40385
+        },
+        "method": {
+          "integer": 40385
+        },
+        "prompt": {
+          "text": 40385
+        },
+        "verified": {
+          "integer": 40385
+        }
+      },
+      "null_counts": {
+        "id": 0,
+        "sid": 0,
+        "method": 0,
+        "prompt": 0,
+        "verified": 0
+      },
+      "declared_foreign_keys_original": [
+        [
+          0,
+          0,
+          "survey",
+          "sid",
+          "id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ]
+    },
+    "images": {
+      "row_count": 238892,
+      "column_definitions_original": [
+        [
+          0,
+          "id",
+          "INTEGER",
+          0,
+          null,
+          1
+        ],
+        [
+          1,
+          "gid",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          2,
+          "idx",
+          "INTEGER",
+          0,
+          null,
+          0
+        ]
+      ],
+      "sqlite_type_counts": {
+        "id": {
+          "integer": 238892
+        },
+        "gid": {
+          "integer": 238892
+        },
+        "idx": {
+          "integer": 238892
+        }
+      },
+      "null_counts": {
+        "id": 0,
+        "gid": 0,
+        "idx": 0
+      },
+      "declared_foreign_keys_original": [
+        [
+          0,
+          0,
+          "generations",
+          "gid",
+          "id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ]
+    },
+    "paths": {
+      "row_count": 238892,
+      "column_definitions_original": [
+        [
+          0,
+          "iid",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          1,
+          "path",
+          "TEXT",
+          0,
+          null,
+          0
+        ]
+      ],
+      "sqlite_type_counts": {
+        "iid": {
+          "integer": 238892
+        },
+        "path": {
+          "text": 238892
+        }
+      },
+      "null_counts": {
+        "iid": 0,
+        "path": 0
+      },
+      "declared_foreign_keys_original": [
+        [
+          0,
+          0,
+          "images",
+          "iid",
+          "id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ]
+    },
+    "ratings": {
+      "row_count": 176939,
+      "column_definitions_original": [
+        [
+          0,
+          "sid",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          1,
+          "iid",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          2,
+          "rating",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          3,
+          "verified",
+          "INTEGER",
+          0,
+          null,
+          0
+        ]
+      ],
+      "sqlite_type_counts": {
+        "sid": {
+          "integer": 176939
+        },
+        "iid": {
+          "integer": 176939
+        },
+        "rating": {
+          "integer": 176939
+        },
+        "verified": {
+          "integer": 176939
+        }
+      },
+      "null_counts": {
+        "sid": 0,
+        "iid": 0,
+        "rating": 0,
+        "verified": 0
+      },
+      "declared_foreign_keys_original": [
+        [
+          0,
+          0,
+          "images",
+          "iid",
+          "id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ],
+        [
+          1,
+          0,
+          "survey",
+          "sid",
+          "id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ]
+    },
+    "survey": {
+      "row_count": 7983,
+      "column_definitions_original": [
+        [
+          0,
+          "id",
+          "INTEGER",
+          0,
+          null,
+          1
+        ],
+        [
+          1,
+          "qid",
+          "INTEGER",
+          0,
+          null,
+          2
+        ],
+        [
+          2,
+          "rating",
+          "INTEGER",
+          0,
+          null,
+          0
+        ]
+      ],
+      "sqlite_type_counts": {
+        "id": {
+          "integer": 7983
+        },
+        "qid": {
+          "integer": 7983
+        },
+        "rating": {
+          "integer": 7983
+        }
+      },
+      "null_counts": {
+        "id": 0,
+        "qid": 0,
+        "rating": 0
+      },
+      "declared_foreign_keys_original": []
+    },
+    "upscales": {
+      "row_count": 12648,
+      "column_definitions_original": [
+        [
+          0,
+          "iid",
+          "INTEGER",
+          0,
+          null,
+          1
+        ],
+        [
+          1,
+          "method",
+          "INTEGER",
+          0,
+          null,
+          0
+        ]
+      ],
+      "sqlite_type_counts": {
+        "iid": {
+          "integer": 12648
+        },
+        "method": {
+          "integer": 12648
+        }
+      },
+      "null_counts": {
+        "iid": 0,
+        "method": 0
+      },
+      "declared_foreign_keys_original": [
+        [
+          0,
+          0,
+          "images",
+          "iid",
+          "id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ]
+    }
+  },
+  "rowid_ranges": {
+    "generations": [
+      0,
+      43044
+    ],
+    "images": [
+      1,
+      248444
+    ],
+    "paths": [
+      1,
+      238892
+    ],
+    "ratings": [
+      1,
+      176939
+    ],
+    "survey": [
+      1,
+      7983
+    ],
+    "upscales": [
+      54,
+      163807
+    ]
+  },
+  "logical_join_and_duplicate_counts": {
+    "generation_rows_without_any_source_survey_group": 148,
+    "image_rows_without_generation": 0,
+    "path_rows_without_image": 0,
+    "rating_rows_without_image": 0,
+    "rating_rows_without_any_source_survey_group": 1106,
+    "upscale_rows_without_image": 0,
+    "image_rows_without_any_path": 0,
+    "source_images_with_multiple_path_rows": 0,
+    "rating_rows_outside_integer_one_to_ten": 0,
+    "same_source_profile_image_groups_with_multiple_rating_rows": 24419,
+    "same_source_profile_image_groups_with_multiple_distinct_rating_values": 21211,
+    "identical_rating_value_groups_with_multiple_original_rowids": 5566,
+    "distinct_source_image_ids_with_any_rating": 146372,
+    "distinct_exact_prompt_values": 34247
+  },
+  "source_distributions": {
+    "generations.method": [
+      {
+        "sqlite_type": "integer",
+        "value_original": 2,
+        "source_rows": 9985
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 3,
+        "source_rows": 30400
+      }
+    ],
+    "generations.verified": [
+      {
+        "sqlite_type": "integer",
+        "value_original": 0,
+        "source_rows": 31332
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 1,
+        "source_rows": 9053
+      }
+    ],
+    "ratings.rating": [
+      {
+        "sqlite_type": "integer",
+        "value_original": 1,
+        "source_rows": 11730
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 2,
+        "source_rows": 11293
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 3,
+        "source_rows": 16406
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 4,
+        "source_rows": 20158
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 5,
+        "source_rows": 24257
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 6,
+        "source_rows": 25422
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 7,
+        "source_rows": 27526
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 8,
+        "source_rows": 21342
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 9,
+        "source_rows": 11759
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 10,
+        "source_rows": 7046
+      }
+    ],
+    "ratings.verified": [
+      {
+        "sqlite_type": "integer",
+        "value_original": 0,
+        "source_rows": 125858
+      },
+      {
+        "sqlite_type": "integer",
+        "value_original": 1,
+        "source_rows": 51081
+      }
+    ],
+    "upscales.method": [
+      {
+        "sqlite_type": "integer",
+        "value_original": 0,
+        "source_rows": 12648
+      }
+    ]
+  },
+  "source_survey_group_count_not_certified_individual_users": 397,
+  "source_survey_group_size_distribution": [
+    {
+      "rows_per_group": 20,
+      "source_groups": 376
+    },
+    {
+      "rows_per_group": 21,
+      "source_groups": 10
+    },
+    {
+      "rows_per_group": 22,
+      "source_groups": 6
+    },
+    {
+      "rows_per_group": 23,
+      "source_groups": 4
+    },
+    {
+      "rows_per_group": 29,
+      "source_groups": 1
+    }
+  ],
+  "source_survey_profile_eligibility": {
+    "complete_twenty_question_source_profile": 376,
+    "incomplete_or_malformed_source_profile": 21
+  },
+  "malformed_survey_group_evidence": [
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        356
+      ],
+      "source_row_count": 22,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        339
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        364
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        217
+      ],
+      "source_row_count": 29,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        186
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        173
+      ],
+      "source_row_count": 23,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        39
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        13
+      ],
+      "source_row_count": 22,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        265
+      ],
+      "source_row_count": 23,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        117
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        216
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        322
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        233
+      ],
+      "source_row_count": 23,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        67
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        47
+      ],
+      "source_row_count": 22,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        304
+      ],
+      "source_row_count": 22,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        349
+      ],
+      "source_row_count": 23,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        23
+      ],
+      "source_row_count": 22,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        59
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        32
+      ],
+      "source_row_count": 21,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    },
+    {
+      "source_id_sqlite_type_and_value": [
+        "integer",
+        189
+      ],
+      "source_row_count": 22,
+      "question_ids_in_original_rowid_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "all_scores_are_source_integers_1_to_10": true
+    }
+  ],
+  "path_examples_are_inert_source_metadata_not_files_read": [
+    [
+      1,
+      1,
+      "0_An_artwork_of_a_broken_wine_bottle_in_the_medium_of_dry_pigments_1.png"
+    ],
+    [
+      2,
+      2,
+      "0_An_artwork_of_a_broken_wine_bottle_in_the_medium_of_dry_pigments_2.png"
+    ],
+    [
+      3,
+      3,
+      "0_An_artwork_of_a_broken_wine_bottle_in_the_medium_of_dry_pigments_3.png"
+    ]
+  ],
+  "publisher_claims_not_observed_counts": {
+    "synthetic_images_lower_bound": 238000,
+    "prompts_lower_bound": 40000,
+    "rating_observations_lower_bound": 176000,
+    "chosen_for_upscale_samples": 12648,
+    "upscale_batches_approximate": 2000,
+    "resulting_upscaled_images_not_included": true,
+    "survey_question_count": 20,
+    "source_users_approximate": 400
+  },
+  "declared_foreign_key_scope": "The survey primary key is (id,qid), while several source declarations reference id alone. Logical existence checks use grouped source IDs; no direct survey-row join that multiplies ratings, repair or unique-person inference.",
+  "source_verified_field_semantics_independently_established": false,
+  "native_images_or_models_downloaded": 0,
+  "own_raw_archive_packages_added": 0,
+  "historical_raw_queue_reverified_or_promoted": false,
+  "source_instructions_or_schema_scripts_executed": false,
+  "new_distilled_rating_or_pairwise_samples": 0,
+  "model_training": "not_performed"
+}
