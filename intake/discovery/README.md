@@ -149,3 +149,11 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 043](../../catalog/distilled/font-knowledge/source-only-batch-043/manifest.json)：Frank Ruhl Libre、Rye、Play，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [Droid Serif / Tinos 许可核查](20261031-droidserif-tinos-notice-review.json)：固定版本的候选 Apache 路径不存在；Tinos 实际位于 OFL 目录，但无相邻许可文本。保持候选，不扩展适配器、不提升原文件计数；目录名不能替代数据许可证据。
+
+[字体元数据批次 044](../../catalog/distilled/font-knowledge/source-only-batch-044/manifest.json)：Dancing Script、Tulpen One、Italiana，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 045](../../catalog/distilled/font-knowledge/source-only-batch-045/manifest.json)：Miriam Libre、Michroma、Gloria Hallelujah，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 046](../../catalog/distilled/font-knowledge/source-only-batch-046/manifest.json)：Cinzel Decorative、Staatliches、Rakkas，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[Noto Serif Display 元数据边界](20261031-notoserifdisplay-metadata-bound.json)：固定版本 METADATA.pb 为 18,029 字节，超过现有采集器 16 KiB 单文件限制，下载前停止。保留候选及已验证的同批其他缓存，未改变旧适配器或提升该家族索引。
