@@ -1,0 +1,185 @@
+{
+  "state": "exact_snapshot_metadata_and_upstream_palette_reuse_verified",
+  "source_url": "https://colorcombinations.org/data/",
+  "source_snapshot_sha256": "4c556738ad98c2795fbe40a9c2a8d948c6389bbf5ce1baadba6dcae04347dc69",
+  "upstream_git_revision": null,
+  "version_limitation": "The referenced public origin repository was 404; URL/content SHA snapshot identity is verified, immutable upstream Git revision is unavailable.",
+  "sources": [
+    {
+      "url": "https://colorcombinations.org/data/",
+      "bytes": 55871,
+      "sha256": "4cfa9cb68cd2005c967f99e5c74a210fb47485facc1b7301080fb2aafb09e04f",
+      "content_type": "text/html; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:46.313517+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/methodology/",
+      "bytes": 49138,
+      "sha256": "a8e074f37dba35ec4ce3d658db4ba9e80642d99193589c66027ca2d557ba07ef",
+      "content_type": "text/html; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:46.596982+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/data/palettes.csv",
+      "bytes": 217632,
+      "sha256": "24128faed867c1773e2ac2477dc0cc24de5ee5e968496d12a384da0fb7bf468d",
+      "content_type": "text/csv; charset=utf-8",
+      "etag": "\"ecaa53e8f67e7a06fd2b42799da053fb\"",
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:46.687122+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/data/colors.csv",
+      "bytes": 34836,
+      "sha256": "7af85c5abd8d754ba6cfcd08de013ec2a78eba44407c12601bc3f023af2b34bc",
+      "content_type": "text/csv; charset=utf-8",
+      "etag": "\"cef473d62c87e86bbf584a98eb42690a\"",
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:47.000097+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/data/collections.csv",
+      "bytes": 32783,
+      "sha256": "a3cb6898169b07a446fa6a605566fa12abe89114c65a0bd4f40dc3724a8ad5b7",
+      "content_type": "text/csv; charset=utf-8",
+      "etag": "\"58bcc49e09e6d58148eab3a645b55a89\"",
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:47.149902+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    }
+  ],
+  "source_csv_columns": {
+    "palettes.csv": [
+      "slug",
+      "title",
+      "title_ja",
+      "summary",
+      "dominant_hue",
+      "moods",
+      "era",
+      "color_count",
+      "hex_1",
+      "color_1",
+      "color_1_ja",
+      "hex_2",
+      "color_2",
+      "color_2_ja",
+      "hex_3",
+      "color_3",
+      "color_3_ja",
+      "hex_4",
+      "color_4",
+      "color_4_ja",
+      "canonical_url",
+      "api_url",
+      "embed_url",
+      "og_url"
+    ],
+    "colors.csv": [
+      "slug",
+      "name",
+      "name_ja",
+      "meaning",
+      "hex",
+      "rgb_r",
+      "rgb_g",
+      "rgb_b",
+      "hue",
+      "palette_count",
+      "canonical_url",
+      "api_url"
+    ],
+    "collections.csv": [
+      "slug",
+      "title",
+      "tagline",
+      "accent_hex",
+      "palette_count",
+      "keywords",
+      "canonical_url",
+      "api_url",
+      "og_url",
+      "embed_url"
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "colorcombinations.org / Caslon Media, data and editorial curation; upstream digitization Matt DesLauriers, Dain M. Blodorn Kim; original colour source Sanzo Wada.",
+  "prior_upstream_manifest": "catalog/distilled/colour-dictionary/metadata-001/manifest.json",
+  "prior_upstream_manifest_sha256": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365",
+  "upstream_source_license": "MIT; preserved in referenced upstream derivative",
+  "builder_sha256": "b06d0818fa833350ac0cd7b884c3826fbe6c555af4d4e0bae55141aaee655b31",
+  "script_sha256": {
+    "distill_colour_website_metadata.py": "b06d0818fa833350ac0cd7b884c3826fbe6c555af4d4e0bae55141aaee655b31",
+    "collect_colour_website_metadata.py": "7cb68ec07a425952258d9fe94f4149dbf079f7f081821d26c75340725d068be1"
+  },
+  "observed_palette_records": 378,
+  "observed_named_color_records": 210,
+  "observed_collection_metadata_records": 71,
+  "exact_upstream_palette_match_records": 348,
+  "additional_numeric_palette_records_relative_to_upstream": 30,
+  "unique_unordered_numeric_palettes": 378,
+  "unique_named_color_rgb8_values": 209,
+  "named_colors_with_palette_specific_hex_variation": 9,
+  "palette_hex_values_absent_from_named_color_table": [
+    "#142747",
+    "#1c1c1c",
+    "#3b5133",
+    "#3e2a1e",
+    "#6c4f3b",
+    "#6e7b6a",
+    "#88b9c4",
+    "#c8352b"
+  ],
+  "source_count_or_numeric_flags": {},
+  "publisher_claims": {
+    "palettes": 378,
+    "named_colors": 210,
+    "collections": 71,
+    "upstream_derived_palettes": 348,
+    "editorial_palettes": 30
+  },
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "images_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "Only exact numeric multiset equality is used for upstream reuse; 378 and 348 are not summed as independent palettes.",
+    "The 30 unmatched numeric combinations are additional relative to this checked upstream only; editorial origin/history/moods remain publisher claims.",
+    "Names can refer to different hex values in individual palettes. Keep each original source-slot hex and name; do not replace with a central named-color hex.",
+    "Two named records may share one exact RGB value; each name/source relationship remains separate.",
+    "Collection CSV exposes counts/keywords, not member IDs. No collection-to-palette links are invented.",
+    "No native media, archived originals, independent human preference, universal aesthetic rule, or screenshot identity is claimed."
+  ],
+  "outputs": [
+    {
+      "path": "palettes.jsonl",
+      "bytes": 857929,
+      "sha256": "ecd13534567fcd85dff16fa2d600349a275a20d222a55d519409b889bc3c8020"
+    },
+    {
+      "path": "colors.jsonl",
+      "bytes": 194890,
+      "sha256": "0444db0f82fbacaa7de1a1d8b70f0c94a661622b81504dce48866ade81eb539f"
+    },
+    {
+      "path": "collections.jsonl",
+      "bytes": 74582,
+      "sha256": "46a2a95f1147afe93cb34619eb0deb593c0dbcc594b6a7b971d5823adcec573e"
+    }
+  ]
+}

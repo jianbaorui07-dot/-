@@ -1,0 +1,24 @@
+{
+  "state": "website_colour_metadata_snapshot_and_upstream_reuse_prepared",
+  "manifest": "catalog/distilled/colour-website/metadata-001/manifest.json",
+  "validation": "catalog/distillation-audits/colour-website-metadata-001-20261031.json",
+  "observed_palette_records": 378,
+  "exact_upstream_numeric_palette_matches": 348,
+  "additional_numeric_palette_records_relative_to_upstream": 30,
+  "observed_named_color_records": 210,
+  "observed_collection_metadata_records": 71,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "bounded_slideaudit_first_annotation_description_pairs",
+    "plan": "intake/discovery/20261031-slideaudit-first16-plan.json",
+    "source": "zhuohaouw/SlideAudit",
+    "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+    "cache": ".collection-work/source-checks/slideaudit-first16-001",
+    "reuse_notice_cache": ".collection-work/source-checks/slideaudit-discovery-001",
+    "maximum_total_source_bytes": 1048576,
+    "scope": "One collector/shared intake lock/>=6 GiB free. Fixed 16 annotation+description pairs and notice hashes only. Preserve all true/false responses, strong-agreement booleans, empty lists, source bbox coordinates/units and original object text as data. Missing metadata prevents source-type or original/altered-family assignment. No image download, artificial independent-design count, author verification or preference ballot inference. Implement applicable adapter and validate the exact source pair relations before new indices/next batch."
+  }
+}

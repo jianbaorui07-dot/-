@@ -1,0 +1,93 @@
+{
+  "checked_at": "2026-10-31T12:12:41.853853+00:00",
+  "status": "url_content_hash_snapshot_and_numeric_upstream_reuse_verified",
+  "manifest": "catalog/distilled/colour-website/metadata-001/manifest.json",
+  "source_snapshot_sha256": "4c556738ad98c2795fbe40a9c2a8d948c6389bbf5ce1baadba6dcae04347dc69",
+  "source_receipts": [
+    {
+      "url": "https://colorcombinations.org/data/",
+      "bytes": 55871,
+      "sha256": "4cfa9cb68cd2005c967f99e5c74a210fb47485facc1b7301080fb2aafb09e04f",
+      "content_type": "text/html; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:46.313517+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/methodology/",
+      "bytes": 49138,
+      "sha256": "a8e074f37dba35ec4ce3d658db4ba9e80642d99193589c66027ca2d557ba07ef",
+      "content_type": "text/html; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:46.596982+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/data/palettes.csv",
+      "bytes": 217632,
+      "sha256": "24128faed867c1773e2ac2477dc0cc24de5ee5e968496d12a384da0fb7bf468d",
+      "content_type": "text/csv; charset=utf-8",
+      "etag": "\"ecaa53e8f67e7a06fd2b42799da053fb\"",
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:46.687122+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/data/colors.csv",
+      "bytes": 34836,
+      "sha256": "7af85c5abd8d754ba6cfcd08de013ec2a78eba44407c12601bc3f023af2b34bc",
+      "content_type": "text/csv; charset=utf-8",
+      "etag": "\"cef473d62c87e86bbf584a98eb42690a\"",
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:47.000097+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    },
+    {
+      "url": "https://colorcombinations.org/data/collections.csv",
+      "bytes": 32783,
+      "sha256": "a3cb6898169b07a446fa6a605566fa12abe89114c65a0bd4f40dc3724a8ad5b7",
+      "content_type": "text/csv; charset=utf-8",
+      "etag": "\"58bcc49e09e6d58148eab3a645b55a89\"",
+      "last_modified": null,
+      "captured_at": "2026-10-31T12:04:47.149902+00:00",
+      "upstream_git_revision": null,
+      "version_identity": "URL plus exact content SHA-256 snapshot; immutable upstream revision unavailable"
+    }
+  ],
+  "snapshot_metadata_bytes_received": 390260,
+  "captured_metadata_files": 5,
+  "observed_palettes": 378,
+  "observed_named_colors": 210,
+  "observed_collection_metadata_records": 71,
+  "exact_upstream_numeric_combinations": 348,
+  "additional_numeric_combinations_relative_to_upstream": 30,
+  "unique_rgb_values_in_named_color_table": 209,
+  "same_name_palette_specific_hex_variations": 9,
+  "palette_hex_values_absent_from_central_named_table": [
+    "#142747",
+    "#1c1c1c",
+    "#3b5133",
+    "#3e2a1e",
+    "#6c4f3b",
+    "#6e7b6a",
+    "#88b9c4",
+    "#c8352b"
+  ],
+  "licence": "CC-BY-4.0",
+  "license_scope": "The primary data/methodology pages explicitly cover data and editorial content. The upstream MIT source is separately referenced. No assumption of a public-domain book license is needed or independently asserted.",
+  "snapshot_limitation": "Origin Git repository unavailable (404). Exact URL/content SHA snapshot is recorded; no immutable upstream Git revision is claimed.",
+  "deduplication": "348 exact unordered RGB multiset matches carry upstream relation IDs. The 378 and 348 scopes are not summed. All source names, literal slot values, empty slots and metadata are retained; source and content identities are separate.",
+  "validation": "catalog/distillation-audits/colour-website-metadata-001-20261031.json",
+  "tests_passed": 4,
+  "repeat_new_bytes": 0,
+  "repeat_output": "byte_identical_after_hash_and_fingerprint_verification",
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false
+}

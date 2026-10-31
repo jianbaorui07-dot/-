@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-10-31T12:12:41.853853+00:00",
+  "repo": "zhuohaouw/SlideAudit",
+  "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+  "dataset_license": "CC-BY-4.0",
+  "license_git_blob": "235c1b86a5916ef3bd9454a0ff19de8b3bf5189a",
+  "readme_git_blob": "4f253387161f6a91e674a5cabb36dfea022418c7",
+  "fixed_tree_sha256": "c9b5e3d2cd1505b3b40e7e5e9d2a0db5f0b108eb4d1c8d18712b4e368dff6a94",
+  "source_candidate_tree_inventory": {
+    "annotation_json_files": 2400,
+    "annotation_declared_bytes": 9897012,
+    "description_json_files": 2400,
+    "description_declared_bytes": 5684137
+  },
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227769/",
+  "paper_publisher_claim": {
+    "total_slides": 2400,
+    "original_collected_slides": 600,
+    "synthesized_slides": 1800
+  },
+  "overlap_policy": "Do not treat the 1800 modified slides as 1800 independent original designs. Do not infer original/altered families from numeric IDs or source_type from missing metadata.",
+  "observed_repository_documentation_difference": "metadata/slideaudit_metadata.csv and CITATION.cff are advertised in README but absent in the complete fixed tree. Source-type/parent-family assignment remains unavailable.",
+  "first_batch_plan": "intake/discovery/20261031-slideaudit-first16-plan.json",
+  "first_batch_annotation_description_pairs": 16,
+  "first_batch_declared_bytes_including_notices": 99979,
+  "current_qualification_state": "License/README blobs and directory metadata checked; annotation/description payloads not acquired yet. No slide images.",
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false
+}
