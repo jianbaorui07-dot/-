@@ -1,0 +1,101 @@
+{
+  "state": "source_numeric_colour_knowledge_and_combination_relations_prepared",
+  "source_repo": "mattdesl/dictionary-of-colour-combinations",
+  "source_revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+  "sources": [
+    {
+      "repo": "mattdesl/dictionary-of-colour-combinations",
+      "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+      "path": "README.md",
+      "git_blob_sha": "87ca74ece499bbfdd461331c15d04154fce4a344",
+      "bytes": 3393,
+      "sha256": "52aee5966640f23c71a73c0a3a355b6dc708dd1991104d3446b55e9cc6cc9cc7"
+    },
+    {
+      "repo": "mattdesl/dictionary-of-colour-combinations",
+      "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+      "path": "LICENSE.md",
+      "git_blob_sha": "fa3c78432a59cc2b4b50d03e5f3bd5712045c524",
+      "bytes": 1083,
+      "sha256": "4609449ccba0183743521db542c67a16e112e7f0043ee2d6ed2040c339e5dd72"
+    },
+    {
+      "repo": "mattdesl/dictionary-of-colour-combinations",
+      "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+      "path": "colors.json",
+      "git_blob_sha": "256dbc53d5e36f9d1c645950fc5c3e3b4ac94299",
+      "bytes": 60245,
+      "sha256": "555f11c32eb8133078fd470dd7d5320533aaa8b636f12fa06a8dd3d0ee2703b4"
+    }
+  ],
+  "license": "MIT",
+  "attribution": [
+    "Matt DesLauriers, 2020",
+    "Dain M. Blodorn Kim, original digital compilation",
+    "Sanzo Wada, original colour-combination source"
+  ],
+  "builder_sha256": "915772106ad790ea25623c36ac24717314e65254871f232491644e0468e18d2f",
+  "script_sha256": {
+    "distill_colour_dictionary.py": "915772106ad790ea25623c36ac24717314e65254871f232491644e0468e18d2f",
+    "collect_colour_dictionary.py": "e7b55af8f50c18e5582a7fe59fee12feb0c62ad329ed3f262b78a4826bfc4737",
+    "collect_rico_annotation_metadata.py": "f097c61084da7bb9d9762f34f56d1d790a5bebb893c275f76ff73a4432be0d93"
+  },
+  "prior_radix_manifest": "catalog/distilled/radix-colors/manifest.json",
+  "prior_radix_manifest_sha256": "b218a9c7bfca1898efd095f2f354afa32e14d5a59bf4515be4a56e298edd20bb",
+  "publisher_claim": {
+    "color_combinations": 348,
+    "unique_colors": 159
+  },
+  "source_color_records": 159,
+  "source_combination_records": 348,
+  "source_color_membership_occurrences": 1032,
+  "combination_member_count_distribution": {
+    "2": 120,
+    "3": 120,
+    "4": 108
+  },
+  "unique_source_srgb8_colors": 159,
+  "exact_prior_radix_srgb8_color_matches": 0,
+  "unique_unordered_rgb_combinations": 348,
+  "numeric_flag_counts": {
+    "source_cmyk_outside_percent_range": 1
+  },
+  "conversion_context": {
+    "source_cmyk_profile": "U.S. Web Coated (SWOP) v2.icc",
+    "source_rgb_profile": "sRGB IEC61966-2.1.icc",
+    "source_lab_illuminant": "D50",
+    "method_claim": "Relative Colorimetric with Black Point Compensation",
+    "conversion_recomputed": false,
+    "printed_swatch_accuracy_independently_verified": false
+  },
+  "raw_material_counters_advanced": false,
+  "new_original_materials_archived": 0,
+  "new_human_preference_votes": 0,
+  "book_images_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "Original numeric values and source membership occurrences are retained. No CMYK/RGB/Lab conversion is executed or silently corrected.",
+    "Combination order is derived from color source-row order; original palette layout/area ratios and aesthetic rankings are not inferred.",
+    "Exact RGB duplicate keys support reuse checks; same color values across distinct palettes/sources do not erase relationships.",
+    "Prior Radix matching covers opaque six-digit sRGB hex literals only, excluding P3/alpha conversion or approximate color similarity.",
+    "Publisher palette/color counts are separate from observed records; these are not independent designs or human preference votes.",
+    "The website derivative candidate is not merged/count-added here; its claimed reuse needs a separate byte-backed comparison."
+  ],
+  "outputs": [
+    {
+      "path": "colors.jsonl",
+      "bytes": 114795,
+      "sha256": "532b234c396720030590a84e9d09db24f26b9c53e2ef7ba071f955e93f021c90"
+    },
+    {
+      "path": "combinations.jsonl",
+      "bytes": 326351,
+      "sha256": "634788a223719edabc58f4d428c281252b3a334203d595d23de143407147dbb6"
+    },
+    {
+      "path": "SOURCE_LICENSE.txt",
+      "bytes": 1083,
+      "sha256": "4609449ccba0183743521db542c67a16e112e7f0043ee2d6ed2040c339e5dd72"
+    }
+  ]
+}

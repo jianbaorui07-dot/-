@@ -1,0 +1,27 @@
+{
+  "state": "fixed_colour_dictionary_numeric_knowledge_prepared",
+  "manifest": "catalog/distilled/colour-dictionary/metadata-001/manifest.json",
+  "validation": "catalog/distillation-audits/colour-dictionary-metadata-001-20261031.json",
+  "source_color_records": 159,
+  "source_combination_records": 348,
+  "source_membership_occurrences": 1032,
+  "source_numeric_anomalies_preserved": 1,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "bounded_website_colour_metadata_snapshot_and_upstream_overlap_review",
+    "source_urls": [
+      "https://colorcombinations.org/data/",
+      "https://colorcombinations.org/methodology/",
+      "https://colorcombinations.org/data/palettes.csv",
+      "https://colorcombinations.org/data/colors.csv",
+      "https://colorcombinations.org/data/collections.csv"
+    ],
+    "cache": ".collection-work/source-checks/colour-website-001",
+    "maximum_bytes_per_file": 1048576,
+    "maximum_total_bytes": 3145728,
+    "scope": "One collector with shared intake lock and >=6 GiB free. Fixed allow-list only; no media. Dataset CC BY 4.0 notices are on primary data/methodology pages. Origin Git repository unavailable (404), so require exact URL/content SHA snapshot receipts and state that no immutable upstream Git revision is available. Compare actual color/combination numeric identities against the fixed upstream manifest before separate counts. Website editorial/historical origin labels are publisher claims, not independent human preference votes or verified authorship. If source requests fail, retain only concrete partial receipts; do not count claimed records."
+  }
+}

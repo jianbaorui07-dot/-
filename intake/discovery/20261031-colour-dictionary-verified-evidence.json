@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-10-31T12:03:06.346150+00:00",
+  "status": "fixed_numeric_source_and_relations_verified",
+  "manifest": "catalog/distilled/colour-dictionary/metadata-001/manifest.json",
+  "source_receipts": [
+    {
+      "repo": "mattdesl/dictionary-of-colour-combinations",
+      "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+      "path": "README.md",
+      "git_blob_sha": "87ca74ece499bbfdd461331c15d04154fce4a344",
+      "bytes": 3393,
+      "sha256": "52aee5966640f23c71a73c0a3a355b6dc708dd1991104d3446b55e9cc6cc9cc7"
+    },
+    {
+      "repo": "mattdesl/dictionary-of-colour-combinations",
+      "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+      "path": "LICENSE.md",
+      "git_blob_sha": "fa3c78432a59cc2b4b50d03e5f3bd5712045c524",
+      "bytes": 1083,
+      "sha256": "4609449ccba0183743521db542c67a16e112e7f0043ee2d6ed2040c339e5dd72"
+    },
+    {
+      "repo": "mattdesl/dictionary-of-colour-combinations",
+      "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+      "path": "colors.json",
+      "git_blob_sha": "256dbc53d5e36f9d1c645950fc5c3e3b4ac94299",
+      "bytes": 60245,
+      "sha256": "555f11c32eb8133078fd470dd7d5320533aaa8b636f12fa06a8dd3d0ee2703b4"
+    }
+  ],
+  "new_metadata_files_received": 3,
+  "new_metadata_bytes_received": 64721,
+  "observed_color_records": 159,
+  "observed_combination_records": 348,
+  "source_membership_occurrences": 1032,
+  "palette_member_count_distribution": {
+    "2": 120,
+    "3": 120,
+    "4": 108
+  },
+  "unique_unordered_rgb_combinations": 348,
+  "exact_existing_radix_opaque_srgb_hex_matches": 0,
+  "observed_source_anomaly": {
+    "source_row": 130,
+    "name": "Dull Violet Black",
+    "cmyk_original": [
+      95,
+      106,
+      38,
+      50
+    ],
+    "flag": "source_cmyk_outside_percent_range",
+    "clipped_or_recomputed": false
+  },
+  "license": "MIT",
+  "license_scope": "Pinned README identifies this release as a JSON dataset and explicitly links its MIT license. Notice copied into the small derived knowledge slice. No book scans or ICC profiles acquired.",
+  "validation": "catalog/distillation-audits/colour-dictionary-metadata-001-20261031.json",
+  "tests_passed": 4,
+  "repeat_new_bytes": 0,
+  "repeat_output": "unchanged_after_fingerprint_and_checksum_verification",
+  "publisher_conversion_accuracy_independently_verified": false,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false
+}
