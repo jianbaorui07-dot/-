@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-10-31T12:39:35.815093+00:00",
+  "source_repo": "zhuohaouw/SlideAudit",
+  "source_revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+  "source_index": "catalog/distilled/slideaudit-source-index/metadata-001/manifest.json",
+  "unique_observed_source_slide_ids": 2400,
+  "published_claimed_original_and_modified_counts": {
+    "collected_originals": 600,
+    "synthesized_or_modified": 1800
+  },
+  "independent_original_family_assignment": "not_established_missing_source_metadata",
+  "source_deficiency_response_records": 45600,
+  "source_response_counts": {
+    "False": 42221,
+    "True": 3379
+  },
+  "source_object_context_records": 12760,
+  "source_object_type_counts": {
+    "TEXT_BOX": 10116,
+    "IMAGE": 2324,
+    "LINE": 220,
+    "TABLE": 100
+  },
+  "source_bbox_field_states": {
+    "absent_source_field": 21445,
+    "empty_source_list": 22664,
+    "populated_source_list": 1491
+  },
+  "source_geometry_flag_counts": {
+    "annotation_pixel_boxes": {
+      "outside_declared_canvas": 52
+    },
+    "object_normalized_boxes": {
+      "outside_declared_canvas": 352,
+      "zero_area": 513
+    }
+  },
+  "source_taxonomy_pairs": 19,
+  "unique_verified_metadata_files_including_notices": 4802,
+  "unique_verified_metadata_bytes": 15586472,
+  "new_pairs_in_this_increment": 2256,
+  "new_source_response_records_in_this_increment": 42864,
+  "new_source_object_context_records_in_this_increment": 12067,
+  "source_json_files_and_notices_are_metadata_cache_not_raw_release_assets": true,
+  "grouped_transport": {
+    "source_path": "scripts/collect_slideaudit_graphql_metadata.py",
+    "sha256": "634b05f5d220928b3e1096095c6aa458365440b39fc539f9396fee936ebb4bfb",
+    "real_grouped_blob_reads_exercised_successfully": true,
+    "each_node_fixed_path_revision_size_and_git_blob_and_sha_verified": true,
+    "single_intake_lock_retained": true
+  },
+  "validation": "catalog/distillation-audits/slideaudit-complete-source-annotations-20261031.json",
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "images_downloaded": 0,
+  "raw_material_counters_advanced": false
+}

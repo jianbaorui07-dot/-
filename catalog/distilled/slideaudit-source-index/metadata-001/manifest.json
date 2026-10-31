@@ -1,0 +1,93 @@
+{
+  "state": "all_published_annotation_description_paths_and_cross_batch_ids_verified",
+  "source_repo": "zhuohaouw/SlideAudit",
+  "source_revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+  "license": "CC-BY-4.0",
+  "attribution": "Zhuohao (Jerry) Zhang et al., SlideAudit, UIST 2025, DOI 10.1145/3746059.3747736",
+  "builder_sha256": "9d3a0c1096daa89473ff7355befe8d368dc514030d9e135e1210c0c625dfb26f",
+  "source_tree_sha256": "c9b5e3d2cd1505b3b40e7e5e9d2a0db5f0b108eb4d1c8d18712b4e368dff6a94",
+  "source_manifest_sha256": {
+    "catalog/distilled/slideaudit/annotations-001/manifest.json": "01dd24129b62fea9d2dab573bdfdc1f427c6a6db9f38e85d59f22b68c724f415",
+    "catalog/distilled/slideaudit/annotations-002/manifest.json": "37bcf30bc63c327861ce3ea82a0dd14454b7c59e8a6549fa64a34258890c4790",
+    "catalog/distilled/slideaudit/annotations-003/manifest.json": "ec2f7bf5331ae9d1ee46b174a43117c7e9b127f23e7791b12c8cbda34d8d23d7",
+    "catalog/distilled/slideaudit/annotations-004/manifest.json": "f8301c395669b5d9109ccfc341dc09d41e06744bb7157a21569b2e759aae878c",
+    "catalog/distilled/slideaudit/annotations-005/manifest.json": "3fbb303f63dda49e3255c81152635684b106103fbe078ce5f088e5dba5b4b67a",
+    "catalog/distilled/slideaudit/annotations-006/manifest.json": "7e4b221b9be6c22a1d85ebbad5d5b7c3998d322eef3f44cdd5e7e7500b36d87a",
+    "catalog/distilled/slideaudit/annotations-007/manifest.json": "0dee9dccebba4cecfe0ca9d16599d856ba090c6a59932d69bccf5e410b971195",
+    "catalog/distilled/slideaudit/annotations-008/manifest.json": "85cf99be3120bec765df8047f898e1c62f4a2d653414cd15a4d49703a2965899",
+    "catalog/distilled/slideaudit/annotations-009/manifest.json": "1458b6ed19b21ff9c5a2351077fc06349ef8a288372f3b4e1a893a2881baac33",
+    "catalog/distilled/slideaudit/annotations-010/manifest.json": "70d64cf9b7a8c71a0d82c0853c7d77edc72648bcc9f47e7272a66729a3835169",
+    "catalog/distilled/slideaudit/annotations-011/manifest.json": "498a8e90ae92a07c83b4c6e5d07b4e228d2530b2565f2719e95fe9d84f960ee3",
+    "catalog/distilled/slideaudit/annotations-012/manifest.json": "5919f3f955d29195dd4ecf89dec2ec928460a6a5665f253672a67499bbd3b9aa",
+    "catalog/distilled/slideaudit/annotations-013/manifest.json": "bae2e91efaa60d03aee02cb69c7560d4103e74b24f450588f996637ddfc03473",
+    "catalog/distilled/slideaudit/annotations-014/manifest.json": "6595f15ba49c319b041727d2be5fb6d15181efe4c154cccbc79272d6dccc900b",
+    "catalog/distilled/slideaudit/annotations-015/manifest.json": "42ea35a9be76bac808143294a9fba759568db924ec80032b85eab18872bf87ce",
+    "catalog/distilled/slideaudit/annotations-016/manifest.json": "bda4259c8b8f61cd4a4975a12b59d8525c2437826dd783c9e725a080c5b0b4d4",
+    "catalog/distilled/slideaudit/annotations-017/manifest.json": "d193240b466a138bef5502b82689e253c82262fd79c4c5a9dda0526b22a703ab",
+    "catalog/distilled/slideaudit/annotations-018/manifest.json": "5e20b1f9f977c2b5539e32ecb4af36e30db0bf707911118b85a4db6d55df7cdc",
+    "catalog/distilled/slideaudit/annotations-019/manifest.json": "d6716f78192ec1f78a3f7325399ab5b3ac9de021fe587e58415d66bb47104c72",
+    "catalog/distilled/slideaudit/annotations-020/manifest.json": "c05a84d9cdb6ae75aaf9aed1f49666209cb6268d9a88deef7f5020d0c143a6b0"
+  },
+  "counts": {
+    "batches": 20,
+    "slides": 2400,
+    "deficiencies": 45600,
+    "elements": 12760
+  },
+  "unique_source_slide_ids": 2400,
+  "unique_source_json_paths": 4800,
+  "unique_source_files_including_dataset_notices": 4802,
+  "unique_verified_metadata_bytes": 15586472,
+  "source_response_counts": {
+    "False": 42221,
+    "True": 3379
+  },
+  "source_agreement_counts": {
+    "False": 10622,
+    "True": 34978
+  },
+  "source_bbox_field_states": {
+    "absent_source_field": 21445,
+    "empty_source_list": 22664,
+    "populated_source_list": 1491
+  },
+  "annotation_geometry_flag_counts": {
+    "outside_declared_canvas": 52
+  },
+  "object_geometry_flag_counts": {
+    "outside_declared_canvas": 352,
+    "zero_area": 513
+  },
+  "source_object_type_counts": {
+    "TEXT_BOX": 10116,
+    "IMAGE": 2324,
+    "LINE": 220,
+    "TABLE": 100
+  },
+  "unique_source_taxonomy_pairs": 19,
+  "cross_batch_duplicate_sample_or_slide_ids": 0,
+  "complete_fixed_source_annotation_description_path_coverage": true,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "image_files_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "Complete coverage here concerns the published annotation/description JSON and dataset notices; original images/archives were not collected.",
+    "2400 is the number of source slide IDs, not verified independent original designs. Missing family/source metadata remains unresolved.",
+    "Individual annotator votes and independently verified human authorship are unavailable. All original response/agreement values and geometry are retained.",
+    "The source file hash index supports metadata recovery; it is not evidence of same-repository Release archival of original files."
+  ],
+  "outputs": [
+    {
+      "path": "source-files-000.jsonl",
+      "bytes": 1322726,
+      "sha256": "c25efbe4bcc09646e35ecf613828a259b88b5976d83e9b4fc0ff7e2e082afb80"
+    },
+    {
+      "path": "source-taxonomy-000.jsonl",
+      "bytes": 97510,
+      "sha256": "a3898249e53eaa3177d05dedec0e41e5e24ffb2bfc384e93bcbcfd11bbda61a9"
+    }
+  ]
+}
