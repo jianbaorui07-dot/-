@@ -1,0 +1,101 @@
+{
+  "checked_at": "2026-10-31T11:52:53.107869+00:00",
+  "checked_at_local": "2026-10-31T19:52:53.107869+08:00",
+  "scope": "Official test annotation text only; previously licensed notice blobs reused without network.",
+  "source_receipts": [
+    {
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "path": "README.md",
+      "git_blob_sha": "a95bdd4812c1af7b29eed7817f62063d1a5ffe04",
+      "bytes": 2191,
+      "sha256": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9"
+    },
+    {
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "path": "test.csv",
+      "git_blob_sha": "8b300ad9f221f33e78cf2b61fcfd8529b7696013",
+      "bytes": 5323569,
+      "sha256": "db247ac02ce875c49c3429ae0bdfef0039cacc663598c61b7541f24342537f98"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "README.md",
+      "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+      "bytes": 5471,
+      "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "LICENSE",
+      "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+      "bytes": 20139,
+      "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/semantics/test.json",
+      "git_blob_sha": "e95e7132b3030a1f359ec3b44c141f428b2363d2",
+      "bytes": 1822693,
+      "sha256": "06a60c1bddb13968321d4581a0b1b03830b2d49e9b021ec4fa589cbc2556a194"
+    }
+  ],
+  "new_annotation_source_files_received": 2,
+  "new_annotation_source_bytes": 7146262,
+  "verified_notice_blob_bytes_reused": 27801,
+  "screen_annotation": {
+    "publisher_readme_test_screens": 4310,
+    "observed_source_rows": 4217,
+    "publisher_documented_columns": [
+      "image_id",
+      "label"
+    ],
+    "actual_columns": [
+      "screen_id",
+      "screen_annotation"
+    ],
+    "license": "CC-BY-4.0"
+  },
+  "rico_semantics": {
+    "observed_test_screen_records": 4277,
+    "observed_element_occurrences": 7982,
+    "empty_source_screens_retained": 918,
+    "unique_label_strings": 36,
+    "license": "CC-BY-SA-4.0"
+  },
+  "cross_source_links": {
+    "delta_link_records": 705,
+    "new_shared_rico_id_records": 697,
+    "prior_shared_rico_id_records_updated": 8,
+    "cross_source_validation_test_overlap_ids": 351,
+    "same_source_validation_test_overlap_counts": {
+      "screen_annotation": 0,
+      "rico_semantics": 0
+    },
+    "source_pair_overlap_counts": {
+      "screen_annotation_valid__screen_annotation_test": 0,
+      "screen_annotation_valid__rico_semantics_test": 134,
+      "rico_semantics_val__screen_annotation_test": 217,
+      "rico_semantics_val__rico_semantics_test": 0,
+      "uicrit_ratings__screen_annotation_test": 67,
+      "uicrit_ratings__rico_semantics_test": 67,
+      "screen_annotation_test__rico_semantics_test": 238
+    }
+  },
+  "validation": "catalog/distillation-audits/rico-annotation-context-test-001-20261031.json",
+  "tests_passed": 5,
+  "repeat_build": "byte_identical_after_fingerprint_and_checksum_verification",
+  "repeat_collection_new_bytes": 0,
+  "source_origin_claims_independently_verified": false,
+  "new_independent_designs_claimed": 0,
+  "new_human_preference_votes": 0,
+  "screenshots_downloaded": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "licence_scope": "Source annotation notices are explicit. The semantic derivative and shared-ID delta retain CC BY-SA 4.0; Screen Annotation remains CC BY 4.0. Underlying screenshot rights are not inferred.",
+  "deduplication_scope": "Exact repo+revision+source path+row+RICO ID+content identity; each element occurrence retained. The 705-row association delta updates 8 prior shared IDs and adds 697 previously unindexed shared IDs, not 705 new independent designs. No unchanged validation-only links are re-emitted."
+}

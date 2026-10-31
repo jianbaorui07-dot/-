@@ -243,3 +243,5 @@ Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数�
 [RICO 验证标注与来源关联](../../catalog/iteration-20261031-rico-validation-annotation-context-002.json)：固定 Screen Annotation 验证 CSV 实际 2,311 行，列名也与 README 说明不同，原字段与差异均保留。RICO Semantics `val` 子集为 4,212 个界面引用、7,816 个元素标注，913 个空标注界面未删除。两者与 UICrit 按原 RICO ID 得到 246 条共享 ID 记录：两新来源相交 142 个 ID，与 UICrit 分别相交 41、67 个，三者共享两个。逐项源对照、哈希与八项测试通过；不推断像素相同、不把引用计作新增独立设计或人类投票。Screen Annotation 为 CC BY 4.0；RICO Semantics 标注及跨源索引保留 CC BY-SA 4.0，源许可分别记录。
 
 [候选许可边界](20261031-ui-and-impressions-candidate-boundaries.json)：Screen2Words 原仓库所查版本尚缺明确数据许可；Enrico 通用 MIT 软件通知不自动扩展为数据/图片授权；Impressions 的 CC BY-NC-SA 4.0 仍作受限参考。本轮未下载这些候选的标注或素材。
+
+[RICO 官方测试标注](../../catalog/iteration-20261031-rico-test-annotation-context-001.json)：Screen Annotation 实测 4,217 行（README 宣称 4,310），RICO Semantics 为 4,277 个界面引用、7,982 个元素，保留 918 个空标注界面。测试触及的关联增量 705 条中，697 个是此前未入关联索引的共享 RICO ID，8 个更新既有关系；不新增独立设计。两来源各自验证/测试无共享 ID，但跨来源有 351 个验证/测试共享 ID，逐来源保留划分并标记，未改成全局划分。原始测试文件只留忽略缓存，源与输出全量对照通过；五项测试及重复执行验证通过，未新增截图、人类投票或原文件归档计数。

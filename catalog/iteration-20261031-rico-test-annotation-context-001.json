@@ -1,0 +1,29 @@
+{
+  "state": "official_test_annotation_slices_and_split_overlap_delta_prepared",
+  "manifests": [
+    "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json",
+    "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json",
+    "catalog/distilled/rico-annotation-context/test-001/shared-id-delta/manifest.json"
+  ],
+  "validation": "catalog/distillation-audits/rico-annotation-context-test-001-20261031.json",
+  "screen_annotation_test_rows": 4217,
+  "semantic_test_screen_rows": 4277,
+  "semantic_test_elements": 7982,
+  "empty_semantic_screens_retained": 918,
+  "shared_id_delta_records": 705,
+  "new_shared_rico_ids": 697,
+  "prior_shared_rico_ids_updated": 8,
+  "cross_source_validation_test_overlap_ids": 351,
+  "new_human_preference_votes": 0,
+  "new_screenshots_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_source_span_training_candidate_materialization",
+    "source_manifest": "catalog/distilled/uicrit/annotations-001/manifest.json",
+    "mandatory_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+    "source_span_manifest": "catalog/distilled/uicrit/source-spans-001/manifest.json",
+    "eligible_exact_marker_comments": 3054,
+    "scope": "Resolve the 3 verified original Unicode spans into traceable context/observation/proposed-fix training candidates with original comment/rating/bbox/split relations. Verify prior hashes and source text exactly. Do not count these as new comments or independently verified human authorship; no source proposals become universal aesthetic rules. Keep missing visual context explicit, do not invent pairwise votes or assign global train/test. Reuse prepare_distillation TOPICS for an optional literal-topic index, without changing existing frozen artifacts."
+  }
+}
