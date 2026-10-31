@@ -1,0 +1,101 @@
+{
+  "state": "exact_old_source_only_profile_refs_added_without_regenerating_original_knowledge",
+  "checked_at": "2026-10-31T20:50:31.958152+00:00",
+  "manifest": "catalog/distilled/google-fonts-knowledge/source-profile-links-001/manifest.json",
+  "validation": "catalog/distillation-audits/google-fonts-knowledge-source-profile-links-001-20261031.json",
+  "counts": {
+    "new_exact_same_version_source_only_profile_refs": 8,
+    "existing_author_pairings_gaining_refs": 5,
+    "scope_unresolved_original_name_occurrences": 2,
+    "source_only_parent_manifests_checked": 77,
+    "existing_formal_profile_refs_frozen": 2
+  },
+  "derived_profile_reference_payload_bytes_excluding_manifest": 18493,
+  "boundary_tests_passed": 4,
+  "independent_validation": {
+    "state": "independent_all_77_parent_selection_8_exact_profile_refs_5_index_deltas_and_scoped_unmatched_names_verified",
+    "manifest": "catalog/distilled/google-fonts-knowledge/source-profile-links-001/manifest.json",
+    "manifest_sha256": "90206fcd0c069d84a85508a415ea2daa3a44845249b01ef50ee9a66698762802",
+    "counts_checked": {
+      "new_exact_same_version_source_only_profile_refs": 8,
+      "existing_author_pairings_gaining_refs": 5,
+      "scope_unresolved_original_name_occurrences": 2,
+      "source_only_parent_manifests_checked": 77,
+      "existing_formal_profile_refs_frozen": 2
+    },
+    "all_pairing_name_positions_case_source_versions_profile_names_and_record_sha_checked": true,
+    "all_2_old_formal_profile_refs_and_6_original_pairings_preserved": true,
+    "all_77_accepted_parent_outputs_and_historical_fingerprints_preserved_without_regeneration": true,
+    "no_native_font_permission_visual_compatibility_upstream_absence_or_preference_vote_inferred": true,
+    "all_plan_producer_and_current_output_sha_checked": true,
+    "source_network_calls": 0,
+    "new_font_profiles_knowledge_samples_images_or_votes": 0
+  },
+  "repeat_build": "unchanged_after_all_old_parent_scripts_and_output_sha_verification",
+  "new_font_profiles_or_original_knowledge_samples": 0,
+  "new_author_proposed_pairings": 0,
+  "new_human_preference_votes": 0,
+  "new_native_font_or_image_originals": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "pre_acceptance_review": {
+    "initial_unaccepted_metadata_draft_preserved_in_ignored_cloud_cache": true,
+    "all_three_reference_data_parts_byte_identical_after_metadata_scope_cleanup": true,
+    "historical_manifest_counters_are_integer_zero_and_profile_availability_flags_boolean_false_verified_without_coercion": true
+  },
+  "next_source_text_files_newly_verified": 6,
+  "next_source_text_bytes_newly_verified": 17588,
+  "new_independent_source_candidates": 0,
+  "previous_task_pr_verified": {
+    "number": 108,
+    "merge_sha": "6b03eacd62d0c0a5f64f0bfafe69cbd66fc995c9",
+    "all_29_changed_files_read_back_bytes": 561008,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "rulesets_read": "HTTP_403_feature_not_available",
+    "branch_protection_read": "HTTP_403_resource_not_accessible",
+    "ci_status_rollup": [],
+    "ci_pass_inferred_from_empty_rollup": false,
+    "review_submissions": [],
+    "unresolved_review_threads": [],
+    "normal_expected_head_merge_used": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "workspace_snapshot": {
+    "checked_at": "2026-10-31T20:50:31.958152+00:00",
+    "disk_free_bytes": 29302865920,
+    "minimum_free_bytes": 6442450944,
+    "pending_archive_limit_bytes": 8589934592,
+    "historical_pending_queue_actual_bytes": null,
+    "historical_pending_queue_reverified": false,
+    "global_single_pipeline_lock": ".collection-work/metadata-cache/rapidata-parquet-reconcile/intake.lock",
+    "global_pipeline_lock_acquirable_after_bounded_builder_and_validator": true,
+    "process_observation_scope": "The bounded source-only profile-link builder/independent audit completed; old source-only batches were checksum-verified, not regenerated. Six new fixed-ref CC-BY-SA guide metadata/text files were read and cached in this single pipeline. No old collector, queue recovery or schedule liveness inferred."
+  },
+  "next_work": {
+    "mode": "next_fixed_cc_by_sa_original_weight_width_optical_guides_ready_with_frozen_parent_reuse",
+    "plan": "intake/discovery/20261031-google-fonts-knowledge-weight-width-optical-001-plan.json",
+    "preflight_not_yet_materialized": {
+      "selected_new_article_bodies": 3,
+      "new_source_text_cache_files": 6,
+      "new_source_text_cache_bytes": 17588,
+      "old_notice_module_contributor_files_reused": 5,
+      "old_notice_module_contributor_bytes_reused": 27792,
+      "new_original_prose_blocks_not_yet_materialized": 31,
+      "new_source_figures_not_image_bytes": 12,
+      "new_original_caption_fields": 2,
+      "new_external_book_quote_holds": 1,
+      "new_editorial_comment_exclusions": 1,
+      "new_author_field_occurrences": 3,
+      "new_reviewer_field_occurrences": 8,
+      "new_source_topic_field_occurrences": 7,
+      "new_original_navigation_edges": 8,
+      "old_contributor_records_to_reuse": 5,
+      "genuinely_new_contributor_records": 2,
+      "old_module_membership_refs_newly_resolvable": 3,
+      "old_navigation_edges_newly_resolvable": 1,
+      "new_unique_original_prose_texts_after_all_prior_sha_check": 31
+    },
+    "scope": "Immediately distill the newly qualified three weight/grade, width and optical-size guides through a new immutable context increment; reuse five already verified grant/module/contributor sources and prior article/profile contexts. Preserve one external-book quote hold, one TODO exclusion, source left/left alt wording and multiline caption. Add only novel prose and exact previously unresolved source graph resolutions."
+  }
+}
