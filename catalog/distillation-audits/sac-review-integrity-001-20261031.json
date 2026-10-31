@@ -1,0 +1,28 @@
+{
+  "state": "independent_whole_source_sql_counts_and_all_typed_membership_refs_overlays_verified",
+  "manifest": "catalog/distilled/sac/review-integrity-001/manifest.json",
+  "manifest_sha256": "6b23c32fb6850665a76fd7c246f0a9f8df34b1c25ab5561e831f0a0fac397ded",
+  "counts": {
+    "existing_original_rating_samples_referenced": 512,
+    "new_whole_source_pair_integrity_records": 436,
+    "new_sample_integrity_overlays": 512,
+    "source_total_rating_rows_scanned": 176939,
+    "whole_source_observations_for_selected_pairs": 599,
+    "outside_review_observations_for_selected_pairs": 87,
+    "source_pair_status_counts": {
+      "conflicting_original_scores": 116,
+      "single_original_observation": 317,
+      "repeated_consistent_original_score": 3
+    },
+    "source_pair_conflicts_invisible_in_review_only_view": 62,
+    "existing_review_observations_with_global_score_conflict": 189
+  },
+  "all_436_whole_source_pair_groups_and_512_frozen_observations_verified": true,
+  "all_ordered_rowid_typed_content_hashes_and_joint_score_verified_distributions_verified": true,
+  "all_outside_review_conflicts_and_source_profile_flags_preserved": true,
+  "old_review_unchanged_by_manifest_script_and_part_sha": true,
+  "all_classification_refs_source_identity_license_plan_and_output_sha_verified": true,
+  "outside_review_raw_rows_exported": false,
+  "source_network_calls": 0,
+  "new_source_ratings_or_images": 0
+}

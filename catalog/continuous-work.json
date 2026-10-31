@@ -254,8 +254,11 @@
     "cooperhewitt_grounded_training_context_reference_manifest": "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json",
     "cooperhewitt_grounded_training_context_increment_manifest": "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json",
     "sac_original_rating_source_qualification": "intake/discovery/20261031-sac-original-annotations-qualification.json",
-    "sac_annotation_review_next_plan": "intake/discovery/20261031-sac-review-integrity-001-plan.json",
-    "sac_original_rating_review_manifest": "catalog/distilled/sac/rating-review-001/manifest.json"
+    "sac_annotation_review_next_plan": null,
+    "sac_original_rating_review_manifest": "catalog/distilled/sac/rating-review-001/manifest.json",
+    "sac_whole_source_rating_integrity_overlay_manifest": "catalog/distilled/sac/review-integrity-001/manifest.json",
+    "next_bounded_context_reference_plan": "intake/discovery/20261031-cooperhewitt-reference-contexts-003-plan.json",
+    "sac_rating_use_scope": "Apply the whole-source integrity overlay alongside the immutable 512 original review rating observations. Conflict/duplicate/profile-missing flags describe only the fixed original source snapshot, not final vote intent, unique human identity, pixel/image readiness or a universal aesthetic label."
   },
   "pull_request_policy": {
     "user_requested": true,
