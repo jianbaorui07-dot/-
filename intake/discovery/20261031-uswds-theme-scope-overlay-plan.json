@@ -1,0 +1,29 @@
+{
+  "state": "fixed_original_theme_scope_and_proportional_colour_guidance_read_verified",
+  "checked_at": "2026-10-31T15:54:30.549374+00:00",
+  "repo": "uswds/uswds-site",
+  "revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "cache": ".collection-work/source-checks/uswds-theme-scope-001",
+  "files": {
+    "pages/design-tokens/color/theme-tokens.md": {
+      "git_blob_sha": "97b28a236e2b63feea6acc254a2df4e445f467e3",
+      "bytes": 10427,
+      "sha256": "91771a7664da1792d9b4539cf23aad9774f6d26758c5901e195d9e2cb1d100be",
+      "connected_read_and_cached": true
+    }
+  },
+  "data_license": "CC0-1.0",
+  "parent_manifest": "catalog/distilled/uswds/colour-metadata-001/manifest.json",
+  "connected_small_source_text_bytes_captured_once": 10427,
+  "maximum_new_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_evidence": {
+    "original_theme_target_scope_statement": "Each theme token is drawn from a system color token",
+    "source_scope": "The exact original paragraph has been read in the fixed doc. It permits a separate documented-theme-scope reference overlay for the 30 parent theme default rows, preserving all older cross-scope candidates and gray-90 definitions. This is source-reference evidence, not runtime/Sass precedence verification.",
+    "new_original_aesthetic_context": "The original 60/30/10 proportions apply to non-base primary/secondary/accent colors and explicitly allow neutral base text to predominate. Preserve the full conditional paragraph rather than converting it into a universal palette rule."
+  },
+  "next_steps": "Continue offline under the shared intake lock. Verify the exact cached theme document and every frozen parent/source/script/output hash. Materialize reviewed exact original guidance spans with provenance and original exceptions. Add a separate evidence overlay linking each of the 30 existing theme default rows to the exact same-name system definition named by the new original scope statement; keep the prior default/candidate records, both scoped gray-90 values and all RGB aliases frozen. Confirm any mixed own value/default fields separately, without runtime precedence claims. Do not regenerate or count old colour/token/RGB rows as new. Keep the 11 basic aliases as source-name candidates unless separate scope evidence is established. Independently reconstruct every selected span and overlay reference, run appropriate source-context/typed-reference tests and repeat hash-only validation, then normal task PR review/merge/main readback.",
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false
+}

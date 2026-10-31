@@ -1,0 +1,51 @@
+{
+  "state": "original_scoped_colour_definitions_role_candidates_and_source_claims_prepared_offline",
+  "checked_at": "2026-10-31T15:54:30.549374+00:00",
+  "manifest": "catalog/distilled/uswds/colour-metadata-001/manifest.json",
+  "validation": "catalog/distillation-audits/uswds-colour-metadata-001-20261031.json",
+  "counts": {
+    "source_colour_rows": 561,
+    "source_scalar_fields": 1124,
+    "source_sets": 6,
+    "system_source_groups": 47,
+    "opaque_hex_value_occurrences": 471,
+    "unique_opaque_rgb8_values": 459,
+    "special_non_rgb_value_occurrences": 1,
+    "original_boolean_false_value_occurrences": 22,
+    "original_default_name_relationships": 68,
+    "documented_state_system_references": 27,
+    "cross_scope_conflict_default_relationships": 3,
+    "same_token_scoped_value_conflicts": 1,
+    "selected_guidance_occurrences": 26,
+    "unique_original_guidance_samples": 26,
+    "literal_topic_hit_records": 38,
+    "exact_prior_value_reference_links": 18,
+    "rgb_values_matching_prior_indexes": 9
+  },
+  "source_set_row_counts": {
+    "basic": 11,
+    "grayscale": 8,
+    "required": 3,
+    "state": 27,
+    "theme": 30,
+    "system": 482
+  },
+  "source_text_bytes_reused": 62875,
+  "new_download_bytes_for_colour_build": 0,
+  "separate_next_work_qualification_source_text_bytes": 10427,
+  "derived_payload_bytes_excluding_manifest": 1109486,
+  "unit_tests_passed": {
+    "bounded_colour_scope_false_special_and_source_positions": 4
+  },
+  "repeat_build": "unchanged_after_source_parent_prior_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_original_theme_scope_evidence_overlay_and_conditional_colour_guidance",
+    "plan": "intake/discovery/20261031-uswds-theme-scope-overlay-plan.json",
+    "scope": "Continue offline under the shared intake lock. Verify the exact cached theme document and every frozen parent/source/script/output hash. Materialize reviewed exact original guidance spans with provenance and original exceptions. Add a separate evidence overlay linking each of the 30 existing theme default rows to the exact same-name system definition named by the new original scope statement; keep the prior default/candidate records, both scoped gray-90 values and all RGB aliases frozen. Confirm any mixed own value/default fields separately, without runtime precedence claims. Do not regenerate or count old colour/token/RGB rows as new. Keep the 11 basic aliases as source-name candidates unless separate scope evidence is established. Independently reconstruct every selected span and overlay reference, run appropriate source-context/typed-reference tests and repeat hash-only validation, then normal task PR review/merge/main readback."
+  }
+}
