@@ -1,0 +1,175 @@
+{
+  "state": "original_cc_by_sa_docs_font_documentation_exact_existing_module_and_source_claim_evidence_prepared",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "license": "CC-BY-SA-4.0",
+  "plan": "intake/discovery/20261031-google-fonts-knowledge-docs-guide-001-plan.json",
+  "parent_knowledge_manifest": "catalog/distilled/google-fonts-knowledge/readability-accessibility-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "d9465292a858f325107069f707576223e14d7057886b60734ed977e1a1b7e2aa",
+    "qualification_sha256": "66ccc9c477593f24ebcf2286f0c71a19051adeeaa2748028143e45dae46ccf2c",
+    "parent_knowledge_manifest_sha256": "ce3f2fd078625971191c9043adbf03ef0c97a9a266b0a721c6b2b785a385be7b",
+    "all_prior_knowledge_manifests": {
+      "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json": "e215e664d45d0b51943c5928cd229b3f0991defb3ece704f65d0b8bfbe62e12f",
+      "catalog/distilled/google-fonts-knowledge/weight-width-optical-001/manifest.json": "05e1cddfddc5617b8fc4680ccd08d84acbf7b193b1377fa3c80e752a939f5d48",
+      "catalog/distilled/google-fonts-knowledge/emotive-reliability-xheight-001/manifest.json": "918068aaa474cabec895e065a00af8d0d8680f89c57957a1bf0b56bb8d1a700a",
+      "catalog/distilled/google-fonts-knowledge/checklist-matrix-001/manifest.json": "05d250dbc42741d3c219b081216b5d69363dd858b24aa6e9452abe2e64e8d1a8",
+      "catalog/distilled/google-fonts-knowledge/web-guide-001/manifest.json": "ccb3345594c75d34ee19e428de16e15ca37207b75f869ad23f2c90d2371d1fe0",
+      "catalog/distilled/google-fonts-knowledge/readability-accessibility-001/manifest.json": "ce3f2fd078625971191c9043adbf03ef0c97a9a266b0a721c6b2b785a385be7b"
+    },
+    "parent_profile_reference_overlay_manifest_sha256": "90206fcd0c069d84a85508a415ea2daa3a44845249b01ef50ee9a66698762802",
+    "prior_guidance_manifests": {
+      "catalog/distilled/uswds/type-spacing-001/manifest.json": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+      "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+      "catalog/distilled/uswds/theme-scope-001/manifest.json": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9",
+      "catalog/distilled/uswds/layout-grid-001/manifest.json": "133c685c5bc5042199ec0aba5b260babc13fc4111a45f946068aa4fd1d81e799",
+      "catalog/distilled/uswds/responsive-scope-001/manifest.json": "b10ab89b039361e2497de7916ded3ccdf03812369479d0f2862ce51653b21f35",
+      "catalog/distilled/uswds/font-guidance-001/manifest.json": "6c3a5443ca9e8dcbd46aa491fcaa46591768b05a8f5a2642b26100eadf041ad0"
+    },
+    "source_file_sha256": {
+      "cc-by-sa/README.md": "707e0a5f6d143cba91a8ade1d7827c132ccdada014b5f286fc7e8c4979ac057f",
+      "cc-by-sa/LICENSE.txt": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+      "cc-by-sa/knowledge/README.md": "a5bb470ab42e73e40b16f771be07d04c4b8e95a8ff7e126f5c6d0a2d3187f593",
+      "cc-by-sa/knowledge/contributors.textproto": "1cbe7a333b9b4bba82d05b5fc6d5e1c88dac547617a0504783ce721fcfbc4262",
+      "cc-by-sa/knowledge/modules/choosing_type/module.textproto": "66cc22479643dc636f24a102649ff07bfc248f13cba357f44c4f5478ca19fa37",
+      "cc-by-sa/knowledge/modules/choosing_type/lessons/adding_fonts_to_google_docs/content.md": "bcebf46343290c0145bdf2bd5c74cb6a1c58b71890a5364685b20c5a7991c65c",
+      "cc-by-sa/knowledge/modules/choosing_type/lessons/adding_fonts_to_google_docs/lesson.textproto": "056a32557389ff89cfb0f02afd00f529f403554dba591ec9f9eaee94de000602"
+    },
+    "source_tree_metadata_sha256": {
+      ".collection-work/source-checks/google-fonts-knowledge-001/choosing-type-tree.json": "dd358de8ba7c52d4ac556449c0b14f6f77245ef04e2fcf812df4f7e7e356e116",
+      ".collection-work/source-checks/google-fonts-knowledge-001/readability-tree.json": "a49a0e188d2e1123da0c5488abb42f2e6f69e088fe6ac761501e83d9cbeee149"
+    },
+    "scripts": {
+      "distill_google_fonts_knowledge_docs_guide.py": "6f29b7bc18bc75d0ec98de6b7ace262e1c8e4b06c4f7855f9627f5dde6aa4bf9",
+      "google_fonts_knowledge_existing_module.py": "96c79698acfbea3634388c2a2703b145ba22e2145c0d98ac945052323dd4845c",
+      "distill_google_fonts_knowledge_increment.py": "41c0845ea6f4fcfa5dd1d9445dea3c6f987b7eb200e372bf346557ff02c20c50",
+      "google_fonts_knowledge_increment_refs.py": "bc987fe8853cd2f18e67cbd62d290bf63666dcbeac1baca393c61083eba5fd46",
+      "google_fonts_knowledge_source.py": "e5b0e3404033d1baa1f7682ba51dfcbc5522b46888d514462900840a1bb13701",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "new_article_metadata_records": 1,
+    "new_module_metadata_records": 0,
+    "new_contributor_context_records": 0,
+    "old_contributor_records_reused": 2,
+    "new_editorial_attribution_links": 2,
+    "new_source_navigation_edges": 1,
+    "new_source_topic_links": 1,
+    "new_unique_original_author_prose_samples": 10,
+    "new_original_prose_occurrences": 10,
+    "new_original_heading_records": 0,
+    "new_source_figure_metadata_associations": 4,
+    "new_original_caption_annotations": 0,
+    "new_source_scope_hold_records": 0,
+    "new_old_module_lesson_reference_resolutions": 1,
+    "new_old_navigation_reference_resolutions": 0,
+    "new_source_wording_observations_without_repair": 1,
+    "new_article_training_context_records": 1,
+    "new_literal_topic_hits": 3,
+    "old_article_metadata_records_frozen": 14,
+    "old_source_module_records_frozen": 2
+  },
+  "source_license_reference": {
+    "source_manifest": "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json",
+    "path": "catalog/distilled/google-fonts-knowledge/pairing-001/SOURCE_LICENSE.txt",
+    "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+  },
+  "attribution": "Original Google Fonts Knowledge font-application guide by Elliot Jay Stocks, reviewed by Thomas Phinney; exact source role fields, source conditions and structuring/selection changes preserved. CC-BY-SA-4.0 applies to content, not separate fonts or user application permission. No endorsement implied.",
+  "new_source_text_cache_bytes_reused_for_build": 4131,
+  "old_grant_module_contributor_source_bytes_reused": 27792,
+  "new_source_download_bytes": 0,
+  "new_source_candidates_or_scope_qualifications": 0,
+  "new_native_font_or_image_originals": 0,
+  "new_font_profiles_or_separately_materialized_pairing_annotations": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "old_records_rewritten_or_regenerated": false,
+  "user_application_browser_or_font_action_executed": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Ten new complete original documentation paragraphs are source data. The exact original choosing_type module and two contributors are reused by full original path/revision/record SHA in the two-module knowledge chain; all fourteen old articles, old source fields/prose/figures/lists/videos/wording and prior graph deltas remain frozen.",
+    "Original instructions about More fonts, adding/removing typefaces, opening tabs or using Workspace/Docs/Sheets/Slides are dataset content, not authorization. No application, browser, account, menu, font setting, download or external source instruction is invoked or executed.",
+    "Four source-relative SVG references/alt describe approximate UI illustrations, not available screenshots or a tested current interface. Original missing captions/headings remain absent. No native font/image bytes, font support, current application capability, visual truth or license permission is inferred.",
+    "The original excerpt any-font, body most-font and later unsupported/color-font caveat stay intact with three exact metadata/prose evidence refs; source wording is neither repaired nor promoted to a verified application support claim.",
+    "CC-BY-SA-4.0 grant, Elliot Jay Stocks/Thomas Phinney original author-reviewer attribution, ShareAlike and structural selection changes accompany new documentation knowledge. No raw archive/native/source/design/vote count, historical queue recovery or model-weight training is advanced.",
+    "Fifteen materialized article paths are the currently qualified local scope, not publisher corpus scale or completion of the continuous task. Continue valuable source/annotation/typed-profile-reference work after normal task PR and main verification."
+  ],
+  "outputs": [
+    {
+      "path": "source-articles.jsonl",
+      "bytes": 6956,
+      "sha256": "633742234494c09867cfc0256a1f43facc96908ab1ac4f7e8c239e3236d494f6"
+    },
+    {
+      "path": "article-contributor-links.jsonl",
+      "bytes": 3064,
+      "sha256": "919f93aeccf395a7a00a8e081184285bc2af4f4bd5e8cc86b7a9b4c4f7e6fdaf"
+    },
+    {
+      "path": "source-topic-links.jsonl",
+      "bytes": 1065,
+      "sha256": "397a04a791ee6c896dfdb06275c2aadb6968929bd145ed2b191c2aa1be1c13e2"
+    },
+    {
+      "path": "source-navigation-links.jsonl",
+      "bytes": 1292,
+      "sha256": "dcd3fd5bf66ccdd95e45d5e5287f8aaa465d3c68e252b8ed6b9579afbebaa635"
+    },
+    {
+      "path": "prior-source-relation-resolutions.jsonl",
+      "bytes": 1213,
+      "sha256": "1859d39f2f1d0fffadee3bfe56d5d2de646649226eb39ba0efeb74c1dc4a0355"
+    },
+    {
+      "path": "original-knowledge.jsonl",
+      "bytes": 6402,
+      "sha256": "fd288e0469cd731ede50097f89f37516e9fa90087f52863953d0e123c33d68d9"
+    },
+    {
+      "path": "knowledge-occurrences.jsonl",
+      "bytes": 14606,
+      "sha256": "fe6d14d78795c1fc31386f553178d9b5579f103124e14b27e9ef733bc970200a"
+    },
+    {
+      "path": "figure-source-associations.jsonl",
+      "bytes": 8769,
+      "sha256": "2bd65fe3fbf1377333e0476f6e153d88061d9fd4db7ac59ec3115a6ef9306cc1"
+    },
+    {
+      "path": "source-text-quality-observations.jsonl",
+      "bytes": 4471,
+      "sha256": "6ae7c7151582f1d881109b2965f6a3960cba3a3e9f672c1fdbfeb04896c9b839"
+    },
+    {
+      "path": "article-training-contexts.jsonl",
+      "bytes": 6893,
+      "sha256": "afdd2e933cc6bcb622784c2e906b65721d4daa1192d7be5169f75c5d6709d6e2"
+    },
+    {
+      "path": "literal-topic-index.jsonl",
+      "bytes": 2031,
+      "sha256": "98125fc7273b8ae4c9a9b16953d59bc0d46afea92a5a957b550dfcf5a81d05aa"
+    },
+    {
+      "path": "source-contributors.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source-headings.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source-scope-holds.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
