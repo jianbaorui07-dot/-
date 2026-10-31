@@ -1,0 +1,35 @@
+{
+  "state": "traceable_original_functional_colour_and_palette_relationships_prepared_offline",
+  "checked_at": "2026-10-31T15:19:26.975082+00:00",
+  "manifest": "catalog/distilled/govuk-guidance/colours-001/manifest.json",
+  "validation": "catalog/distillation-audits/govuk-guidance-colours-001-20261031.json",
+  "counts": {
+    "source_sets": 2,
+    "source_groups": 22,
+    "source_colour_occurrences": 89,
+    "functional_role_occurrences": 21,
+    "palette_variant_occurrences": 68,
+    "unique_opaque_rgb8_values": 69,
+    "source_notes_fields_present": 7,
+    "source_occurrences_hidden_in_page": 1,
+    "exact_prior_value_reference_links": 20,
+    "rgb_values_matching_prior_indexes": 4
+  },
+  "derived_payload_bytes_excluding_manifest": 142217,
+  "unit_tests_passed": {
+    "original_colour_schema_span_and_note_boundaries": 3
+  },
+  "repeat_build": "unchanged_after_source_parent_prior_script_and_output_sha_verification",
+  "source_download_bytes_for_colour_build": 0,
+  "new_source_candidates_for_colour_source": 0,
+  "qualified_independent_next_source_candidates": 1,
+  "separate_next_source_qualification_unique_small_text_bytes": 10593,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "original_uswds_type_spacing_guidance_and_token_metadata",
+    "plan": "intake/discovery/20261031-uswds-type-spacing-qualified-plan.json",
+    "scope": "Verify the fixed 12-file allowlist and cached files under the existing shared intake lock, then fetch only missing small text files with strict HTTP status/encoding/byte bounds and Git blob/SHA verification. Inspect actual YAML schemas before implementing a bounded non-executing parser. Preserve scalar types, quoted tokens, negative/zero values, null or empty presence, original units, source order and exact offsets; no YAML object constructors, aliases, custom tags, Jekyll/Liquid/Sass execution or font/image downloads. Materialize selected original guidance and token/target-size relationships with source-specific normalization context and exact source provenance; preserve source rows and do not turn default/theme values into universal style rules. Compare prior repo+revision/path/hash/text and numeric value context; independently audit all fields and source spans, meaningful parser tests and repeat hashes, then normal task PR review/merge/main readback."
+  }
+}
