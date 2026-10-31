@@ -1,0 +1,377 @@
+{
+  "state": "iconnet_region_source_context_and_exact_split_relationship_delta_prepared",
+  "sources": [
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "README.md",
+      "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+      "bytes": 5471,
+      "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "LICENSE",
+      "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+      "bytes": 20139,
+      "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/iconnet/val.json",
+      "git_blob_sha": "cae0eaae20ae3406291871f237cf147662da0375",
+      "bytes": 6802205,
+      "sha256": "540f92e57a45edff39916e1809f5665b6a0da9b0aa73dff52bff71dee3308697"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/iconnet/test.json",
+      "git_blob_sha": "48931f778b66a26c28d31da0a32327f548c8db99",
+      "bytes": 6947097,
+      "sha256": "9404d798afcb88bdf7bca58c7c0a66b509945cb6153fbd80432877e36ba1be59"
+    }
+  ],
+  "source_coverage": {
+    "val": {
+      "source_screen_rows": 4212,
+      "unique_exact_rico_ids": 4212,
+      "source_element_occurrences": 34490,
+      "empty_source_screens": 0,
+      "source_label_counts": {
+        "ICON_THREE_DOTS": 1584,
+        "ICON_V_BACKWARD": 4594,
+        "ICON_NAV_BAR_CIRCLE": 4089,
+        "ICON_NAV_BAR_RECT": 4074,
+        "ICON_MAGNIFYING_GLASS": 1075,
+        "ICON_STAR": 1691,
+        "ICON_ARROW_BACKWARD": 1353,
+        "ICON_PLAY": 777,
+        "ICON_PLUS": 1049,
+        "ICON_THREE_BARS": 1270,
+        "ICON_X": 1131,
+        "ICON_ARROW_FORWARD": 362,
+        "ICON_V_FORWARD": 1273,
+        "ICON_REFRESH": 341,
+        "ICON_SETTINGS": 490,
+        "ICON_HAPPY_FACE": 74,
+        "ICON_INFO": 343,
+        "ICON_TIME": 338,
+        "ICON_LOCATION": 349,
+        "ICON_CHECK": 650,
+        "ICON_CALENDAR": 189,
+        "ICON_CHAT": 527,
+        "ICON_FACEBOOK": 138,
+        "ICON_TWITTER": 74,
+        "ICON_SHARE": 473,
+        "ICON_TAKE_PHOTO": 176,
+        "ICON_SHOPPING_CART": 175,
+        "ICON_HEART": 635,
+        "ICON_NOTIFICATIONS": 185,
+        "ICON_PERSON": 613,
+        "ICON_DOWNLOAD": 128,
+        "ICON_GALLERY": 178,
+        "ICON_HOME": 296,
+        "ICON_V_DOWNWARD": 715,
+        "ICON_HEADSET": 31,
+        "ICON_LIST": 145,
+        "ICON_COMPASS": 75,
+        "ICON_PEOPLE": 165,
+        "ICON_LAUNCH_APPS": 117,
+        "ICON_ENVELOPE": 140,
+        "ICON_EDIT": 218,
+        "ICON_CALL": 136,
+        "ICON_V_UPWARD": 109,
+        "ICON_QUESTION": 230,
+        "ICON_ARROW_UPWARD": 114,
+        "ICON_ARROW_DOWNWARD": 133,
+        "ICON_CLOUD": 257,
+        "ICON_SUN": 159,
+        "ICON_MOON": 75,
+        "ICON_VOLUME_STATE": 121,
+        "ICON_THUMBS_UP": 127,
+        "ICON_PAUSE": 79,
+        "ICON_SEND": 64,
+        "ICON_HISTORY": 37,
+        "ICON_SHOPPING_BAG": 79,
+        "ICON_STOP": 13,
+        "ICON_GOOGLE": 23,
+        "ICON_DELETE": 67,
+        "ICON_UNDO": 52,
+        "ICON_MIC": 82,
+        "ICON_VIDEOCAM": 37,
+        "ICON_UPLOAD": 30,
+        "ICON_REDO": 48,
+        "ICON_CAST": 14,
+        "ICON_VOLUME_MUTE": 6,
+        "ICON_THUMBS_DOWN": 31,
+        "ICON_EXPAND": 28,
+        "ICON_SAD_FACE": 18,
+        "ICON_MIC_MUTE": 1,
+        "ICON_PAPERCLIP": 12,
+        "ICON_END_CALL": 3,
+        "ICON_CONTRACT": 4,
+        "ICON_VOLUME_DOWN": 1
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 7
+      },
+      "materialized_uicrit_related_contexts": 54
+    },
+    "test": {
+      "source_screen_rows": 4277,
+      "unique_exact_rico_ids": 4277,
+      "source_element_occurrences": 35232,
+      "empty_source_screens": 0,
+      "source_label_counts": {
+        "ICON_ARROW_BACKWARD": 1320,
+        "ICON_PLUS": 993,
+        "ICON_CHECK": 671,
+        "ICON_DELETE": 74,
+        "ICON_MAGNIFYING_GLASS": 1072,
+        "ICON_V_BACKWARD": 4629,
+        "ICON_NAV_BAR_CIRCLE": 4147,
+        "ICON_NAV_BAR_RECT": 4139,
+        "ICON_CHAT": 614,
+        "ICON_THREE_DOTS": 1471,
+        "ICON_PERSON": 658,
+        "ICON_TIME": 312,
+        "ICON_CALL": 154,
+        "ICON_NOTIFICATIONS": 208,
+        "ICON_V_DOWNWARD": 770,
+        "ICON_DOWNLOAD": 124,
+        "ICON_PLAY": 804,
+        "ICON_THREE_BARS": 1436,
+        "ICON_REFRESH": 289,
+        "ICON_V_UPWARD": 128,
+        "ICON_X": 1134,
+        "ICON_ENVELOPE": 192,
+        "ICON_EDIT": 221,
+        "ICON_SETTINGS": 448,
+        "ICON_ARROW_FORWARD": 353,
+        "ICON_CLOUD": 242,
+        "ICON_CALENDAR": 188,
+        "ICON_STAR": 1837,
+        "ICON_V_FORWARD": 1378,
+        "ICON_ARROW_DOWNWARD": 150,
+        "ICON_QUESTION": 197,
+        "ICON_SHARE": 479,
+        "ICON_HOME": 296,
+        "ICON_VOLUME_STATE": 144,
+        "ICON_HEART": 641,
+        "ICON_INFO": 352,
+        "ICON_SHOPPING_CART": 167,
+        "ICON_MIC": 115,
+        "ICON_TAKE_PHOTO": 214,
+        "ICON_GALLERY": 192,
+        "ICON_SUN": 131,
+        "ICON_FACEBOOK": 172,
+        "ICON_TWITTER": 84,
+        "ICON_PAUSE": 90,
+        "ICON_STOP": 21,
+        "ICON_REDO": 55,
+        "ICON_HISTORY": 42,
+        "ICON_VIDEOCAM": 56,
+        "ICON_HAPPY_FACE": 89,
+        "ICON_SEND": 66,
+        "ICON_SAD_FACE": 21,
+        "ICON_THUMBS_UP": 137,
+        "ICON_THUMBS_DOWN": 46,
+        "ICON_LIST": 137,
+        "ICON_ARROW_UPWARD": 127,
+        "ICON_LOCATION": 300,
+        "ICON_HEADSET": 60,
+        "ICON_SHOPPING_BAG": 72,
+        "ICON_EXPAND": 31,
+        "ICON_PEOPLE": 161,
+        "ICON_VOLUME_MUTE": 10,
+        "ICON_MOON": 78,
+        "ICON_COMPASS": 73,
+        "ICON_LAUNCH_APPS": 91,
+        "ICON_UPLOAD": 21,
+        "ICON_UNDO": 35,
+        "ICON_CAST": 16,
+        "ICON_GOOGLE": 32,
+        "ICON_PAPERCLIP": 13,
+        "ICON_END_CALL": 4,
+        "ICON_CONTRACT": 2,
+        "ICON_MIC_MUTE": 5,
+        "ICON_VOLUME_DOWN": 1
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 4
+      },
+      "materialized_uicrit_related_contexts": 62
+    }
+  },
+  "relationship_counts": {
+    "iconnet_touched_shared_id_records": 8489,
+    "new_shared_ids": 112,
+    "prior_shared_ids_updated": 8377,
+    "train_evaluation_overlap_ids": 1766,
+    "validation_test_overlap_ids": 351,
+    "same_iconnet_val_test_conflicts": 0,
+    "existing_uicrit_tasks_with_selected_iconnet_context": 385
+  },
+  "coordinate_association_counts": {
+    "exact_bbox_matched_source_elements": 15798,
+    "semantic_candidate_association_records": 15798,
+    "multiple_semantic_candidate_source_elements": 0,
+    "unique_literal_iconnet_labels": 73
+  },
+  "reviewed_plan": "intake/discovery/20261031-rico-iconnet-eval-plan.json",
+  "reviewed_plan_sha256": "316b143f306cdc086e0d298ead57aee511026b49ad9d27d680c01f3f697f5ce2",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Sunkara et al., Towards Better Semantic Understanding of Mobile Interfaces, 2022, arXiv:2210.02663",
+  "prior_manifest_sha256": {
+    "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+    "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943",
+    "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json": "b77ab5feb7b944fb2fe57c512b17c9272f0e9bf9006cfb0812c0097a5f02a88f",
+    "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json": "77b4bb7ade348fac05b0f3c1e849ae74d07f09505934eb0e3dedb6de665a4275",
+    "catalog/distilled/rico-annotation-context/validation-002/shared-id-index/manifest.json": "bfc74bbdea11a49e53ac835bbd4330f2310710a5e7d9a1e9543d41474a640628",
+    "catalog/distilled/rico-annotation-context/test-001/shared-id-delta/manifest.json": "795b0cce549262058389100470b0ea7684eeff4a934806b61408840a06992155",
+    "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+    "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a",
+    "catalog/distilled/uicrit/source-training-candidates-001/manifest.json": "3752cc92e7d7bb3e74666abff8d45cff46a0f67eb0829f0ba4ba6dc609f115c4",
+    "catalog/distilled/rico-annotation-context/train-001/manifest.json": "f7e2bfee2d48e86ba35ba0716d44016ad57151c035e21b143d97c6c727dfe314",
+    "catalog/distilled/rico-grouping/context-001/manifest.json": "260af9c62a8f31bd14b5d297048a280fb25d07d6385dba5e16c1ec9f1b349bdf"
+  },
+  "mandatory_uicrit_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "source_fields": [
+    "screen_id",
+    "screen_elements"
+  ],
+  "element_fields": [
+    "xmin",
+    "ymin",
+    "xmax",
+    "ymax",
+    "label"
+  ],
+  "paper_task_name_mapping": "Released iconnet filenames have not been independently mapped to paper task names; literal source labels are retained.",
+  "explicit_source_pairing_ids_available": false,
+  "semantic_function_inferred_from_icon_name": false,
+  "coordinate_association_policy": "Exact external screen ID and canonical original bbox values, with every candidate retained; no nearest-box/rounding/prefix match, original cross-file pair-ID or pixel identity claimed.",
+  "selection": "Original region context only for exact screen IDs of existing critique source-task candidates. All source rows support a compact source-locator association index.",
+  "new_critique_tasks": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "native_media_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "Raw JSON is only in ignored cloud cache; this is selected source context and source-locator relationships, not bulk raw JSON in Git.",
+    "Literal icon labels are not universal function labels. Multiple semantic candidates, if present, remain separate coordinate-based source associations.",
+    "The publisher exporter was read only as documentation; its code license does not determine data licensing and it was not executed.",
+    "Exact RICO IDs establish source references, not screenshot/pixel equality. No visual readiness, authorship, official split or preference promotion.",
+    "Prior critique tasks keep null split and mandatory attribution review. Each annotation source/task split remains separate.",
+    "Cross-source derivative retains CC BY-SA 4.0. Other prior source artifacts keep their own licenses.",
+    "The 54.7 MB iconnet train file is not part of this fixed evaluation slice and has not been downloaded."
+  ],
+  "builder_sha256": "8fbb3edbd19eeecea2bfc885fae05120d2dc2cd5c4d1988f2f49bcc046a0e6a9",
+  "script_sha256": {
+    "distill_rico_iconnet_context.py": "8fbb3edbd19eeecea2bfc885fae05120d2dc2cd5c4d1988f2f49bcc046a0e6a9",
+    "collect_rico_iconnet_metadata.py": "90ffc0954b189bd12166fa62d02920b7c6f8678920e422234c19c29c79c43271",
+    "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+    "distill_rico_train_context.py": "ccaf4c5418396c1c3cde8f916854d8c77775a8472417b98085962de4ef01b9a1",
+    "distill_rico_test_annotations.py": "8dc2f578a34b85fb6ffac70a6838fc5481053e16b35e28681e6104fdf5da591b",
+    "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+    "distill_rico_grouping_context.py": "3938470ba2336c8bad7140d8cafdc5c029a4cb6a783f96b3a8c7ca28ebec05c8",
+    "collect_rico_grouping_metadata.py": "696db262a0ffb6c25201c7db1be3ff3f0e52853930d2ccb97408413da273b860"
+  },
+  "outputs": [
+    {
+      "path": "val-contexts-000.jsonl",
+      "bytes": 207963,
+      "sha256": "8dec52365aa8109e958dea1b7151b5669e95ce8efaffaa9438b3b403065813d1"
+    },
+    {
+      "path": "test-contexts-000.jsonl",
+      "bytes": 234787,
+      "sha256": "9ccdb53883788b9b556b612eec02791ed2131f0d5e54066a4aa8d6e7b2505830"
+    },
+    {
+      "path": "shared-id-delta-000.jsonl",
+      "bytes": 2096518,
+      "sha256": "ce8ee931f0ca80b02daa1b1610b6667152b3e15de76edd9a9fa8564301bec1be"
+    },
+    {
+      "path": "shared-id-delta-001.jsonl",
+      "bytes": 2096997,
+      "sha256": "4a7ca2f011104a8a3e0dd80c69005f1ec7b0043a53548564f5636d357ad9df2f"
+    },
+    {
+      "path": "shared-id-delta-002.jsonl",
+      "bytes": 2095798,
+      "sha256": "6b2818adbb93a5c1cb84f56a7649289181c246ea774f48b39e776e8138fdc897"
+    },
+    {
+      "path": "shared-id-delta-003.jsonl",
+      "bytes": 2096106,
+      "sha256": "4348813bf43972d722cc49af311d677a8b267f2fb341fe5110b0634cdecef2c8"
+    },
+    {
+      "path": "shared-id-delta-004.jsonl",
+      "bytes": 1546489,
+      "sha256": "b6f4cc3aad18ddcb1128b49ead2040dce884e161980e03267eceae29561a774e"
+    },
+    {
+      "path": "coordinate-associations-000.jsonl",
+      "bytes": 2096455,
+      "sha256": "28e95002b6c7cdf0db67bf2a3488ef6cfd5c8618c390fd097d5485865f635943"
+    },
+    {
+      "path": "coordinate-associations-001.jsonl",
+      "bytes": 2096566,
+      "sha256": "829b0e2cf0d3eeea70e8340cc192273cac32fa2a04c23dff054b7a5f4c0e6e9f"
+    },
+    {
+      "path": "coordinate-associations-002.jsonl",
+      "bytes": 2096891,
+      "sha256": "485fe15c90526562842dac01752d997f8c9b01cbb594aa6ee10129332527624a"
+    },
+    {
+      "path": "coordinate-associations-003.jsonl",
+      "bytes": 2095983,
+      "sha256": "1efe3ea578d21d2510ac94b4c2c6dfe02e4754395109697d9cb9ef62b707a91b"
+    },
+    {
+      "path": "coordinate-associations-004.jsonl",
+      "bytes": 2097011,
+      "sha256": "560ba47f3765613dfbe09634fcd983e7c1dcff6acb2624916e66d251b756915e"
+    },
+    {
+      "path": "coordinate-associations-005.jsonl",
+      "bytes": 2096752,
+      "sha256": "3de9438663e11903a724cd43c000530832e3abe625c2eaa42336719a96110e4e"
+    },
+    {
+      "path": "coordinate-associations-006.jsonl",
+      "bytes": 2096238,
+      "sha256": "09afb5334ad1e4dfb93808984b793bc7a8b6b0fdb5fbdde11f82bc5fa038e6f0"
+    },
+    {
+      "path": "coordinate-associations-007.jsonl",
+      "bytes": 2096989,
+      "sha256": "acf35c2805899d283ce670c9cb829bdb9817268007fb8aeb209383754d4c8ee1"
+    },
+    {
+      "path": "coordinate-associations-008.jsonl",
+      "bytes": 2096343,
+      "sha256": "a8d2b29bda7e3d99f541f137cb866891281e4952b19743942cbc617521eb9071"
+    },
+    {
+      "path": "coordinate-associations-009.jsonl",
+      "bytes": 173891,
+      "sha256": "52e7a7e96e5df7667dbbe6fa69945b390fd9a2e48677b372b82933d9ca3958f5"
+    },
+    {
+      "path": "source-labels-000.jsonl",
+      "bytes": 38383,
+      "sha256": "ce675997057ffc726144b738e252c01857f804fbb1ebab6a3793aa65bf81b040"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "state": "literal_icon_label_context_exact_coordinate_semantic_associations_and_split_delta_prepared",
+  "manifest": "catalog/distilled/rico-iconnet/context-001/manifest.json",
+  "validation": "catalog/distillation-audits/rico-iconnet-context-001-20261031.json",
+  "new_source_text_bytes": 13749302,
+  "notice_bytes_reused": 25610,
+  "full_source_screen_rows": 8489,
+  "full_source_element_occurrences": 69722,
+  "selected_original_contexts": 116,
+  "selected_original_elements": 944,
+  "coordinate_association_counts": {
+    "exact_bbox_matched_source_elements": 15798,
+    "semantic_candidate_association_records": 15798,
+    "multiple_semantic_candidate_source_elements": 0,
+    "unique_literal_iconnet_labels": 73
+  },
+  "selected_context_semantic_association_links": 182,
+  "relationship_counts": {
+    "iconnet_touched_shared_id_records": 8489,
+    "new_shared_ids": 112,
+    "prior_shared_ids_updated": 8377,
+    "train_evaluation_overlap_ids": 1766,
+    "validation_test_overlap_ids": 351,
+    "same_iconnet_val_test_conflicts": 0,
+    "existing_uicrit_tasks_with_selected_iconnet_context": 385
+  },
+  "unit_tests_passed": 7,
+  "repeat_collection_new_bytes": 0,
+  "repeat_build": "unchanged_after_source_prior_hash_and_fingerprint_verification",
+  "new_critique_tasks": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "licensed_original_typography_colour_spacing_layout_guidance_prose_distillation",
+    "plan": "intake/discovery/20261031-govuk-guidance-prose-plan.json",
+    "scope": "First verify the official OGL text/attribution/exceptions and exact fixed source list, preserving the four already cached files and receipts. Fetch only remaining small Markdown under one shared collector lock. Produce traceable original prose spans with repo/revision/path/byte-or-Unicode offsets and content hashes, topic/heading context and source-specific applicability. Reuse prepare_distillation TOPICS via a safe literal read if helpful. Preserve conditions and links; distinguish original paragraphs from derived tags. Independently reconstruct every materialized span and validate hashes/repeat behavior before PR/merge/main readback."
+  }
+}
