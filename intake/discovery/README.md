@@ -219,3 +219,7 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [Noto 专用限量入口](20261031-noto-bounded-adapter.json)：四个固定文本 blob 共 59,115 字节，按独立白名单核验后补齐 Noto Serif Display / Noto Sans 的四条引用。旧 16 KiB 采集器与历史构建器未修改；原边界记录保留，未下载字体原文件。
 
 [字体元数据批次 076](../../catalog/distilled/font-knowledge/source-only-batch-076/manifest.json)：Ubuntu，补充 2 条未重复的既有设计字体引用。固定版本元数据、家族专属 Ubuntu Font Licence 1.0、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 077](../../catalog/distilled/font-knowledge/source-only-batch-077/manifest.json)：Baloo Tamma，补充 7 条未重复的既有设计字体引用。删除前固定历史版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数据与相邻 OFL 1.1，因此仅关联七条历史家族引用。没有将其替换为 Baloo Tamma 2，也未确认原设计使用的字体字节或版本。
