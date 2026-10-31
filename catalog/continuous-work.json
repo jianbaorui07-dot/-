@@ -190,7 +190,9 @@
     "design_creativity_controlled_edit_manifests": [
       "catalog/distilled/design-creativity-bench/controlled-edits-001/manifest.json",
       "catalog/distilled/design-creativity-bench/controlled-metric-links-001/manifest.json"
-    ]
+    ],
+    "uicrit_attribution_overlay_manifest": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+    "uicrit_attribution_use_policy": "Apply the current attribution-review overlay before attribution-sensitive use. Source human labels are not independently verified human authorship; explicit LLM-prefix conflicts remain held without relabeling."
   },
   "pull_request_policy": {
     "user_requested": true,

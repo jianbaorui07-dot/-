@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-10-31T11:15:31.114164+00:00",
+  "repo": "google-research-datasets/uicrit",
+  "reviewed_revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "csv_history_commits": [
+    {
+      "sha": "bacebab29cc87f52d1afa3dc1635618ddaddcb45",
+      "message": "add readme and dataset",
+      "parents": []
+    }
+  ],
+  "initial_and_current_csv_git_blob_sha": "a7abf4ff0cb9f3879c01d89b90d2473caba44117",
+  "csv_bytes": 4929452,
+  "issue": {
+    "url": "https://github.com/google-research-datasets/uicrit/issues/1",
+    "title": "Parsing comments and comments_source",
+    "state": "open",
+    "comments": 0,
+    "publisher_correction_mapping_available": false
+  },
+  "reviewed_comments": 11430,
+  "observed_conflicts": {
+    "source_human_label_and_llm_text_prefix": 2171,
+    "source_list_alignment_unresolved_comments": 318
+  },
+  "decision": "Preserve every source label, quarantine explicit conflicts from human-only candidate use, never infer origin from text prefix alone. Earlier 8230 is a source-human-label count, not confirmed human authorship.",
+  "human_source_label_candidates_after_explicit_conflict_filter": 6059,
+  "independent_authorship_verified": false,
+  "raw_material_counters_advanced": false
+}
