@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-10-31T12:52:52.409629+00:00",
+  "manifest": "catalog/distilled/auric-contrast/knowledge-001/manifest.json",
+  "source_version": "1.0.0",
+  "source_data_license": "CC-BY-4.0",
+  "source_receipts": [
+    {
+      "path": "datapackage.json",
+      "url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/datapackage.json",
+      "version": "1.0.0",
+      "bytes": 6106,
+      "sha256": "d99c14207ebca0550d614cfc78e1986d5744db00e6de234dafb860a6fd1beacd"
+    },
+    {
+      "path": "colors.csv",
+      "url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/colors.csv",
+      "version": "1.0.0",
+      "bytes": 8785,
+      "sha256": "103f337060a04008472ff90a1c0b771bcba6fca031cd3e5dc381bc81756a7e7e"
+    },
+    {
+      "path": "contrast-pairs.csv",
+      "url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/contrast-pairs.csv",
+      "version": "1.0.0",
+      "bytes": 1569239,
+      "sha256": "b62bd82983c3730bfa82764cc7150f6009f50fbbc2dd19eb0c9cf9d32fe3181c"
+    }
+  ],
+  "verified_source_metadata_files": 3,
+  "verified_source_metadata_bytes": 1584130,
+  "source_rows_examined": 21904,
+  "materialized_method_context_cases": 650,
+  "source_named_colors": 148,
+  "unique_source_rgb8_values": 139,
+  "unique_ordered_rgb8_pairs": 19321,
+  "source_blank_hue_cells_retained": 13,
+  "prior_color_value_matches": 2,
+  "independent_wcag_verification": {
+    "source_ratios_checked": 21904,
+    "source_verdicts_checked": 65712,
+    "maximum_luminance_error": 4.998861007354805e-07,
+    "maximum_ratio_rounding_error": 4.999020922014097e-05,
+    "comparisons_use_unrounded_ratio": true,
+    "computed_category_counts": {
+      "below_3": 15098,
+      "aaa": 1514,
+      "aa_below_aaa": 1970,
+      "large_only": 3322
+    }
+  },
+  "source_APCA_and_CIEDE2000_formula_independently_verified": false,
+  "scope": "All source CSV rows examined; only 650 predicate-selected context cases plus color/alias indexes materialized. Full raw source CSV is not copied to Git or counted as raw Release archive acceptance.",
+  "verification": "catalog/distillation-audits/auric-contrast-knowledge-001-20261031.json",
+  "tests_passed": 3,
+  "repeat_download_new_bytes": 0,
+  "repeat_output": "byte_identical_after_checksum_and_fingerprint_verification",
+  "source_scripts_or_images_received": 0,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false
+}

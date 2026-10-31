@@ -1,0 +1,92 @@
+{
+  "state": "versioned_colour_measurement_knowledge_and_method_context_prepared",
+  "source_homepage": "https://auricartisan.com/datasets/contrast-pairs/",
+  "source_version": "1.0.0",
+  "sources": [
+    {
+      "path": "datapackage.json",
+      "url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/datapackage.json",
+      "version": "1.0.0",
+      "bytes": 6106,
+      "sha256": "d99c14207ebca0550d614cfc78e1986d5744db00e6de234dafb860a6fd1beacd"
+    },
+    {
+      "path": "colors.csv",
+      "url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/colors.csv",
+      "version": "1.0.0",
+      "bytes": 8785,
+      "sha256": "103f337060a04008472ff90a1c0b771bcba6fca031cd3e5dc381bc81756a7e7e"
+    },
+    {
+      "path": "contrast-pairs.csv",
+      "url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/contrast-pairs.csv",
+      "version": "1.0.0",
+      "bytes": 1569239,
+      "sha256": "b62bd82983c3730bfa82764cc7150f6009f50fbbc2dd19eb0c9cf9d32fe3181c"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "attribution": "Auric Artisan (2026), CSS named color contrast pairs, Version 1.0.0; names/values originate in CSS Color Module Level 4.",
+  "builder_sha256": "4d3d438c26439301ce9d51c7e8db6566d10213357ec43890f1f43021a2dde5e4",
+  "script_sha256": {
+    "distill_auric_contrast.py": "4d3d438c26439301ce9d51c7e8db6566d10213357ec43890f1f43021a2dde5e4",
+    "collect_auric_contrast_metadata.py": "9f514a0cb9c98c5545fe654b143bfd032c6216ac425224f8ab8c7e19d5c0023c"
+  },
+  "prior_color_manifest_sha256": {
+    "catalog/distilled/radix-colors/manifest.json": "b218a9c7bfca1898efd095f2f354afa32e14d5a59bf4515be4a56e298edd20bb",
+    "catalog/distilled/colour-dictionary/metadata-001/manifest.json": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365",
+    "catalog/distilled/colour-website/metadata-001/manifest.json": "845dc5fc2365dffed4d3737ca3c23181b6e39026966564d7bf99860cfcfa4a6a"
+  },
+  "source_color_rows_observed": 148,
+  "unique_source_rgb8_values": 139,
+  "source_ordered_name_pairs_checked": 21904,
+  "unique_ordered_rgb8_pairs_checked": 19321,
+  "materialized_method_context_cases": 650,
+  "color_profiles_with_exact_prior_value_refs": 2,
+  "source_blank_hue_cells_retained": 13,
+  "independent_wcag_verification": {
+    "source_ratios_checked": 21904,
+    "source_verdicts_checked": 65712,
+    "maximum_luminance_error": 4.998861007354805e-07,
+    "maximum_ratio_rounding_error": 4.999020922014097e-05,
+    "comparisons_use_unrounded_ratio": true,
+    "computed_category_counts": {
+      "below_3": 15098,
+      "aaa": 1514,
+      "aa_below_aaa": 1970,
+      "large_only": 3322
+    }
+  },
+  "source_method_context": {
+    "APCA": "APCA-W3 0.0.98G-4g, directed signed Lc; formula not independently recomputed.",
+    "CIEDE2000": "CIELAB D65 without chromatic adaptation, source values; formula not independently recomputed.",
+    "existing_colour_dictionary_Lab": "D50 source context; never merged with D65 Lab measurements."
+  },
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "All 21904 input rows are examined, but only the explicitly selected method-context cases and source color/alias indexes are materialized here; full source CSV remains in ignored metadata cache.",
+    "Exact RGB aliases retain distinct names and directed foreground/background roles. No preference rankings are inferred.",
+    "Source APCA/CIEDE2000 fields are hash-backed and structurally checked, not independently formula-verified; their thresholds are not interchangeable with WCAG.",
+    "Color ratios alone do not establish general accessibility, font suitability, aesthetic quality or human preference. No source scripts or media were fetched/executed."
+  ],
+  "outputs": [
+    {
+      "path": "source-colors.jsonl",
+      "bytes": 95581,
+      "sha256": "06bbbfe8a04d188dea120ef9c326475af443bc84d38e58897b5ac8484b34f649"
+    },
+    {
+      "path": "rgb-aliases.jsonl",
+      "bytes": 36865,
+      "sha256": "8054f85a516a360d7f7d7c36cec6e01e36f3e595f392a1567336168c9da2d6fb"
+    },
+    {
+      "path": "method-comparison-cases.jsonl",
+      "bytes": 704564,
+      "sha256": "29f217fe48c389b8733e141bfd059b17a7b95f5c07d026fe0566e310f1b013a5"
+    }
+  ]
+}
