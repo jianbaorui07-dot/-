@@ -1,0 +1,49 @@
+{
+  "state": "fixed_original_font_role_normalization_and_fallback_metadata_read_verified",
+  "checked_at": "2026-10-31T15:32:06.899065+00:00",
+  "repo": "uswds/uswds-site",
+  "revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "cache": ".collection-work/source-checks/uswds-font-metadata-001",
+  "files": {
+    "_data/tokens/typesetting/family.yml": {
+      "git_blob_sha": "69b3f9039c46deb6aac1991bce8c2b958906f82c",
+      "bytes": 1430,
+      "sha256": "0bb88ee4b95e2ce5d8f2b71653ccb3344935770b615c235f05b09dc6037b7600",
+      "connected_read_and_cached": true
+    },
+    "_data/tokens/typesetting/meta.yml": {
+      "git_blob_sha": "b04b4adf95be0ca06d4bb5e846a2c0b1909baf35",
+      "bytes": 14,
+      "sha256": "9fef1a8025019be71285337274138f2187d16be02003bea5f545a32b9b6b5c29",
+      "connected_read_and_cached": true
+    },
+    "_data/tokens/typesetting/stack.yml": {
+      "git_blob_sha": "da211f03574dd37ef227d14fc8365c8c99efa0b8",
+      "bytes": 449,
+      "sha256": "2dc8f242f301e8c730e56e7b4068adc45e31215f9074d18217412b62e08c7bc1",
+      "connected_read_and_cached": true
+    },
+    "_data/tokens/typesetting/weight.yml": {
+      "git_blob_sha": "6e9584457d5a4556a50afb9de6238d31968197b1",
+      "bytes": 534,
+      "sha256": "b375df6aa7643c62394270888a74ec5ca23de1c8a5bb1fbe31d73a4cea8210a0",
+      "connected_read_and_cached": true
+    }
+  },
+  "connected_small_source_text_bytes_captured_once": 2427,
+  "maximum_new_download_bytes": 0,
+  "data_license": "CC0-1.0",
+  "same_source_candidate": true,
+  "new_source_candidates": 0,
+  "parent_manifest": "catalog/distilled/uswds/type-spacing-001/manifest.json",
+  "source_context": "Original overview guidance references tokens.family.font and tokens.meta.normal in non-executed template examples. These four original token tables supply documented family/type/role defaults, fallback stacks, weight defaults and the source normal value. Numeric values are source configuration, not independently measured font metrics or a claim about original font bytes.",
+  "important_boundaries": [
+    "False defaults stay boolean false, distinct from missing/null/zero or a font name. No default is repaired.",
+    "Family/type/role, weight and fallback relations may be joined only on exact original typed values. Preserve every source row and field, quote style, order, notes/absence and source offsets.",
+    "Do not run Liquid/Jekyll/Sass or derive website output tables from the templates. Snapshot/reference relationships do not prove actual browser rendering, font version/availability, font-licence rights or visual equivalence.",
+    "The documentation-project CC0 grant applies to the original metadata here; no font/logo/third-party assets are downloaded or licensed by implication."
+  ],
+  "next_steps": "Work offline under the same shared intake lock. Verify all four cached source blobs and the frozen parent outputs/scripts. Implement a separate bounded scalar/grouped-list adapter for the reviewed family/name/stack/normal/weight schemas, preserving the frozen first reader and output. Build original metadata samples and exact typed family->stack, type->font, role->type and weight-default relations; retain false defaults and optional stack-name absence. Reuse exact source normalization-condition references and notices, compare any existing family-name references without inferring same font bytes/version, and independently reconstruct all fields/links/offsets before a normal task PR/merge/main readback.",
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false
+}
