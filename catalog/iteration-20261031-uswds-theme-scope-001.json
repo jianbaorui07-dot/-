@@ -1,0 +1,42 @@
+{
+  "state": "documented_theme_scope_overlay_and_conditional_original_guidance_prepared_offline",
+  "checked_at": "2026-10-31T16:53:36.300273+00:00",
+  "manifest": "catalog/distilled/uswds/theme-scope-001/manifest.json",
+  "validation": "catalog/distillation-audits/uswds-theme-scope-001-20261031.json",
+  "counts": {
+    "new_documented_theme_source_scope_relationships": 30,
+    "new_original_guidance_samples": 6,
+    "selected_guidance_occurrences": 6,
+    "literal_topic_hit_records": 6,
+    "theme_rows_with_own_value_and_default_preserved": 1,
+    "theme_references_with_multiple_parent_scope_values": 2,
+    "new_colour_rows": 0,
+    "new_rgb_values": 0,
+    "new_human_preference_votes": 0
+  },
+  "source_text_bytes_reused": 10427,
+  "new_download_bytes_for_theme_build": 0,
+  "separate_next_work_qualification_source_text_bytes": 18335,
+  "derived_payload_bytes_excluding_manifest": 51147,
+  "unit_tests_passed": {
+    "scoped_conflict_ambiguity_false_and_conditional_proportion_context": 4
+  },
+  "repeat_build": "unchanged_after_source_parent_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 91,
+    "merge_sha": "159d10485bc6c51d1fc2150cc37272b39b72e6c1",
+    "all_14_changed_files_read_back_bytes": 857956,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_original_layout_grid_knowledge_and_source_condition_associations",
+    "plan": "intake/discovery/20261031-uswds-layout-grid-plan.json",
+    "scope": "Review original layout/grid guidance and complete source conditions; materialize only selected original prose and source claim associations with exact offsets, headings and version/licence provenance. Keep examples, classes and templates as inert source data. Do not render Liquid/Sass/HTML, download images, infer actual layouts, pixel geometry, designer votes or universal poster rules. Compare exact text hashes against prior USWDS guidance and freeze old outputs. Independently reconstruct the selected text coverage, source references and literal topic index, then hash-only repeat verification and normal PR/main readback."
+  }
+}
