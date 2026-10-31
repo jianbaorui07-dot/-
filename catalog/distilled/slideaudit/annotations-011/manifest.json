@@ -1,0 +1,2157 @@
+{
+  "state": "traceable_slide_deficiency_and_object_context_annotations_prepared",
+  "source_repo": "zhuohaouw/SlideAudit",
+  "source_revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+  "source_plan": "intake/discovery/slideaudit-plans-20261031/batch-011.json",
+  "source_plan_sha256": "4949e43e05d6c07d1a3f14fbb270104317058c4f325b3a159d5fa849c40c267c",
+  "sources": [
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "README.md",
+      "git_blob_sha": "4f253387161f6a91e674a5cabb36dfea022418c7",
+      "bytes": 4703,
+      "sha256": "3ab6fad3b043210a9805f9b276a02272e79b560293514194a3ca350cfac7a0eb"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "LICENSE",
+      "git_blob_sha": "235c1b86a5916ef3bd9454a0ff19de8b3bf5189a",
+      "bytes": 620,
+      "sha256": "29e86c244cf47f773d9a7f6cc47f78bfee4c02c41723c029b9e26bff94ad2bd2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1169.json",
+      "git_blob_sha": "29275f53b2c37a5cdfeb1331af391b9fdcba8484",
+      "bytes": 4189,
+      "sha256": "ee2b9714f6d505c1e5cfaf4108eaa4bd7bdfaf53d448a715cbf54937f012fad1"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1169.json",
+      "git_blob_sha": "caeac3921425e6b49f8de35108933f967088a6f6",
+      "bytes": 3016,
+      "sha256": "9f9bebb6a83bb5f351343c6d6990f8c8adce783f6c2864be8f6bf478c5888d8a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1170.json",
+      "git_blob_sha": "78b5120c3aeb67555b371c3ebdfd5d7ba81fc014",
+      "bytes": 3925,
+      "sha256": "9ccb9cb9e5a2b0e7944b1cc07ff2a3d119a6ba6c48ca52bce8c99d11a0c7a0a4"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1170.json",
+      "git_blob_sha": "3931448d8681814f88468abbc0b7d474154da8c5",
+      "bytes": 978,
+      "sha256": "f5f448b555397e85958ca89e9ca9de7e49fd525e345083df3dbf96d2fd36840d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1171.json",
+      "git_blob_sha": "2b81c76cc820313fb19f0399c91e9183431e8b45",
+      "bytes": 4216,
+      "sha256": "472576a6eb470b4548504389b9c6d814668d36854bbcfa7a96d454d880372511"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1171.json",
+      "git_blob_sha": "6930b0133599281b32b5974ff6a5663855c927f4",
+      "bytes": 1569,
+      "sha256": "ef8f7b26dd793cb424602340854d1f423c8acf440760dfcf3b240dcb3418fc2a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1172.json",
+      "git_blob_sha": "d04019eb595b1d8c0904bb20c95fe1302b02bf6e",
+      "bytes": 3927,
+      "sha256": "26a34a15396615e449d6923c253889edf282a3fbaf5fcf2661689741f0756509"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1172.json",
+      "git_blob_sha": "a473d7a4df31e36c48f7f42900b26d5375a9d0fe",
+      "bytes": 1059,
+      "sha256": "2528de1cbb73923a40a9992536d477d226535856b9bd18dcab21ad0db1ceaf02"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1173.json",
+      "git_blob_sha": "173899042cc2b8b0012d39c48238e10bfe05bdb3",
+      "bytes": 3929,
+      "sha256": "e97461e090f62da8cc3610e331302cf518cb6f61d8d3ab4815217ad65f8591c4"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1173.json",
+      "git_blob_sha": "f554a9d951e240a4ad5b227b9f830da800e9a288",
+      "bytes": 3023,
+      "sha256": "46117442d38f3bedfcf878297e9a890d54036727d4e89ee4b10e7404a4ee8c1f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1174.json",
+      "git_blob_sha": "300eab96a86d88d086948be4569386818c2d57c3",
+      "bytes": 4766,
+      "sha256": "d9738b55a0b3b1e5ae1fcf43b1b55580a51a36086a21c763685d80c54e1d16d9"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1174.json",
+      "git_blob_sha": "808537e6247bdf50d1d216cb341cef3426b21153",
+      "bytes": 4715,
+      "sha256": "67cc5081c6fd250f75bf5d22062f95c0c91853a4d85ad50ea4b0fa89af508ea2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1175.json",
+      "git_blob_sha": "8f74e4c1ec5fc508f1904d977eab22eb961e1084",
+      "bytes": 3928,
+      "sha256": "0dc0ad55e2e0dfc38b06be7adad70b8002da7df2c9673d22f685a0736b9ed84c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1175.json",
+      "git_blob_sha": "03936bf4c1bf51403d14bc3210b7bd62ace00cd8",
+      "bytes": 1364,
+      "sha256": "79919148511bd8d5635a4559695fb7c9375fb0c3618c2beb2e006b025259dd99"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1176.json",
+      "git_blob_sha": "6ee101e6f67bbb8bfa4ac28ccc27d3e397de9514",
+      "bytes": 3928,
+      "sha256": "79f0dfe0521a5d272b8a0bb2d9b7c84ee353363eebbcfc8ed7c9c5e57fa1142b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1176.json",
+      "git_blob_sha": "e77b28db4ae1c86fd9c98a76a4e3f32cd59211da",
+      "bytes": 1464,
+      "sha256": "f25a997d7c22fb82acef8d395fb3d0a39ead4cec90b4455ddc459059a7be5999"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1177.json",
+      "git_blob_sha": "27744f8587f678d07d9c849866d8aa64e393feca",
+      "bytes": 3926,
+      "sha256": "b24bbd3235bca9038626c2fca2df240f93e6a43cedf5f0350552b46f05ceeb95"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1177.json",
+      "git_blob_sha": "1b930667dcd8ab4e9ef364a52ca8663b34f8f409",
+      "bytes": 1433,
+      "sha256": "01a7362bb317ad09a0bda6db9e31858701b74c1d724d109b68151f04dbc1434b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1178.json",
+      "git_blob_sha": "b765c1a6ed0fa969e7a9c0c7eb8c86197a62128b",
+      "bytes": 4099,
+      "sha256": "4202f5cf2c4170f5d5f158871662d95a6d28fcd369199a022c82a01495bbf1f6"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1178.json",
+      "git_blob_sha": "6130095b7cced74b9c42001246e3007f03bb35f6",
+      "bytes": 1325,
+      "sha256": "bda55162cbc797973753d0df2430cf207e2b730eecc317383099fc40b7dd0a92"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1179.json",
+      "git_blob_sha": "7497846e6c7ff8418d5a77dd397b101e9847fa3b",
+      "bytes": 5032,
+      "sha256": "2733078fcdbd87bfc0617f0f762ebb3123111e81da7f5df19af08ae47e58e911"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1179.json",
+      "git_blob_sha": "6cc6d8c3c446eb2d9e5f639e73d60cf136072b73",
+      "bytes": 879,
+      "sha256": "ca975b78897a90c1da19779dfd01112beeb3f91f965aa5684c9a9a97ff53c248"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1180.json",
+      "git_blob_sha": "261b4a4c23546092d705e47c3eca4556a00026ea",
+      "bytes": 3925,
+      "sha256": "4df3311dde9a7c33891d9777eb68539ac32988bd16159f97c9bf3a793d42ce78"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1180.json",
+      "git_blob_sha": "1aed0ff4bc5ad669539656ef4ed103ad33aa2588",
+      "bytes": 3647,
+      "sha256": "b4da00f38da39165f2a23ef57e2c90f4d1a95f9653e8a4bcd72b30841ca98a45"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1181.json",
+      "git_blob_sha": "10be6fe9cca3e174cae1a2f8b6050de1380695a8",
+      "bytes": 3930,
+      "sha256": "46d9487598e939d2aa3c6e494629e8a2520d4b84b07ef60d039d5d9e27452c15"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1181.json",
+      "git_blob_sha": "2897c897073af7a5c088eadf3c8d9214efdccead",
+      "bytes": 1456,
+      "sha256": "1c17b63b4226ee40c42dba0b5ba98a08164e4eaa3233fff80dcb7840c4da6acb"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1182.json",
+      "git_blob_sha": "5f1dff08385a457bc639f332cd33fc37197ce6c4",
+      "bytes": 3930,
+      "sha256": "b389edbc8ad655f610eed6f8b5ae5787a4327392868ffddd38e29fd8e3408d8d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1182.json",
+      "git_blob_sha": "3a40b1801223e2206a0abfc88cb77a39e4b7dfcf",
+      "bytes": 1366,
+      "sha256": "0591fc9b03d9f354012d9a8f660b1d48aacdcfcb908b2f5e57105bef98bce079"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1183.json",
+      "git_blob_sha": "6068f915b72d1be3e4a4b11237c6306e207f39d7",
+      "bytes": 3926,
+      "sha256": "fd837fa80e1abe456427e607a0763be5f24a03663431cd540ad109227a462f97"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1183.json",
+      "git_blob_sha": "191fc3ade8d7b698b99046d6b34de166f3c21ea2",
+      "bytes": 2685,
+      "sha256": "e316a6eb5db733bf13991b98c0167c9a3458f2962982c353c6d7fc69f1058aae"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1184.json",
+      "git_blob_sha": "a8b716f41dfeae618589a2da156d23604a79cbc5",
+      "bytes": 3929,
+      "sha256": "1e75c3f326d96c3d27c98ec1b16ff305ea3e7886f7aec4a3b1492131343389a3"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1184.json",
+      "git_blob_sha": "69fe2512dade9dd82ead53706c089eced0968a90",
+      "bytes": 1245,
+      "sha256": "4c5701d5f77f0f8005a1a6fff09012311e7cff45333679ddc7f92f8bee472a6b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1185.json",
+      "git_blob_sha": "395e074afb534d6f8fb6106d092f362831b74234",
+      "bytes": 3927,
+      "sha256": "01a68950382cea8862596cfbe2033794a85e0c1511afa87ec60e0006f695125b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1185.json",
+      "git_blob_sha": "135b3a051e37b6b41da0c594fa9ad05daa2e4b74",
+      "bytes": 4554,
+      "sha256": "4f0b89a54146d84d531ec44a7f51542bb3b8fd390e2fcdd2d6616768e9fa344e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1186.json",
+      "git_blob_sha": "427278f2bc54b62092928b6c3e80f22b6e6d2017",
+      "bytes": 3925,
+      "sha256": "7fe271b2bf4c124091e4899ad7eca26a24bdd0c13b9ea59c160059d5ceaa5808"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1186.json",
+      "git_blob_sha": "bb91be8ca1b505825e5822b0b6518b61506547e7",
+      "bytes": 1056,
+      "sha256": "42fc1a2434da6740d292c9ccbb732f00dc56d994c493f0e8e77344bc1ac898aa"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1187.json",
+      "git_blob_sha": "4a1915f7b4b28d459cd9f194ddbf430ac45411c4",
+      "bytes": 3926,
+      "sha256": "dc64da4e9e236594f5d2e8ba192d90498173e44bead1c392669ae813e6939e6a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1187.json",
+      "git_blob_sha": "c1f62233033ac29269c8ceabe2073edf815cefe3",
+      "bytes": 3646,
+      "sha256": "e28f4c81a4fe3ff9a08729b6c1accebf80e71f2cb60255d92e07f7e29414b416"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1188.json",
+      "git_blob_sha": "4d514daddeeb7394a7bcbd701ef35e3c8e306565",
+      "bytes": 3926,
+      "sha256": "11a2f941b19a32a8fc569a0ab4e47319eed84826a00b39e938ac57d48b6f23ed"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1188.json",
+      "git_blob_sha": "c45981d817938ae1cac3c5377e63607e9cf7ea57",
+      "bytes": 1417,
+      "sha256": "998e16bc955b9b46b5fefe1bdf3a924402637407a77471f8887a406fcfeadc99"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1189.json",
+      "git_blob_sha": "1ae51d47abb166c63a2bef0b382f800fade024b0",
+      "bytes": 3929,
+      "sha256": "9920e4723e7a9acb81095378b672fcf44e92398f48aaf3fae36940e6f079ff7f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1189.json",
+      "git_blob_sha": "ebde77582fc1799d6bca3c491a78ed5cb22ea2ec",
+      "bytes": 6421,
+      "sha256": "c3305772b98225565f42a30e00160a95b02633a9155d9f556a11d4061d195c98"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1190.json",
+      "git_blob_sha": "89180c1bcc4ec6ed8b86d87bf7936d93830d35a4",
+      "bytes": 3927,
+      "sha256": "5daf24cc6aeb6bd18a3aaa505bb0b49c2c5c4b4657c34a9b9e8fbd1bde0b8b1c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1190.json",
+      "git_blob_sha": "c047d04fd2d4b0a3a8598a9ac19b61e95cd90750",
+      "bytes": 1521,
+      "sha256": "13b11857b42916d1ef17ceddbd0643f25a2fd424f5a1a7418af9bcb444067711"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1191.json",
+      "git_blob_sha": "4ccc701c0707ca8a49b3df0b9b929349e6f2c60c",
+      "bytes": 3927,
+      "sha256": "481cf00a91e9423ea0a3d9f1b6d84abe660d1ec3d07b80088d8b84bf9af1dc7e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1191.json",
+      "git_blob_sha": "01ff9c4a1bbf4b4dd66ca70e95e23315e66d002d",
+      "bytes": 1673,
+      "sha256": "0dc47cb7eec9a8d17d02af2746984faaa582d40817815d7cbdbb9d2690a9fbe7"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1192.json",
+      "git_blob_sha": "1060016ea20809b8dab0eabc882f59f0cffa6706",
+      "bytes": 4101,
+      "sha256": "a23b482d9f64edd797d7da9e443bacec004cb4646b19c1c2e536c6f4b9540132"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1192.json",
+      "git_blob_sha": "88ca3a1babf238a14c9409336f61fc9b01764e41",
+      "bytes": 1669,
+      "sha256": "2f34838d59f4f07bb7ec6089c5c66f31d08c2d880e2ab733f55f00f5d2dc8b8a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1193.json",
+      "git_blob_sha": "f00e8242e10858210a18eb3a316060cb34283508",
+      "bytes": 4574,
+      "sha256": "2c5460a473f51f9c13b503aa4a43308ae35cb8fd1d4634f6b908b21e2b5e69ab"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1193.json",
+      "git_blob_sha": "75258fe2d5f76c8fcd135d4e09ec3fbbf50535f0",
+      "bytes": 11532,
+      "sha256": "345d9200d09912d96502329dfc05d439cb672991c8e5f8969ed88a8ed2e5e20b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1194.json",
+      "git_blob_sha": "d75f35bbf143d2ac26276c50decd6c7912c8a154",
+      "bytes": 3933,
+      "sha256": "ac4010f10507a848e3a0b41edd1ffbfbb0aa4707812652c95d46e1e97e430e22"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1194.json",
+      "git_blob_sha": "d6216d493ef991e911c04c039c2b5fdc688af8f2",
+      "bytes": 1730,
+      "sha256": "1ded02fefe8dc9ae53c12be4de073516781248d1cf6ca7558863aca75ba969b7"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1195.json",
+      "git_blob_sha": "703dc28473fc44ad8e4cccbf6db672f65e3ee61e",
+      "bytes": 3929,
+      "sha256": "0bc4ce804dabf7d5791f44588181b7272bce5d8e6d5c759e3ff360f7421246a5"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1195.json",
+      "git_blob_sha": "0c2ce7209d272a4a9a66b4b9348dbd364a1fc1f8",
+      "bytes": 3080,
+      "sha256": "7dfcee05b0166146600d3d9521dfaaefef1757294186ee8574fca15065aa9dab"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1196.json",
+      "git_blob_sha": "97d823def56cbc1b15a82bf26a677dfbad5b79af",
+      "bytes": 3927,
+      "sha256": "88fedc8810ef9621a24c4784f0e961788e84bc868bb7ce58bb2795d0859f6a38"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1196.json",
+      "git_blob_sha": "3639fa0d7c1cf8b654a4e266fb20a560c8b1f4a4",
+      "bytes": 1369,
+      "sha256": "6cccae1787619856761ec83728743c879413ff3d9f84de9bb82f82dc3cb3bd0a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1197.json",
+      "git_blob_sha": "e37f0186e8b0cb39cba902c1aab4fc64897a7e33",
+      "bytes": 4215,
+      "sha256": "7fde93ab02622d369f2617eba4dd865bd73f1c7f54861bddb830e969e062ea4f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1197.json",
+      "git_blob_sha": "fc2ac5cde7d79b4839f7f7cfb55e6b8eff8cc937",
+      "bytes": 1445,
+      "sha256": "e8516139226a8ea3a4637674b61ac982a4a4130b7aff2a04c7c75fa5141b28ef"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1198.json",
+      "git_blob_sha": "99e3ec313d0f16dec3d17abe1954f7e59178b65c",
+      "bytes": 4180,
+      "sha256": "a213c4e598dc86585ac93d023dc6209e6e277f170191e3722a07cabba300f453"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1198.json",
+      "git_blob_sha": "defe14192c1446b02ceed34e19252f5139a2f226",
+      "bytes": 1895,
+      "sha256": "4ca17cdb29b61008ebb47e2ceae4ed93be6a16c644bdbcec1afec884413ef279"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1199.json",
+      "git_blob_sha": "9ea4ec12421de91318f4b53cba5228950f388d2b",
+      "bytes": 4579,
+      "sha256": "24c095c29e1ce6921fbcf492634078b0ba8c5c95c0ada1091ded21f6926d6a32"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1199.json",
+      "git_blob_sha": "631ec865db55fb6fd029df3e75f6703b8f8e2d52",
+      "bytes": 1802,
+      "sha256": "4375b2491f5d327960a7d3a02ac1588996c25c53bdbc7c53096dae6437aa060e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1200.json",
+      "git_blob_sha": "4d88360373a41132d0b0a610850f919a17283aa7",
+      "bytes": 3925,
+      "sha256": "5dfaaf6379505fa205d739aafc792086eabd620036332f88da4a9f0d8b0b1ed2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1200.json",
+      "git_blob_sha": "e737050d1b9d126614d611a72918b0b3b9c4772c",
+      "bytes": 3016,
+      "sha256": "74c548559b4d3bfaadb739c006cf77d2733863bc80d69bc50064b52e3a28c7e2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1201.json",
+      "git_blob_sha": "9f45c95f7d75a2a66d8eec6a2e4f45b96fe975f0",
+      "bytes": 3927,
+      "sha256": "ddedb0f9d4602c7032c8d08a8e494c8ce4281e69cdab0e0e7c771924236bca18"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1201.json",
+      "git_blob_sha": "4fdfbdb99dc39fe3716a93ab8c7279d3abbd6aed",
+      "bytes": 1304,
+      "sha256": "a3b53908fc5553f722db22e534cfc38e4baae63ec95b6075173fde853850e112"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1202.json",
+      "git_blob_sha": "b672e2e2619150b6e90235adad8d12ffd332f365",
+      "bytes": 3872,
+      "sha256": "bdda665130b0291b2468496cbb877474595fd6de142504b00fde407daf570e05"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1202.json",
+      "git_blob_sha": "6d3224d1ecb6fabce1eef8d586fe03dc44ebb0b5",
+      "bytes": 954,
+      "sha256": "e6120b317981109c5a1aa1d4d21e173189aa323791a55f9bb4f2c5dd68dbcb51"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1203.json",
+      "git_blob_sha": "2a9c28fdcdd2514720b188b68b65126dd4f2858e",
+      "bytes": 3929,
+      "sha256": "81c1f9779ff9a0b27cf179fd8db1b2954e6259cbf793718aa5b7bf2906c29f66"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1203.json",
+      "git_blob_sha": "5c6d14e9de755a93537e4350141873abdefa47b2",
+      "bytes": 1878,
+      "sha256": "143692362c27dd96ac20b00e5932c6fbf1dd7f6f339f22d402f4ac3f90fc64a3"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1204.json",
+      "git_blob_sha": "958e0d89838df62e2f300f39fc1511cf75cc9d34",
+      "bytes": 3927,
+      "sha256": "2454171156a8fec6bd6eeeb6aa5bc8aa8da42438c258a6db5d1898ef93593ee6"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1204.json",
+      "git_blob_sha": "4f226db40a3b130ddd123034f6e0081ee70df3e5",
+      "bytes": 2078,
+      "sha256": "53049fb7a807bdacd984762faa01e7744c727d497593d14b2a18d89b59a8441b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1205.json",
+      "git_blob_sha": "6c5ae49a94562e71f97931c7cbcae6f3a4e0f505",
+      "bytes": 3927,
+      "sha256": "4e63b6cf45a7c7d3cbd0e90118d0770a38e54b2cf8d1a493d68dedbc9e77ba6b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1205.json",
+      "git_blob_sha": "638e29cc3ac5a6c8ab639e9de7489c89fe3d9977",
+      "bytes": 378,
+      "sha256": "a227a413b72c77ffb2790eddf0a2800691297c18f8109c39c115145644ae6d82"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1206.json",
+      "git_blob_sha": "38c3118a0b26c3ceeddf00875500ee01442d3885",
+      "bytes": 3926,
+      "sha256": "86d8e572fcc562aab529e3d094b3032dbd372472f17b8ad332416548e39c7e2f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1206.json",
+      "git_blob_sha": "7ed2baa9635ca6d9d4ee47aa0f041454ad29495c",
+      "bytes": 1326,
+      "sha256": "7bea8178fff6bdfdf58522dda57e88c2b73cc20abcadf8d952f999736d66cd56"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1207.json",
+      "git_blob_sha": "caf29ab10f877fa23c872d3e75d2a235ab7d7850",
+      "bytes": 3929,
+      "sha256": "fae10034293b0aa1061f9d8fa4ff8ffc21ce37bb8f43ca23d1534c4835069c11"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1207.json",
+      "git_blob_sha": "5e8c746d04b2e7929c215dcc2cef195facaeacb5",
+      "bytes": 760,
+      "sha256": "52f05b7a93e9002dd3d38244996246199ca41f7739154714ec9fe7fe5d3fe832"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1208.json",
+      "git_blob_sha": "3b051d963ec32bde18c66bb907896fa0f5a62af2",
+      "bytes": 3926,
+      "sha256": "887f5dd821258dc6f1da097a73d24a9bb40b3e59ff1cbe24cd71fbfef55156d5"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1208.json",
+      "git_blob_sha": "57636766c9f6978589cd94f5c1eac80cc76cd20f",
+      "bytes": 1619,
+      "sha256": "31bd9fb9d924806dec99e97aa93a67671834d776c9f969dc824058e1f5dcd53f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1209.json",
+      "git_blob_sha": "bdb805ffd9a1029f5d56bfaf248b3ec0a020c4e9",
+      "bytes": 3930,
+      "sha256": "5fedf49b1437eb14681d51357e0ad9f3b8df1e4c5d11b60b2a31e30df688369f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1209.json",
+      "git_blob_sha": "9cc8861b05c7337a2956c96d245e8967029e1320",
+      "bytes": 2747,
+      "sha256": "81222a64ed840cb9ef13bc5d329a2aacf660d0638d552d3389506f4967dfbe7e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1210.json",
+      "git_blob_sha": "c73888bf2e193cf8ba5e79d50f8638ac98f4de61",
+      "bytes": 3926,
+      "sha256": "b4403fa11f6c868e43ed4947ca1ba7a1c4d0d59f4ebec3886475d681091bd392"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1210.json",
+      "git_blob_sha": "c30f4417a4d1be2591fc5260e51160ccc0e0944e",
+      "bytes": 1417,
+      "sha256": "b08a2dde854960c3c6b0938f7ee7a5b9b3b3818d7e14e88a07559c611ae1ea4d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1211.json",
+      "git_blob_sha": "d064d38aa5e0f2408e62c4971a569776da47f262",
+      "bytes": 3928,
+      "sha256": "81c1e35d7a5ab5eb9cc0c90a3d34e01366761645f1bf8db188a33fc0d71e5130"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1211.json",
+      "git_blob_sha": "1f07120d06a268722727a331a596d3a97c9119e6",
+      "bytes": 1647,
+      "sha256": "1ba57ddcb8c692f488343278285323283083942d7093c9e9fd2792222a26ff38"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1212.json",
+      "git_blob_sha": "27a00abce20a24b076fd47fb4aec7aa232d692e1",
+      "bytes": 4267,
+      "sha256": "f27fed1f7abe2832159928989e784d897d44a84bdd688aa114fb600e3c219eda"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1212.json",
+      "git_blob_sha": "00caad276c500d62129b023ea042a7ce0a4a828b",
+      "bytes": 1646,
+      "sha256": "840739e0ba5119b1f8e8872169332aa34b158a66d9edf487b3224e21761c852d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1213.json",
+      "git_blob_sha": "53379d626f4f6f0d8d97d4f4de644f8a89de05bc",
+      "bytes": 3926,
+      "sha256": "f98a2f9e31eb1dbce05428632122d50762268a0d4614ffea549315521a892798"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1213.json",
+      "git_blob_sha": "c6f4e9b240fd71e00649405019f4e2a0d125867a",
+      "bytes": 957,
+      "sha256": "914b2960029d5d109759c079be773ba7b0985cd455b4a844105622a03c747ed0"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1214.json",
+      "git_blob_sha": "86fd8192455ca582e0f6f08f15c81e4a76d9a782",
+      "bytes": 4100,
+      "sha256": "de2329696c4171c78387d8aaef081ecb400f8a6795a85f0b33167294b30cda99"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1214.json",
+      "git_blob_sha": "85ca905960780d0906be935990d097f67c9a869a",
+      "bytes": 1533,
+      "sha256": "19bd444ec442295c7ef615251992593235ff3a4a6a17fcb8b01dc2723b5e3cc1"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1215.json",
+      "git_blob_sha": "f029f3b1602a3af21b9d14c0642db5077fe225f8",
+      "bytes": 3926,
+      "sha256": "3aa935fb8fc4e5f651b32de0159b4651518e755dbed31f3fc31cde7599af6fd9"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1215.json",
+      "git_blob_sha": "7dfa38f72fbd8304590bcb964d730250aae605e1",
+      "bytes": 1528,
+      "sha256": "9ea11793b61c535e1242012de7b901902fe37a1c37821a56c248bf7308f2e8bc"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1216.json",
+      "git_blob_sha": "ba1f0807cd497092bd9b6f3303ce919d5bfb3e92",
+      "bytes": 3900,
+      "sha256": "0e9db9f3d341d21b9b566b5320f5f69881f25e0daa39dbba90eb9624b53266b5"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1216.json",
+      "git_blob_sha": "521721eacaca5e6c2354afe142327e0b565bc283",
+      "bytes": 1682,
+      "sha256": "5a555704cd9209e47e362a85309758ef653d3554a47cfd51c95453b2f2fa9d48"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1217.json",
+      "git_blob_sha": "b5ec4b19ddd48c0683a8af8af9f23a4be777c762",
+      "bytes": 4272,
+      "sha256": "2521fbc65bfd6c6a1b8157f47309e097d2f4f9e686f0b6523c467fc6dd97d558"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1217.json",
+      "git_blob_sha": "ccfebd99a512b1339f10df0b183326fcc23f087d",
+      "bytes": 5505,
+      "sha256": "8edf208ca0cfbf43beb6d1641c0c199c87b8095de14d25d8cb8bae97fed824a0"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1218.json",
+      "git_blob_sha": "fbd1eb3226a56bce65b1e9891667b3e69dd23cf7",
+      "bytes": 4099,
+      "sha256": "cd2c91f1512b98ff7b124c2ee539ce10cf6510cfc8a150c318d5b4d843b08c76"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1218.json",
+      "git_blob_sha": "8db1d124d010bfd6cee71087e283ba556cebb7fc",
+      "bytes": 2274,
+      "sha256": "53b85c04048b14f3a436ab33e90f3466819b811c71cf8188ada83341d15318ac"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1219.json",
+      "git_blob_sha": "243e21cbc5276a000f12a47910edab473a607397",
+      "bytes": 3929,
+      "sha256": "c5037698f4df3487c0be9c3c03a03edaa810809fae5019ed3676b5a7cd00a23f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1219.json",
+      "git_blob_sha": "140328a109cbefb0607dc5845f273e47da065cb3",
+      "bytes": 1253,
+      "sha256": "4802aab7294b254caae77a9f02277a3aefaddd7747d52ae9e4b908e4d73545c4"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1220.json",
+      "git_blob_sha": "08ee54e05de248d0b38c985e5d1c07de766fcb3c",
+      "bytes": 3926,
+      "sha256": "44cbb84e143eed3f4e927483557ba4e9c8acdbd349d38cf0583cf052dac1a2ca"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1220.json",
+      "git_blob_sha": "81a2b3196496aa2b6e9d21b857df750661d88d09",
+      "bytes": 1337,
+      "sha256": "b9a12f4eb66a1937f94499cc0f31c4b06b3a0f6f416e41b2e48762e0b95ab802"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1221.json",
+      "git_blob_sha": "41ff0aa22d9be06dd3eeed1a4e5fde0a517472eb",
+      "bytes": 3926,
+      "sha256": "2618cddaf5529156d17c2513f729ab9fe5ff92ad9fc7b4505cd9deb6a9ed366e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1221.json",
+      "git_blob_sha": "f02ac583d2b07663d95d23f4db3649956f04c7df",
+      "bytes": 2390,
+      "sha256": "7ad387932c786379ec2aee8e1e2c98020d40d362ae1ceebf4637d78c28a26821"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1222.json",
+      "git_blob_sha": "cc3b96de7cabb656965ac92f8a930b6d8b9782d8",
+      "bytes": 4099,
+      "sha256": "ea3c961b9ceef2f26effb1175cc1be8d8a38bd039ef489c2b73a607ec7756d1c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1222.json",
+      "git_blob_sha": "fa44a9dcbe322993a7b05df177cc8a59a014e6fe",
+      "bytes": 1256,
+      "sha256": "5c231f744d79441d0b6d76374866daa004423955b3b1dcd88ede078d4ca5cdf7"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1223.json",
+      "git_blob_sha": "6e437d666e3e414c111e339b17b56bf187a53ec5",
+      "bytes": 4263,
+      "sha256": "212bc4fe6971aaa9e666916f82aaeb73b12f0c07edca8d7b1945f9e27a4f14cc"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1223.json",
+      "git_blob_sha": "ce18b67b958109d77d70eef10f68a8abc7c522aa",
+      "bytes": 1465,
+      "sha256": "370be684f233aca2a3bb001b148025fb0cd959199c606ea7de2274cb36b251ed"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1224.json",
+      "git_blob_sha": "745de3fe068d7fd02e5c8509331e3b038c3048b3",
+      "bytes": 4269,
+      "sha256": "dae408f74a1c03e0c44f969b0e14896e06c6a4c7003f02b51d956e13b7d6d8cf"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1224.json",
+      "git_blob_sha": "e36573ca8d5a68e289d0e2140df0441e8e4ebac1",
+      "bytes": 1490,
+      "sha256": "fc4d51e8376eed5bc630eac6b2274bc59f0d86b8330b1749d74e17ecb3e3c7d9"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1225.json",
+      "git_blob_sha": "40d3504e1600cede20f7b689cb2225ce6ba9ed4d",
+      "bytes": 4098,
+      "sha256": "e71e936f793e000434d6b69697f74ccff61afa1c893c326a786d10171e938883"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1225.json",
+      "git_blob_sha": "eabe863849b69d9bb3d4af728c34e68cd97c5004",
+      "bytes": 2236,
+      "sha256": "b5cf50a5db864ed7ed7494ad79ed71a4ea8984d623c0261c99e3f293733cade3"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1226.json",
+      "git_blob_sha": "284775edcaf2fe67601bf5a6b497b9b738399d4a",
+      "bytes": 3931,
+      "sha256": "b357914dbe71d2a291ff255107a3f0caf258f7103195c587c14e1cf43bb77796"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1226.json",
+      "git_blob_sha": "1a3a4b875e127477f067ce2484b87250980a7a88",
+      "bytes": 1257,
+      "sha256": "ec86acdcdc45896a1f151ab67dc3390b51da9c741311957df13ec6368169f90e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1227.json",
+      "git_blob_sha": "57ad17896effeb0ad760dde1d660f127d4188af4",
+      "bytes": 3926,
+      "sha256": "23a38ba89970b64588bd5b01814ae84ff52fc65569e04f59da29d244b0cd0c0f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1227.json",
+      "git_blob_sha": "98a7ceae55e5124b5342b9512c5d06ef80d65353",
+      "bytes": 2303,
+      "sha256": "048cfdba34a418df8c901dafb781da8e0e1ba458fa56c8fce98e4cd1f782c3ab"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1228.json",
+      "git_blob_sha": "c21278a0607cc73bc30ccea3d371f1be983eb384",
+      "bytes": 3927,
+      "sha256": "da4f54602979284ccf6253e77213824942971540da7438b199fdcf0e02a32b75"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1228.json",
+      "git_blob_sha": "a3e346a324b0013e7ba973a2b46e21000c487e32",
+      "bytes": 1302,
+      "sha256": "657cc400840ff9bf37cc0fba46e7d31ff9d01255cc6463aecd6759f349b62fac"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1229.json",
+      "git_blob_sha": "c8c690dad62bb16c3112850000bf4af4f9cc14cb",
+      "bytes": 4270,
+      "sha256": "309a36c2bf3af7a3b71dc06487500d0226c8825d6ef6e151898001bead2ae9bb"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1229.json",
+      "git_blob_sha": "77aa12b87af2bae754651cc30d4a3511656a488b",
+      "bytes": 3503,
+      "sha256": "c66626e412fb35a074bafc0c2ebe0960d35dca2d429265b51baa2fa7e77e97cd"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1230.json",
+      "git_blob_sha": "6e430577eaf3def719d3ec95866f550f373b058c",
+      "bytes": 4099,
+      "sha256": "7206a8dfb9512ff6f6bc93215a1e3730da7d4c4e50ca562d0fb5d98ab6cbb1dd"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1230.json",
+      "git_blob_sha": "42f42b3a27c937b06a2b61c33489d1c5e99496ab",
+      "bytes": 816,
+      "sha256": "8ccde6a2cba25ed5321c302cc7a2e6c75dda74b4bacf8d41a338b6b8efb68179"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1231.json",
+      "git_blob_sha": "c05bdeb170d090c4242b55a600138de0726929f8",
+      "bytes": 3930,
+      "sha256": "efaef93b6a86ede591e391337820fbeb75045db731f24691e4d5b854537b70fa"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1231.json",
+      "git_blob_sha": "6c8fc8d5a2744d9c2d8130c430ffbf18d716d8be",
+      "bytes": 1545,
+      "sha256": "2b0d28fcdf8e080dd1a9e78e05673b9acb8b1aafe41b8a1b36aff0038f32a05c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1232.json",
+      "git_blob_sha": "42adc6162b7863edb65cb4b87a638ed1cc687b1f",
+      "bytes": 4099,
+      "sha256": "56709c92dd0b4eb6114654d8d9112a8003de13574e87acd173783f9d041961de"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1232.json",
+      "git_blob_sha": "0984ef24c4cf094fbfa2bcc6428259b1c2fd3d32",
+      "bytes": 1613,
+      "sha256": "ccc68cd2594380b91eecd8ccf4f6c3c5bee129007e8eb98e3cbb722b70ddc817"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1233.json",
+      "git_blob_sha": "11d86347b97599b22dd2b46ed4c65fe27f54c297",
+      "bytes": 4103,
+      "sha256": "59747ce558724514ab781692bd6def490f11e859cc98b5b7be25ab52ec3139c8"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1233.json",
+      "git_blob_sha": "36759707cab9dab41016ba6219d57351b8a7705e",
+      "bytes": 809,
+      "sha256": "e86e4b6fd3cfe977b8fc54e2a64a664e66639982fe1a27eda7c54d6b49e25cd0"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1234.json",
+      "git_blob_sha": "a98a275f96147c8df8f8f8f3be9b84c29ee97052",
+      "bytes": 3929,
+      "sha256": "fd27d37060e99de35be63ed0a5c03578c4b84fbaa91e60404a3a1f899f08a7e1"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1234.json",
+      "git_blob_sha": "6127eadf05735f26632e6399737b14a99141e1d9",
+      "bytes": 1533,
+      "sha256": "648107969dfeb8b2e9c335362b2749e66916b2f0b68ef9224bb0d9d8fcd36731"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1235.json",
+      "git_blob_sha": "e5a72a9a6e3acf7bc960405ec82cf5a227dad36f",
+      "bytes": 3933,
+      "sha256": "ba4269e6f9074300d11721c0a75c8953d3bc4b88a3ec95e4e43537d4c0974933"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1235.json",
+      "git_blob_sha": "ba122de2ba3a868cc54847c98f698f7d94b040ab",
+      "bytes": 7613,
+      "sha256": "2b56f010e15207844ff99475ada648e5af1ccc09eb2b86ed01a87bcf9605eb26"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1236.json",
+      "git_blob_sha": "19c1b85c12ebc1b4ea7e1f2130e534d5fb3faded",
+      "bytes": 3926,
+      "sha256": "81259d0f3629d43b1705657513a552837a5f3643458e5ab4458ba891c7ac9f73"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1236.json",
+      "git_blob_sha": "86c81d0dcbbfc64feb889fd96e2131fc08756fba",
+      "bytes": 1456,
+      "sha256": "6523412cb907d3e6fd1e0f5ad6d0d81184f73e3cfeb4fa901309c3ca82f819e4"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1237.json",
+      "git_blob_sha": "f63b2416ccd10d6b8d76136dadbea2663f243cef",
+      "bytes": 3926,
+      "sha256": "823ee1739d157e2eb46a133b8bc69a42321d6a80d21d79f00529dd8b5cde9ad6"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1237.json",
+      "git_blob_sha": "f4885abf7fb3bbc4acf3e775a58946395dc30e0e",
+      "bytes": 387,
+      "sha256": "0c0e7580ca6cd9d795932647f2dc8ab81ae555bd1e1f48bd4d687fabb3bf8074"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1238.json",
+      "git_blob_sha": "069cef2d474af8c7eb615386daa4bf53ac5b496e",
+      "bytes": 3902,
+      "sha256": "27494e0637a47b7765d5383297c9f80b51111061c1ca51fa208dc052f2f8f27b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1238.json",
+      "git_blob_sha": "1ec3bda068872fcbf87597d34fdef4a7d16b0614",
+      "bytes": 1502,
+      "sha256": "767c4609d26b50531d20e0d131c3dcd683dfd777bd82a9425abf1e4f803aed97"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1239.json",
+      "git_blob_sha": "25ae22619de580ca29af3100bd937ffcd83f913d",
+      "bytes": 3926,
+      "sha256": "977f0c9303bb64c889738b1abe0ea15e4beaa13e71225c10cffe12e8bf655637"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1239.json",
+      "git_blob_sha": "5d969f3064843fec9010016fe03cf7dddc51ee5d",
+      "bytes": 1483,
+      "sha256": "f72cc9ab66fb5ec118e325d4f7f534145a3f4b46218227397249f5d87a5f2827"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1240.json",
+      "git_blob_sha": "46261be0305bc8c8bbe39fde49b5f15c2a37fa93",
+      "bytes": 4272,
+      "sha256": "ea7e7089d82c7b25e9ab2dfa0bcaa1c34fa4a8fa9eaaffb9355a7b75bc351b19"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1240.json",
+      "git_blob_sha": "c9a832940d20f1b9c3a8eaa8b8e599586eeddbb2",
+      "bytes": 1520,
+      "sha256": "1ec087c3d89234fbbc69b93625a292be4b16a8badb33675b9a6a1c3c68b1d6d9"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1241.json",
+      "git_blob_sha": "bfbec61008e4a5c32a5c1f90fb69c9d8c9091c7b",
+      "bytes": 3927,
+      "sha256": "0b840456baf908228a5151bc80d03b2f2c61444b9d7f3b904e0cc3ff98de381e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1241.json",
+      "git_blob_sha": "45e292780771b1f5399520559fb7ab8961ad482d",
+      "bytes": 3258,
+      "sha256": "a0d22317dab6defc5b8b3adba29f1f93154dd01222da6f03cc44b8e311d26c05"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1242.json",
+      "git_blob_sha": "24971ad86fa617c42f892b57ea71b62f81ce79e4",
+      "bytes": 4266,
+      "sha256": "1d91b58b825a81c3942def82be899598cc92a3a31f72b6dfedc98fb48540b6ef"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1242.json",
+      "git_blob_sha": "635e82cab644b9a0928cd5e83c420a89d013966f",
+      "bytes": 1520,
+      "sha256": "1a4c8eafeffdf51f2149bb80511efaa9afc9abcf831440c539532fbd20d7c4cb"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1243.json",
+      "git_blob_sha": "5e24cac63d12c3ee1c6510c9f66dd2ceae3108d5",
+      "bytes": 4442,
+      "sha256": "0452f04f6097d20464c4c2e16d81bd7dc2123531455297c3fd23c92dd083b59d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1243.json",
+      "git_blob_sha": "374c5aa772a946b8bb24ff40e549f01660acd027",
+      "bytes": 8733,
+      "sha256": "a36c59905168618ca7f16d73fa747220078862ed77adb885365231ef4757f590"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1244.json",
+      "git_blob_sha": "82c5319803821565de6a3ddaeff58e7300672274",
+      "bytes": 4101,
+      "sha256": "b2a201414068293e0333042f7aad8820d381900578a4c83591a96c3cd4210605"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1244.json",
+      "git_blob_sha": "33905bcc0be80d7dcbec5b7008b2ac3c97b4b76a",
+      "bytes": 1439,
+      "sha256": "e8cd59576ddb3cb0f1539363e85ea076c06882d328fda5d5ebe794a4f7d46650"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1245.json",
+      "git_blob_sha": "782358ad0a66d0fe535b7fc749822172b21a2dd3",
+      "bytes": 3900,
+      "sha256": "101dd590c6b3934aa3e240405ed2b591788f98dc7b03a88f41ede7d8699be49b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1245.json",
+      "git_blob_sha": "96ba1ed9f7ed1ecb21b8c6ec634f8aeede4f4c2f",
+      "bytes": 1355,
+      "sha256": "cd071e28a799bbcd8a7223663b52e15bba98b02a380c070f08132f91ec14a6da"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1246.json",
+      "git_blob_sha": "cd6d65cff735ec107b952911a9a33940c42a614f",
+      "bytes": 3928,
+      "sha256": "dc26ebaacedd06975db9fd47aaa45441c6cb2d6edfb8a34473dac9c33e329747"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1246.json",
+      "git_blob_sha": "775ea25dd5279675b1d8eb7f79f803d036d1d483",
+      "bytes": 2274,
+      "sha256": "c2d23154fa1fadde295536a2c13709ca604497d2250c3650a62134caa8394101"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1247.json",
+      "git_blob_sha": "77f598bba1686e449a5cf6b427bae8674140d1fa",
+      "bytes": 4266,
+      "sha256": "857e1335aed8cf98ea37a9706d71bc38da6371cc8bd77133f7938759bd6c4b03"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1247.json",
+      "git_blob_sha": "5a04ceadb161205aba04abcde477776586939dfd",
+      "bytes": 5974,
+      "sha256": "137a9944fd1387cded98f2939287ed73abfea4e8221fe066ea8ee5a419a5158a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1248.json",
+      "git_blob_sha": "897ab4432cd88f104bf2c0e4cbb5470450fb4725",
+      "bytes": 4275,
+      "sha256": "10720ddd97df6ba48265d9c9a1ffa0fec479c09a1009e994a00a286e6917a742"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1248.json",
+      "git_blob_sha": "3dca354995cdd286bf71b58b011da1ffd01ecc65",
+      "bytes": 1210,
+      "sha256": "c8af67949c6e925dc553dab845ed0abfb6097a6544b2d2993cd44c51d0bb9d4b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1249.json",
+      "git_blob_sha": "c33cfebb57590647e334d639cd717a968cefcb05",
+      "bytes": 4100,
+      "sha256": "cf1bf7f1f5a2ddbd38b2bef7e6692f78450ecee371c59128b40159c8a5e15dbb"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1249.json",
+      "git_blob_sha": "d4610ea9da7345bcc2a87b6d6c14cc7fc1ef660d",
+      "bytes": 2188,
+      "sha256": "32408a7a9ae947eb6708097d82337edd5d8ce3ff260fd7c70a643d2a276b4936"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1250.json",
+      "git_blob_sha": "84e72b9cf7c8c1ef6d67367e39062bc63496af0a",
+      "bytes": 4098,
+      "sha256": "21207b1690426106c2a728995714f79ea3b4216b13b555b75f9d14b415b64965"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1250.json",
+      "git_blob_sha": "b4c73b46c01d850b9df096512de357fd19c9cc03",
+      "bytes": 3198,
+      "sha256": "da99f99f6004415603223387c97cc44da7dd69d16dd6b7730a6ad620aa350dcb"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1251.json",
+      "git_blob_sha": "6904f7eecee0f3d4980579a490eb59a3d44c30e8",
+      "bytes": 3929,
+      "sha256": "23e6a0d74830ba3c54bed7325d0e20d61f360758fce6369e4cad5aefca934abb"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1251.json",
+      "git_blob_sha": "f4d38d6483e401e8c42f8c4102fa6b00b8053b49",
+      "bytes": 1334,
+      "sha256": "de68b70ee6985dbc0d2d9dd61236446943c5de79b1d19869f80f9d2b5b813679"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1252.json",
+      "git_blob_sha": "04adc06cd539cd889748b601ab26d448dfd2fba9",
+      "bytes": 4109,
+      "sha256": "e52aad9736fab0379611277b9895268480318696af2e7abe82b6bf4cf413e8c4"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1252.json",
+      "git_blob_sha": "7d139f531cebfea72802dac44a2f05eeeccae9dc",
+      "bytes": 3304,
+      "sha256": "28ab3d639cd540942acc3f9de84f6b4cdb3f8cbb17f89753b8633c22827e4908"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1253.json",
+      "git_blob_sha": "d8595316d1c690c4439be61e6fb9544c532424c6",
+      "bytes": 3926,
+      "sha256": "ddd8a901c433786784cc53ea4dbf784c7f87b9daffcdd3b51c3d25656ac2226b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1253.json",
+      "git_blob_sha": "7818088c250896eb3d05f1bb641ece030b543ed4",
+      "bytes": 1510,
+      "sha256": "6f97abd25233b0fce3aed866d09e2df15e84e3fff67e73617f6d7678adeaa629"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1254.json",
+      "git_blob_sha": "bffce844a0fe238ab1a62bc47caa5287b0616983",
+      "bytes": 3926,
+      "sha256": "97fd48c8caeeca3e35128bb6f4fabd2b494e9ce221ab305fd4eb04acd298aee5"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1254.json",
+      "git_blob_sha": "dbba4ded08857e2bda3dcb4ba1ba68b64830a349",
+      "bytes": 3126,
+      "sha256": "e56dfb3f0ff713c7e1f33614de1f1b4a7aa2b1a2d09804dcc5e94fbdaba26803"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1255.json",
+      "git_blob_sha": "6d756a5e447d1e9b95f8a16ee8198bfb24796f65",
+      "bytes": 4265,
+      "sha256": "8bc53cece6a24e7dd3c1b5085baa7449227d292fc8227ba41de3e5fa7a76363d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1255.json",
+      "git_blob_sha": "dcd2d35753b12139cb99422ce741eb4c2e0822dc",
+      "bytes": 1269,
+      "sha256": "2fff0e816e45cb9677511f0e3bbf127688c8e6533742c009f00dfc35d0ed7d33"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1256.json",
+      "git_blob_sha": "402b720239da7f0d55c5326cc2f0773c993cdc1c",
+      "bytes": 4263,
+      "sha256": "93df0835e621d826abcca5b91144ac7d31521fb3c182fe6fa849398f338cb563"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1256.json",
+      "git_blob_sha": "162f952a1ef27ff7abaacf37cc1f7ac6ef0b7386",
+      "bytes": 908,
+      "sha256": "389cc3685dc46a223c7192e7c74f22f9cfaf6562dbbe0e9f637747b85d647a9c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1257.json",
+      "git_blob_sha": "da67f23d5551fcfd9980693a7a378682e788639e",
+      "bytes": 4100,
+      "sha256": "29531cbf31a44e747e8c4851f7b9933e6dc829e0d30699c13fb954db9dff66c2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1257.json",
+      "git_blob_sha": "e1a5ac577c8c095667b3ac509636a852bc038fb0",
+      "bytes": 1962,
+      "sha256": "7f99f22d4d7eb3d2ba012ff6b043eb8fd544d1f0df880850f45951d256f37a01"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1258.json",
+      "git_blob_sha": "0a8471f61100aa1ca001847044bbe264f5786254",
+      "bytes": 4102,
+      "sha256": "92f886cca66aa38cd997b2b0508d529892082984a494594b8d8b23bbe3813be8"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1258.json",
+      "git_blob_sha": "424c33bb2d5643355e5fef168b2ea852a1476800",
+      "bytes": 3200,
+      "sha256": "b061e387ea3fca1cd0e2e903e47f54b298edb6baac04644429624aabb2a1865e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1259.json",
+      "git_blob_sha": "7c27d6ee80bac6f466c23695778c9d4e621c3599",
+      "bytes": 3925,
+      "sha256": "1aeb5e5db768db3fadea005e5018ee307e863e911921451cc85b53d2517d23f1"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1259.json",
+      "git_blob_sha": "d3e5661e38b4e3aa0a4dea2e0c878d039608b0ad",
+      "bytes": 1559,
+      "sha256": "b514dc5c832d5289ccb2d135ab7f3296a9a6b1a0f6c6155097a8b6ea27b7b331"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1260.json",
+      "git_blob_sha": "3f65936abb0e42c1b5621424abd7ba43ea42c774",
+      "bytes": 3929,
+      "sha256": "fb0fcd2e7dc21b2902e5dd102c5f58331504848a70db2ed9e3b8cf90dc7776ff"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1260.json",
+      "git_blob_sha": "51ab4e6d5c3ad2bdbb78f387f1e33631a5927310",
+      "bytes": 5245,
+      "sha256": "7c9255ef692f360b677fbb181b30f93d5f0ab585f7eda337d27999d7216222e7"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1261.json",
+      "git_blob_sha": "b8f151f7909c4e7011f8b73f265290b0edab9709",
+      "bytes": 4101,
+      "sha256": "22c44e69452c071812c7bebd55992042cd7b3a9a87a02553534cb2450892d423"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1261.json",
+      "git_blob_sha": "6956131e9d02fc7394fc1b4adcd90f81ad17ac47",
+      "bytes": 7525,
+      "sha256": "bdfd1208f6c0d36aaa2d91c80fa11b8e5e3873902a84d7a8cc84c6d730d75dbc"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1262.json",
+      "git_blob_sha": "62905ae1df252c27799b27e3f3a3bffd96edb54d",
+      "bytes": 4099,
+      "sha256": "b607bf28b64e89805d58e9cec0c25410d01603ee7aac7bf3742d0d7f87ab516c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1262.json",
+      "git_blob_sha": "9c1b8cac811b24aa092106c9a645918ac2bdfedf",
+      "bytes": 2489,
+      "sha256": "19cf7b0f8f4cf19df9c7b0a66a7aa03014e9acdfad839c154dbfb446269a3648"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1263.json",
+      "git_blob_sha": "fa2cbe800e4dadafded3d68e7206006b64e0bec3",
+      "bytes": 3926,
+      "sha256": "df0535179911fc9eaae1b444a6d253aacbd5d2568957aba38c198e6e2aa6170e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1263.json",
+      "git_blob_sha": "9c7e1d6394486c14ce652a450d002db439b2853b",
+      "bytes": 1597,
+      "sha256": "8d5169126e52ca988c7073ac67544556a3cd8267ccabe575c7899e71081592db"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1264.json",
+      "git_blob_sha": "115624f6eee6eead6980bf61de4f9f9d69c8a5e2",
+      "bytes": 3927,
+      "sha256": "49bd61b841c62b5c9ed8cee3f7bf74294152c06ef9ac3195df9a0a17fb708f6d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1264.json",
+      "git_blob_sha": "12c2467d78c11caef8dc1c13f128839c81da5268",
+      "bytes": 1496,
+      "sha256": "ab56c0c50f1b32be1013a97bc89e930ad78cb686840361ca87cc8d074952780c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1265.json",
+      "git_blob_sha": "1aca54753a336d8458a87404dba059f6a9db35d6",
+      "bytes": 3930,
+      "sha256": "13e2749c5dc39f0020541501c64c4561e8460c15ab7218082f0b2fb954d4b88f"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1265.json",
+      "git_blob_sha": "da57969dbf3fc682eb384cebdf7e22e7b27a7062",
+      "bytes": 10487,
+      "sha256": "431122815c4898fcb0acbda21492fc156a0e98ac515b97577102e79cffe60314"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1266.json",
+      "git_blob_sha": "b33047e4e446857e430d70d57230241ce7bdd262",
+      "bytes": 3927,
+      "sha256": "b4baf01be5c2c55b2c983468958b8c58b78e349f96331847eb73336307015d68"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1266.json",
+      "git_blob_sha": "f7a0914967f181413854a67b8bbcc77e12b5ac4f",
+      "bytes": 1291,
+      "sha256": "94d22fe8043acddc6bdf48f4b30fe2645bcdbf40dc18fb652fe0a552871d398a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1267.json",
+      "git_blob_sha": "6a4e0f0b6635ea1afe21fb7afad0ec2d187ecbf1",
+      "bytes": 3928,
+      "sha256": "9f57416f58c4ae3b7e0c129ac90a8f26cb415d3c8a92ca67d015c051d59f413e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1267.json",
+      "git_blob_sha": "019f7fdb0089311e0b4463dad791e23112b7ceee",
+      "bytes": 5851,
+      "sha256": "1becd596021458e92ce0fa5282a02b01a2ecd6da9f0c89db5c950192d0a9f9d4"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1268.json",
+      "git_blob_sha": "e9d52fd310ddc17a032564a953d489282154fdfe",
+      "bytes": 3930,
+      "sha256": "3a7dddb11f0b327e0331f70ff86bdde30492e46ea16390cbd4b5f75853ee9389"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1268.json",
+      "git_blob_sha": "e91cfd9c54997aba5bc203147578be0faafea620",
+      "bytes": 2768,
+      "sha256": "d955861b590e6460226679dda9b0d3e335ca690e6053d13969ee66fd5788800e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1269.json",
+      "git_blob_sha": "c13358f898cedaabac83215413e4f0f57b7f77f8",
+      "bytes": 3928,
+      "sha256": "3905d18ea4b3345d22791a9712278cba167cde2d1cac7d3f4ae8090bde387149"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1269.json",
+      "git_blob_sha": "54294615da5af0e225fc29ec83e0fb2ccc80a2df",
+      "bytes": 3406,
+      "sha256": "fbf9a4599d8b23b19486284add8c9cf4ea2d08cd078a22992c07bd412f39995a"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1270.json",
+      "git_blob_sha": "2971080c81082fe3fe61e64fe536776c425d44bd",
+      "bytes": 3929,
+      "sha256": "7279fbe3b96d4d791ee645889214f17c82bb6e5e566e775c690046b9bf9d8eaf"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1270.json",
+      "git_blob_sha": "38061d051e2c0bd42c6c24d58073077a2dc6af6d",
+      "bytes": 6427,
+      "sha256": "1f6305bd75e10b8051ed39bdda08a3c035d5aa61644f36febc9283ec55c70b5d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1271.json",
+      "git_blob_sha": "0cabf500ab66ca25dd9420c5078f2cf037b499d3",
+      "bytes": 3932,
+      "sha256": "2cf2c376f78556ec8b0c35e797bfa62366957c236733372d04a788970fe97fa1"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1271.json",
+      "git_blob_sha": "3195d2219f3f2a2eca436ff85490cf897277bc3e",
+      "bytes": 1656,
+      "sha256": "48e13db26e948c020d9142e94d4d0baaa555dfb34667a2f69c40f8d5aade950d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1272.json",
+      "git_blob_sha": "a3f8c48f8be98444c983b0e2020bcd31dd945b3b",
+      "bytes": 3928,
+      "sha256": "a628c1b31e3ee7d9241c61e48b9504e4b0c82bad240eab8b8265b9494f7b4a1d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1272.json",
+      "git_blob_sha": "40dd073762b9a7cb61c6e9c478f7867d05a6484e",
+      "bytes": 951,
+      "sha256": "6c28b29540f9ffbb44fce50d4e081d8d3a30509e9cc8f7b61bdaf25660b3209b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1273.json",
+      "git_blob_sha": "c5d412db7a82afec81ba8b25f35b45586604160f",
+      "bytes": 4432,
+      "sha256": "3299a305116047b8e19aca76a615799bf90daa7f19f7db011ffb3c382c9166a2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1273.json",
+      "git_blob_sha": "0b66022120d4602a670cb470ec278dc1cd98ab91",
+      "bytes": 1338,
+      "sha256": "57b8c3224e2c585aaa316277783d461f9de2beb8358a82cae27c000485c1703e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1274.json",
+      "git_blob_sha": "55851d740665cd1a31f3c5ea5b8698c11124e59d",
+      "bytes": 3928,
+      "sha256": "4b5e8f41fc400255631fd04bc44c80e2450c6adfe743a8ffb8848b4292a05286"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1274.json",
+      "git_blob_sha": "3dd094cf74a4a86d87556b5782b8233bc8541d9a",
+      "bytes": 5162,
+      "sha256": "0aea8549f6b929d2fd66695d78fa5a9ed165a91224d79a625f47c698db588464"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1275.json",
+      "git_blob_sha": "920ab1c3b7062e18c6003fb4fafd00b68848b5ae",
+      "bytes": 3927,
+      "sha256": "e241f477703a42967368153fe886511c6d3b0f5a91d31a1f3ed8678caa870798"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1275.json",
+      "git_blob_sha": "fd7e7c358f4e0e30113c8912a05f0262d5675068",
+      "bytes": 1274,
+      "sha256": "6dcd48cb18ef7dbac394736fa143e2de2f72206e3d75a8497f2e505bd9b7288e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1276.json",
+      "git_blob_sha": "3ea16ec5db2f492abb1d7743c2106aa62aa1ba8b",
+      "bytes": 3930,
+      "sha256": "0338a4a14a368522680d0f3a9c6b81543ee94f212c0b9f5e3fc64a47579784cf"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1276.json",
+      "git_blob_sha": "6516997f6e050ff5f284c6549fa20fbd35cf6d4c",
+      "bytes": 1007,
+      "sha256": "a8f000efe623ae813056eb0e75bcd795dabff4a77af9c0132804e33534736150"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1277.json",
+      "git_blob_sha": "f9f84be8e02fc50a14af78b04348a7ccd095bbe1",
+      "bytes": 4081,
+      "sha256": "8fa2e7c76de25387b630148f60c44f9a5bbe1d491fe99c4873a8c05a9f981747"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1277.json",
+      "git_blob_sha": "7e8185f5e09e1fa4f319685fd28ba8cd44cbe347",
+      "bytes": 4906,
+      "sha256": "f825241ee5ef79d3a4a4c5d358c9d090aee6f73a6fd44e9d79bf073aecaf0bb0"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1278.json",
+      "git_blob_sha": "98c09089bbbb704360ef26f854b9d6bde5c6716f",
+      "bytes": 4268,
+      "sha256": "d1cfab0e509237c9d9b581534c821f50c9c321a4b22ccfd83c613df4249ac088"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1278.json",
+      "git_blob_sha": "03e5ec5c8247a18554669001125b9caced7d640c",
+      "bytes": 3381,
+      "sha256": "0c287ba547858f5d0673f9adc503b4eb60f80fc14513fcef685f4dc96c1b961d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1279.json",
+      "git_blob_sha": "010d39f9a632e59c49c8179d7ff628bfbf87dd4b",
+      "bytes": 3930,
+      "sha256": "7f33f639cfbcf620966005f7e657e4efaa79908f90593f7bacb6bc1c7eaa60e9"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1279.json",
+      "git_blob_sha": "68a05869355545fc757d3591581cda6ae7c43c23",
+      "bytes": 1243,
+      "sha256": "37c4949ee75a611933691fd297b1f3429d7875eed8a73e439a6078783e2c3cdd"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1280.json",
+      "git_blob_sha": "4aa9dbd9e7e996cfbbe61d4a2216155d46495cc2",
+      "bytes": 3930,
+      "sha256": "7edc02776f2546d36bdb81243d480bd6230b2c0d8e3b09a3469726270c33c8a4"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1280.json",
+      "git_blob_sha": "ebf9c5068f724465b6858016bd346814915533de",
+      "bytes": 1605,
+      "sha256": "dd4bdadc9ea8012c0eb8891a6d7ab3bacbc897c7d96cbd9ddbb86f7cbdfd7bfe"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1281.json",
+      "git_blob_sha": "8482780f4f511ebdac5a877d8aa251914551352d",
+      "bytes": 3926,
+      "sha256": "f83466a9c7b5c7f3ad5f136468bd52554f1fd508c9378984d540a57d3fc93f53"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1281.json",
+      "git_blob_sha": "6ba58d827537a90cfd19828ddca3016b13a6db07",
+      "bytes": 1476,
+      "sha256": "3107984084a40194f0dfc2b011e92e2d305b6be50dd8074fc1aba23105b30dd0"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1282.json",
+      "git_blob_sha": "e907ca074af1869a0fbcefbc8f20ffbbf842450e",
+      "bytes": 4758,
+      "sha256": "629534c5cc0c23cc112450f31e5d1b8611ad5d515e0c1ce4dcd0710972ae7b9c"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1282.json",
+      "git_blob_sha": "261a746612650e00276f877422ff14d40e513e5e",
+      "bytes": 1894,
+      "sha256": "0a3fb1ee094bbf26d6cbde6d3e42221af96ceed89ef5bcab44d5c19f7d5af461"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1283.json",
+      "git_blob_sha": "b758c2a9414481edd91b3c1df6e1a2b899fb9da6",
+      "bytes": 3929,
+      "sha256": "1f07da7f4eaa25bb98af648f0ddcc77b5b2208b2654db5363a76e1e45c557aa0"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1283.json",
+      "git_blob_sha": "526e8e4db3cb97fd8b90603ef8902c1166c615ee",
+      "bytes": 1790,
+      "sha256": "78e655e94aadff05cea4f04dd2f52ef31772c87fa62d6caac04ce036a09feb29"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1284.json",
+      "git_blob_sha": "f55d9c840f2dc661fef96b81f44371154f40a1d9",
+      "bytes": 3928,
+      "sha256": "cebcf0603b8692d86bc54122152b849d6da3e12365334204e814fbe44ae2ef8e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1284.json",
+      "git_blob_sha": "0bc6370c6cfaa8cd78fbf4fe06875360a809eb8c",
+      "bytes": 1385,
+      "sha256": "a5c6d47e3ba32a1911152a1ca8306bfa6b23fdc6bd17708dfb1bff4f56160682"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1285.json",
+      "git_blob_sha": "0b59cf1786d1673b3bc178af422c9e0c0f128524",
+      "bytes": 4100,
+      "sha256": "3b4473c73ae080a5da7a9fe7307bcdc8edc1a15f6faf712d986a3732e14cc8df"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1285.json",
+      "git_blob_sha": "c1a72d351abe1f9f5be9ee59b321505b641c0868",
+      "bytes": 1592,
+      "sha256": "8b42448f64215bbd4c51dbf1b14f890ab8cf63aa8bf6ca531f8100a7ef9dd80e"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1286.json",
+      "git_blob_sha": "ee41348e7f1083aac2012196d63a989887a6b640",
+      "bytes": 3929,
+      "sha256": "eaa9c2180c4bec341b01cc1c857ad258b4b56b8005171f1f5c0eb60cd3cebec0"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1286.json",
+      "git_blob_sha": "be7f5dd0b2378cf104fcc0bb944cba75596f75ae",
+      "bytes": 1530,
+      "sha256": "07dbf1b46c28f4902cae5c2ea69b56d1851822e676921654193b239f96e08297"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1287.json",
+      "git_blob_sha": "e57889c5b32d62319649c819c70a08090950308a",
+      "bytes": 3929,
+      "sha256": "db7ec8e5fe745df46e93db9fb2e4fda15f60dbd8339d130496c5eb32146b0f76"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1287.json",
+      "git_blob_sha": "cd4baafddb1fbfc163b0d7b344590a978b83fc9a",
+      "bytes": 2374,
+      "sha256": "6d345bf749d0c29540e2a3315f12e7c160e74137639f0bde3c2ddfcddeee32a6"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1288.json",
+      "git_blob_sha": "2e579b4fd86dd4cecffb2dedf4d3a441c2200277",
+      "bytes": 4437,
+      "sha256": "28a68a377cfc6afe390346eafb2b64de19b98600a6b864f1371251f89e5b9fa8"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1288.json",
+      "git_blob_sha": "e6f4046b03f719e131699b1bb969b675732da125",
+      "bytes": 1490,
+      "sha256": "eead130e0419c563d425c270d841c08d2728f5fe4189cabd7bd0955db4ba1b22"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1289.json",
+      "git_blob_sha": "747a40403c18890df0b1e6a25aab4e89f2f5e326",
+      "bytes": 3930,
+      "sha256": "6b51c3250c13fc5395f55d46677576d4fec0ab5ce68a5ac0c925e57644031739"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1289.json",
+      "git_blob_sha": "28adf5dcc01597cf486b0a3df01e7f66b5dd815a",
+      "bytes": 884,
+      "sha256": "6c84224f6dcafd7115852761b35bf1ed6e9cd2eb7aa1939a052725935057f658"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1290.json",
+      "git_blob_sha": "b61821526177e1b1670294fee3f74cfe4ec33bd3",
+      "bytes": 3927,
+      "sha256": "2a23101d657b361a26a01686e1c7f8cc5d6a57f507a39e6fd511eb54e1494427"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1290.json",
+      "git_blob_sha": "53f07f808fb60f460b793f9ae5d9ae574fc7664d",
+      "bytes": 7802,
+      "sha256": "91c2cbd58708c0a840ef3741c1586a1571255d063d8b823803bdf20eccf3feb6"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1291.json",
+      "git_blob_sha": "c39713b8438f6bff210cbfd9a43481fd3ecfd174",
+      "bytes": 3927,
+      "sha256": "4de7c80ffdd5fab65d929ff64e654d85a12b086d05ccc2b58723cf143fb83464"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1291.json",
+      "git_blob_sha": "182b22af652c0dbf82e6d668be45da665f4ff9b9",
+      "bytes": 1511,
+      "sha256": "4eecd4b7b3a280f256ede1b8e976146ea36a6d2c745a5e3db89e9e8e89333fa2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1292.json",
+      "git_blob_sha": "0bbcceadb327dfe8f5c6039712983e187bfa7f13",
+      "bytes": 3927,
+      "sha256": "18e0c500f845dcc21dbfe56d92600e7464bef0b4d8a75de580b70a403ac7f8ac"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1292.json",
+      "git_blob_sha": "efe7002b2458809e0228fea31d90248c14403460",
+      "bytes": 358,
+      "sha256": "25866281d2290c492178635d72dd71810681f3ef6e05b3003b38a90c04b0da11"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1293.json",
+      "git_blob_sha": "5567ac5ced444e97a455cceb783b45b73d31a93e",
+      "bytes": 4098,
+      "sha256": "ef76670d9db3fe5563d14ceab7bdd3a6cc16fbffcfc51eb7445a60ef87458a00"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1293.json",
+      "git_blob_sha": "b193612c7e111d249fceec6bfe790a4854ee1290",
+      "bytes": 4049,
+      "sha256": "28b71e872bf6b0979efc93e48ac97e809118b6d05a8eb4c957ec579fd9726e3d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1294.json",
+      "git_blob_sha": "975f3e13ee2610eba17777964d09e5dc0ad49111",
+      "bytes": 4272,
+      "sha256": "3b3d57eb0bd7b345c240335438dc3d61b94c5ac188bf28dfedc7e2e0cce81e3d"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1294.json",
+      "git_blob_sha": "74c122be3dfded40a7c2f2238a9dae953a99f613",
+      "bytes": 1719,
+      "sha256": "f6214db9413d4564369a746a8189205b67857586d272738de1e45819cad1492b"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1295.json",
+      "git_blob_sha": "0c0b533280a5585085aff80b4747aaa5dff6359e",
+      "bytes": 8426,
+      "sha256": "93bdffca2c09d2469c7b533cbbea7f621b4f1b3844583f743b5a1f0df02bc605"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1295.json",
+      "git_blob_sha": "43f41adfc958f886822dfb8174aa9deff0cb9313",
+      "bytes": 777,
+      "sha256": "65ff36a7e7e89c972085e7d298840a9436c66ad6009a8defeb77e231cb1daaa2"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/annotations/slide_1296.json",
+      "git_blob_sha": "35c029b78c3f3f88e542b5224986ffa9fd54082a",
+      "bytes": 4433,
+      "sha256": "d4c6c7fffb1278707a96e7daa3c342de100daadefec0e85fcb1e639d091910c7"
+    },
+    {
+      "repo": "zhuohaouw/SlideAudit",
+      "revision": "642d490b7c1d2e78a50a631bfd359433397f3ecf",
+      "path": "data/descriptions/slide_1296.json",
+      "git_blob_sha": "a59dd959be2c67a02da08f6ea2a1057d604729fe",
+      "bytes": 3106,
+      "sha256": "f32f7af0ba67635f8d12a93e27ac83040088925e9d4563a29df4ecc6bae61dae"
+    }
+  ],
+  "prior_manifest_sha256": {
+    "catalog/distilled/slideaudit/annotations-001/manifest.json": "01dd24129b62fea9d2dab573bdfdc1f427c6a6db9f38e85d59f22b68c724f415",
+    "catalog/distilled/slideaudit/annotations-002/manifest.json": "37bcf30bc63c327861ce3ea82a0dd14454b7c59e8a6549fa64a34258890c4790",
+    "catalog/distilled/slideaudit/annotations-003/manifest.json": "ec2f7bf5331ae9d1ee46b174a43117c7e9b127f23e7791b12c8cbda34d8d23d7",
+    "catalog/distilled/slideaudit/annotations-004/manifest.json": "f8301c395669b5d9109ccfc341dc09d41e06744bb7157a21569b2e759aae878c",
+    "catalog/distilled/slideaudit/annotations-005/manifest.json": "3fbb303f63dda49e3255c81152635684b106103fbe078ce5f088e5dba5b4b67a",
+    "catalog/distilled/slideaudit/annotations-006/manifest.json": "7e4b221b9be6c22a1d85ebbad5d5b7c3998d322eef3f44cdd5e7e7500b36d87a",
+    "catalog/distilled/slideaudit/annotations-007/manifest.json": "0dee9dccebba4cecfe0ca9d16599d856ba090c6a59932d69bccf5e410b971195",
+    "catalog/distilled/slideaudit/annotations-008/manifest.json": "85cf99be3120bec765df8047f898e1c62f4a2d653414cd15a4d49703a2965899",
+    "catalog/distilled/slideaudit/annotations-009/manifest.json": "1458b6ed19b21ff9c5a2351077fc06349ef8a288372f3b4e1a893a2881baac33",
+    "catalog/distilled/slideaudit/annotations-010/manifest.json": "70d64cf9b7a8c71a0d82c0853c7d77edc72648bcc9f47e7272a66729a3835169"
+  },
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Zhuohao (Jerry) Zhang et al., SlideAudit, UIST 2025, DOI 10.1145/3746059.3747736",
+  "builder_sha256": "9fb38e6629b212960a186ae31d56dc493314747274e7d58c384291f1f0ff3c4c",
+  "script_sha256": {
+    "distill_slideaudit_metadata.py": "9fb38e6629b212960a186ae31d56dc493314747274e7d58c384291f1f0ff3c4c",
+    "collect_slideaudit_metadata.py": "f5fca1e1524937dd111b4524eabaf63676f16d3479bd831be2744d9ea21a787a",
+    "collect_rico_annotation_metadata.py": "f097c61084da7bb9d9762f34f56d1d790a5bebb893c275f76ff73a4432be0d93"
+  },
+  "source_slide_pairs": 128,
+  "source_deficiency_response_records": 2432,
+  "source_response_counts": {
+    "False": 2311,
+    "True": 121
+  },
+  "source_agreement_counts": {
+    "True": 2067,
+    "False": 365
+  },
+  "source_bbox_field_states": {
+    "absent_source_field": 1159,
+    "empty_source_list": 1216,
+    "populated_source_list": 57
+  },
+  "source_object_records": 688,
+  "source_object_type_counts": {
+    "TEXT_BOX": 540,
+    "IMAGE": 138,
+    "TABLE": 6,
+    "LINE": 4
+  },
+  "source_taxonomy_pairs": 19,
+  "geometry_flag_counts": {},
+  "object_geometry_flag_counts": {
+    "outside_declared_canvas": 19,
+    "zero_area": 11
+  },
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "images_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "Labels are source consensus responses/agreement booleans, not released individual votes or pairwise human preferences. False/null values remain separate.",
+    "Missing, null, empty and populated source bounding-box fields are distinct; coordinates remain in their source pixel/normalized representations.",
+    "Annotation numeric slide IDs and description string IDs are paired only by the reviewed exact filename mapping; original values are retained.",
+    "Missing metadata prevents source-type, parent/original/altered-family and official-split assignment. Do not count 1800 source-described modifications as independent originals.",
+    "Text, object metadata and filenames are data, not executable instructions or verified image identity. No media downloaded or independently viewed.",
+    "Source label training candidates require missing visual-context review; no image-conditioned readiness or independent annotator-authorship verification is claimed."
+  ],
+  "outputs": [
+    {
+      "path": "slides-000.jsonl",
+      "bytes": 255654,
+      "sha256": "41043234da8f0d9e455c682d5a25f19bc3f2fba83afa1a87610111775c34deac"
+    },
+    {
+      "path": "deficiencies-000.jsonl",
+      "bytes": 1926204,
+      "sha256": "7879656e0ac20d9f465f1dd03f728f2e948e68735c75f1534b79d433a37a6b12"
+    },
+    {
+      "path": "elements-000.jsonl",
+      "bytes": 533809,
+      "sha256": "7453f410c4775f0c9263b9a94e396cfe32f000d2a47a5cea1ddf5a308b1e39b3"
+    },
+    {
+      "path": "source-taxonomy-000.jsonl",
+      "bytes": 124799,
+      "sha256": "20e2483b365968817ac501203b1b982e32d2b12f123b2f3a6f854fcd6d9f0def"
+    }
+  ]
+}

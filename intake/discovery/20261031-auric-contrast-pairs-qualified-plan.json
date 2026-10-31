@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-31T12:33:01.900552+00:00",
+  "source_homepage": "https://auricartisan.com/datasets/contrast-pairs/",
+  "source_revision": "1.0.0",
+  "version_url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/",
+  "dataset_license": "CC-BY-4.0",
+  "dataset_specific_license_evidence": "Versioned datapackage.json licenses field and primary dataset page explicitly license the data for reuse; no inference from a software license.",
+  "publisher_claims": {
+    "named_colors": 148,
+    "distinct_rgb_values": 139,
+    "ordered_name_pairs": 21904
+  },
+  "fixed_files": {
+    "colors.csv": {
+      "bytes": 8785,
+      "sha256": "103f337060a04008472ff90a1c0b771bcba6fca031cd3e5dc381bc81756a7e7e"
+    },
+    "datapackage.json": {
+      "maximum_bytes": 16384,
+      "sha256": "d99c14207ebca0550d614cfc78e1986d5744db00e6de234dafb860a6fd1beacd"
+    },
+    "contrast-pairs.csv": {
+      "bytes": 1569239,
+      "sha256": "b62bd82983c3730bfa82764cc7150f6009f50fbbc2dd19eb0c9cf9d32fe3181c"
+    }
+  },
+  "checksum_listing_url": "https://auricartisan.com/datasets/contrast-pairs/1.0.0/SHA256SUMS.txt",
+  "current_decision": "Qualified source/schema/version metadata only; original CSV bytes not collected or checksum-verified yet.",
+  "next_scope": "After active SlideAudit intake releases the shared lock, collect only fixed small metadata/CSV within 2 MiB total and >=6 GiB disk reserve. No matrix.png, source scripts or media. Match each fixed SHA and byte limit before parsing.",
+  "verification_scope": "Preserve signed APCA polarity and CIELAB D65 source values separately from existing D50 colour-dictionary fields. Independently recompute WCAG luminance/ratios and thresholds; do not claim APCA/CIEDE2000 formulas independently checked unless separately verified. Keep aliases and ordered foreground/background pairs, exact numeric RGB dedup and prior color-source relationships.",
+  "preference_boundary": "These are generated color measurements, not human preference votes, independent designs or universal aesthetic rules. Publisher validation claims remain separate from our actual checks.",
+  "raw_material_counters_advanced": false,
+  "new_original_materials_archived": 0
+}
