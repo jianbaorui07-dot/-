@@ -1,0 +1,34 @@
+{
+  "state": "next_slideaudit_source_labels_and_object_context_prepared",
+  "manifest": "catalog/distilled/slideaudit/annotations-002/manifest.json",
+  "validation": "catalog/distillation-audits/slideaudit-annotations-002-20261031.json",
+  "source_slide_pairs": 128,
+  "source_slide_ids_processed_cumulative": 144,
+  "source_deficiency_responses": 2432,
+  "source_object_context_records": 634,
+  "source_independent_original_design_count_not_established": true,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "bounded_slideaudit_145_through_272_pairs",
+    "plan": "intake/discovery/20261031-slideaudit-145-272-plan.json",
+    "plan_pairs": 128,
+    "declared_source_bytes_including_notices": 796607,
+    "cache": ".collection-work/source-checks/slideaudit-145-272-001",
+    "reuse_notice_caches": [
+      ".collection-work/source-checks/slideaudit-first16-001",
+      ".collection-work/source-checks/slideaudit-next128-001"
+    ],
+    "collector": "scripts/collect_slideaudit_graphql_metadata.py",
+    "builder": "scripts/distill_slideaudit_metadata.py",
+    "validator": "scripts/validate_slideaudit_metadata.py",
+    "prior_manifests": [
+      "catalog/distilled/slideaudit/annotations-001/manifest.json",
+      "catalog/distilled/slideaudit/annotations-002/manifest.json"
+    ],
+    "output": "catalog/distilled/slideaudit/annotations-003",
+    "scope": "One collector/shared intake lock, <=1 MiB plan and >=6 GiB free. Group <=32 exact pinned GitHub Blob text reads per request and verify actual Git blob+size+SHA for each before cache promotion. Do not claim real grouped transport success until exercised. Keep all prior manifests for ID dedup; preserve every original boolean/null/empty source field and anomalous geometry. No media, source-family inference, global split or individual vote counts."
+  }
+}
