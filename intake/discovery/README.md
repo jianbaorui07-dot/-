@@ -111,3 +111,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 024](../../catalog/distilled/font-knowledge/source-only-batch-024/manifest.json)：Podkova、Rammetto One、Sacramento，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 025](../../catalog/distilled/font-knowledge/source-only-batch-025/manifest.json)：Roboto Mono、Paytone One、Livvic，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 026](../../catalog/distilled/font-knowledge/source-only-batch-026/manifest.json)：EB Garamond、Catamaran、Syne，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 027](../../catalog/distilled/font-knowledge/source-only-batch-027/manifest.json)：Sue Ellen Francisco、Vollkorn、Rubik One，补充 12 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 028](../../catalog/distilled/font-knowledge/source-only-batch-028/manifest.json)：Parisienne、Noticia Text、Limelight，补充 12 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。

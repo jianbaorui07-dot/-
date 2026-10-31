@@ -1,0 +1,24 @@
+{
+  "state": "source_only_family_profiles_and_exact_reference_links_prepared",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-026/manifest.json",
+  "source_family_profiles": 3,
+  "source_only_design_reference_links": 15,
+  "existing_designs_referenced": 15,
+  "prior_reference_duplicates": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "candidate_directories": [
+      "ofl/sueellenfrancisco",
+      "ofl/vollkorn",
+      "ofl/rubikone"
+    ],
+    "collector": "scripts/collect_source_font_metadata.py",
+    "builder": "scripts/distill_source_font_metadata.py",
+    "cache": ".collection-work/source-checks/font-metadata-027",
+    "output": "catalog/distilled/font-knowledge/source-only-batch-027",
+    "scope": "Continue next valuable exact unmatched families. Verify blob/size/SHA and family-specific notice; preserve designer/category/axis declarations and original name/weight suffix. Exclude all prior source profile/reference identities. No native downloads, variant verification, preference labels or formal material promotion. Verify old outputs unchanged."
+  }
+}
