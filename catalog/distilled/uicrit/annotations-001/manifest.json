@@ -1,0 +1,95 @@
+{
+  "state": "traceable_uicrit_ratings_and_source_knowledge_prepared",
+  "source_repo": "google-research-datasets/uicrit",
+  "source_revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "sources": [
+    {
+      "repo": "google-research-datasets/uicrit",
+      "revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+      "path": "README.md",
+      "git_blob_sha": "4a08ddb1053f052bbb6380dea92479414d05b992",
+      "bytes": 2781,
+      "sha256": "345ff7003120f146016741099dd57b9b1a9ffc54ce1fc90f4d16d61e31d379e6"
+    },
+    {
+      "repo": "google-research-datasets/uicrit",
+      "revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+      "path": "uicrit_public.csv",
+      "git_blob_sha": "a7abf4ff0cb9f3879c01d89b90d2473caba44117",
+      "bytes": 4929452,
+      "sha256": "148646535e0dc5c89a6bac44e050a60e209a258f638e90f4578724f77882d8ce"
+    }
+  ],
+  "builder_sha256": "f22bea7a54112f9ae866f6fc0f8b2996da33cf6a9fb0e39039eb02cdf2c48ff5",
+  "rating_rows": 2981,
+  "unique_rico_screens": 1000,
+  "source_comment_records": 11430,
+  "source_label_entries": 11344,
+  "misaligned_source_rows": 83,
+  "attributed_comment_labels": {
+    "human": 8230,
+    "both": 1856,
+    "llm": 1026,
+    "unresolved_row_alignment": 318
+  },
+  "bbox_flags": {
+    "row_source_label_count_mismatch": 318
+  },
+  "null_rating_cells": 1,
+  "screen_row_multiplicity": {
+    "3": 966,
+    "2": 25,
+    "4": 8,
+    "1": 1
+  },
+  "license": "CC-BY-4.0",
+  "attribution": "UICrit, Google Research dataset release; UIST 2024, DOI 10.1145/3654777.3676381",
+  "raw_material_counters_advanced": false,
+  "screenshots_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "RICO screenshot rights are not re-established; only publisher-released annotations are processed.",
+    "CSV row identity is not a persistent annotator identity; repeated screen rows remain separate observations.",
+    "Misaligned rows preserve all source labels and comments, but no positional source label is assigned.",
+    "Human, Gemini and mixed-source comments remain distinct. Original strings and nulls are retained.",
+    "Coordinates are retained with anomalies flagged, never clipped; no independent visual review.",
+    "No pairwise preferences or universal aesthetic rules are inferred from ordinal scores."
+  ],
+  "outputs": [
+    {
+      "path": "ratings-000.jsonl",
+      "bytes": 2096835,
+      "sha256": "3e47aff5cd97f06cee26922f1d3c673d4e7252f9d1b453609745245b1fc7a20f"
+    },
+    {
+      "path": "ratings-001.jsonl",
+      "bytes": 411901,
+      "sha256": "17fb1f968b8e052c233b3ec57bc7b84aaa3f0f022ebe82d8e8c4f370df214bc5"
+    },
+    {
+      "path": "critiques-000.jsonl",
+      "bytes": 2096138,
+      "sha256": "f2b5772b038827e108cac12d32ce14d4bbca85200adefedcb54c0b0eb71ed097"
+    },
+    {
+      "path": "critiques-001.jsonl",
+      "bytes": 2096827,
+      "sha256": "823dc445cbf8e647513e57369697ff85f6e01573915c16f2a8a03ea4b0a365e1"
+    },
+    {
+      "path": "critiques-002.jsonl",
+      "bytes": 2097116,
+      "sha256": "4e7de5688839959cd20b8f79ba6834a48c071e8f0d8485dac0adf13e14b11344"
+    },
+    {
+      "path": "critiques-003.jsonl",
+      "bytes": 2096506,
+      "sha256": "74622a572fb4414835a05bd3d4dc295315416e1eba6c099ea7727d765fb9d244"
+    },
+    {
+      "path": "critiques-004.jsonl",
+      "bytes": 1727201,
+      "sha256": "a271d39beb666411fbcba707eb9116353bbfb9109563b22e99c601b42f17c3dc"
+    }
+  ]
+}
