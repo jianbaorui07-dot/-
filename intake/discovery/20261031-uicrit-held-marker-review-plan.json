@@ -1,0 +1,31 @@
+{
+  "state": "remaining_original_marker_anomalies_ready_for_bounded_source_evidence_review",
+  "repo": "google-research-datasets/uicrit",
+  "revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "data_license": "CC-BY-4.0",
+  "parent_manifest": "catalog/distilled/uicrit/marker-variants-001/manifest.json",
+  "source_cache": ".collection-work/source-checks/uicrit-001",
+  "maximum_new_download_bytes": 0,
+  "existing_held_comments": 207,
+  "initial_source_diagnostic_counts_not_new_samples": [
+    {"nonunique_or_missing_labels": ["The expected standard is"], "rows": 81},
+    {"nonunique_or_missing_labels": ["In the current design"], "rows": 82},
+    {"nonunique_or_missing_labels": ["The expected standard is", "In the current design", "To fix this"], "rows": 5},
+    {"nonunique_or_missing_labels": ["To fix this"], "rows": 18},
+    {"nonunique_or_missing_labels": ["The expected standard is", "In the current design"], "rows": 11},
+    {"nonunique_or_missing_labels": ["In the current design", "To fix this"], "rows": 4},
+    {"nonunique_or_missing_labels": [], "other_prefix_or_empty_section_rows": 6}
+  ],
+  "new_observed_literal_source_candidates": [
+    {"comment_sample_id": "uicrit-row-00004-comment-000", "literal_header": "The expected tandard is", "note": "Original misspelling is preserved; no source text or label has been corrected."},
+    {"comment_sample_id": "uicrit-row-00055-comment-002", "literal_header": "To fix it", "note": "Original proposed-fix wording differs from the first adapter. Still needs full uniqueness/order/prefix/context evidence."}
+  ],
+  "next_steps": "Read the new parent manifest/registry and verify every frozen source/output/script SHA. Review only its 207 held original comments, with the mandatory attribution overlay. Distinguish absent labels from repeated/embedded labels and unreviewed prefixes. Qualify only exact observed marker variants with clear original field correspondence and a single ordered, nonempty source section; keep original spelling/punctuation/line breaks and raw marker spans. Any new adapter must be separate from all frozen earlier readers/outputs and disjoint from both 3,054 old and 2,798 new task IDs. Do not pick among repeated markers, remove Show drafts or other nonwhitespace prefixes, invent an empty standard, change author labels or manufacture a proposed fix. Independently reconstruct every accepted field from the fixed CSV and retain all unresolved comments. If no additional valid literal variant is supported, proceed immediately to the still-eligible USWDS original theme-scope overlay, without rewriting unchanged states or retrying raw uploads.",
+  "independent_eligible_work": "intake/discovery/20261031-uswds-theme-scope-overlay-plan.json",
+  "new_source_candidates": 0,
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "authorship_independently_verified": false,
+  "visual_context_available": false,
+  "raw_material_counters_advanced": false
+}
