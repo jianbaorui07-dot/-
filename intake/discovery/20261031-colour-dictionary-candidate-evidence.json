@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-10-31T11:58:33.918592+00:00",
+  "status": "pinned_source_metadata_qualified_not_yet_collected",
+  "primary_source": {
+    "repo": "mattdesl/dictionary-of-colour-combinations",
+    "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "README.md",
+        "git_blob_sha": "87ca74ece499bbfdd461331c15d04154fce4a344",
+        "declared_bytes": 3393
+      },
+      {
+        "path": "LICENSE.md",
+        "git_blob_sha": "fa3c78432a59cc2b4b50d03e5f3bd5712045c524",
+        "declared_bytes": 1083
+      },
+      {
+        "path": "colors.json",
+        "git_blob_sha": "256dbc53d5e36f9d1c645950fc5c3e3b4ac94299",
+        "declared_bytes": 60245
+      }
+    ],
+    "publisher_claims": {
+      "color_combinations": 348,
+      "unique_colors": 159
+    },
+    "scope": "The README describes the JSON dataset and applies its License section to that release. No book scans, images, software execution or external ICC profile retrieval."
+  },
+  "attribution_chain": [
+    "Matt DesLauriers, 2020 digitization revision",
+    "Dain M. Blodorn Kim, original digital compilation",
+    "Sanzo Wada, original colour-combination source"
+  ],
+  "publisher_conversion_context": "CMYK SWOP v2 to sRGB IEC61966-2.1 using relative colorimetric conversion with black point compensation; preserve supplied numbers, do not claim exact printed-color agreement.",
+  "related_derivative_candidate": {
+    "url": "https://colorcombinations.org/data/",
+    "methodology_url": "https://colorcombinations.org/methodology/",
+    "declared_data_license": "CC-BY-4.0",
+    "claimed_total_palettes": 378,
+    "claimed_derived_from_upstream": 348,
+    "claimed_original_editorial_palettes": 30,
+    "version_status": "Referenced public repository acevaultorg/colorcombinations returned 404; no accessible Git revision established. Website records not yet acquired.",
+    "overlap_policy": "Do not sum the 378 website palettes with 348 upstream combinations. Compare source IDs and ordered/unordered exact numeric color hashes before independent counting; website/editorial attribution claims remain unverified."
+  },
+  "original_data_files_received": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false
+}

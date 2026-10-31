@@ -1,0 +1,47 @@
+{
+  "state": "exact_original_uicrit_source_sections_materialized_as_training_candidates",
+  "manifest": "catalog/distilled/uicrit/source-training-candidates-001/manifest.json",
+  "validation": "catalog/distillation-audits/uicrit-source-training-candidates-001-20261031.json",
+  "existing_comments_materialized": 3054,
+  "original_source_sections_materialized": 9162,
+  "literal_topic_hit_records": 3247,
+  "tests_passed": 4,
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "new_screenshots_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "bounded_licensed_colour_dictionary_metadata",
+    "source": {
+      "repo": "mattdesl/dictionary-of-colour-combinations",
+      "revision": "c142bd0bc8049ea48db4da5eb397981f047e8ef4",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha": "87ca74ece499bbfdd461331c15d04154fce4a344",
+          "declared_bytes": 3393
+        },
+        {
+          "path": "LICENSE.md",
+          "git_blob_sha": "fa3c78432a59cc2b4b50d03e5f3bd5712045c524",
+          "declared_bytes": 1083
+        },
+        {
+          "path": "colors.json",
+          "git_blob_sha": "256dbc53d5e36f9d1c645950fc5c3e3b4ac94299",
+          "declared_bytes": 60245
+        }
+      ],
+      "publisher_claims": {
+        "color_combinations": 348,
+        "unique_colors": 159
+      },
+      "scope": "The README describes the JSON dataset and applies its License section to that release. No book scans, images, software execution or external ICC profile retrieval."
+    },
+    "cache": ".collection-work/source-checks/colour-dictionary-001",
+    "maximum_total_source_text_bytes": 131072,
+    "scope": "One collector under shared intake lock, >=6 GiB free. Preserve original CMYK, Lab/D50, RGB, hex and source combination IDs; derive exact color/combination relations and numeric dedup keys. Keep source-list order separate from palette visual order. Reuse existing catalog source identities and numeric contents; do not download book images, execute source snippets or treat palettes as human preference votes. The website derivative remains a separate candidate until fixed content and overlap are verified."
+  }
+}
