@@ -105,3 +105,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 021](../../catalog/distilled/font-knowledge/source-only-batch-021/manifest.json)：Libre Franklin、IBM Plex Serif、Russo One，补充 17 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 022](../../catalog/distilled/font-knowledge/source-only-batch-022/manifest.json)：Caveat、Pathway Gothic One、Quattrocento，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 023](../../catalog/distilled/font-knowledge/source-only-batch-023/manifest.json)：Merriweather、Kreon、Playball，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 024](../../catalog/distilled/font-knowledge/source-only-batch-024/manifest.json)：Podkova、Rammetto One、Sacramento，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 025](../../catalog/distilled/font-knowledge/source-only-batch-025/manifest.json)：Roboto Mono、Paytone One、Livvic，补充 15 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
