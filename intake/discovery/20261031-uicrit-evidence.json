@@ -1,0 +1,53 @@
+{
+  "source_id": "google-research-datasets/uicrit@adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "checked_at": "2026-10-31T10:56:04.610015+00:00",
+  "sources": [
+    {
+      "repo": "google-research-datasets/uicrit",
+      "revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+      "path": "README.md",
+      "git_blob_sha": "4a08ddb1053f052bbb6380dea92479414d05b992",
+      "bytes": 2781,
+      "sha256": "345ff7003120f146016741099dd57b9b1a9ffc54ce1fc90f4d16d61e31d379e6"
+    },
+    {
+      "repo": "google-research-datasets/uicrit",
+      "revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+      "path": "uicrit_public.csv",
+      "git_blob_sha": "a7abf4ff0cb9f3879c01d89b90d2473caba44117",
+      "bytes": 4929452,
+      "sha256": "148646535e0dc5c89a6bac44e050a60e209a258f638e90f4578724f77882d8ce"
+    }
+  ],
+  "dataset_license": "CC-BY-4.0",
+  "dataset_notice_source": "README.md at pinned revision",
+  "publisher_declared": {
+    "screens": 1000,
+    "comments": 11344,
+    "annotator_rows_per_screen": 3
+  },
+  "observed": {
+    "rating_rows": 2981,
+    "unique_rico_screens": 1000,
+    "source_comment_records": 11430,
+    "source_label_entries": 11344,
+    "misaligned_source_rows": 83,
+    "attributed_comment_labels": {
+      "human": 8230,
+      "both": 1856,
+      "llm": 1026,
+      "unresolved_row_alignment": 318
+    },
+    "screen_row_multiplicity": {
+      "3": 966,
+      "2": 25,
+      "4": 8,
+      "1": 1
+    },
+    "null_rating_cells": 1
+  },
+  "deduplication": "All 11430 exact UTF-8 comment hashes are unique; repeated RICO screen IDs retain separate source-row observations. RICO IDs refer to existing external screens, not newly acquired screenshot assets.",
+  "rico_images_downloaded": false,
+  "rico_original_media_rights_reverified": false,
+  "raw_material_counters_advanced": false
+}

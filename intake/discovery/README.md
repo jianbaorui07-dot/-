@@ -223,3 +223,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 077](../../catalog/distilled/font-knowledge/source-only-batch-077/manifest.json)：Baloo Tamma，补充 7 条未重复的既有设计字体引用。删除前固定历史版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数据与相邻 OFL 1.1，因此仅关联七条历史家族引用。没有将其替换为 Baloo Tamma 2，也未确认原设计使用的字体字节或版本。
+
+[UICrit 原文批评与评分](../../catalog/distilled/uicrit/annotations-001/manifest.json)：固定版本 CSV 实际为 2,981 条评分行、1,000 个 RICO 界面引用和 11,430 条评论；全部评论文本哈希唯一。保留 8,230 条 human、1,856 条 both、1,026 条 llm 及 318 条未归属评论；83 行来源标签与评论数量不齐，不按位置猜测归属。一个评分空值、原拼写 `efficency`、原区域和同界面多行均保留。数据声明 CC BY 4.0；未下载 RICO 图片，不建立图片权利或视觉复核结论。
+
+[新候选：Design Creativity Bench](20261031-design-creativity-bench-evidence.json)：固定公开版本声明数据 MIT，下一步限量核对提示、模型和评分小表；300 份模型生成 HTML 是发布规模，未下载或运行，不计作人类偏好。
+
+[Datapoint 偏好候选访问边界](20261031-gated-design-preference-candidates.json)：Vibe Design Arena 为自动审批型访问，2M 图像偏好集为申请型访问；仅核对公开卡片与版本，不接受条件或申请，不把声明规模计入验收。

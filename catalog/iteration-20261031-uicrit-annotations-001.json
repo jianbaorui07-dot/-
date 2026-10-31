@@ -1,0 +1,25 @@
+{
+  "state": "source_critique_and_rating_annotations_prepared",
+  "manifest": "catalog/distilled/uicrit/annotations-001/manifest.json",
+  "validation": "catalog/distillation-audits/uicrit-annotations-001-validation-20261031.json",
+  "rating_rows": 2981,
+  "unique_external_rico_screens": 1000,
+  "comment_records": 11430,
+  "unresolved_source_alignment_comments": 318,
+  "human_only_attributed_comments": 8230,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "repo": "Kombai/design-creativity-bench",
+    "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+    "mode": "bounded_prompt_model_and_score_annotation_review",
+    "candidate_paths": [
+      "data/prompts.parquet",
+      "data/models.parquet",
+      "data/paper_scores.parquet",
+      "data/subset_scores.parquet",
+      "data/paper_ladders.parquet"
+    ],
+    "scope": "Check exact pinned file sizes/SHA and metadata schemas before bounded small-table intake. Do not fetch or execute HTML designs, ladder code, model prompts or generation scripts. Preserve score provenance and distinguish model outputs from human preference records."
+  }
+}
