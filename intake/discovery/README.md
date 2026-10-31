@@ -157,3 +157,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 046](../../catalog/distilled/font-knowledge/source-only-batch-046/manifest.json)：Cinzel Decorative、Staatliches、Rakkas，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [Noto Serif Display 元数据边界](20261031-notoserifdisplay-metadata-bound.json)：固定版本 METADATA.pb 为 18,029 字节，超过现有采集器 16 KiB 单文件限制，下载前停止。保留候选及已验证的同批其他缓存，未改变旧适配器或提升该家族索引。
+
+[字体元数据批次 047](../../catalog/distilled/font-knowledge/source-only-batch-047/manifest.json)：IM Fell English SC、Medula One、Prata，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 048](../../catalog/distilled/font-knowledge/source-only-batch-048/manifest.json)：Shrikhand、IBM Plex Mono、Marcellus，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 049](../../catalog/distilled/font-knowledge/source-only-batch-049/manifest.json)：Rajdhani、Hammersmith One、Gilda Display，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
