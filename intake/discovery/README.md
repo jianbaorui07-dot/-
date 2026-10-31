@@ -239,3 +239,7 @@ Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数�
 [UICrit 来源冲突覆盖层](../../catalog/distilled/uicrit/attribution-review-001/manifest.json)：进一步逐项核查发现，原 8,230 条 source=human 标签中有 2,171 条文本以 `LLM Comment` 开头。旧计数只是发布字段统计，不能视作已确认人类作者；覆盖层保留原标签，排除显式冲突后有 6,059 条来源字段候选，仍不声称独立作者验证。318 条错位评论继续保留待核。官方 CSV 仅初始提交且 blob 未变，上游问题 #1 未关闭、无修正评论；不猜测修复、不新增评论计数。归属敏感使用须同时读取此覆盖层。
 
 [UICrit 原文片段偏移索引](../../catalog/distilled/uicrit/source-spans-001/manifest.json)：应用来源冲突覆盖层后，在 6,059 条来源字段候选中，3,054 条具备唯一且顺序明确的原始标准/现状/修改建议标记，共建立 9,162 个 Unicode 原文偏移片段；另外 3,005 条保留未分段状态。每个片段只引用原评论哈希与精确偏移，不复制改写为普遍审美规律，不新增评论或人类投票，不声称独立作者验证。
+
+[RICO 验证标注与来源关联](../../catalog/iteration-20261031-rico-validation-annotation-context-002.json)：固定 Screen Annotation 验证 CSV 实际 2,311 行，列名也与 README 说明不同，原字段与差异均保留。RICO Semantics `val` 子集为 4,212 个界面引用、7,816 个元素标注，913 个空标注界面未删除。两者与 UICrit 按原 RICO ID 得到 246 条共享 ID 记录：两新来源相交 142 个 ID，与 UICrit 分别相交 41、67 个，三者共享两个。逐项源对照、哈希与八项测试通过；不推断像素相同、不把引用计作新增独立设计或人类投票。Screen Annotation 为 CC BY 4.0；RICO Semantics 标注及跨源索引保留 CC BY-SA 4.0，源许可分别记录。
+
+[候选许可边界](20261031-ui-and-impressions-candidate-boundaries.json)：Screen2Words 原仓库所查版本尚缺明确数据许可；Enrico 通用 MIT 软件通知不自动扩展为数据/图片授权；Impressions 的 CC BY-NC-SA 4.0 仍作受限参考。本轮未下载这些候选的标注或素材。

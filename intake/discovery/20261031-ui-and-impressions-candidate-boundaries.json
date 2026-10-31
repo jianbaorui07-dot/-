@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-10-31T11:42:47.403565+00:00",
+  "status": "Candidate metadata only; no annotation or screenshot files acquired.",
+  "candidates": [
+    {
+      "repo": "google-research-datasets/screen2words",
+      "revision": "1b9d9e7c192b03dcd8dc82c17ad63a45a202cb20",
+      "readme_git_blob": "5a8f8e217627c78b8645baedc14c7ab7b23eaf70",
+      "claimed_summaries": 112085,
+      "claimed_external_rico_screens": 22417,
+      "decision": "hold_dataset_license_scope_not_verified",
+      "evidence": "Pinned recursive tree contains README, screen_summaries.csv and three split text files, without a dataset license notice in checked repository. Third-party repackaging license tags do not establish original dataset rights."
+    },
+    {
+      "repo": "luileito/enrico",
+      "revision": "2292f72ef2604139a2a205e291e688270f132943",
+      "readme_git_blob": "b3c809cbc9c01131494bdb74aec141c5ea12046c",
+      "license_git_blob": "79648291b0159f0ea73e943ecfbea10085323f50",
+      "claimed_external_rico_screens": 1460,
+      "claimed_design_topics": 20,
+      "decision": "hold_data_and_underlying_media_scope_review",
+      "evidence": "A generic MIT Software/associated-documentation notice is present. Checked README and project page did not explicitly distinguish annotation/media license scope; no automatic software-to-data license inference."
+    },
+    {
+      "repo": "SALT-NLP/Impressions",
+      "revision": "e9279dcc5b235df6a306c2076fd576b4579c5bbc",
+      "readme_git_blob": "a2a56c0e3eeeaaa67b968400bee72215cd58b32f",
+      "dataset_license": "CC-BY-NC-SA-4.0",
+      "claimed_unique_annotations": 4300,
+      "claimed_image_caption_pairs_more_than": 1440,
+      "decision": "restricted_reference_only",
+      "evidence": "Dataset-specific noncommercial/share-alike notice is explicit. Existing restricted-source boundary retained; no raw annotation, media, personality or demographic files collected."
+    }
+  ],
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false
+}

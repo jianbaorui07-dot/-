@@ -193,7 +193,12 @@
     ],
     "uicrit_attribution_overlay_manifest": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
     "uicrit_attribution_use_policy": "Apply the current attribution-review overlay before attribution-sensitive use. Source human labels are not independently verified human authorship; explicit LLM-prefix conflicts remain held without relabeling.",
-    "uicrit_exact_source_span_manifest": "catalog/distilled/uicrit/source-spans-001/manifest.json"
+    "uicrit_exact_source_span_manifest": "catalog/distilled/uicrit/source-spans-001/manifest.json",
+    "rico_validation_annotation_context_manifests": [
+      "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json",
+      "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json",
+      "catalog/distilled/rico-annotation-context/validation-002/shared-id-index/manifest.json"
+    ]
   },
   "pull_request_policy": {
     "user_requested": true,
