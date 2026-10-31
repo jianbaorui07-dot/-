@@ -1,0 +1,51 @@
+{
+  "state": "one_original_unblanked_heading_prose_boundary_refines_preflight_without_source_change",
+  "original_plan": "intake/discovery/20261031-google-fonts-knowledge-using-type-system-001-plan.json",
+  "original_plan_sha256": "09c86bd9f68600120ba61683915e9360f688d7662ac326f712635b7209004fd7",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "source_files_reused_unchanged": true,
+  "new_source_download_bytes": 0,
+  "new_independent_source_candidates": 0,
+  "original_source_values_repaired": false,
+  "reviewed_unblanked_heading_boundaries": [
+    {
+      "source_path": "cc-by-sa/knowledge/modules/using_type/lessons/language_support_in_fonts/content.md",
+      "source_file_sha256": "0f2bfe71e11f9749ca74edb3430d6c71e088cac8a0aab5c74e979c58f71d8968",
+      "source_block_span": {
+        "unicode_start": 1945,
+        "unicode_end": 2078,
+        "utf8_byte_start": 1949,
+        "utf8_byte_end": 2082,
+        "exact_source_sha256": "4569bcc5dba95f43ad8faaa65f889898b99ab3179fac12e73ed730d0c7920fc2"
+      },
+      "source_heading_level": 2,
+      "source_heading_title_markup_original": "Alignment & direction",
+      "source_heading_span": {
+        "unicode_start": 1945,
+        "unicode_end": 1969,
+        "utf8_byte_start": 1949,
+        "utf8_byte_end": 1973,
+        "exact_source_sha256": "cbf19da593c31347f2a961bac795572ae00800e30f4262c2cae068f3126d94bb"
+      },
+      "source_following_unblanked_complete_prose_span": {
+        "unicode_start": 1970,
+        "unicode_end": 2078,
+        "utf8_byte_start": 1974,
+        "utf8_byte_end": 2082,
+        "exact_source_sha256": "27c30fe5fda7f6ff994c42114f93dbb9c7dfcbe6b0ba6a5295ad2bb22828bbdb"
+      }
+    }
+  ],
+  "original_preflight_not_yet_materialized": {
+    "prose_occurrences": 97,
+    "unique_new_prose_texts": 96,
+    "headings": 22
+  },
+  "refined_complete_source_counts": {
+    "prose_occurrences": 98,
+    "unique_new_prose_texts": 97,
+    "headings": 22
+  },
+  "reason": "The original language-support heading is immediately followed by an author paragraph without an intervening blank line. The preliminary block inventory counted the block as a heading and omitted its paragraph. Preserve separate exact original heading and complete paragraph spans; no heading markup enters training prose and no source text is rewritten. Preflight-only counts were not accepted delivery."
+}
