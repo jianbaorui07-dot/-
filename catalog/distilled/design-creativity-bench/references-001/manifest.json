@@ -1,0 +1,34 @@
+{
+  "state": "non_html_generated_design_reference_links_prepared",
+  "source": {
+    "repo": "Kombai/design-creativity-bench",
+    "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+    "path": "data/designs.parquet",
+    "bytes": 4747078,
+    "publisher_lfs_sha256": "94c6b23abd87efa3c32000d9f02d677c98c5f4f489a2d5500db40f3d92512e05"
+  },
+  "reader_sha256": "f57c4011a0f447597609225dfae1c2e8ba0c30a8330e35fea2a2832ee48350bd",
+  "builder_sha256": "7767f5d831a00f93c8c0d06fc52cbef2934bf8fdc15211073c7a738692eb583e",
+  "range_reader_sha256": "02cf721ec3bc490e716cdc8f40af07f5a57d037bc6b2fb3a101e2fe92a54e464",
+  "source_projection_sha256": "b57aeb8b39c528ae02d0f3c912a4bd6735993770b4d81ccedbcd3b3c1a080d04",
+  "range_receipt_sha256": "d121d034994d99fb95f87ee94e413d5663bf1a7dd14ea498cbe7303d1f76a5da",
+  "prior_metadata_manifest_sha256": "5d496930af2e2631ce07d14b503d5fc694ff95f3721751c6efb8ac69d425a576",
+  "design_metadata_references": 300,
+  "unique_model_prompt_pairs": 300,
+  "html_column_payload_bytes_read": 0,
+  "whole_parquet_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "outputs": [
+    {
+      "path": "references.jsonl",
+      "bytes": 193020,
+      "sha256": "ef2e22c98c473ab339bd39b5c92739b8e3cae115b23c17e7450b77408147e922"
+    }
+  ],
+  "limitations": [
+    "Only eight non-HTML source columns were recovered. No page code or rendered asset is present.",
+    "Source design references are model-generated records, not new independent human designs or votes.",
+    "Full Parquet publisher SHA is declared, not verified; local range and projection SHA checks are verified.",
+    "Exact prompt/model joins do not establish visual quality, page correctness or downstream training readiness."
+  ]
+}
