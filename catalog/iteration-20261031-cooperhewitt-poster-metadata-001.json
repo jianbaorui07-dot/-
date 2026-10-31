@@ -1,0 +1,61 @@
+{
+  "state": "selected_cc0_poster_knowledge_and_original_metadata_relationships_prepared_offline",
+  "checked_at": "2026-10-31T18:12:26.220528+00:00",
+  "manifest": "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json",
+  "validation": "catalog/distillation-audits/cooperhewitt-poster-metadata-001-20261031.json",
+  "counts": {
+    "selected_source_entities": 9,
+    "selected_metadata_fields": 92,
+    "selected_object_metadata_records": 2,
+    "selected_person_profiles": 3,
+    "selected_role_definitions": 3,
+    "selected_type_definitions": 1,
+    "new_unique_original_knowledge_samples": 6,
+    "original_knowledge_field_occurrences": 6,
+    "literal_topic_hit_records": 2,
+    "exact_object_type_relationships": 2,
+    "source_participant_relationships": 10,
+    "image_size_variant_locator_records": 15,
+    "publisher_image_ids_referenced": 3,
+    "source_own_colour_observations": 6,
+    "unique_own_opaque_rgb8_values": 6,
+    "source_nearest_name_value_fields": 18,
+    "exact_prior_own_rgb_value_refs": 0,
+    "publisher_counter_fields_retained_without_corpus_inference": 10
+  },
+  "fixed_source_metadata_files_reused": 10,
+  "fixed_source_metadata_bytes_reused": 27706,
+  "new_download_bytes_for_distillation": 0,
+  "separate_next_slice_fixed_metadata_bytes_captured_once": 19634,
+  "derived_payload_bytes_excluding_manifest": 122117,
+  "unit_tests_passed": {
+    "raw_dimensions_role_keys_types_unicode_spans_nulls_and_image_reference_scope": 5
+  },
+  "repeat_build": "unchanged_after_source_prior_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "source_candidate_already_qualified_in_prior_iteration": true,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 96,
+    "merge_sha": "7fb40e40309eec8015699ada6d2c2d467fd81602",
+    "all_20_changed_files_read_back_bytes": 1759978,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_versioned_increment_with_parent_entity_knowledge_role_and_colour_reuse",
+    "plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-002-plan.json",
+    "scope": "After normal PR/main verification of the first slice, immediately implement a separate versioned increment adapter, preserving its builder/helper fingerprints and all first-slice outputs. Verify the ten new fixed metadata files (19,634 bytes), frozen parent entity/knowledge/colour/role/participant records, exact IDs and original metadata CC0/image-exclusion evidence offline. Reuse the prior Poster type and Designer role through hash-bound references rather than regenerating/counting them. Materialize only the two new poster entities, four new people and four new role definitions, novel original licensed source knowledge, source participant/type/image-locator/colour observations and small reference increments. Keep Featured Artist/Designer/Photographer/Donor/Cataloguer distinct, all empty/null/date/dimension representations original, and no image-rights/visual/authorship promotion. Apply the explicit biography field hold by exact source-value hash, keeping provenance but not copying the long externally attributed passage into new training knowledge. Compare knowledge text/entity/source hashes against all prior museum records and reuse existing RGB IDs with separate roles/licences; no repeated discovery or old output regeneration. Where the new role definitions now resolve prior selected-slice participant endpoints (for example Donor), add a separate exact-ID reference delta with old-record SHA rather than editing old links. Independently reconstruct every selected field/type/JSON span/relationship/reference/hold, run meaningful reuse/hold/scope/dedup tests and hash-only repeat verification, then normal task PR review/expected-head merge/main readback. Continue to the next valuable bounded metadata slice afterward; never retry the oversized tree or fetch image/model assets.",
+    "new_metadata_files_cached": 10,
+    "new_metadata_object_ids": [
+      "18645667",
+      "18632543"
+    ],
+    "old_type_and_role_entity_refs_reused": 2,
+    "exact_source_field_holds": 1
+  }
+}
