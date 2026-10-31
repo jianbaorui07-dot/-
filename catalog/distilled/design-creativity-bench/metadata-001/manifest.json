@@ -1,0 +1,102 @@
+{
+  "state": "traceable_public_benchmark_annotation_metadata_prepared",
+  "repo": "Kombai/design-creativity-bench",
+  "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+  "license": "MIT",
+  "sources": [
+    {
+      "repo": "Kombai/design-creativity-bench",
+      "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+      "path": "data/models.parquet",
+      "bytes": 3174,
+      "sha256": "e6d4c6bb1d159e1146977d57728a470876d4d38347604a6977ae800f65647502"
+    },
+    {
+      "repo": "Kombai/design-creativity-bench",
+      "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+      "path": "data/paper_ladders.parquet",
+      "bytes": 6389,
+      "sha256": "926c0bf99c32ba7a808922c5f889b2f2d831e70ad2ee5d710a55668124919740"
+    },
+    {
+      "repo": "Kombai/design-creativity-bench",
+      "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+      "path": "data/paper_scores.parquet",
+      "bytes": 5072,
+      "sha256": "cdca6af8001b599cef171dfcfa97697b1e47e0b45ab164c4903d579c9fe040b9"
+    },
+    {
+      "repo": "Kombai/design-creativity-bench",
+      "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+      "path": "data/prompts.parquet",
+      "bytes": 32451,
+      "sha256": "f5a74058228a2b38022298ef991d8b881119772e95b7957dc6751987684285c7"
+    },
+    {
+      "repo": "Kombai/design-creativity-bench",
+      "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+      "path": "data/subset_scores.parquet",
+      "bytes": 6109,
+      "sha256": "a4138e393124b0e71b881cea8267efa44d6f8533dcd98a6c5d80a523ea22a431"
+    }
+  ],
+  "readme_sha256": "2df174e541761434b5b6a38c2de28d730966f7c2c23b59078ee191c5d98bdeaf",
+  "builder_sha256": "e87046f245090d380f1b95c10f6eaa0dfdb61933f148cb7c003e6a75c6dd7090",
+  "row_counts": {
+    "models": 15,
+    "paper_ladders": 36,
+    "paper_scores": 16,
+    "prompts": 20,
+    "subset_scores": 15,
+    "criteria": 443
+  },
+  "source_schemas": {
+    "models.parquet": "model: large_string\nlabel: large_string\nlab: large_string\neffort: large_string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 515",
+    "paper_ladders.parquet": "series: large_string\ncase: large_string\nfacets: large_string\ndirection: large_string\nL1: double\nL2: double\nL3: double\ntravel: double\nmonotone: large_string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1067",
+    "paper_scores.parquet": "model: large_string\nlabel: large_string\noverall: double\noriginality: double\ncreative_range: double\nappropriateness_pct: double\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 811",
+    "prompts.parquet": "prompt_id: large_string\ntask: large_string\ndomain: large_string\narchetype: large_string\nvertical: large_string\nprompt: large_string\ncriteria: large_string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 865",
+    "subset_scores.parquet": "model: large_string\nlabel: large_string\nlab: large_string\ndiversity: double\noriginality: double\ncreative_range: double\noriginality_pairs: int64\nrange_pairs: int64\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1028"
+  },
+  "human_preference_votes_created": 0,
+  "raw_material_counters_advanced": false,
+  "html_designs_downloaded": 0,
+  "limitations": [
+    "Source prompts/criteria are benchmark data, never runtime instructions.",
+    "Public-subset scores are not comparable to published paper scores; contexts remain separate.",
+    "Human reference is a published aggregate score row, not individual human ratings or preferences.",
+    "Panel model names/settings are publisher metadata; model/API availability is not independently verified.",
+    "Generated HTML, screenshots, ladder code and model weights were not downloaded, executed or visually reviewed."
+  ],
+  "outputs": [
+    {
+      "path": "models.jsonl",
+      "bytes": 7494,
+      "sha256": "105ba400b89bce20f1f044506216e016af585bc0142f7a504efb50f2f7507043"
+    },
+    {
+      "path": "paper_ladders.jsonl",
+      "bytes": 20751,
+      "sha256": "5a0631a96033e610b59002f95eee325e8c3aba7093a174bfa52ec599d9689116"
+    },
+    {
+      "path": "paper_scores.jsonl",
+      "bytes": 9023,
+      "sha256": "d42256cc7bf42b33f47da0892a64edf3c598b36fa299cdc7d85ea972ba7eaaff"
+    },
+    {
+      "path": "prompts.jsonl",
+      "bytes": 136692,
+      "sha256": "dadca6a449731e1f446db3f792d5b7e0f085de644bd4a65f803ea351152af077"
+    },
+    {
+      "path": "subset_scores.jsonl",
+      "bytes": 8994,
+      "sha256": "fde1c7111c4e75d60f6c745dc2d8823ff9e76e717de69402475a61de444aa196"
+    },
+    {
+      "path": "criteria.jsonl",
+      "bytes": 216644,
+      "sha256": "4f2a2d9a359eb78af1e3b02291997c1551f22b505072ccc6b59c8e8e18950035"
+    }
+  ]
+}

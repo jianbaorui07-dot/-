@@ -1,0 +1,18 @@
+{
+  "state": "public_benchmark_metadata_and_source_criteria_prepared",
+  "manifest": "catalog/distilled/design-creativity-bench/metadata-001/manifest.json",
+  "source_table_rows": 102,
+  "criteria_derived_from_20_prompts": 443,
+  "human_preference_votes_created": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "repo": "Kombai/design-creativity-bench",
+    "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+    "path": "data/designs.parquet",
+    "declared_bytes": 4747078,
+    "publisher_lfs_sha256": "94c6b23abd87efa3c32000d9f02d677c98c5f4f489a2d5500db40f3d92512e05",
+    "mode": "bounded_footer_and_non_html_column_projection_only",
+    "scope": "Inspect footer through strict bounded ranges, plan only model/label/lab/effort/prompt_id/task/domain/archetype columns. Exclude html and do not fetch full Parquet. Validate exact model/prompt joins and prior metadata/row identities. Preserve generated origin and no raw asset promotion. Use durable range cache and one shared intake lock; full-file SHA remains unverified without full bytes."
+  }
+}
