@@ -1,0 +1,28 @@
+{
+  "state": "first_slideaudit_source_labels_and_object_context_prepared",
+  "manifest": "catalog/distilled/slideaudit/annotations-001/manifest.json",
+  "validation": "catalog/distillation-audits/slideaudit-annotations-001-20261031.json",
+  "source_slide_pairs": 16,
+  "source_deficiency_responses": 304,
+  "source_object_context_records": 59,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "bounded_next_slideaudit_annotation_description_batch",
+    "plan": "intake/discovery/20261031-slideaudit-next128-plan.json",
+    "plan_pairs": 128,
+    "declared_source_bytes_including_notices": 836204,
+    "cache": ".collection-work/source-checks/slideaudit-next128-001",
+    "reuse_notice_cache": ".collection-work/source-checks/slideaudit-first16-001",
+    "collector": "scripts/collect_slideaudit_metadata.py",
+    "builder": "scripts/distill_slideaudit_metadata.py",
+    "validator": "scripts/validate_slideaudit_metadata.py",
+    "prior_manifests": [
+      "catalog/distilled/slideaudit/annotations-001/manifest.json"
+    ],
+    "output": "catalog/distilled/slideaudit/annotations-002",
+    "scope": "Shared single-intake lock, <=1 MiB source plan, >=6 GiB free. Preserve false/strong-agreement/empty source fields and exact annotation/description pairing. Apply every prior source manifest to prevent already-processed slide IDs from being recounted. No images, source-family guesses, global split assignment or individual preference votes. Frozen first batch is checksum-verified only."
+  }
+}
