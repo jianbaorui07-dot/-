@@ -129,3 +129,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 033](../../catalog/distilled/font-knowledge/source-only-batch-033/manifest.json)：Clicker Script、El Messiri、Poiret One，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 034](../../catalog/distilled/font-knowledge/source-only-batch-034/manifest.json)：Nixie One、Pompiere、Grand Hotel，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 035](../../catalog/distilled/font-knowledge/source-only-batch-035/manifest.json)：Titillium Web、Fredericka the Great、Carter One，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 036](../../catalog/distilled/font-knowledge/source-only-batch-036/manifest.json)：Exo 2、Vidaloka、Caveat Brush，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 037](../../catalog/distilled/font-knowledge/source-only-batch-037/manifest.json)：Mansalva、Exo、Lobster Two，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
