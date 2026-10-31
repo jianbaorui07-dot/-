@@ -1,0 +1,56 @@
+{
+  "state": "existing_attribution_filtered_unsegmented_source_comments_reviewed_for_literal_marker_extension",
+  "repo": "google-research-datasets/uicrit",
+  "revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "data_license": "CC-BY-4.0",
+  "source_cache": ".collection-work/source-checks/uicrit-001",
+  "parent_manifests": {
+    "annotations": "catalog/distilled/uicrit/annotations-001/manifest.json",
+    "attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+    "original_spans": "catalog/distilled/uicrit/source-spans-001/manifest.json",
+    "existing_tasks": "catalog/distilled/uicrit/source-training-candidates-001/manifest.json"
+  },
+  "decision_after_latest_main": {
+    "main": "313c21613400a8f48d2cd73351366504b99d87d5",
+    "latest_iteration_read": "catalog/iteration-20261031-uswds-colour-metadata-001.json",
+    "qualified_theme_scope_plan_retained": "intake/discovery/20261031-uswds-theme-scope-overlay-plan.json",
+    "priority": "Complete substantive available annotation samples first. New inspection of the 3,005 remaining original UICrit comments found many exact source standards prefixed 'The expected standard is to' rather than the older parser's narrower 'The expected standard is that'. Continue this existing licensed annotation increment before the qualified theme-scope overlay; neither lane is claimed blocked or complete."
+  },
+  "selection_boundary": "Only the 3,005 existing source-span records not already indexed, after mandatory source-human attribution conflict filtering. Never include a prior materialized comment, explicit LLM-prefix conflict, mixed/LLM/unaligned source label or a guessed source repair.",
+  "literal_marker_patterns": [
+    [
+      "source_expected_standard",
+      "The expected standard is\\b"
+    ],
+    [
+      "source_current_design_observation",
+      "In the current design\\b"
+    ],
+    [
+      "source_proposed_fix",
+      "To fix this\\b"
+    ],
+    [
+      "source_bbox_boundary",
+      "Bounding Box:"
+    ]
+  ],
+  "reviewed_prefix_pattern": "(?:Comment[ \\t]+[0-9]+[ \\t]*\\r?\\n)?[ \\t\\r\\n]*",
+  "maximum_comment_utf8_bytes": 65536,
+  "preliminary_schema_inspection_not_delivered_sample_counts": {
+    "existing_remaining_comments": 3005,
+    "unique_ordered_nonempty_sections_with_reviewed_prefix": 2798,
+    "missing_or_multiple_markers": 201,
+    "unreviewed_prefix": 5,
+    "empty_section": 1
+  },
+  "next_steps": "Verify the fixed cached CSV/README Git blob and SHA, all frozen parent outputs/scripts and attribution overlay. Implement a separate bounded marker adapter while preserving the old parser, span index and 3,054 existing tasks. Require exactly one of each ordered literal marker, only the reviewed optional Comment-number/whitespace prefix, and three non-whitespace sections; retain original punctuation, spelling, line breaks and Unicode/UTF-8 locators without stripping or fixing text. Preserve all failed rows with precise reasons. Reuse materialize_uicrit_source_tasks.task for source-task/standard/observation-to-original-fix samples and existing literal topic rules. Verify disjoint comment/sample IDs against prior tasks, original labels and rating/bbox/split relationships. Independently reconstruct every accepted section and task from the original CSV and classify every remaining comment, validate meaningful marker/prefix/ambiguity/instruction boundaries and repeat hashes under the shared intake lock, then normal task PR review/merge/main readback.",
+  "authorship_independently_verified": false,
+  "visual_context_available": false,
+  "image_conditioned_training_ready": false,
+  "new_source_candidates": 0,
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "maximum_new_download_bytes": 0,
+  "raw_material_counters_advanced": false
+}

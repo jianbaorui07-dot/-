@@ -1,0 +1,37 @@
+{
+  "state": "additional_exact_original_critique_training_candidates_from_literal_prefix_variants_prepared",
+  "checked_at": "2026-10-31T16:19:23.743291+00:00",
+  "manifest": "catalog/distilled/uicrit/marker-variants-001/manifest.json",
+  "validation": "catalog/distillation-audits/uicrit-marker-variants-001-20261031.json",
+  "existing_remaining_comments_checked": 3005,
+  "new_disjoint_source_training_candidates": 2798,
+  "new_exact_original_source_sections": 8394,
+  "literal_topic_hit_records": 5025,
+  "prior_training_candidates_frozen": 3054,
+  "cumulative_disjoint_structured_candidates": 5852,
+  "remaining_held_original_candidates": 207,
+  "source_variant_states": {
+    "exact_original_remaining_sections_indexed": 2798,
+    "missing_or_multiple_exact_source_markers": 201,
+    "unreviewed_source_prefix": 5,
+    "empty_original_source_section": 1
+  },
+  "unit_tests_passed": {
+    "literal_prefix_punctuation_unicode_ambiguity_empty_instruction_and_boundaries": 3
+  },
+  "repeat_build": "unchanged_after_source_parent_script_and_output_sha_verification",
+  "source_download_bytes": 0,
+  "derived_payload_bytes_excluding_manifest": 13260183,
+  "new_source_candidates": 0,
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "new_screenshots_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_review_of_remaining_original_literal_marker_variants",
+    "plan": "intake/discovery/20261031-uicrit-held-marker-review-plan.json",
+    "scope": "Read the new parent manifest/registry and verify every frozen source/output/script SHA. Review only its 207 held original comments, with the mandatory attribution overlay. Distinguish absent labels from repeated/embedded labels and unreviewed prefixes. Qualify only exact observed marker variants with clear original field correspondence and a single ordered, nonempty source section; keep original spelling/punctuation/line breaks and raw marker spans. Any new adapter must be separate from all frozen earlier readers/outputs and disjoint from both 3,054 old and 2,798 new task IDs. Do not pick among repeated markers, remove Show drafts or other nonwhitespace prefixes, invent an empty standard, change author labels or manufacture a proposed fix. Independently reconstruct every accepted field from the fixed CSV and retain all unresolved comments. If no additional valid literal variant is supported, proceed immediately to the still-eligible USWDS original theme-scope overlay, without rewriting unchanged states or retrying raw uploads.",
+    "independent_eligible_work": "intake/discovery/20261031-uswds-theme-scope-overlay-plan.json"
+  }
+}
