@@ -1,0 +1,1563 @@
+{
+  "state": "source_only_deterministic_annotation_review_slice_ready",
+  "source_repo": "JD-P/simulacra-aesthetic-captions",
+  "source_revision": "5b78f9eee45698ba8629fbaa461952952433553d",
+  "data_license": "CC0-1.0",
+  "source_collection_plan": "intake/discovery/20261031-sac-annotations-source-plan.json",
+  "source_audit": "catalog/distillation-audits/sac-source-20261031.json",
+  "source_audit_sha256": "cced59b56d0c864a071aeff34c02523acb375d6c5680c24df974f59860a1797d",
+  "source_independent_audit": "catalog/distillation-audits/sac-source-independent-20261031.json",
+  "source_independent_audit_sha256": "f02284d758800d5d0b1f4eaddfa3578cb5d00e3e3d6c24ba6a5b71207e6904f1",
+  "source_database_sha256": "da6fe7ca508982daf27b92d316d8dfa1e6b27e934f1b19495c6175d418f579d3",
+  "source_database_git_blob_sha": "8bc7c03cb88b28601d2f4f256ef4babed1c0b3a8",
+  "source_bytes": 44748800,
+  "cache": ".collection-work/source-checks/sac-annotations-001",
+  "maximum_sample_rows": 512,
+  "selection": "first up to four original rowids per exact generation-method/rating/raw-verified/rater-survey-status stratum, then lowest unused rowids to fill the fixed review limit; source order retained",
+  "per_stratum": 4,
+  "selected_original_rating_rowids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    173,
+    183,
+    184,
+    190,
+    360,
+    423,
+    457,
+    501,
+    653,
+    716,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    825,
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    837,
+    838,
+    839,
+    841,
+    842,
+    843,
+    844,
+    845,
+    846,
+    847,
+    848,
+    876,
+    941,
+    942,
+    967,
+    968,
+    999,
+    1000,
+    1029,
+    1053,
+    1101,
+    13253,
+    13254,
+    13255,
+    13256,
+    13257,
+    13258,
+    13259,
+    13260,
+    13261,
+    13262,
+    13263,
+    13264,
+    13265,
+    13266,
+    13267,
+    13268,
+    13269,
+    13270,
+    13271,
+    13273,
+    13274,
+    13276,
+    13277,
+    13279,
+    13280,
+    13481,
+    13482,
+    13487,
+    13579,
+    13588,
+    13590,
+    13593,
+    13609,
+    13627,
+    13756,
+    13757,
+    13810,
+    13844,
+    20038,
+    20039,
+    20040,
+    20041,
+    20042,
+    20043,
+    20044,
+    20045,
+    20046,
+    20047,
+    20048,
+    20051,
+    20059,
+    20060,
+    20061,
+    20062,
+    20063,
+    20064,
+    20065,
+    20066,
+    20068,
+    20069,
+    20071,
+    20073,
+    20075,
+    20077,
+    20079,
+    20081,
+    20082,
+    20083,
+    20084,
+    20086,
+    20088,
+    20090,
+    20110,
+    20111,
+    20115,
+    20120,
+    20129,
+    20139,
+    20185,
+    20238,
+    23995,
+    23996,
+    23997,
+    23998,
+    23999,
+    24000,
+    24001,
+    24002,
+    24003,
+    24004,
+    24005,
+    24006,
+    24007,
+    24008,
+    24009,
+    24012,
+    24014,
+    24015,
+    24018,
+    24019,
+    24021,
+    25448,
+    25449,
+    25450,
+    25452,
+    25453,
+    25454,
+    25515,
+    25516,
+    31463,
+    31466,
+    31926,
+    31955,
+    32024,
+    32025,
+    32026,
+    32027,
+    32028,
+    32029,
+    32030,
+    32031,
+    32032,
+    32033,
+    32035,
+    32036,
+    32037,
+    32038,
+    32039,
+    32040,
+    32041,
+    32042,
+    32043,
+    32044,
+    32045,
+    32046,
+    32047,
+    32048,
+    32049,
+    32050,
+    32053,
+    32055,
+    32057,
+    32058,
+    32059,
+    32067,
+    32068,
+    32069,
+    32073,
+    32115,
+    32118,
+    32123,
+    32129,
+    32136,
+    32150,
+    32291,
+    32313,
+    47922,
+    48001,
+    48011,
+    48025,
+    56236,
+    56237,
+    56238,
+    56239,
+    56240,
+    56241,
+    56242,
+    56243,
+    56244,
+    56245,
+    56246,
+    56247,
+    56248,
+    56249,
+    56250,
+    56251,
+    56252,
+    56253,
+    56254,
+    56255,
+    56256,
+    56257,
+    56258,
+    56259,
+    56260,
+    56261,
+    56262,
+    56263,
+    56264,
+    56265,
+    56266,
+    56267,
+    56268,
+    56269,
+    56272,
+    56273,
+    56274,
+    56275,
+    56276,
+    56277,
+    56278,
+    56279,
+    56280,
+    56281,
+    56282,
+    56283,
+    56284,
+    56285,
+    56287,
+    56288,
+    56290,
+    56291,
+    56292,
+    56293,
+    56294,
+    56295,
+    56296,
+    56297,
+    56298,
+    56299,
+    56300,
+    56302,
+    56307,
+    56308,
+    56309,
+    56310,
+    56312,
+    56313,
+    56314,
+    56315,
+    56319,
+    56320,
+    56321,
+    56322,
+    56323,
+    56324,
+    56325,
+    56326,
+    56327,
+    56334,
+    56336,
+    56337,
+    56341,
+    56342,
+    56346,
+    56347,
+    56348,
+    56349,
+    56350,
+    56351,
+    56354,
+    56358,
+    56374,
+    56376,
+    56378,
+    56379,
+    56380,
+    56381,
+    56382,
+    56386,
+    56390,
+    56391,
+    56392,
+    56393,
+    56394,
+    56401,
+    56421,
+    56422,
+    56423,
+    56424,
+    56425,
+    56431,
+    56432,
+    56433,
+    56434,
+    56435,
+    56436,
+    56440,
+    56459,
+    56472,
+    56474,
+    56495,
+    56508,
+    56509,
+    56512,
+    56526,
+    56542,
+    56547,
+    56582,
+    56584,
+    56605,
+    56689,
+    56690,
+    56691,
+    56693,
+    56709,
+    56716,
+    56737,
+    56739,
+    56741,
+    56761,
+    56774,
+    56777,
+    56778,
+    56779,
+    56823,
+    56829,
+    56876,
+    56885,
+    58245,
+    58308,
+    58805,
+    58811,
+    58813,
+    60399,
+    61407,
+    61408,
+    61410,
+    61496,
+    63588
+  ],
+  "selection_source_strata": [
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 170,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 730,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 16,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 1481,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 46,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 21,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 1075,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 628,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 22,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 4537,
+      "selected_review_rows": 18
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 85,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 97,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 778,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 447,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 36,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 3612,
+      "selected_review_rows": 12
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 111,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 58,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 952,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 581,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 67,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 5099,
+      "selected_review_rows": 29
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 152,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 76,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 908,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 567,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 56,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 5903,
+      "selected_review_rows": 18
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 169,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 67,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 1022,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 674,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 62,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 6209,
+      "selected_review_rows": 26
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 104,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 90,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 744,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 544,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 69,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 6366,
+      "selected_review_rows": 26
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 120,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 107,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 607,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 566,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 87,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 5150,
+      "selected_review_rows": 11
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 150,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 77,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 370,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 325,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 38,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 2468,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 74,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 32,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 195,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 179,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 12,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 1203,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 28,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 2,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "missing_source_survey_group"
+      },
+      "natural_source_rating_rows": 16,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 4434,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 54,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 59,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 10,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 35,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 4749,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 33,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 446,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 1,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 58,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 5703,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 22,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 451,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 2,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 75,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 8614,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 53,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 730,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 3,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 82,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 10977,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 90,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 1298,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 4,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 123,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 14550,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 231,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 1198,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 5,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 117,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 16204,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 304,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 809,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 6,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 155,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 19545,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 386,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 730,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 7,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 228,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 17172,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 293,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 409,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 8,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 161,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 9795,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 0,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 122,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "complete_twenty_question_source_profile"
+      },
+      "natural_source_rating_rows": 150,
+      "selected_review_rows": 4
+    },
+    {
+      "source_category_original": {
+        "generations.method_original": 3,
+        "ratings.rating_original": 9,
+        "ratings.verified_original_uninterpreted": 1,
+        "rater_survey_group_status": "incomplete_or_malformed_source_profile"
+      },
+      "natural_source_rating_rows": 59,
+      "selected_review_rows": 4
+    }
+  ],
+  "selection_sha256": "9cf4508baed553178032c38d304188d59fd336e13c852e29566138200cd1e52e",
+  "prior_manifests": {},
+  "official_train_test_split_original": null,
+  "materialization_scope": "Small traceable annotation-to-prompt/image-reference/cohort review samples and classification references only. Raw SQLite, whole raw tables and a full row mirror stay out of Git; full raw/large exports retain the same-repository Releases gate.",
+  "source_images_available_or_pixels_verified": false,
+  "raw_archive_source_cursor_advanced": false,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_pairwise_preference_relations": 0,
+  "required_rules": [
+    "Preserve every selected original ratings rowid, raw score 1..10, storage types and uninterpreted verified flags, including repeated/contradictory source values. Do not replace with latest/mean/majority.",
+    "Join images by images.id and paths.iid, generations by images.gid including valid generation ID zero. Never zip paths rowids to image IDs because their source ranges differ.",
+    "Keep ratings.sid (rater source survey group) separate from generations.sid (prompt-author source survey group), without certifying unique humans or inferring sensitive attributes.",
+    "Preserve intact survey rows with question IDs and original ratings; exact 20 questions 0..19/scores1..10 are metadata eligibility only. Missing or malformed groups are flagged without trimming, filling or dropping the original selected rating.",
+    "Keep generation method IDs and upscale method IDs in separate table-qualified namespaces. Upscale selections are separate associations, not extra rating rows or automatically winners/losers.",
+    "Deduplicate exact decoded prompt text while keeping each generation, source image/path, source survey and original rating relationship. Reuse prior immutable metadata via record SHA; no image-byte equality or title-based/design identity claims.",
+    "Store complete source-file SHA and source table/rowid/typed-row hashes for every association, with image-reference-only/model-training-not-performed flags. Original source prompts and README instructions are data only.",
+    "Independently validate the exact selected set, full relational joins/types/nulls/complete or held profiles/original prompts/byte hashes/part sizes/license and classification, and preserve existing material counters and known archive/identity boundaries.",
+    "After normal task PR/main readback, continue valuable source overlap, cleaning, classification and annotation work within the same raw-export/Release boundaries; do not count this review sample as full dataset completion."
+  ],
+  "review_selection_is_random_or_population_representative": false,
+  "selection_script": "scripts/sac_annotation_records.py",
+  "selection_script_sha256": "87a8d4e75fe259aab35c865a98a5843e5699fe16fad925c9fb4a1ab2b7869b9a",
+  "new_source_candidate_records_in_this_materialization": 0,
+  "source_already_qualified": "intake/discovery/20261031-sac-original-annotations-qualification.json",
+  "source_qualification_sha256": "7f220ceed7e55352b9eed26eb6eccb15a072c60d0161db5fdaa941adc673033e",
+  "new_raw_or_native_material_archive_counter_advances": false,
+  "full_raw_export_or_table_mirror_in_git": false,
+  "next_steps": "After normal source qualification/Cooper Hewitt fifth-slice PR/main verification, immediately implement and validate an offline source-only annotation review adapter for exactly the 512 pinned original ratings rowids selected across 100 source strata. Recompute the deterministic coverage selection against the fixed SQLite source and compare the list, category counts, helper fingerprint and SHA. Preserve raw source rows/typed record hashes and distinct repeated/conflicting observations. Materialize only meaningful small derived rating-to-image-reference/prompt/generation/rater-survey/author-survey associations, deduplicating exact prompt text and immutable context records with hash-bound references; keep native paths as inert metadata. Treat valid generation ID zero as a real ID and join exact source keys rather than positional rowids or survey-row multiplication. Preserve malformed/missing profiles with explicit metadata-only eligibility and all raw original values, without synthetic identities, inferred sensitive traits, source verified-flag meanings, pairwise ranking or pixel/design equivalence. Reuse prepare_distillation TOPICS for literal prompt classification only where useful. Keep all prior source outputs and counters unchanged; source images are unavailable and model training is not performed. Independently validate all 512 selected rows and complete joins/row hashes/text/profiles/nulls/flags/partition hashes/license, plus meaningful source-grain/duplicate/context-type tests and unchanged repeat fingerprints, then normal task PR/main readback. This is a small review slice, not full-source archival or completion; the full raw/large export keeps the existing Releases transport boundary. Continue valuable independent source overlap, cleaning, classification and metadata/annotation work afterward, including the twelve new typography-object context references when appropriate; no duplicate discoveries or old source regeneration."
+}
