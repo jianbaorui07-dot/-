@@ -1,0 +1,61 @@
+{
+  "state": "test_touched_exact_rico_id_relationship_delta",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_annotation_licenses": {
+    "Screen Annotation": "CC-BY-4.0",
+    "RICO Semantics": "CC-BY-SA-4.0",
+    "UICrit": "CC-BY-4.0"
+  },
+  "derived_source_manifest_sha256": {
+    "screen-annotation-test/manifest.json": "b77ab5feb7b944fb2fe57c512b17c9272f0e9bf9006cfb0812c0097a5f02a88f",
+    "rico-semantics-test/manifest.json": "77b4bb7ade348fac05b0f3c1e849ae74d07f09505934eb0e3dedb6de665a4275"
+  },
+  "prior_manifest_sha256": {
+    "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+    "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943",
+    "catalog/distilled/rico-annotation-context/validation-002/shared-id-index/manifest.json": "bfc74bbdea11a49e53ac835bbd4330f2310710a5e7d9a1e9543d41474a640628",
+    "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+    "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a"
+  },
+  "related_uicrit_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "delta_link_records": 705,
+  "new_shared_rico_id_records": 697,
+  "prior_shared_rico_id_records_updated": 8,
+  "cross_source_validation_test_overlap_ids": 351,
+  "same_source_validation_test_overlap_counts": {
+    "screen_annotation": 0,
+    "rico_semantics": 0
+  },
+  "source_pair_overlap_counts": {
+    "screen_annotation_valid__screen_annotation_test": 0,
+    "screen_annotation_valid__rico_semantics_test": 134,
+    "rico_semantics_val__screen_annotation_test": 217,
+    "rico_semantics_val__rico_semantics_test": 0,
+    "uicrit_ratings__screen_annotation_test": 67,
+    "uicrit_ratings__rico_semantics_test": 67,
+    "screen_annotation_test__rico_semantics_test": 238
+  },
+  "raw_material_counters_advanced": false,
+  "new_screenshots_archived": 0,
+  "limitations": [
+    "Only test-touched shared IDs are emitted; this is a delta, not a full replacement of the validation index.",
+    "Preserve source split per occurrence; cross-source validation/test shared IDs need grouping before downstream evaluation.",
+    "No screenshot byte/pixel equality, global split reassignment or independent-design increase is claimed.",
+    "Apply the UICrit attribution overlay before any comment-sensitive use; rating IDs are references only.",
+    "Share-alike applies to this cross-source derivative index; sources retain their respective licenses."
+  ],
+  "builder_sha256": "8dc2f578a34b85fb6ffac70a6838fc5481053e16b35e28681e6104fdf5da591b",
+  "script_sha256": {
+    "distill_rico_test_annotations.py": "8dc2f578a34b85fb6ffac70a6838fc5481053e16b35e28681e6104fdf5da591b",
+    "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+    "collect_rico_annotation_metadata.py": "f097c61084da7bb9d9762f34f56d1d790a5bebb893c275f76ff73a4432be0d93"
+  },
+  "outputs": [
+    {
+      "path": "links-000.jsonl",
+      "bytes": 412917,
+      "sha256": "b877ba7eae51f7ca29b4ac8e71edf6bb433809dcf1982c11891e078f9b87d888"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "source_repo": "google-research-datasets/rico_semantics",
+  "source_revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+  "sources": [
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "README.md",
+      "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+      "bytes": 5471,
+      "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "LICENSE",
+      "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+      "bytes": 20139,
+      "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/semantics/test.json",
+      "git_blob_sha": "e95e7132b3030a1f359ec3b44c141f428b2363d2",
+      "bytes": 1822693,
+      "sha256": "06a60c1bddb13968321d4581a0b1b03830b2d49e9b021ec4fa589cbc2556a194"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_scope": "This derived annotation slice retains share-alike; screenshots are not relicensed.",
+  "attribution": "Sunkara et al., Towards Better Semantic Understanding of Mobile Interfaces, 2022, arXiv:2210.02663",
+  "source_screen_rows": 4277,
+  "source_element_occurrences": 7982,
+  "empty_source_screens": 918,
+  "unique_screen_element_contents": 7982,
+  "source_label_counts": {
+    "ICON_THREE_BARS:MENU": 1255,
+    "ICON_MAGNIFYING_GLASS:SEARCH": 1018,
+    "ICON_CHAT:OTHER": 521,
+    "ICON_PLUS:ADD_ITEM": 733,
+    "ICON_X:CLOSE": 914,
+    "ICON_THREE_DOTS:MORE": 1382,
+    "ICON_PLAY:OTHER": 188,
+    "ICON_PLUS:OTHER": 219,
+    "ICON_PLUS:EXPAND": 40,
+    "ICON_ARROW_UPWARD:OTHER": 102,
+    "ICON_PLAY:PLAY": 516,
+    "ICON_REDO:SHARE": 36,
+    "ICON_THREE_DOTS:OTHER": 82,
+    "ICON_THREE_BARS:OTHER": 152,
+    "ICON_UNDO:OTHER": 12,
+    "ICON_X:OTHER": 103,
+    "ICON_TAKE_PHOTO:OTHER": 194,
+    "ICON_PLAY:PLAY_STORE": 71,
+    "ICON_PHONE:CALL": 78,
+    "ICON_CHAT:WHATSAPP": 19,
+    "ICON_MAGNIFYING_GLASS:OTHER": 31,
+    "ICON_X:DELETE_TEXT": 108,
+    "ICON_REDO:REDO": 10,
+    "ICON_PLAY:YOUTUBE": 26,
+    "ICON_CHAT:CHAT_APP": 64,
+    "ICON_CHAT:FACEBOOK_MESSENGER": 7,
+    "ICON_PHONE:PHONE_APP": 12,
+    "ICON_ARROW_UPWARD:CAPITALIZE": 20,
+    "ICON_TAKE_PHOTO:INSTAGRAM": 18,
+    "ICON_UNDO:UNDO": 13,
+    "ICON_MAGNIFYING_GLASS:ZOOM_OUT": 8,
+    "ICON_MAGNIFYING_GLASS:ZOOM_IN": 12,
+    "ICON_UNDO:BACK": 6,
+    "ICON_REDO:OTHER": 8,
+    "ICON_X:MULTIPLY": 1,
+    "ICON_UNDO:REPLY": 3
+  },
+  "geometry_flag_counts": {},
+  "official_source_split": "test",
+  "raw_material_counters_advanced": false,
+  "screenshots_downloaded": 0,
+  "model_training": "not_performed",
+  "independent_visual_review": "not_performed",
+  "limitations": [
+    "Source annotation records are not new independent designs, screenshots or human preference votes.",
+    "Publisher authorship/verification descriptions remain source claims.",
+    "Screenshot bytes/rights are not recovered; image-text training readiness is false."
+  ],
+  "builder_sha256": "8dc2f578a34b85fb6ffac70a6838fc5481053e16b35e28681e6104fdf5da591b",
+  "script_sha256": {
+    "distill_rico_test_annotations.py": "8dc2f578a34b85fb6ffac70a6838fc5481053e16b35e28681e6104fdf5da591b",
+    "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+    "collect_rico_annotation_metadata.py": "f097c61084da7bb9d9762f34f56d1d790a5bebb893c275f76ff73a4432be0d93"
+  },
+  "outputs": [
+    {
+      "path": "screens-000.jsonl",
+      "bytes": 2096998,
+      "sha256": "325c82e4da5ec9dde67cf44e6ba0388c60463a687171d84353eb1ec082b7e8ee"
+    },
+    {
+      "path": "screens-001.jsonl",
+      "bytes": 173748,
+      "sha256": "4e72d67a2f7333a1ad2ffd3f38b5056e1ffdd23f09366a7f639a689956c6bd3b"
+    },
+    {
+      "path": "elements-000.jsonl",
+      "bytes": 2096593,
+      "sha256": "a97539109177d5362462d9b6c73e78198ce4a34aed8e3a7b50bb091fd4dc5f3a"
+    },
+    {
+      "path": "elements-001.jsonl",
+      "bytes": 2096614,
+      "sha256": "a347295bd936d7b4f14ed12faa1df8ff9a0abbfeccf4eb3d00f0e30537f4ba55"
+    },
+    {
+      "path": "elements-002.jsonl",
+      "bytes": 2096801,
+      "sha256": "3e1dfd6860fd3d1c887d38b83b06609238f05ad96f560a4e6a72721c6869454c"
+    },
+    {
+      "path": "elements-003.jsonl",
+      "bytes": 900639,
+      "sha256": "44b61c6cbb39b16a0ee5f60a249571f574260ac8bdfbc03d333bb8e0815a0185"
+    }
+  ]
+}
