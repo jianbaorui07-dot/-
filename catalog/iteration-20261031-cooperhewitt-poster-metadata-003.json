@@ -1,0 +1,63 @@
+{
+  "state": "fixed_cc0_poster_metadata_increment_with_frozen_reuse_and_field_scope_holds",
+  "checked_at": "2026-10-31T18:31:06.205730+00:00",
+  "manifest": "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json",
+  "validation": "catalog/distillation-audits/cooperhewitt-poster-metadata-003-20261031.json",
+  "counts": {
+    "new_source_entities": 23,
+    "new_selected_metadata_fields": 326,
+    "new_object_metadata_records": 11,
+    "new_person_profiles": 7,
+    "new_role_definitions": 5,
+    "new_unique_original_knowledge_samples": 27,
+    "new_original_knowledge_occurrences": 27,
+    "reused_prior_knowledge_occurrences": 0,
+    "provenance_only_field_scope_holds": 1,
+    "new_literal_topic_hits": 19,
+    "new_object_type_relationships": 11,
+    "new_participant_relationships": 38,
+    "new_endpoint_references_resolving_frozen_relationships": 1,
+    "new_image_variant_locators": 75,
+    "publisher_image_ids_referenced": 15,
+    "new_source_own_colour_observations": 46,
+    "new_museum_rgb_value_records": 46,
+    "own_colour_observations_reusing_museum_rgb": 0,
+    "source_nearest_name_value_fields": 138,
+    "exact_prior_external_own_rgb_value_refs": 0,
+    "new_publisher_counter_fields": 17
+  },
+  "fixed_source_metadata_files_reused": 23,
+  "fixed_source_metadata_bytes_reused": 84467,
+  "new_download_bytes_for_distillation": 0,
+  "derived_payload_bytes_excluding_manifest": 584471,
+  "producer_or_tests_changed": false,
+  "repeat_build": "unchanged_after_source_ancestry_prior_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 98,
+    "merge_sha": "7cef4738409f2efadc8a7c94db715892f68c06af",
+    "all_27_changed_files_read_back_bytes": 331166,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_grounded_training_context_reference_index",
+    "plan": "intake/discovery/20261031-cooperhewitt-reference-contexts-plan.json",
+    "scope": "After normal third-slice PR/main verification, immediately assemble traceable metadata-only training context/reference views of the 15 current objects from all three frozen manifests. Link existing original knowledge occurrences to each object and keep Designer, Graphic Designer, Artist, Client, Printer, Publisher, Photographer, Lithographer and Donor roles separate. Apply existing exact-ID endpoint deltas as separate references, never rewrite old links. Index only literal complete accession strings already present in exact original knowledge against observed source object accession fields, retaining all ambiguous targets and source Unicode/UTF8 match intervals; titles/names/nearest colours are not identity evidence. Externally quoted held biography text stays excluded. Verify all references and old source/script/output hashes independently, with meaningful exact-boundary, duplicate/conflict and scope tests; export no duplicated original text, no invented QA or human-preference targets, image/pixel readiness or new unique source fact counts. Then normal task PR/main verification and immediately qualify the next bounded fixed-source poster slice from remaining already-found exact paths rather than regenerate any existing data.",
+    "frozen_manifest_count": 3,
+    "object_metadata_contexts": 15,
+    "new_download_bytes": 0
+  },
+  "prior_endpoint_reference_verified": {
+    "role_id": "35236667",
+    "old_participant_label": "Client",
+    "new_role_definition_label": "Client",
+    "association_basis": "Exact source ID; original role names agree",
+    "old_relationship_id": "cooperhewitt-participant-5aeb2e4cc14ee3b5fbef490b"
+  }
+}
