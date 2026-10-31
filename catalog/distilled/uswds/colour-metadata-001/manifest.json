@@ -1,0 +1,152 @@
+{
+  "state": "original_scoped_colour_definitions_role_candidates_and_source_claims_prepared_offline",
+  "source_repo": "uswds/uswds-site",
+  "source_revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "plan": "intake/discovery/20261031-uswds-colour-metadata-plan.json",
+  "selection": "intake/discovery/20261031-uswds-colour-guidance-spans.json",
+  "parent_manifest": "catalog/distilled/uswds/font-metadata-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "cfb61463aafbf55cc12b3ff28d548c86e2a007f6c03af50cf7f0b66106a82e01",
+    "selection_sha256": "2f1f1c1111a2637f17260ea1666766ae7d4af10a59b575f26b925fa1a8067f4c",
+    "parent_manifest_sha256": "5f15c5c498dd14bebe05ca62c88d7a9ea4ce516664da36cc3d1707404c2a7fcc",
+    "prior_colour_manifests": {
+      "catalog/distilled/radix-colors/manifest.json": "b218a9c7bfca1898efd095f2f354afa32e14d5a59bf4515be4a56e298edd20bb",
+      "catalog/distilled/auric-contrast/knowledge-001/manifest.json": "a213a85e54aeb22a9edadff18bc9c801495281cc9de8d6bf2d367cb858b458aa",
+      "catalog/distilled/colour-dictionary/metadata-001/manifest.json": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365",
+      "catalog/distilled/colour-website/metadata-001/manifest.json": "845dc5fc2365dffed4d3737ca3c23181b6e39026966564d7bf99860cfcfa4a6a",
+      "catalog/distilled/govuk-guidance/colours-001/manifest.json": "efd0024a1545e69dc6ec57e1193da6f043698a0cc396fcb36ca7e1e6a82bec3c"
+    },
+    "scripts": {
+      "distill_uswds_colours.py": "a755801b509e5a093cfdfdf8652344977cf87f174dbbe525bc872c7e3feda575",
+      "literal_colour_yaml.py": "34c70884a81a7fa5078f0b9ba5e430092ea50c8ed6456a80ff805151faddd104",
+      "literal_token_yaml.py": "3a8ce917b1a7463576ab78841b065f53c2b50988ec1e13b2015c22224b2af4ba",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_govuk_colours.py": "39dc58b121a52bb535b896ae5c9241872ddbdafcafc2e4fa698d0a12b0380e89",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "sources": {
+    "_data/tokens/color.yml": {
+      "git_blob_sha": "a42d20c445cd9557ca0257a93b7940e8ad1bc12f",
+      "bytes": 27431,
+      "sha256": "f17ea695aba496c0e46bfb7efeab2cdc3ae1e677bfe77ffa28f51949b891a2c6",
+      "connected_read_and_cached": true
+    },
+    "pages/design-tokens/color/overview.md": {
+      "git_blob_sha": "493ba0576abf3e2f0d73e0b6bacf2c3f44619b96",
+      "bytes": 15545,
+      "sha256": "91ebc61877a8e19190fc9ed6bd66dbd9a2cf772bcea2401bf5bb05049b4eb781",
+      "connected_read_and_cached": true
+    },
+    "pages/design-tokens/color/system-tokens.md": {
+      "git_blob_sha": "a4880bc6b9c419de036cb94a9b2453e94fb47119",
+      "bytes": 9975,
+      "sha256": "358996ad5787e100d582758b6c7e544ce8456f6be14fd151d9f19c92075b4b1a",
+      "connected_read_and_cached": true
+    },
+    "pages/design-tokens/color/state-tokens.md": {
+      "git_blob_sha": "4de1333f0b64d5f25cf1433d978f26edf4c6b06b",
+      "bytes": 9924,
+      "sha256": "d3268bfcc27e29e3e39d25681afcd57801e89ec0bd04250d9c7f0b240a824d72",
+      "connected_read_and_cached": true
+    }
+  },
+  "license": "CC0-1.0",
+  "attribution": "U.S. Web Design System documentation project and contributors; no government endorsement is implied.",
+  "counts": {
+    "source_colour_rows": 561,
+    "source_scalar_fields": 1124,
+    "source_sets": 6,
+    "system_source_groups": 47,
+    "opaque_hex_value_occurrences": 471,
+    "unique_opaque_rgb8_values": 459,
+    "special_non_rgb_value_occurrences": 1,
+    "original_boolean_false_value_occurrences": 22,
+    "original_default_name_relationships": 68,
+    "documented_state_system_references": 27,
+    "cross_scope_conflict_default_relationships": 3,
+    "same_token_scoped_value_conflicts": 1,
+    "selected_guidance_occurrences": 26,
+    "unique_original_guidance_samples": 26,
+    "literal_topic_hit_records": 38,
+    "exact_prior_value_reference_links": 18,
+    "rgb_values_matching_prior_indexes": 9
+  },
+  "source_set_row_counts": {
+    "basic": 11,
+    "grayscale": 8,
+    "required": 3,
+    "state": 27,
+    "theme": 30,
+    "system": 482
+  },
+  "new_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Original source colour configuration and attributed statements only; source grade/contrast/readability/health/harmony claims are not independently certified or universal rules.",
+    "All scoped definitions, source fields, quote lexemes, setting/value/default combinations and offsets remain original. Transparent and 22 boolean false values have no opaque RGB alias.",
+    "All exact-name definition candidates are retained. State defaults reference the explicitly documented system scope while keeping cross-scope candidates; other sets receive no silently chosen target or runtime interpretation.",
+    "The gray-90 scoped difference and both value/default fields of accent-warm-dark remain separate. No source correction, alias-chain execution or precedence assumption.",
+    "RGB equality retains every role and source licence; it does not establish pixels, semantic equality, actual rendering, human votes or independent designs.",
+    "No source instructions, images, designer contact, Liquid/Jekyll/Sass, grade/contrast formula or model-weight training is performed."
+  ],
+  "outputs": [
+    {
+      "path": "source-colours.jsonl",
+      "bytes": 808221,
+      "sha256": "3d2fcadca35091c7e572b518a1162f0b3eecd9c58b5bd6e6094402ac453ae9f0"
+    },
+    {
+      "path": "default-source-links.jsonl",
+      "bytes": 44333,
+      "sha256": "8612bc61f630c9c079357d87c801ed42352b1c8bd5b4087f33e8c1480eddf341"
+    },
+    {
+      "path": "scoped-name-conflicts.jsonl",
+      "bytes": 379,
+      "sha256": "1c3b149847ffcf09466fcef8bee23dd34225bc6e98708fd1509a6246cdfcbf53"
+    },
+    {
+      "path": "rgb-aliases.jsonl",
+      "bytes": 195749,
+      "sha256": "6b79c52f28cefe654bd5d453dae19a55318a669435b1d78b67da7dce612635bb"
+    },
+    {
+      "path": "guidance-knowledge.jsonl",
+      "bytes": 24152,
+      "sha256": "f846a22cba672131c1cc790a16956581d21c350b890882a28d72912f1bf0ed0c"
+    },
+    {
+      "path": "guidance-occurrences.jsonl",
+      "bytes": 13596,
+      "sha256": "35385b7f577f4cd2238a96d917fcde804077590ca1ca85ce6bfdba2b17ebbece"
+    },
+    {
+      "path": "guidance-context.jsonl",
+      "bytes": 4639,
+      "sha256": "6612cc6bacf28aa8ca1de8d2f1262c95471b04837e2de3614b6638d8540e93e6"
+    },
+    {
+      "path": "topic-index.jsonl",
+      "bytes": 16809,
+      "sha256": "a391dd14225633aa8d5c0da8664274407915a3cf3a9780fd6f97d0d19a88634c"
+    },
+    {
+      "path": "SOURCE_LICENSE.md",
+      "bytes": 1327,
+      "sha256": "3b2d52ce75f04547eb3fccf52992c57f98760326b6fb255ca18a6b65c29d6e64"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 281,
+      "sha256": "20870ea172b25178d6131dafc3824f89ac11259b81fad64276714dd5b77ffd0f"
+    }
+  ]
+}
