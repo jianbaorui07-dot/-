@@ -1,0 +1,38 @@
+{
+  "state": "fixed_iconnet_validation_test_annotation_paths_qualified_schema_not_yet_read",
+  "checked_at": "2026-10-31",
+  "repo": "google-research-datasets/rico_semantics",
+  "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+  "data_license": "CC-BY-SA-4.0",
+  "source_evidence": "Complete pinned GitHub tree (truncated=false) and hash-verified dataset-specific README/LICENSE. Another task slice of the existing source, not a new independent source or designs.",
+  "cache": ".collection-work/source-checks/rico-iconnet-eval-001",
+  "reuse_notice_cache": ".collection-work/source-checks/rico-semantics-val-001",
+  "files": {
+    "README.md": [
+      "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+      5471
+    ],
+    "LICENSE": [
+      "e100aff6acc25dad98b144f76c4903419c5e99c1",
+      20139
+    ],
+    "data/iconnet/val.json": [
+      "cae0eaae20ae3406291871f237cf147662da0375",
+      6802205
+    ],
+    "data/iconnet/test.json": [
+      "48931f778b66a26c28d31da0a32327f548c8db99",
+      6947097
+    ]
+  },
+  "maximum_new_text_bytes": 16777216,
+  "scope": "Use a separate fixed allowlist adapter and existing bounded-response/hash helpers under the shared collector lock. Preserve >=6 GiB free and raw archive queue limits; keep all raw JSON in ignored cloud cache. Inspect actual iconnet schema and original labels before assigning paper task names. Preserve exact IDs, source splits, original empty/null/list values and geometry. Materialize only valuable original contexts linked to existing critique candidates and source-label/locator indexes; reconcile against all existing RICO train/val/test/grouping/UICrit artifacts. Preserve frozen helpers/output fingerprints and do not infer pixels, human votes/authorship, visual training readiness, source-pair mappings or global splits.",
+  "deferred_train_path": {
+    "path": "data/iconnet/train.json",
+    "git_blob_sha": "fa696a2d76402d5821f200ed92043cd9d4d95143",
+    "bytes": 54733617,
+    "status": "not_downloaded_or_included_in_the_16_MiB_plan"
+  },
+  "new_source_candidates": 0,
+  "raw_material_counters_advanced": false
+}
