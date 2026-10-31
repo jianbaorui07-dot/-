@@ -1,0 +1,62 @@
+{
+  "state": "fixed_cc0_poster_metadata_increment_with_frozen_reuse_and_field_scope_holds",
+  "checked_at": "2026-10-31T18:26:21.751297+00:00",
+  "manifest": "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json",
+  "validation": "catalog/distillation-audits/cooperhewitt-poster-metadata-002-20261031.json",
+  "counts": {
+    "new_source_entities": 10,
+    "new_selected_metadata_fields": 100,
+    "new_object_metadata_records": 2,
+    "new_person_profiles": 4,
+    "new_role_definitions": 4,
+    "new_unique_original_knowledge_samples": 7,
+    "new_original_knowledge_occurrences": 7,
+    "reused_prior_knowledge_occurrences": 0,
+    "provenance_only_field_scope_holds": 1,
+    "new_literal_topic_hits": 0,
+    "new_object_type_relationships": 2,
+    "new_participant_relationships": 9,
+    "new_endpoint_references_resolving_frozen_relationships": 2,
+    "new_image_variant_locators": 20,
+    "publisher_image_ids_referenced": 4,
+    "new_source_own_colour_observations": 9,
+    "new_museum_rgb_value_records": 9,
+    "own_colour_observations_reusing_museum_rgb": 0,
+    "source_nearest_name_value_fields": 27,
+    "exact_prior_external_own_rgb_value_refs": 0,
+    "new_publisher_counter_fields": 12
+  },
+  "fixed_source_metadata_files_reused": 10,
+  "fixed_source_metadata_bytes_reused": 19634,
+  "new_download_bytes_for_distillation": 0,
+  "separate_next_slice_fixed_metadata_bytes_captured_once": 84467,
+  "derived_payload_bytes_excluding_manifest": 150835,
+  "unit_tests_passed": {
+    "field_scope_holds_exact_text_identity_duplicate_prior_and_exact_endpoint_guard": 4
+  },
+  "repeat_build": "unchanged_after_source_ancestry_prior_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 97,
+    "merge_sha": "606f83e7a12991a6d44fce6135a91a6607788c40",
+    "all_25_changed_files_read_back_bytes": 288881,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "validation_note": "The independent validator initially compared canonical JSON object key order to source order. Canonical objects sort keys; the audit now checks original order through source_key_order_original and the ordered selected_field_provenance list. Producer and output bytes did not change.",
+  "next_work": {
+    "mode": "reuse_frozen_increment_adapter_offline_for_qualified_typography_grid_poster_metadata",
+    "plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-003-plan.json",
+    "scope": "After normal second-slice PR/main verification, immediately reuse scripts/distill_cooperhewitt_increment.py offline for these 23 new fixed small metadata files (84,467 bytes): 11 posters, 7 person/company profiles and 5 role definitions. Verify frozen ancestors and exact plan/source hashes; no old record regeneration or rediscovery. Keep Designer distinct from Graphic Designer, Client, Publisher, Printer, Lithographer and Donor; a title containing Paul Rand or Wim Crouwel does not establish authorship. Preserve original typography/grid/composition/identity descriptions, null biographies, list order, literal inscriptions including copyright notices, source date/dimension disagreements and image-reference-only scope. Apply the exact Ralph Schraivogel biography quotation hold without suppressing the separate museum-authored poster justification. Add only novel text/role/colour observations, hash-bound reuse and exact-ID deltas, then independent whole-source/reuse/hold audit, repeat fingerprint verification and normal task PR/main readback. Continue into an independently verifiable index of explicit source accession/design references and designer roles, followed by the next valuable licensed bounded source slice; no model/pixel/design identity promotion.",
+    "new_metadata_files_cached": 23,
+    "new_object_metadata_records": 11,
+    "new_person_or_company_profiles": 7,
+    "new_role_definitions": 5,
+    "field_scope_holds": 1
+  }
+}
