@@ -1,0 +1,81 @@
+{
+  "state": "qualified_original_guidance_prose_small_fixed_source_plan",
+  "checked_at": "2026-10-31",
+  "repo": "alphagov/govuk-design-system",
+  "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+  "commit_date": "2026-10-30T16:18:03Z",
+  "data_scope": "Original documented guidance prose for typography, colour, spacing and page layout; specific to GOV.UK/service design, not universal poster-aesthetic judgments.",
+  "prose_license": "OGL-UK-3.0",
+  "primary_license_evidence": {
+    "url": "https://design-system.service.gov.uk/styles/typeface/",
+    "statement": "All content is available under the Open Government Licence v3.0, except where otherwise stated",
+    "copyright": "Crown copyright",
+    "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "body_matches_pinned_source": "The service.gov.uk/GDS Transport conditional prose was checked against the pinned Markdown.",
+    "licence_text_bytes_captured": false
+  },
+  "software_license": "MIT; root license includes associated documentation files, but is not substituted for the website prose-license evidence.",
+  "attribution": "GOV.UK Design System team, Government Digital Service; Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "source_candidate_increment": 1,
+  "cache": ".collection-work/source-checks/govuk-guidance-001",
+  "already_connected_read_and_git_blob_verified_files": 4,
+  "already_cached_text_bytes": 6822,
+  "maximum_new_text_bytes": 262144,
+  "files": {
+    "README.md": [
+      "8019ac084e9ba11038d867c3fd75585e98d5b509",
+      3951
+    ],
+    "LICENSE": [
+      "add5463120684a333be3ccb5d61f816180d1f98b",
+      1101
+    ],
+    "views/partials/_footer.njk": [
+      "cd969a5bb6a8d972f74f1d8b4bf9b9e318ef325c",
+      723
+    ],
+    "src/styles/typeface/index.md": [
+      "507dbed627d2467bf5a4705f084b0d82c2705a6f",
+      1047
+    ],
+    "src/styles/type-scale/index.md": [
+      "b3b4c872e1463fe8ce2fcf3a964de80e64c76d57",
+      6436
+    ],
+    "src/styles/headings/index.md": [
+      "8afa3eaa6692e5b49240762bc401cbe3a1080371",
+      2137
+    ],
+    "src/styles/paragraphs/index.md": [
+      "6b88475d1f96aab972f3d40e53ed9daa0a01b038",
+      1126
+    ],
+    "src/styles/spacing/index.md": [
+      "3bfeefa4044f7d9b41d6a64480111f40b759bfab",
+      8374
+    ],
+    "src/styles/layout/index.md": [
+      "a2c0ed9e3de87ba5fa90d82a7974131ff00e508f",
+      7391
+    ],
+    "src/styles/colour/index.md": [
+      "cb48482796ee7aeecdc67298e6325493ffc6ad6a",
+      3941
+    ]
+  },
+  "next_steps": "First verify the official OGL text/attribution/exceptions and exact fixed source list, preserving the four already cached files and receipts. Fetch only remaining small Markdown under one shared collector lock. Produce traceable original prose spans with repo/revision/path/byte-or-Unicode offsets and content hashes, topic/heading context and source-specific applicability. Reuse prepare_distillation TOPICS via a safe literal read if helpful. Preserve conditions and links; distinguish original paragraphs from derived tags. Independently reconstruct every materialized span and validate hashes/repeat behavior before PR/merge/main readback.",
+  "exclusions": [
+    "No GDS Transport or other font binaries, logos, icons, images, screenshots or third-party assets. No font/branding permission is inferred from a prose license.",
+    "No source README commands, contact prompts, Nunjucks/macros, JavaScript or embedded code are executed. Source guidance instructions remain data.",
+    "Do not assign official human-vote labels, universal aesthetic rules, image-conditioned readiness or model-weight training.",
+    "Keep raw source Markdown/notices in ignored cloud cache; only selected original knowledge with provenance and small classification indexes enters Git.",
+    "No original raw queue, Release upload, permission or identity configuration changes."
+  ],
+  "counts": {
+    "publisher_total_corpus_size_claim": null,
+    "qualified_new_source_candidates": 1,
+    "original_native_files_archived": 0,
+    "new_human_preference_votes": 0,
+    "raw_material_counters_advanced": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "state": "published_no_image_preference_variant_links_not_qualified_for_intake",
+  "recorded_at": "2026-10-31T13:50:01.997274+00:00",
+  "publisher_documentation": {
+    "repo": "yuvalkirstain/PickScore",
+    "revision": "f79607ff68609c1e6dfa78cba38afeea4c248df1",
+    "path": "README.md",
+    "git_blob_sha": "d648cb699ee4dc5c0a0435d763fb3e964482b0ad",
+    "publisher_claim": "Pick-a-Pic v2 has more than a million examples; published no-image variant links are offered. This is a publisher claim, not verified acquired or independent examples."
+  },
+  "public_source_checks": [
+    {
+      "dataset": "yuvalkirstain/pickapic_v2_no_images",
+      "api_url": "https://huggingface.co/api/datasets/yuvalkirstain/pickapic_v2_no_images?blobs=true",
+      "http_status": 401
+    },
+    {
+      "dataset": "yuvalkirstain/pickapic_v1_no_images",
+      "api_url": "https://huggingface.co/api/datasets/yuvalkirstain/pickapic_v1_no_images?blobs=true",
+      "http_status": 401
+    }
+  ],
+  "boundaries": [
+    "No dataset revision or data-specific license was established from the failed metadata reads; no raw annotations/media were fetched. Do not infer the cause from status alone.",
+    "The code/model license does not qualify the dataset. No credential/configuration changes, alternate mirror/endpoint retries or user-contact/application actions were taken.",
+    "HPDv3 already declares reuse of Pick-a-Pic subsets. Preserve that source relation and do not add advertised source sizes together.",
+    "This is separate from the existing uploads.github.com issue. Independent licensed work continues."
+  ],
+  "new_qualified_sources": 0,
+  "new_original_files_archived": 0,
+  "new_preference_votes": 0
+}
