@@ -1,0 +1,46 @@
+{
+  "state": "traceable_controlled_edit_instruction_prefixes_prepared",
+  "source": {
+    "repo": "Kombai/design-creativity-bench",
+    "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+    "path": "data/ladders.parquet",
+    "bytes": 214797,
+    "publisher_lfs_sha256": "bbed17cdc11bcafa1988c1483c5640b68895dc5a88282630b129bb8ca32c57c3"
+  },
+  "builder_sha256": "11753b13d35b082ea5bbf16786791f1a7025309516bf5568a79ee6c46fef00ca",
+  "reader_sha256": "7f7279ee8915a79ba2880ea0e4af80067144a5f9450c0418eee66113da971852",
+  "source_projection_sha256": "c1b26ad46e29ae2a7d95d4b3ab42b23a93aba01dfc32d7d4907ac312d19f7cd0",
+  "range_receipts_sha256": "3805e1810612da85c6652af2281a13c22b78d42bd745e5108633fe86c117564e",
+  "rows": 63,
+  "studies": 6,
+  "roles": {
+    "anchor": 6,
+    "variant": 54,
+    "seed": 3
+  },
+  "instruction_prefixes": 54,
+  "unique_omitted_reference_sections": 6,
+  "omitted_reference_section_occurrence_bytes": 1940544,
+  "cached_range_bytes": 82483,
+  "html_column_payload_bytes_read": 0,
+  "spec_contains_embedded_reference_code": true,
+  "reference_documents_written_to_git": false,
+  "whole_parquet_sha256_verified": false,
+  "raw_material_counters_advanced": false,
+  "human_preference_votes_created": 0,
+  "license": "MIT",
+  "outputs": [
+    {
+      "path": "controlled-edits.jsonl",
+      "bytes": 403805,
+      "sha256": "0d03c72c44e0c732050e38955d7bfdcd683bb994e92b15d137cb4282289d41f0"
+    }
+  ],
+  "limitations": [
+    "The source spec annotation contains embedded reference page code; only the exact pre-reference instruction prefix is archived.",
+    "Full spec text remains in cloud cache with source/omitted-section hashes. No source instructions or embedded code are executed.",
+    "Roles, facets and levels are source controlled-edit identities, not human quality ratings or preference order.",
+    "Only shared-study context relations are linked; native design identity and visual quality are not verified.",
+    "HTML column payload is excluded; full-file SHA is not verified. No raw asset promotion."
+  ]
+}

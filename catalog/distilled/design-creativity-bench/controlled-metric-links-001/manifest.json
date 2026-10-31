@@ -1,0 +1,27 @@
+{
+  "state": "exact_controlled_edit_to_published_metric_associations_prepared",
+  "builder_sha256": "07fce95d4181685852cd43697d2b5b938cfc8ecb125a5a266c88bf0c10c9bb3c",
+  "prior_manifest_sha256": {
+    "catalog/distilled/design-creativity-bench/controlled-edits-001/manifest.json": "541e92cef47a45ceda3e4eb93545df0c018cfe0cd373b73178b4629aa4698a1e",
+    "catalog/distilled/design-creativity-bench/metadata-001/manifest.json": "5d496930af2e2631ce07d14b503d5fc694ff95f3721751c6efb8ac69d425a576"
+  },
+  "relationships": 108,
+  "controlled_variants": 54,
+  "source_series": [
+    "Grok 4.6, judge",
+    "shipped metric"
+  ],
+  "human_preference_votes_created": 0,
+  "raw_material_counters_advanced": false,
+  "limitations": [
+    "Shipped metric and source-named model-judge series remain separate; neither is relabeled as individual human votes.",
+    "Only exact source study/facet/level identities are joined. No independent rerendering, metric evaluation or quality ranking is performed."
+  ],
+  "outputs": [
+    {
+      "path": "metric-links.jsonl",
+      "bytes": 51796,
+      "sha256": "bc7a76292a9960c5e0e150a64ca40f09d1e6c7579f9aa9685a01774b005a2bce"
+    }
+  ]
+}
