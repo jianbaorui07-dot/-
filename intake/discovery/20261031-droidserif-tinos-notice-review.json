@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-10-31T05:28:55.144501+00:00",
+  "repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "directory_evidence": [
+    {
+      "path": "apache/droidserif",
+      "api_exit_code": 1,
+      "response": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    },
+    {
+      "path": "apache/tinos",
+      "api_exit_code": 1,
+      "response": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    },
+    {
+      "path": "ofl/droidserif",
+      "api_exit_code": 1,
+      "response": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    },
+    {
+      "path": "ofl/tinos",
+      "api_exit_code": 0,
+      "response": [
+        {
+          "name": "DESCRIPTION.en_us.html",
+          "path": "ofl/tinos/DESCRIPTION.en_us.html",
+          "sha": "0021d0a29def67f049adea42607376e5af1dcf62",
+          "size": 453,
+          "type": "file"
+        },
+        {
+          "name": "METADATA.pb",
+          "path": "ofl/tinos/METADATA.pb",
+          "sha": "986f9268dece6f10d31503948878d776faaea0e6",
+          "size": 1395,
+          "type": "file"
+        },
+        {
+          "name": "Tinos-Bold.ttf",
+          "path": "ofl/tinos/Tinos-Bold.ttf",
+          "sha": "887fc97a95d30a08190217b6075a5e0a0f92bec7",
+          "size": 597880,
+          "type": "file"
+        },
+        {
+          "name": "Tinos-BoldItalic.ttf",
+          "path": "ofl/tinos/Tinos-BoldItalic.ttf",
+          "sha": "a9abd086816f68d6eb3672f1d0babd1db1807d4a",
+          "size": 578976,
+          "type": "file"
+        },
+        {
+          "name": "Tinos-Italic.ttf",
+          "path": "ofl/tinos/Tinos-Italic.ttf",
+          "sha": "5aed4f3757537bf334ca89dd6893063a3ef9ecc9",
+          "size": 565016,
+          "type": "file"
+        },
+        {
+          "name": "Tinos-Regular.ttf",
+          "path": "ofl/tinos/Tinos-Regular.ttf",
+          "sha": "893a1b525962984481aee5ce275516d384eb4865",
+          "size": 521588,
+          "type": "file"
+        }
+      ]
+    }
+  ],
+  "decision": "hold_candidates_no_adapter_extension",
+  "reason": "Droid Serif absent at both inspected paths; Tinos OFL directory has metadata but no adjacent OFL.txt/LICENSE/COPYRIGHT notice. Folder names and repository code license are insufficient data notice evidence. No historical relocation or license continuity inferred.",
+  "font_binaries_downloaded": 0,
+  "raw_material_counters_advanced": false,
+  "next_independent_work": "Exact unmatched OFL families with adjacent verified notices, starting Farsan/Nova Square/Damion."
+}
