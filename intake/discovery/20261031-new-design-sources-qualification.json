@@ -1,0 +1,118 @@
+{
+  "checked_at": "2026-10-31T17:47:51.338533+00:00",
+  "scope": "New fixed-source evidence only; candidate/source/document/derived/archived-original counters remain separate.",
+  "new_candidate_records": 2,
+  "new_qualified_metadata_sources": 1,
+  "new_data_sources_with_accepted_votes_or_images": 0,
+  "fixed_source_document_bytes_captured_once": 47092,
+  "additional_unretained_probe_bytes": "The recursive Cooper Hewitt types-tree response exceeded 2 MiB; its transferred size was not recorded and is not included in fixed-document bytes.",
+  "candidates": [
+    {
+      "candidate_id": "cooperhewitt-collection-poster-metadata",
+      "repo": "cooperhewitt/collection",
+      "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+      "state": "fixed_cc0_design_museum_metadata_qualified_images_excluded",
+      "data_license": "CC0-1.0",
+      "plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-plan.json",
+      "source_file_hashes": {
+        "README.md": {
+          "git_blob_sha": "2d04f5aaf9cada9f1f0aab83d598262766b29aa9",
+          "bytes": 10692,
+          "sha256": "5bda117f3ce066aec6f79d390ab82f91cdd713d8e5bbd43f749813e641e09fec"
+        },
+        "types/352/381/63/35238163.json": {
+          "git_blob_sha": "39d83a5131a91d4dbc5d05d1656d3d8fc8f04a3b",
+          "bytes": 195,
+          "sha256": "d9035cd4f696b679089597a9b5d4c970aa813bc8b31eeebc1f4d9d8f19240ca6"
+        },
+        "objects/187/145/67/18714567.json": {
+          "git_blob_sha": "f12f430899b72604f928ef4b721292a887ed928e",
+          "bytes": 6579,
+          "sha256": "254d73221e44c8a9c9db5cc6095d64903678c0b69132b99c17d719bb938d18f3"
+        },
+        "objects/186/721/35/18672135.json": {
+          "git_blob_sha": "106e54d9f1a2e2ee058d5f5580a0001b2c4745f3",
+          "bytes": 7991,
+          "sha256": "f1b40e8ccb57b2cc99a124ac9c2eb7fdfa790602d80f88bdd0641f2ea60cea48"
+        },
+        "roles/352/366/55/35236655.json": {
+          "git_blob_sha": "632c6ccf6b18d6d9a35f17925db5f2fa0a0f0b8d",
+          "bytes": 239,
+          "sha256": "dba72c27f677489b05935c2af7311b789ad42df9b9a8f6558f8a350b7ceca968"
+        },
+        "roles/352/365/65/35236565.json": {
+          "git_blob_sha": "0e7402a4fc5fc21c8316b381148262397583f389",
+          "bytes": 225,
+          "sha256": "974dcb44663132b76c283af89d225486d3f6628cfd9042e151f252b0bd7cd91b"
+        },
+        "roles/352/367/87/35236787.json": {
+          "git_blob_sha": "a3398bb035f0881378d1dd85bc92dae0cccc60f0",
+          "bytes": 240,
+          "sha256": "eaed74553e1b98f7997ab5f1ff19487d23ba5a09b4b5219bd17dee44414c7ac2"
+        },
+        "people/180/615/67/18061567.json": {
+          "git_blob_sha": "3ebfa7cb21cfbb05be201d98834dc17fc56e8525",
+          "bytes": 412,
+          "sha256": "29726fab41b24f523e42a49e5620c03e63539acee899006beed0721983de5328"
+        },
+        "people/180/515/95/18051595.json": {
+          "git_blob_sha": "a3c1cae7dfac73002b7b5fc101c8d05577d17eb8",
+          "bytes": 748,
+          "sha256": "53348de2689671618d6e7f35798f4024c7d7f56c32aa65f3bb66cccb020b8e66"
+        },
+        "people/185/380/99/18538099.json": {
+          "git_blob_sha": "10fb2ecc9d17c70aa568a2a1a3fb08caa054d908",
+          "bytes": 385,
+          "sha256": "f458e2a290b18b5caffb670951693badde608abe23fea7719a90812aec76ed1d"
+        }
+      },
+      "publisher_type_object_count_original": "3327",
+      "actual_selected_metadata_object_references": 2,
+      "original_images_archived": 0,
+      "new_human_preference_votes": 0
+    },
+    {
+      "repo": "ssundaram21/dreamsim",
+      "revision": "db4d16c6948314e36e2e62f0bae2ee23bc974bf3",
+      "source_candidate_key": "nights-human-perceptual-similarity",
+      "files": {
+        "README.md": {
+          "git_blob_sha": "2be9a4b37e23ac730deab8f90d370d4bd562c8d9",
+          "bytes": 15076,
+          "sha256": "b4e280cc7df7d36eb34a74f285d8c1c9433eb5c75f1cd845f0bedabdc3efb667"
+        },
+        "dataset/README.md": {
+          "git_blob_sha": "944e35bda598870d7993bc606af5c91b624bf632",
+          "bytes": 3192,
+          "sha256": "63a1adb895eb789ba8cf0534856cad53e3425d65c3f3260b0a4399e72dfe1d3c"
+        },
+        "LICENSE": {
+          "git_blob_sha": "a3228cd7ca8f4927068b9956cc521ee065670781",
+          "bytes": 1118,
+          "sha256": "8d47851614c7c7dc4d7e642f453eb7ccbc3e8c3dc358460c30e2d7885fceff97"
+        }
+      },
+      "status": "hold_data_license_scope_not_established",
+      "source_documents_read_only": true,
+      "code_license": "MIT",
+      "data_license": null,
+      "boundary": "The root MIT grant says software and associated documentation; neither captured README explicitly grants dataset/vote redistribution rights. Do not use code/model/article licensing as a data grant.",
+      "publisher_claims": {
+        "filtered_image_triplets": 20019,
+        "unfiltered_triplets_approximate": 100000,
+        "filtered_unzipped_gb": 58,
+        "unfiltered_unzipped_gb": 289,
+        "filtered_is_subset_of_unfiltered": true
+      },
+      "task_scope": "Human perceptual similarity relative to a reference, not a beauty or designer-aesthetics ranking.",
+      "data_csv_or_votes_downloaded": false,
+      "images_or_models_downloaded": false,
+      "source_download_instructions_executed": false,
+      "new_human_votes_or_raw_files_archived": 0,
+      "candidate_id": "nights-human-perceptual-similarity"
+    }
+  ],
+  "new_original_archive_files": 0,
+  "raw_material_counters_advanced": false,
+  "source_instructions_or_download_scripts_executed": false
+}
