@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "repo": "Rapidata/human-style-preferences-images",
+      "revision": "0b9a8d940f4c8e5307019fb207b5707e1e31716c",
+      "annotation_data_license": "cdla-permissive-2.0",
+      "path": "data/train-00025-of-00053.parquet",
+      "declared_bytes": 624301411,
+      "publisher_lfs_sha256": "ef8ad91fd3a5c97a9ecc4814c1b18e2d482685f4665845fc160ce15fed0324aa"
+    },
+    {
+      "repo": "Rapidata/human-coherence-preferences-images",
+      "revision": "72a91d94d69ff89656ae34feaf1cef3e16dc3963",
+      "annotation_data_license": "cdla-permissive-2.0",
+      "path": "data/train-00025-of-00053.parquet",
+      "declared_bytes": 253918992,
+      "publisher_lfs_sha256": "c9616f2384d75946fcff427155ce641834d171938fdcf95f6210c786301871d9"
+    },
+    {
+      "repo": "Rapidata/human-alignment-preferences-images",
+      "revision": "9064b5e0550ad4c093513a623f7252499e4958cf",
+      "annotation_data_license": "cdla-permissive-2.0",
+      "path": "data/train-00025-of-00053.parquet",
+      "declared_bytes": 580084030,
+      "publisher_lfs_sha256": "bcbca4818039e28c41d4a033b9ff94b553179da67bf70119d91d6bc63ec0927c"
+    }
+  ],
+  "scope": "Resume deferred fixed shard 25 only, source rows are not yet read here. Read exact approved non-image columns and footer under shared global lock plus reader cache lock; no whole Parquet or images. Deduplicate all existing JSON and 25 prior official batches before any added vote count.",
+  "max_new_range_bytes": 4194304
+}

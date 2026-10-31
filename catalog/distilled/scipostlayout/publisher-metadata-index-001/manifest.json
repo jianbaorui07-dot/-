@@ -1,0 +1,75 @@
+{
+  "state": "existing_publisher_metadata_exact_id_and_literal_title_index_prepared",
+  "builder_sha256": "d580c627d115b4eb767c8a20e7c4a9e4a6072da826358c3ede4afc2c14a0cd77",
+  "source": {
+    "repo": "omron-sinicx/scipostlayout_v2",
+    "revision": "67808fc99dd97a146023fb4ff00b27e9a8dd0468",
+    "path": "scipostlayout.zip",
+    "bytes": 32155131695,
+    "publisher_lfs_sha256": "695d13891d706a375822c3ae002b6fc804970c59f04a4ce0bc1d6b602117d52e"
+  },
+  "source_member": {
+    "path": "scipostlayout/poster/pdf/meta.json",
+    "compressed_bytes": 373922,
+    "uncompressed_bytes": 1791633,
+    "local_header_offset": 1427351477,
+    "compression_method": 8,
+    "flags": 0,
+    "crc32": "3754f29c",
+    "sha256": "582de08afc10f34a70553d3dd5578deaac39e1afdf4387a5a628a6a11ea08380",
+    "compressed_sha256": "52bc8d430ccb2272b1089e082e8986ea310ed37f69437876b3d3281c01f92fff",
+    "local_path": "meta.json"
+  },
+  "prior_provenance_manifest": "catalog/distilled/scipostlayout/provenance-001/manifest.json",
+  "prior_provenance_manifest_sha256": "83fe5a6a0c5d09c43a61b31d137511229c18ed959751edb026c78d0ce6cb65e5",
+  "metadata_license": "CC-BY-4.0",
+  "attribution": "Shohei Tanaka, Hao Wang, Yoshitaka Ushiku. SciPostLayout, 2024. https://arxiv.org/abs/2407.19787",
+  "existing_metadata_rows_indexed": 7855,
+  "unique_source_poster_ids": 7855,
+  "unique_exact_source_urls": 7855,
+  "exact_title_duplicate_groups": 39,
+  "metadata_rows_in_exact_title_groups": 80,
+  "exact_title_groups_with_both_existing_dev_and_test_refs": 0,
+  "existing_eval_layout_refs_preserved": 1000,
+  "metadata_ids_without_existing_eval_layout_ref": 6855,
+  "publisher_poster_license_declarations": {
+    "http://creativecommons.org/licenses/by/3.0/": 5048,
+    "http://creativecommons.org/licenses/by/4.0/": 2807
+  },
+  "new_source_candidates_discovered": 0,
+  "new_independent_designs_acquired": 0,
+  "new_source_metadata_bytes_downloaded": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "whole_source_archive_sha256_verified": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "The 7855 metadata IDs were already verified in the source-coverage summary. This index is a new lookup/relationship artifact, not new source discovery or acquired designs.",
+    "Exact title strings support duplicate-candidate review only. Equal titles do not establish equal poster content, pixels, authorship or parent designs.",
+    "Only existing official dev/test relations are referenced. Metadata IDs without such links remain unassigned; none are inferred to be train.",
+    "Dataset metadata license is separate from publisher poster license declarations. Origin checks, paper rights and COCO numeric license 0 mapping remain unresolved.",
+    "The small source member is CRC/SHA verified. Full 32GB archive/media bytes, original raw queue and Release archival are not re-established."
+  ],
+  "outputs": [
+    {
+      "path": "posters-000.jsonl",
+      "bytes": 2096945,
+      "sha256": "8eba6104a008a040c6a5af1c9f63f82925613f70af0025128e278e5c1f91588f"
+    },
+    {
+      "path": "posters-001.jsonl",
+      "bytes": 2096611,
+      "sha256": "a2bc50555502744a567302d3588f7318269b66178d5a6b23ee968e8dcff1c400"
+    },
+    {
+      "path": "posters-002.jsonl",
+      "bytes": 1762776,
+      "sha256": "6a14187019a40a285cffc226947e3a06a92efa495f59a9685d8d8a3e43ff18ef"
+    },
+    {
+      "path": "exact-title-groups-000.jsonl",
+      "bytes": 24509,
+      "sha256": "3bcef53d600193d0374f41bd2f88e666e5f6fbdd90dfa4b432b54b28a8af470c"
+    }
+  ]
+}

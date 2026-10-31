@@ -1,0 +1,29 @@
+{
+  "state": "offline_existing_poster_metadata_id_and_exact_title_relationship_index_prepared",
+  "manifest": "catalog/distilled/scipostlayout/publisher-metadata-index-001/manifest.json",
+  "validation": "catalog/distillation-audits/scipostlayout-publisher-metadata-index-001-20261031.json",
+  "existing_metadata_rows_indexed": 7855,
+  "exact_title_groups": 39,
+  "metadata_rows_in_exact_title_groups": 80,
+  "existing_eval_relations_preserved": 1000,
+  "new_source_candidates": 0,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "bounded_deferred_rapidata_non_image_shard25_pilot",
+    "plan": "intake/discovery/20261031-rapidata-shard25-resume-plan.json",
+    "reader": "scripts/read_rapidata_parquet_metadata.py",
+    "builder": "scripts/distill_rapidata_parquet_v2.py",
+    "validator": "scripts/validate_rapidata_parquet.py",
+    "reader_sha256": "02cf721ec3bc490e716cdc8f40af07f5a57d037bc6b2fb3a101e2fe92a54e464",
+    "builder_sha256": "700e197d9f44765e64adf9caa704a4de530ac94e53e105ddc0a2f9530731b4c3",
+    "cache": ".collection-work/metadata-cache/rapidata-parquet-batch-026",
+    "output": "catalog/distilled/rapidata/parquet-batch-026",
+    "start_shard": 25,
+    "files_per_source": 1,
+    "maximum_new_range_bytes": 4194304,
+    "scope": "After actual process/disk/cache checks, use an outer flock on .collection-work/metadata-cache/rapidata-parquet-reconcile/intake.lock and the frozen reader own cache lock. Only pinned CDLA-Permissive-2.0 non-image metadata columns with <=1 MiB strict 206 ranges. Exclude image columns and full-file SHA claims; preserve source strings/nulls, aggregate/detail vote differences and official train. Reconcile all JSON/prior official annotations before any new relation/vote counts. If this pilot only adds already known logical annotations, do not repeatedly expand the same zero-new-vote lane for activity; evaluate other independent licensed work."
+  }
+}
