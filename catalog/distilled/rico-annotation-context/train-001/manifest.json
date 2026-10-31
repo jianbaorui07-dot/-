@@ -1,0 +1,207 @@
+{
+  "state": "selected_original_train_contexts_for_existing_critiques_and_exact_split_association_delta_prepared",
+  "source_files": {
+    "screen-annotation-train": [
+      {
+        "repo": "google-research-datasets/screen_annotation",
+        "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+        "path": "README.md",
+        "git_blob_sha": "a95bdd4812c1af7b29eed7817f62063d1a5ffe04",
+        "bytes": 2191,
+        "sha256": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9"
+      },
+      {
+        "repo": "google-research-datasets/screen_annotation",
+        "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+        "path": "train.csv",
+        "git_blob_sha": "b3fcd1c56048ca8dc64c39fc735037b13886ec1d",
+        "bytes": 16993478,
+        "sha256": "b72f4e217eefb4be19a7df3843faface942978d037b6505cd4a9a93d4aac1690"
+      }
+    ],
+    "rico-semantics-train": [
+      {
+        "repo": "google-research-datasets/rico_semantics",
+        "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+        "path": "README.md",
+        "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+        "bytes": 5471,
+        "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+      },
+      {
+        "repo": "google-research-datasets/rico_semantics",
+        "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+        "path": "LICENSE",
+        "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+        "bytes": 20139,
+        "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+      },
+      {
+        "repo": "google-research-datasets/rico_semantics",
+        "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+        "path": "data/semantics/train.json",
+        "git_blob_sha": "0f3ac3aa1c7b7142a6772d31610028a542b72276",
+        "bytes": 14131244,
+        "sha256": "4e12a31dbe796d4366e39381affe17da7de345bc34919b8a736d386c1d12f669"
+      }
+    ]
+  },
+  "source_coverage": {
+    "screen-annotation-train": {
+      "source_screen_rows": 15548,
+      "unique_exact_rico_ids": 15548,
+      "source_element_occurrences": null,
+      "empty_semantic_screens": null,
+      "source_label_counts": {},
+      "geometry_flag_counts": {},
+      "materialized_uicrit_related_contexts": 296
+    },
+    "rico-semantics-train": {
+      "source_screen_rows": 33945,
+      "unique_exact_rico_ids": 33945,
+      "source_element_occurrences": 61606,
+      "empty_semantic_screens": 7521,
+      "source_label_counts": {
+        "ICON_THREE_DOTS:MORE": 11362,
+        "ICON_THREE_BARS:MENU": 9521,
+        "ICON_THREE_BARS:OTHER": 1056,
+        "ICON_MAGNIFYING_GLASS:SEARCH": 8183,
+        "ICON_X:CLOSE": 7033,
+        "ICON_MAGNIFYING_GLASS:ZOOM_OUT": 71,
+        "ICON_MAGNIFYING_GLASS:ZOOM_IN": 112,
+        "ICON_PLUS:OTHER": 1784,
+        "ICON_PLUS:ADD_ITEM": 5644,
+        "ICON_PLAY:OTHER": 1461,
+        "ICON_REDO:SHARE": 286,
+        "ICON_PLAY:PLAY": 3440,
+        "ICON_TAKE_PHOTO:OTHER": 1518,
+        "ICON_TAKE_PHOTO:INSTAGRAM": 164,
+        "ICON_PLAY:PLAY_STORE": 640,
+        "ICON_PLUS:EXPAND": 316,
+        "ICON_CHAT:CHAT_APP": 425,
+        "ICON_X:DELETE_TEXT": 941,
+        "ICON_X:OTHER": 659,
+        "ICON_CHAT:OTHER": 3648,
+        "ICON_UNDO:OTHER": 87,
+        "ICON_ARROW_UPWARD:OTHER": 715,
+        "ICON_PLAY:YOUTUBE": 296,
+        "ICON_CHAT:WHATSAPP": 94,
+        "ICON_MAGNIFYING_GLASS:OTHER": 259,
+        "ICON_UNDO:BACK": 86,
+        "ICON_THREE_DOTS:OTHER": 617,
+        "ICON_PHONE:CALL": 579,
+        "ICON_CHAT:FACEBOOK_MESSENGER": 45,
+        "ICON_ARROW_UPWARD:CAPITALIZE": 118,
+        "ICON_PHONE:PHONE_APP": 69,
+        "ICON_REDO:OTHER": 100,
+        "ICON_UNDO:REPLY": 91,
+        "ICON_UNDO:UNDO": 88,
+        "ICON_REDO:REDO": 45,
+        "ICON_X:MULTIPLY": 41,
+        "ICON_PHONE:END_CALL": 12
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 1
+      },
+      "materialized_uicrit_related_contexts": 455
+    }
+  },
+  "relationship_counts": {
+    "train_touched_shared_id_records": 12251,
+    "new_shared_ids": 12160,
+    "prior_shared_ids_updated": 91,
+    "train_evaluation_overlap_ids": 4729,
+    "same_source_train_evaluation_conflict_ids": 0,
+    "existing_uicrit_tasks_with_any_selected_train_context": 2153
+  },
+  "reviewed_plan": "intake/discovery/20261031-rico-train-metadata-plan.json",
+  "reviewed_plan_sha256": "fa666a70f047cb74533c267b5ad095f4a8dd68e97fd1f6df023bb7839872987b",
+  "source_annotation_licenses": {
+    "screen-annotation-train": "CC-BY-4.0",
+    "rico-semantics-train": "CC-BY-SA-4.0",
+    "shared-id-delta": "CC-BY-SA-4.0"
+  },
+  "attribution": {
+    "screen-annotation-train": "Baechler et al., ScreenAI, 2024, arXiv:2402.04615",
+    "rico-semantics-train": "Sunkara et al., Towards Better Semantic Understanding of Mobile Interfaces, 2022, arXiv:2210.02663"
+  },
+  "prior_manifest_sha256": {
+    "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+    "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943",
+    "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json": "b77ab5feb7b944fb2fe57c512b17c9272f0e9bf9006cfb0812c0097a5f02a88f",
+    "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json": "77b4bb7ade348fac05b0f3c1e849ae74d07f09505934eb0e3dedb6de665a4275",
+    "catalog/distilled/rico-annotation-context/validation-002/shared-id-index/manifest.json": "bfc74bbdea11a49e53ac835bbd4330f2310710a5e7d9a1e9543d41474a640628",
+    "catalog/distilled/rico-annotation-context/test-001/shared-id-delta/manifest.json": "795b0cce549262058389100470b0ea7684eeff4a934806b61408840a06992155",
+    "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+    "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a",
+    "catalog/distilled/uicrit/source-training-candidates-001/manifest.json": "3752cc92e7d7bb3e74666abff8d45cff46a0f67eb0829f0ba4ba6dc609f115c4"
+  },
+  "mandatory_uicrit_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "selection": "Only exact RICO IDs referenced by existing source-training-candidates-001 tasks materialize original train annotation context. All source rows are schema/ID/field-hash checked and considered for train-touched cross-source split relationships.",
+  "publisher_screen_annotation_train_rows_claim": 15743,
+  "new_source_candidates": 0,
+  "new_critique_tasks": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "native_media_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "Full raw train CSV/JSON files stay only in ignored cloud cache; source row counts do not mean all annotations were materialized into Git.",
+    "Exact external IDs establish source-reference associations, not screenshot/pixel equality or new independent designs.",
+    "UICrit tasks keep their own null split, source-authorship uncertainty and missing visual context. Train annotation context does not reassign or promote them.",
+    "Keep each source split independently; train/evaluation overlap requires grouping before downstream evaluation.",
+    "Serialized Screen Annotation labels stay unparsed; semantic list positions are not visual order and unusual geometry is retained.",
+    "CC BY-SA applies to the semantic context and cross-source relationship derivative. Other source annotations retain their separate licenses.",
+    "Publisher human-verification descriptions remain claims. Raw Release archival and the historical queue are not advanced."
+  ],
+  "builder_sha256": "ccaf4c5418396c1c3cde8f916854d8c77775a8472417b98085962de4ef01b9a1",
+  "script_sha256": {
+    "distill_rico_train_context.py": "ccaf4c5418396c1c3cde8f916854d8c77775a8472417b98085962de4ef01b9a1",
+    "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+    "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+    "distill_rico_test_annotations.py": "8dc2f578a34b85fb6ffac70a6838fc5481053e16b35e28681e6104fdf5da591b"
+  },
+  "outputs": [
+    {
+      "path": "screen-contexts-000.jsonl",
+      "bytes": 584738,
+      "sha256": "bab6f7ba9d904ef8410301f8abf2bcfcee1962f01563a6cd1ea762c8d851ca4b"
+    },
+    {
+      "path": "semantic-contexts-000.jsonl",
+      "bytes": 629167,
+      "sha256": "efa6a15c8cdcf2a9b611240b5d40f8c502ea274606c06cfc131dd367e4cc2ee7"
+    },
+    {
+      "path": "shared-id-delta-000.jsonl",
+      "bytes": 2097115,
+      "sha256": "66281baa2f88e5f8da553c74af53407fc1d7cebc72447886e7d90fb2a2986bdd"
+    },
+    {
+      "path": "shared-id-delta-001.jsonl",
+      "bytes": 2096494,
+      "sha256": "632199b9756082f862c4176164be8c958831ebccb64402f258386622228f8845"
+    },
+    {
+      "path": "shared-id-delta-002.jsonl",
+      "bytes": 2096874,
+      "sha256": "c1c78c65b0342bbd321335f8ea1eb76a683b6ae5a8e04899017c68b0c0cf744e"
+    },
+    {
+      "path": "shared-id-delta-003.jsonl",
+      "bytes": 2097118,
+      "sha256": "bfaa34de82876a6b1cd85777f7c9961854f77150672a224aac36eb232b42dcbd"
+    },
+    {
+      "path": "shared-id-delta-004.jsonl",
+      "bytes": 2096595,
+      "sha256": "377fed79e2982c722a9689ed7bba33dd2b2ad69bddb4c41472f03eea9f3d979a"
+    },
+    {
+      "path": "shared-id-delta-005.jsonl",
+      "bytes": 620961,
+      "sha256": "b61623ce0012dfe8c74806079c9c8d1af95f75dc58f54fc5e3048d996ea0de3d"
+    }
+  ]
+}

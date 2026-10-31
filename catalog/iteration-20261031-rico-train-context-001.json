@@ -1,0 +1,90 @@
+{
+  "state": "selected_official_train_source_contexts_linked_to_existing_critique_candidates_and_split_delta_prepared",
+  "manifest": "catalog/distilled/rico-annotation-context/train-001/manifest.json",
+  "validation": "catalog/distillation-audits/rico-train-context-001-20261031.json",
+  "source_text_bytes_newly_downloaded": 31124722,
+  "notice_bytes_reused": 27801,
+  "source_coverage": {
+    "screen-annotation-train": {
+      "source_screen_rows": 15548,
+      "unique_exact_rico_ids": 15548,
+      "source_element_occurrences": null,
+      "empty_semantic_screens": null,
+      "source_label_counts": {},
+      "geometry_flag_counts": {},
+      "materialized_uicrit_related_contexts": 296
+    },
+    "rico-semantics-train": {
+      "source_screen_rows": 33945,
+      "unique_exact_rico_ids": 33945,
+      "source_element_occurrences": 61606,
+      "empty_semantic_screens": 7521,
+      "source_label_counts": {
+        "ICON_THREE_DOTS:MORE": 11362,
+        "ICON_THREE_BARS:MENU": 9521,
+        "ICON_THREE_BARS:OTHER": 1056,
+        "ICON_MAGNIFYING_GLASS:SEARCH": 8183,
+        "ICON_X:CLOSE": 7033,
+        "ICON_MAGNIFYING_GLASS:ZOOM_OUT": 71,
+        "ICON_MAGNIFYING_GLASS:ZOOM_IN": 112,
+        "ICON_PLUS:OTHER": 1784,
+        "ICON_PLUS:ADD_ITEM": 5644,
+        "ICON_PLAY:OTHER": 1461,
+        "ICON_REDO:SHARE": 286,
+        "ICON_PLAY:PLAY": 3440,
+        "ICON_TAKE_PHOTO:OTHER": 1518,
+        "ICON_TAKE_PHOTO:INSTAGRAM": 164,
+        "ICON_PLAY:PLAY_STORE": 640,
+        "ICON_PLUS:EXPAND": 316,
+        "ICON_CHAT:CHAT_APP": 425,
+        "ICON_X:DELETE_TEXT": 941,
+        "ICON_X:OTHER": 659,
+        "ICON_CHAT:OTHER": 3648,
+        "ICON_UNDO:OTHER": 87,
+        "ICON_ARROW_UPWARD:OTHER": 715,
+        "ICON_PLAY:YOUTUBE": 296,
+        "ICON_CHAT:WHATSAPP": 94,
+        "ICON_MAGNIFYING_GLASS:OTHER": 259,
+        "ICON_UNDO:BACK": 86,
+        "ICON_THREE_DOTS:OTHER": 617,
+        "ICON_PHONE:CALL": 579,
+        "ICON_CHAT:FACEBOOK_MESSENGER": 45,
+        "ICON_ARROW_UPWARD:CAPITALIZE": 118,
+        "ICON_PHONE:PHONE_APP": 69,
+        "ICON_REDO:OTHER": 100,
+        "ICON_UNDO:REPLY": 91,
+        "ICON_UNDO:UNDO": 88,
+        "ICON_REDO:REDO": 45,
+        "ICON_X:MULTIPLY": 41,
+        "ICON_PHONE:END_CALL": 12
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 1
+      },
+      "materialized_uicrit_related_contexts": 455
+    }
+  },
+  "selected_original_contexts": 751,
+  "selected_semantic_elements": 725,
+  "selected_empty_semantic_screens": 131,
+  "relationship_counts": {
+    "train_touched_shared_id_records": 12251,
+    "new_shared_ids": 12160,
+    "prior_shared_ids_updated": 91,
+    "train_evaluation_overlap_ids": 4729,
+    "same_source_train_evaluation_conflict_ids": 0,
+    "existing_uicrit_tasks_with_any_selected_train_context": 2153
+  },
+  "unit_tests_passed": 7,
+  "repeat_collection_new_bytes": 0,
+  "repeat_build": "unchanged_after_source_prior_hash_and_fingerprint_verification",
+  "new_critique_tasks": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "licensed_grouping_validation_test_schema_qualification_then_traceable_context_derivation",
+    "plan": "intake/discovery/20261031-rico-grouping-eval-plan.json",
+    "scope": "Implement a separate reviewed file allowlist using bounded text response helpers without modifying frozen train/val/test adapters. One shared collector lock, at least 6 GiB free. Keep raw JSON only in ignored cloud cache. Inspect actual grouping schema and authoritative task mapping before interpreting association fields. Preserve exact IDs, original grouping/label fields, empty/null/list values, geometry and official val/test. Prefer traceable contexts linked to existing critique candidates and a compact source-locator index rather than whole raw JSON in Git. Join against existing source split indexes, without inferring screenshot equality, split assignments, human preference, authorship or independent designs."
+  }
+}
