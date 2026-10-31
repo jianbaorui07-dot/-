@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-10-31T17:11:06.537613+00:00",
+  "checked_at": "2026-10-31T17:23:42.504103+00:00",
   "source_thread": "01a17267-d265-7512-bd85-03ac071c80ea",
   "repository": "jianbaorui07-dot/-",
   "baseline_main_commit": "7e43b28527c75eb143e34c47aaccbf9fb3f180ab",
   "phase": "traceable_training_data_prepared",
-  "latest_iteration": "catalog/iteration-20261031-uswds-responsive-scope-001.json",
+  "latest_iteration": "catalog/iteration-20261031-uicrit-existing-context-backfill-001.json",
   "attached_workspace": {
     "original_pending_archives_available": false,
     "original_pending_sqlite_available": false,
@@ -66,11 +66,11 @@
     "historical_raw_queue_reverified": false,
     "completed_work_safe_on_github": true,
     "hourly_continuation_retained": true,
-    "current_work": "USWDS responsive source scope independently verified: 3 complete original paragraphs, 3 literal evidence fragments and 9 references to frozen spacing records. page.utilities guard and undefined-map defaults retained; literal list membership is separate from unknown runtime enablement. Immediately prioritize the qualified additional UICrit existing-context backfill (preliminary 3,504 references for 2,141 of 2,937 later candidates) without downloading or copying original context rows.",
+    "current_work": "Additional UICrit annotation context backfill independently verified: 3,504 exact-ID relationships over 1,085 frozen contexts cover 2,141 of 2,937 later candidates, resolving 189 existing semantic element references. Source splits/licences and mandatory attribution remain separate, including 187 cross-source train/evaluation and 18 validation/test context cases. Immediately materialize only the 127 qualified genuinely missing context rows from verified existing caches and add 581 reference relationships; no source downloads or raw queue promotion.",
     "metadata_publication_evidence": "catalog/metadata-api-publication-20261031.json",
     "workspace_snapshot": {
-      "checked_at": "2026-10-31T17:11:06.537613+00:00",
-      "disk_free_bytes": 29378236416,
+      "checked_at": "2026-10-31T17:23:42.504103+00:00",
+      "disk_free_bytes": 29363884032,
       "minimum_free_bytes": 6442450944,
       "pending_archive_limit_bytes": 8589934592,
       "historical_pending_queue_actual_bytes": null,
@@ -92,7 +92,7 @@
     },
     "metadata_pr_attachment_status": {
       "task_attachment_confirmation": "App artifact confirmation remains unconfirmed after bounded calls; ordinary GitHub source/review/merge interfaces are operational. No identity or configuration changes were made.",
-      "github_prs_89_90_91_92_93": "merged and main bytes verified"
+      "github_prs_89_90_91_92_93_94": "merged and main bytes verified"
     }
   }
 }

@@ -1,0 +1,380 @@
+{
+  "state": "verified_cached_annotation_context_gaps_qualified_no_download",
+  "sources": [
+    {
+      "key": "screen-annotation-train",
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "data_license": "CC-BY-4.0",
+      "cache": ".collection-work/source-checks/screen-annotation-train-001",
+      "annotation_path": "train.csv",
+      "parent_manifest": "catalog/distilled/rico-annotation-context/train-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/screen_annotation",
+          "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+          "path": "README.md",
+          "git_blob_sha": "a95bdd4812c1af7b29eed7817f62063d1a5ffe04",
+          "bytes": 2191,
+          "sha256": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9"
+        },
+        {
+          "repo": "google-research-datasets/screen_annotation",
+          "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+          "path": "train.csv",
+          "git_blob_sha": "b3fcd1c56048ca8dc64c39fc735037b13886ec1d",
+          "bytes": 16993478,
+          "sha256": "b72f4e217eefb4be19a7df3843faface942978d037b6505cd4a9a93d4aac1690"
+        }
+      ]
+    },
+    {
+      "key": "rico-semantics-train",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-semantics-train-001",
+      "annotation_path": "data/semantics/train.json",
+      "parent_manifest": "catalog/distilled/rico-annotation-context/train-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/semantics/train.json",
+          "git_blob_sha": "0f3ac3aa1c7b7142a6772d31610028a542b72276",
+          "bytes": 14131244,
+          "sha256": "4e12a31dbe796d4366e39381affe17da7de345bc34919b8a736d386c1d12f669"
+        }
+      ]
+    },
+    {
+      "key": "rico-grouping-val",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-grouping-eval-001",
+      "annotation_path": "data/grouping/val.json",
+      "parent_manifest": "catalog/distilled/rico-grouping/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/val.json",
+          "git_blob_sha": "fd318f8250bf7d9923203835445563d54d1c91ee",
+          "bytes": 7612718,
+          "sha256": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/test.json",
+          "git_blob_sha": "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a",
+          "bytes": 7616926,
+          "sha256": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618"
+        }
+      ]
+    },
+    {
+      "key": "rico-grouping-test",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-grouping-eval-001",
+      "annotation_path": "data/grouping/test.json",
+      "parent_manifest": "catalog/distilled/rico-grouping/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/val.json",
+          "git_blob_sha": "fd318f8250bf7d9923203835445563d54d1c91ee",
+          "bytes": 7612718,
+          "sha256": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/grouping/test.json",
+          "git_blob_sha": "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a",
+          "bytes": 7616926,
+          "sha256": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618"
+        }
+      ]
+    },
+    {
+      "key": "rico-iconnet-val",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-iconnet-eval-001",
+      "annotation_path": "data/iconnet/val.json",
+      "parent_manifest": "catalog/distilled/rico-iconnet/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/val.json",
+          "git_blob_sha": "cae0eaae20ae3406291871f237cf147662da0375",
+          "bytes": 6802205,
+          "sha256": "540f92e57a45edff39916e1809f5665b6a0da9b0aa73dff52bff71dee3308697"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/test.json",
+          "git_blob_sha": "48931f778b66a26c28d31da0a32327f548c8db99",
+          "bytes": 6947097,
+          "sha256": "9404d798afcb88bdf7bca58c7c0a66b509945cb6153fbd80432877e36ba1be59"
+        }
+      ]
+    },
+    {
+      "key": "rico-iconnet-test",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "cache": ".collection-work/source-checks/rico-iconnet-eval-001",
+      "annotation_path": "data/iconnet/test.json",
+      "parent_manifest": "catalog/distilled/rico-iconnet/context-001/manifest.json",
+      "source_file_receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/val.json",
+          "git_blob_sha": "cae0eaae20ae3406291871f237cf147662da0375",
+          "bytes": 6802205,
+          "sha256": "540f92e57a45edff39916e1809f5665b6a0da9b0aa73dff52bff71dee3308697"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/iconnet/test.json",
+          "git_blob_sha": "48931f778b66a26c28d31da0a32327f548c8db99",
+          "bytes": 6947097,
+          "sha256": "9404d798afcb88bdf7bca58c7c0a66b509945cb6153fbd80432877e36ba1be59"
+        }
+      ]
+    }
+  ],
+  "source_coverage": {
+    "screen-annotation-train": {
+      "cached_source_rows_checked": 15548,
+      "existing_context_rows_frozen": 296,
+      "genuinely_missing_selected_context_rows": 39,
+      "additional_task_context_relationships": 176,
+      "additional_tasks_referenced": 176,
+      "currently_unlinked_tasks_with_new_context": 138
+    },
+    "rico-semantics-train": {
+      "cached_source_rows_checked": 33945,
+      "existing_context_rows_frozen": 455,
+      "genuinely_missing_selected_context_rows": 51,
+      "additional_task_context_relationships": 224,
+      "additional_tasks_referenced": 224,
+      "currently_unlinked_tasks_with_new_context": 211
+    },
+    "rico-grouping-val": {
+      "cached_source_rows_checked": 4187,
+      "existing_context_rows_frozen": 51,
+      "genuinely_missing_selected_context_rows": 14,
+      "additional_task_context_relationships": 70,
+      "additional_tasks_referenced": 70,
+      "currently_unlinked_tasks_with_new_context": 7
+    },
+    "rico-grouping-test": {
+      "cached_source_rows_checked": 4239,
+      "existing_context_rows_frozen": 62,
+      "genuinely_missing_selected_context_rows": 5,
+      "additional_task_context_relationships": 24,
+      "additional_tasks_referenced": 24,
+      "currently_unlinked_tasks_with_new_context": 0
+    },
+    "rico-iconnet-val": {
+      "cached_source_rows_checked": 4212,
+      "existing_context_rows_frozen": 54,
+      "genuinely_missing_selected_context_rows": 13,
+      "additional_task_context_relationships": 63,
+      "additional_tasks_referenced": 63,
+      "currently_unlinked_tasks_with_new_context": 0
+    },
+    "rico-iconnet-test": {
+      "cached_source_rows_checked": 4277,
+      "existing_context_rows_frozen": 62,
+      "genuinely_missing_selected_context_rows": 5,
+      "additional_task_context_relationships": 24,
+      "additional_tasks_referenced": 24,
+      "currently_unlinked_tasks_with_new_context": 0
+    }
+  },
+  "parent_manifest_sha256": {
+    "catalog/distilled/rico-annotation-context/train-001/manifest.json": "f7e2bfee2d48e86ba35ba0716d44016ad57151c035e21b143d97c6c727dfe314",
+    "catalog/distilled/rico-grouping/context-001/manifest.json": "260af9c62a8f31bd14b5d297048a280fb25d07d6385dba5e16c1ec9f1b349bdf",
+    "catalog/distilled/rico-iconnet/context-001/manifest.json": "787be1bb499631927bf4175968b770b17a7bdb1f6aa71ee4d4a73d59b2e084db"
+  },
+  "backfill_manifest_sha256": "cd179249141d468ff80f8f140890744da9609320a5a030d4fbed48fbdf53a595",
+  "cached_unique_source_blobs_verified": {
+    "a95bdd4812c1af7b29eed7817f62063d1a5ffe04": {
+      "bytes": 2191,
+      "sha256": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9",
+      "path": "README.md",
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f"
+    },
+    "b3fcd1c56048ca8dc64c39fc735037b13886ec1d": {
+      "bytes": 16993478,
+      "sha256": "b72f4e217eefb4be19a7df3843faface942978d037b6505cd4a9a93d4aac1690",
+      "path": "train.csv",
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f"
+    },
+    "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7": {
+      "bytes": 5471,
+      "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b",
+      "path": "README.md",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df"
+    },
+    "e100aff6acc25dad98b144f76c4903419c5e99c1": {
+      "bytes": 20139,
+      "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742",
+      "path": "LICENSE",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df"
+    },
+    "0f3ac3aa1c7b7142a6772d31610028a542b72276": {
+      "bytes": 14131244,
+      "sha256": "4e12a31dbe796d4366e39381affe17da7de345bc34919b8a736d386c1d12f669",
+      "path": "data/semantics/train.json",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df"
+    },
+    "fd318f8250bf7d9923203835445563d54d1c91ee": {
+      "bytes": 7612718,
+      "sha256": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50",
+      "path": "data/grouping/val.json",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df"
+    },
+    "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a": {
+      "bytes": 7616926,
+      "sha256": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618",
+      "path": "data/grouping/test.json",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df"
+    },
+    "cae0eaae20ae3406291871f237cf147662da0375": {
+      "bytes": 6802205,
+      "sha256": "540f92e57a45edff39916e1809f5665b6a0da9b0aa73dff52bff71dee3308697",
+      "path": "data/iconnet/val.json",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df"
+    },
+    "48931f778b66a26c28d31da0a32327f548c8db99": {
+      "bytes": 6947097,
+      "sha256": "9404d798afcb88bdf7bca58c7c0a66b509945cb6153fbd80432877e36ba1be59",
+      "path": "data/iconnet/test.json",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df"
+    }
+  },
+  "genuinely_missing_context_rows": 127,
+  "additional_task_context_relationships": 581,
+  "additional_tasks_referenced": 397,
+  "currently_unlinked_tasks_newly_contextualized": 297,
+  "remaining_tasks_without_any_context_after_planned_increment": 499,
+  "new_source_download_bytes": 0,
+  "new_source_candidates": 0,
+  "raw_material_counters_advanced": false,
+  "checked_at": "2026-10-31T17:23:06.629896+00:00",
+  "previous_iteration": "catalog/iteration-20261031-uicrit-existing-context-backfill-001.json",
+  "backfill_manifest": "catalog/distilled/uicrit/existing-context-backfill-001/manifest.json",
+  "maximum_new_download_bytes": 0,
+  "new_human_preference_votes": 0,
+  "new_independent_designs": 0,
+  "task_manifests": [
+    "catalog/distilled/uicrit/marker-variants-001/manifest.json",
+    "catalog/distilled/uicrit/marker-variants-002/manifest.json"
+  ],
+  "mandatory_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "next_steps": "Continue the available annotation work offline under the one shared intake lock. Verify the exact existing source caches, receipts/Git blobs/SHA, source-specific data grants and all frozen task/context/backfill/script/output fingerprints. For each of the six fixed source files, select only the 127 exact-ID source rows needed by the later task sets that have no already materialized context in that source/task/split. Never rewrite/copy old context rows or regenerate global split/coordinate indexes. Retain complete selected source annotations, original null/empty/list/serialized-label values, source order, geometry flags and official per-source splits/licences. Add the 581 new exact-ID task/context relationships and a reference delta that will newly contextualize 297 currently unlinked tasks; preliminary remaining unmatched count is 499, not proof that original annotation sources lack them. Where existing global exact-coordinate association records are relevant, reference their verified hashes instead of recreating them, with no new inferred semantic pairings. Keep UICrit attribution/null split/missing-image readiness unchanged. Independently compare every selected source field/element/locator, absence from old contexts, association/forward/reverse reference, source split/license and complete cached-source coverage; run meaningful dedup/schema/empty/split tests, then hash-only repeat verification, normal task PR expected-head merge and main readback. No downloads of deferred grouping/iconnet train files, source images, original raw queue advancement, votes or model weights."
+}
