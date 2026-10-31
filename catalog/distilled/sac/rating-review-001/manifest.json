@@ -1,0 +1,141 @@
+{
+  "state": "source_only_traceable_original_rating_association_review_samples_prepared",
+  "source_repo": "JD-P/simulacra-aesthetic-captions",
+  "source_revision": "5b78f9eee45698ba8629fbaa461952952433553d",
+  "source_database_git_blob_sha": "8bc7c03cb88b28601d2f4f256ef4babed1c0b3a8",
+  "source_database_sha256": "da6fe7ca508982daf27b92d316d8dfa1e6b27e934f1b19495c6175d418f579d3",
+  "source_database_bytes": 44748800,
+  "license": "CC0-1.0",
+  "plan": "intake/discovery/20261031-sac-rating-review-001-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "14233364aa7bbb1f8dc86aae3b699cd2dfa36e4e86ade20ed93bde2984300cf9",
+    "source_database_sha256": "da6fe7ca508982daf27b92d316d8dfa1e6b27e934f1b19495c6175d418f579d3",
+    "source_audit_sha256": "cced59b56d0c864a071aeff34c02523acb375d6c5680c24df974f59860a1797d",
+    "source_qualification_sha256": "7f220ceed7e55352b9eed26eb6eccb15a072c60d0161db5fdaa941adc673033e",
+    "prior_manifests": {},
+    "legal_text_sha256": "5ae02ab19a4c6cfb9e9941149f4965357146c9d650c180acd99c2b29831bd271",
+    "scripts": {
+      "distill_sac_review.py": "33646843cbdf32996c8a8d991ac43474462b691289aee0b0f57945735b5b456b",
+      "sac_annotation_records.py": "87a8d4e75fe259aab35c865a98a5843e5699fe16fad925c9fb4a1ab2b7869b9a",
+      "collect_sac_annotations.py": "f41889380e44dd9a37fbe67c30b234f4da9004aab06a987e2654bdbcb0dee0f9",
+      "audit_sac_annotations.py": "a3b48a0d6789f2dcb11dd8ac50b76b22f445535994813d35d7bb205c3f9819dd",
+      "validate_sac_source.py": "e3c1b71cc583c6c8110e525ce3558929bfb02eef5dcdcff0507a10803e79ba50",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "selected_original_rating_rows": 512,
+    "new_original_rating_observation_samples": 512,
+    "new_distinct_exact_prompt_text_samples": 144,
+    "new_source_generation_contexts": 150,
+    "new_source_image_metadata_references": 436,
+    "new_source_survey_group_contexts": 21,
+    "new_separate_source_upscale_associations": 28,
+    "new_literal_prompt_topic_hits": 5,
+    "review_rater_survey_status_counts": {
+      "complete_twenty_question_source_profile": 272,
+      "incomplete_or_malformed_source_profile": 160,
+      "missing_source_survey_group": 80
+    },
+    "review_original_score_counts": {
+      "7": 47,
+      "1": 54,
+      "4": 54,
+      "6": 62,
+      "5": 62,
+      "2": 48,
+      "3": 65,
+      "8": 40,
+      "9": 40,
+      "10": 40
+    }
+  },
+  "source_total_rating_rows_observed_not_materialized": 176939,
+  "review_source_strata": 100,
+  "review_is_random_or_population_representative": false,
+  "full_raw_database_or_table_mirror_in_git": false,
+  "new_source_candidates": 0,
+  "new_native_image_originals_archived": 0,
+  "new_independent_designs": 0,
+  "new_strict_pairwise_preference_relations": 0,
+  "raw_archive_source_cursor_advanced": false,
+  "raw_material_counters_advanced": false,
+  "new_source_download_bytes": 0,
+  "model_training": "not_performed",
+  "source_instructions_executed": false,
+  "limitations": [
+    "This is the pinned small deterministic coverage review slice of source annotation relationships, not a random sample, full raw export or native-image-ready training set.",
+    "Each original ratings rowid remains distinct, including repeated or contradictory values; the raw verified flags are retained without inferred trust semantics. No latest/mean/majority replacement or pairwise conversion.",
+    "The source survey ID is a synthetic group context, not certified individual identity. Intact malformed or missing contexts remain explicitly flagged without trimming, filling or sensitive-attribute inference.",
+    "Rating-author and generation-author contexts, image IDs and path rowids, and generation/upscale method namespaces remain separate. Native paths are inert data, no image or model bytes were read.",
+    "Original prompt text is deduplicated by exact decoded UTF8 SHA while each generation and rating link remains. Source prompts/README instructions are not executed; source labels are not universal aesthetic truth.",
+    "The complete original SQLite and full raw/large exports keep the existing same-repository Releases boundary. Existing original-file queue/counters and other accepted metadata are not promoted."
+  ],
+  "outputs": [
+    {
+      "path": "survey-contexts.part-0001.jsonl",
+      "group": "survey-contexts",
+      "records": 21,
+      "bytes": 241381,
+      "sha256": "1c13998310c179b9555d5c584dbbe8fd9ed70b76bd962a748ccb293099f3750f"
+    },
+    {
+      "path": "original-prompts.part-0001.jsonl",
+      "group": "original-prompts",
+      "records": 144,
+      "bytes": 58343,
+      "sha256": "982ec68fe40651f5ec8b6a9712a4ee0f14c00725260b95e5a6b9e51aa5fb9511"
+    },
+    {
+      "path": "generation-contexts.part-0001.jsonl",
+      "group": "generation-contexts",
+      "records": 150,
+      "bytes": 202442,
+      "sha256": "8e8f83fe908a04b7e5142fa8dbfa6bd2b830200c668c01b67a4ba32e81519314"
+    },
+    {
+      "path": "image-references.part-0001.jsonl",
+      "group": "image-references",
+      "records": 436,
+      "bytes": 725118,
+      "sha256": "d510b3f7a5b127aa09faa79ae5683d924b0b273a9a557166bf3b4ff24abe0a18"
+    },
+    {
+      "path": "rating-observations.part-0001.jsonl",
+      "group": "rating-observations",
+      "records": 498,
+      "bytes": 1046696,
+      "sha256": "5cf911f0b303723c129a429bbf88a30c7741082a06d6068f6fa9db304ae9ba4d"
+    },
+    {
+      "path": "rating-observations.part-0002.jsonl",
+      "group": "rating-observations",
+      "records": 14,
+      "bytes": 30041,
+      "sha256": "4711f59ef0f31030b54dd06169c2dedecf5800f9f69b73f8bf43bfa54df2bc73"
+    },
+    {
+      "path": "upscale-associations.part-0001.jsonl",
+      "group": "upscale-associations",
+      "records": 28,
+      "bytes": 29719,
+      "sha256": "d06adcfe64bac19e75baf3186657646cdac68ca986252af69e9607613d262ec0"
+    },
+    {
+      "path": "topic-index.part-0001.jsonl",
+      "group": "topic-index",
+      "records": 5,
+      "bytes": 2886,
+      "sha256": "e94704c84255328ab6e9255676bccc52821a402ac409214af224c8a672761712"
+    },
+    {
+      "path": "SOURCE_LICENSE.md",
+      "group": "legal-text",
+      "records": null,
+      "bytes": 7041,
+      "sha256": "5ae02ab19a4c6cfb9e9941149f4965357146c9d650c180acd99c2b29831bd271"
+    }
+  ]
+}

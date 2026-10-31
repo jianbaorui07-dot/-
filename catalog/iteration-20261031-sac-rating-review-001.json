@@ -1,0 +1,128 @@
+{
+  "state": "source_only_original_rating_association_review_samples_verified",
+  "checked_at": "2026-10-31T19:50:42.333164+00:00",
+  "manifest": "catalog/distilled/sac/rating-review-001/manifest.json",
+  "validation": "catalog/distillation-audits/sac-rating-review-001-20261031.json",
+  "counts": {
+    "selected_original_rating_rows": 512,
+    "new_original_rating_observation_samples": 512,
+    "new_distinct_exact_prompt_text_samples": 144,
+    "new_source_generation_contexts": 150,
+    "new_source_image_metadata_references": 436,
+    "new_source_survey_group_contexts": 21,
+    "new_separate_source_upscale_associations": 28,
+    "new_literal_prompt_topic_hits": 5,
+    "review_rater_survey_status_counts": {
+      "complete_twenty_question_source_profile": 272,
+      "incomplete_or_malformed_source_profile": 160,
+      "missing_source_survey_group": 80
+    },
+    "review_original_score_counts": {
+      "7": 47,
+      "1": 54,
+      "4": 54,
+      "6": 62,
+      "5": 62,
+      "2": 48,
+      "3": 65,
+      "8": 40,
+      "9": 40,
+      "10": 40
+    }
+  },
+  "fixed_source_annotation_bytes_reused": 44748800,
+  "new_source_download_bytes": 0,
+  "derived_review_payload_bytes_excluding_manifest": 2343667,
+  "selection": {
+    "source_total_rating_rows_observed": 176939,
+    "selected_review_rows": 512,
+    "source_strata": 100,
+    "random_or_population_representative": false
+  },
+  "independent_validation": {
+    "state": "independent_full_source_selection_and_all_review_rows_contexts_join_types_hashes_verified",
+    "manifest": "catalog/distilled/sac/rating-review-001/manifest.json",
+    "manifest_sha256": "254c5b8287afb3f9e90b6ddba3c713a18af18b29d1256d1013fed0a8548a692f",
+    "counts": {
+      "selected_original_rating_rows": 512,
+      "new_original_rating_observation_samples": 512,
+      "new_distinct_exact_prompt_text_samples": 144,
+      "new_source_generation_contexts": 150,
+      "new_source_image_metadata_references": 436,
+      "new_source_survey_group_contexts": 21,
+      "new_separate_source_upscale_associations": 28,
+      "new_literal_prompt_topic_hits": 5,
+      "review_rater_survey_status_counts": {
+        "complete_twenty_question_source_profile": 272,
+        "incomplete_or_malformed_source_profile": 160,
+        "missing_source_survey_group": 80
+      },
+      "review_original_score_counts": {
+        "7": 47,
+        "1": 54,
+        "4": 54,
+        "6": 62,
+        "5": 62,
+        "2": 48,
+        "3": 65,
+        "8": 40,
+        "9": 40,
+        "10": 40
+      }
+    },
+    "full_source_rating_rows_streamed_for_selection": 176939,
+    "selection_source_strata": 100,
+    "generation_zero_preserved": true,
+    "all_exact_image_path_and_generation_id_joins_verified": true,
+    "rater_and_author_survey_roles_independently_verified": true,
+    "malformed_contexts_intact_missing_contexts_explicit": true,
+    "duplicate_sid_iid_groups_in_review": 59,
+    "conflicting_score_sid_iid_groups_in_review": 54,
+    "all_original_rating_rowids_and_uninterpreted_verified_flags_preserved": true,
+    "all_prompt_originals_typed_source_records_and_record_refs_verified": true,
+    "all_license_plan_script_source_part_sha_and_literal_topics_verified": true,
+    "images_read_or_archive_cursors_promoted": false,
+    "source_network_calls": 0
+  },
+  "repeat_build": "unchanged_after_source_prior_script_and_part_sha_verification",
+  "new_native_image_originals_archived": 0,
+  "new_independent_designs": 0,
+  "new_pairwise_preference_relations": 0,
+  "new_source_candidates": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 103,
+    "merge_sha": "f96e6d975f06d35ab8a02541f6c36bf6b7a30912",
+    "all_32_changed_files_read_back_bytes": 711848,
+    "main_handoff_manifest_and_source_qualification_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "workspace_snapshot": {
+    "checked_at": "2026-10-31T19:50:42.333164+00:00",
+    "disk_free_bytes": 29307781120,
+    "minimum_free_bytes": 6442450944,
+    "pending_archive_limit_bytes": 8589934592,
+    "historical_pending_queue_actual_bytes": null,
+    "historical_pending_queue_reverified": false,
+    "global_single_pipeline_lock": ".collection-work/metadata-cache/rapidata-parquet-reconcile/intake.lock",
+    "global_pipeline_lock_acquirable_after_bounded_builder_and_validator": true,
+    "process_observation_scope": "The bounded review producer and independent validator both returned successful completion; repeat performed source/script/output hashes only. This lock observation does not prove recovery or liveness of an old collector."
+  },
+  "next_work": {
+    "mode": "offline_full_source_duplicate_scope_overlay_for_existing_review_samples_ready",
+    "plan": "intake/discovery/20261031-sac-review-integrity-001-plan.json",
+    "preflight": {
+      "review_rating_rows": 512,
+      "review_unique_sid_iid_pairs": 436,
+      "all_source_observations_for_review_pairs": 599,
+      "review_pairs_with_multiple_global_observations": 119,
+      "review_pairs_with_conflicting_global_scores": 116,
+      "review_rows_in_globally_conflicting_groups": 189,
+      "outside_review_observations_for_review_pairs": 87
+    },
+    "scope": "Attach full-source duplicate/conflict scope to each already accepted review observation. Review-only conflicts miss contradictory or repeated observations outside the 512 rows; do not infer a single final vote from the review subset.",
+    "secondary_available_work": "The twelve fifth-slice typography object contexts and thirty role contexts remain absent from the two frozen accepted reference views. Use a new multi-parent reference-view adapter when this whole-source review-integrity overlay is verified; preserve original knowledge and both old views."
+  }
+}
