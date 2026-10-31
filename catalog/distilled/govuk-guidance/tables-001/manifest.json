@@ -1,0 +1,68 @@
+{
+  "state": "offline_original_table_cells_rows_and_context_relationships_prepared",
+  "source_repo": "alphagov/govuk-design-system",
+  "source_revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+  "input_fingerprint": {
+    "plan_sha256": "b290f42f15c54c9f4b1ece314faf0d6776bee2d62dba848f7867c78b5650fb3e",
+    "parent_manifest_sha256": "b2130c58f87631057f2dc824c2cee3e4641b527ec648361ea467701392798017",
+    "scripts": {
+      "distill_govuk_tables.py": "758470c8d615302e3498b0424f474c35ffa4521be4ccb3da49825b96bd423b18",
+      "literal_design_tables.py": "b4d0fb6ae571c36427a3b280384a276690dc32a4a17674de292a8c84a0aa3bc2",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "collect_govuk_guidance_metadata.py": "b8f3aa98f7893c1ab60ae1d8d32d6d686c897242b2a11294786c52cdb06af181",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b"
+    }
+  },
+  "parent_prose_manifest": "catalog/distilled/govuk-guidance/prose-001/manifest.json",
+  "table_plan": "intake/discovery/20261031-govuk-guidance-static-tables-plan.json",
+  "license": "OGL-UK-3.0",
+  "attribution": "GOV.UK Design System team, Government Digital Service; Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "counts": {
+    "source_tables": 4,
+    "source_data_row_occurrences": 34,
+    "unique_structured_row_samples": 32,
+    "duplicate_structured_row_occurrences": 2,
+    "source_cells_including_headers": 119
+  },
+  "content_deduplication": "Equal structured header/cell fields share one row sample, retaining every table/caption/source span occurrence. No raw-HTML, pixel or universal-rule equivalence is inferred.",
+  "new_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Source cell values, empty strings/nulls, unit spellings, column order and table contexts are preserved without numeric coercion or new aesthetic judgments.",
+    "Literal data objects and static HTML are parsed without JavaScript/Nunjucks/Sass execution or rendering. Variable/call/interpolation/unknown grammar is rejected.",
+    "Font sizes/line heights and spacing values are GOV.UK-specific source references; screen conditions remain in captions and original parent prose links.",
+    "Identical row fields in different screen contexts remain separate source occurrences; canonical sample counts are not source-row, design or vote counts.",
+    "Raw source files, code examples, font/branding assets and original raw queue/archive state remain outside this increment."
+  ],
+  "outputs": [
+    {
+      "path": "tables.jsonl",
+      "bytes": 14023,
+      "sha256": "0d1b7652ba888f7d9f13072dba20c573f59efd6a4ecd88ff5b0e54563095b3bf"
+    },
+    {
+      "path": "row-occurrences.jsonl",
+      "bytes": 53122,
+      "sha256": "78a43821253c8225f00a8e9b1c71f2dd4943c1ba609486a2f559765d5d8987b3"
+    },
+    {
+      "path": "knowledge.jsonl",
+      "bytes": 33344,
+      "sha256": "840a8d0aed08d7a7ec0f33b15b0f27e311765937d19dd8a4fa225bb65f387404"
+    },
+    {
+      "path": "OGL-UK-3.0.txt",
+      "bytes": 6220,
+      "sha256": "eb22384c866b63b513254ae3baff6b3bc7d001f559d03e02b6b8b83333a04806"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 356,
+      "sha256": "90607d00be71223e0f169b837976e73fc75723b1e80891bc55944235110c4385"
+    }
+  ]
+}

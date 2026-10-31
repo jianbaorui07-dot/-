@@ -1,0 +1,54 @@
+{
+  "state": "fixed_original_website_colour_data_and_source_template_read_verified",
+  "checked_at": "2026-10-31T15:11:05.681272+00:00",
+  "repo": "alphagov/govuk-design-system",
+  "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+  "cache": ".collection-work/source-checks/govuk-colours-001",
+  "files": {
+    "data/colours.json": {
+      "git_blob_sha": "0bb59cf751b9e422dc63dfb74d34feee1885f8ec",
+      "bytes": 7596,
+      "sha256": "ae2e867f31bd1fbbd49ca6939f9061b0e2ce286f6e7cf532ee7832c6af3e77e0",
+      "connected_read_and_cached": true
+    },
+    "views/macros/_colour-table.njk": {
+      "git_blob_sha": "01b8b746ecf3c7d51b0aa4ffa18ef8a8e6835ca4",
+      "bytes": 1441,
+      "sha256": "679ff716c1106e34f28fcd0f0e068c2da4bbf26de93aaffbf93d8e47d317152c",
+      "connected_read_and_cached": true
+    }
+  },
+  "connected_small_text_bytes_captured_once": 9037,
+  "maximum_new_download_bytes": 0,
+  "parent_prose_manifest": "catalog/distilled/govuk-guidance/prose-001/manifest.json",
+  "parent_tables_manifest": "catalog/distilled/govuk-guidance/tables-001/manifest.json",
+  "data_scope": "Original GOV.UK functional role and web palette numeric metadata and source notes; do not collect department/organisation palettes, logos, fonts or other brand assets.",
+  "data_license": "OGL-UK-3.0",
+  "primary_content_license_evidence": {
+    "url": "https://design-system.service.gov.uk/styles/colour/",
+    "content_grant": "All content is available under the Open Government Licence v3.0, except where otherwise stated",
+    "copyright": "Crown copyright",
+    "checked": "Visible original functional/web colour tables and notes match the fixed JSON. This is website-content evidence, separate from root MIT software licence. Print data is in the fixed source but explicitly hidden by the original page argument.",
+    "license_standard_and_attribution": "Reuse hash-verified parent OGL text and attribution; the previous direct official licence URL 403 remains accurately recorded."
+  },
+  "association_evidence": {
+    "source_page": "src/styles/colour/index.md",
+    "page_git_blob_sha": "cb48482796ee7aeecdc67298e6325493ffc6ad6a",
+    "macro_source": "views/macros/_colour-table.njk",
+    "data_path_comment": "colours is defined in ./data/colours.json",
+    "approved_page_references": [
+      "colours.functional",
+      "colours.palette"
+    ],
+    "functional_hidden_groups_original": [
+      "Print"
+    ],
+    "title_caption_caution": "Page arguments use title, while macro reads params.caption. Retain literal source keys; do not invent a rendered caption or execute the template."
+  },
+  "next_steps": "Under the existing shared intake lock, verify cached blobs and frozen parent manifests offline. Parse JSON only with duplicate-key/non-finite rejection, preserve original group/key spelling, order, notes field presence and literal hex values. Distill traceable role/palette relationships, typed 8-bit RGB equality aliases and exact links to prior colour indexes, retaining every source occurrence. Attach the existing source-specific prose and semantic-variable conditions. Independently compare every selected JSON field, source locator, alias and prior reference; run meaningful schema/dedup/context tests and repeat hash-only verification, then normal task PR review/merge/main readback. Do not recompute tint formulas, interpret source notes as commands, execute templates, infer accessibility/harmony votes or expand licence scope to brands.",
+  "new_source_candidates": 0,
+  "same_original_guidance_source": true,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false
+}

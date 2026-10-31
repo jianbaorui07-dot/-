@@ -1,0 +1,31 @@
+{
+  "state": "offline_original_table_cells_rows_and_context_relationships_prepared",
+  "checked_at": "2026-10-31T15:11:05.681272+00:00",
+  "manifest": "catalog/distilled/govuk-guidance/tables-001/manifest.json",
+  "validation": "catalog/distillation-audits/govuk-guidance-tables-001-20261031.json",
+  "parent_manifest": "catalog/distilled/govuk-guidance/prose-001/manifest.json",
+  "counts": {
+    "source_tables": 4,
+    "source_data_row_occurrences": 34,
+    "unique_structured_row_samples": 32,
+    "duplicate_structured_row_occurrences": 2,
+    "source_cells_including_headers": 119
+  },
+  "derived_payload_bytes_excluding_manifest": 107065,
+  "unit_tests_passed": {
+    "bounded_literal_and_static_table_readers": 4
+  },
+  "repeat_build": "unchanged_after_parent_input_script_and_output_sha_verification",
+  "source_download_bytes_for_table_build": 0,
+  "separate_next_work_qualification_small_text_bytes": 9037,
+  "new_source_candidates": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "deduplication": "Equal structured header/cell fields share one row sample, retaining every table/caption/source span occurrence. No raw-HTML, pixel or universal-rule equivalence is inferred.",
+  "next_work": {
+    "mode": "offline_original_functional_colour_and_web_palette_relationship_distillation",
+    "plan": "intake/discovery/20261031-govuk-functional-palette-plan.json",
+    "scope": "Under the existing shared intake lock, verify cached blobs and frozen parent manifests offline. Parse JSON only with duplicate-key/non-finite rejection, preserve original group/key spelling, order, notes field presence and literal hex values. Distill traceable role/palette relationships, typed 8-bit RGB equality aliases and exact links to prior colour indexes, retaining every source occurrence. Attach the existing source-specific prose and semantic-variable conditions. Independently compare every selected JSON field, source locator, alias and prior reference; run meaningful schema/dedup/context tests and repeat hash-only verification, then normal task PR review/merge/main readback. Do not recompute tint formulas, interpret source notes as commands, execute templates, infer accessibility/harmony votes or expand licence scope to brands."
+  }
+}
