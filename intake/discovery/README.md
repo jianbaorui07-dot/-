@@ -175,3 +175,15 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 054](../../catalog/distilled/font-knowledge/source-only-batch-054/manifest.json)：Glass Antiqua、Mr De Haviland、Kurale，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 055](../../catalog/distilled/font-knowledge/source-only-batch-055/manifest.json)：Mrs Saint Delafield、Old Standard TT、Julius Sans One，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 056](../../catalog/distilled/font-knowledge/source-only-batch-056/manifest.json)：Philosopher、Crete Round、Just Me Again Down Here，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 057](../../catalog/distilled/font-knowledge/source-only-batch-057/manifest.json)：Rationale、Montserrat Alternates、Neucha，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 058](../../catalog/distilled/font-knowledge/source-only-batch-058/manifest.json)：Lalezar、Stint Ultra Expanded、Bungee Shade，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 059](../../catalog/distilled/font-knowledge/source-only-batch-059/manifest.json)：Delius Swash Caps、Orbitron、Oranienbaum，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 060](../../catalog/distilled/font-knowledge/source-only-batch-060/manifest.json)：Secular One、Dorsa、Reenie Beanie，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 061](../../catalog/distilled/font-knowledge/source-only-batch-061/manifest.json)：Rokkitt、Mrs Sheppards、Radley，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
