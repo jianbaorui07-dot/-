@@ -123,3 +123,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 030](../../catalog/distilled/font-knowledge/source-only-batch-030/manifest.json)：Sansita One、Yeseva One、Gidole，补充 12 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 031](../../catalog/distilled/font-knowledge/source-only-batch-031/manifest.json)：Martel、Ibarra Real Nova、Six Caps，补充 11 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 032](../../catalog/distilled/font-knowledge/source-only-batch-032/manifest.json)：Cutive Mono、Patua One、Oxygen，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 033](../../catalog/distilled/font-knowledge/source-only-batch-033/manifest.json)：Clicker Script、El Messiri、Poiret One，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 034](../../catalog/distilled/font-knowledge/source-only-batch-034/manifest.json)：Nixie One、Pompiere、Grand Hotel，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
