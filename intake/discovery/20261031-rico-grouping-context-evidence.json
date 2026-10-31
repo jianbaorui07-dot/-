@@ -1,0 +1,146 @@
+{
+  "state": "selected_original_grouping_region_context_and_exact_split_delta_prepared",
+  "manifest": "catalog/distilled/rico-grouping/context-001/manifest.json",
+  "validation": "catalog/distillation-audits/rico-grouping-context-001-20261031.json",
+  "source_text_bytes_newly_downloaded": 15229644,
+  "notice_bytes_reused": 25610,
+  "source_coverage": {
+    "val": {
+      "source_screen_rows": 4187,
+      "unique_exact_rico_ids": 4187,
+      "source_element_occurrences": 40629,
+      "empty_source_screens": 32,
+      "source_label_counts": {
+        "ICON": 24753,
+        "LABEL": 6755,
+        "GROUP": 6712,
+        "TEXT_INPUT": 1635,
+        "CHECK_BOX": 525,
+        "RADIO_BUTTON": 249
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 2
+      },
+      "materialized_uicrit_related_contexts": 51
+    },
+    "test": {
+      "source_screen_rows": 4239,
+      "unique_exact_rico_ids": 4239,
+      "source_element_occurrences": 40650,
+      "empty_source_screens": 37,
+      "source_label_counts": {
+        "ICON": 25067,
+        "TEXT_INPUT": 1612,
+        "LABEL": 6636,
+        "GROUP": 6576,
+        "RADIO_BUTTON": 202,
+        "CHECK_BOX": 557
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 1
+      },
+      "materialized_uicrit_related_contexts": 62
+    }
+  },
+  "selected_original_contexts": 113,
+  "selected_original_elements": 1138,
+  "relationship_counts": {
+    "grouping_touched_shared_id_records": 8351,
+    "new_shared_ids": 5821,
+    "prior_shared_ids_updated": 2530,
+    "train_evaluation_overlap_ids": 1744,
+    "validation_test_overlap_ids": 350,
+    "same_grouping_val_test_conflicts": 0,
+    "existing_uicrit_tasks_with_selected_grouping_context": 373
+  },
+  "explicit_source_element_pairings_available": false,
+  "group_memberships_inferred": false,
+  "unit_tests_passed": 5,
+  "repeat_collection_new_bytes": 0,
+  "repeat_build": "unchanged_after_source_prior_hash_and_fingerprint_verification",
+  "new_critique_tasks": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "licensed_iconnet_validation_test_schema_then_context_and_source_label_index",
+    "plan": "intake/discovery/20261031-rico-iconnet-eval-plan.json",
+    "scope": "Use a separate fixed allowlist adapter and existing bounded-response/hash helpers under the shared collector lock. Preserve >=6 GiB free and raw archive queue limits; keep all raw JSON in ignored cloud cache. Inspect actual iconnet schema and original labels before assigning paper task names. Preserve exact IDs, source splits, original empty/null/list values and geometry. Materialize only valuable original contexts linked to existing critique candidates and source-label/locator indexes; reconcile against all existing RICO train/val/test/grouping/UICrit artifacts. Preserve frozen helpers/output fingerprints and do not infer pixels, human votes/authorship, visual training readiness, source-pair mappings or global splits."
+  },
+  "source_plan": "intake/discovery/20261031-rico-grouping-eval-plan.json",
+  "actual_source_files": [
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "README.md",
+      "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+      "bytes": 5471,
+      "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "LICENSE",
+      "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+      "bytes": 20139,
+      "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/grouping/val.json",
+      "git_blob_sha": "fd318f8250bf7d9923203835445563d54d1c91ee",
+      "bytes": 7612718,
+      "sha256": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/grouping/test.json",
+      "git_blob_sha": "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a",
+      "bytes": 7616926,
+      "sha256": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618"
+    }
+  ],
+  "publisher_documentation": {
+    "repo": "google-research/google-research",
+    "revision": "83f1e7b59e762648c953de751d31f75720683622",
+    "readme": {
+      "path": "rico_semantics/README.md",
+      "git_blob_sha": "d0c231c60921b67fa22a773ae6cbfa351258d7c3",
+      "bytes": 2474,
+      "published_task_names": [
+        "icon_shape",
+        "icon_semantics",
+        "label_association"
+      ]
+    },
+    "exporter": {
+      "path": "rico_semantics/convert_raw_data_to_tfrecords.py",
+      "git_blob_sha": "077322915b1d6a77a1ba2c3c3368d7a6217479ce",
+      "bytes": 5691,
+      "code_license": "Apache-2.0",
+      "observed_fields_written": [
+        "image/object/bbox/xmin",
+        "image/object/bbox/xmax",
+        "image/object/bbox/ymin",
+        "image/object/bbox/ymax",
+        "image/object/class/text",
+        "debug/key"
+      ],
+      "source_filename_template": "{task_name}_{curr_split}.json",
+      "code_executed": false
+    },
+    "boundary": "Published exporter preserves boxes/class strings but provides no released directory-name mapping or pair-ID field. Do not map grouping to a paper task name, or GROUP regions to inferred element-pair membership. Code license is separate from the explicit CC BY-SA 4.0 annotation data license."
+  },
+  "deduplication": "Exact repo/revision/source path/row/hash/RICO-ID provenance. 8351 grouping-touched shared-ID records update 2530 prior indexed IDs and add 5821 ID relationship entries, not independent designs. Existing train context sample IDs are retained in prior source locator references. Uncommitted initial locator draft remains ignored and is not counted.",
+  "limitations": [
+    "Raw JSON is only in ignored cloud cache; this is selected source context and source-locator relationships, not bulk raw JSON in Git.",
+    "GROUP is retained as an original label with a bounding box. No element-pair IDs are present; list position, nearest box or containment is not promoted to original group membership.",
+    "The publisher exporter was read only as documentation; its code license does not determine data licensing and it was not executed.",
+    "Exact RICO IDs establish source references, not screenshot/pixel equality. No visual readiness, authorship, official split or preference promotion.",
+    "Prior critique tasks keep null split and mandatory attribution review. Each annotation source/task split remains separate.",
+    "Cross-source derivative retains CC BY-SA 4.0. Other prior source artifacts keep their own licenses.",
+    "The 62 MB grouping train file is not part of this fixed evaluation slice and has not been downloaded."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "state": "grouping_region_source_context_and_exact_split_relationship_delta_prepared",
+  "sources": [
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "README.md",
+      "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+      "bytes": 5471,
+      "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "LICENSE",
+      "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+      "bytes": 20139,
+      "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/grouping/val.json",
+      "git_blob_sha": "fd318f8250bf7d9923203835445563d54d1c91ee",
+      "bytes": 7612718,
+      "sha256": "01210e476bd6ebe0dc6183a443b38dabd0182e79bcfb8654e0ef89172555ac50"
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "path": "data/grouping/test.json",
+      "git_blob_sha": "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a",
+      "bytes": 7616926,
+      "sha256": "47f6e395c2d510c15e10da964f4161bfcb2fca3aa06a13134e62ce4ab2083618"
+    }
+  ],
+  "source_coverage": {
+    "val": {
+      "source_screen_rows": 4187,
+      "unique_exact_rico_ids": 4187,
+      "source_element_occurrences": 40629,
+      "empty_source_screens": 32,
+      "source_label_counts": {
+        "ICON": 24753,
+        "LABEL": 6755,
+        "GROUP": 6712,
+        "TEXT_INPUT": 1635,
+        "CHECK_BOX": 525,
+        "RADIO_BUTTON": 249
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 2
+      },
+      "materialized_uicrit_related_contexts": 51
+    },
+    "test": {
+      "source_screen_rows": 4239,
+      "unique_exact_rico_ids": 4239,
+      "source_element_occurrences": 40650,
+      "empty_source_screens": 37,
+      "source_label_counts": {
+        "ICON": 25067,
+        "TEXT_INPUT": 1612,
+        "LABEL": 6636,
+        "GROUP": 6576,
+        "RADIO_BUTTON": 202,
+        "CHECK_BOX": 557
+      },
+      "geometry_flag_counts": {
+        "bbox_zero_area": 1
+      },
+      "materialized_uicrit_related_contexts": 62
+    }
+  },
+  "relationship_counts": {
+    "grouping_touched_shared_id_records": 8351,
+    "new_shared_ids": 5821,
+    "prior_shared_ids_updated": 2530,
+    "train_evaluation_overlap_ids": 1744,
+    "validation_test_overlap_ids": 350,
+    "same_grouping_val_test_conflicts": 0,
+    "existing_uicrit_tasks_with_selected_grouping_context": 373
+  },
+  "reviewed_plan": "intake/discovery/20261031-rico-grouping-eval-plan.json",
+  "reviewed_plan_sha256": "ce22702b16aa4ce713b18d747d64956a312ca6940fdb27d7457f6118d49a4796",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Sunkara et al., Towards Better Semantic Understanding of Mobile Interfaces, 2022, arXiv:2210.02663",
+  "prior_manifest_sha256": {
+    "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+    "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943",
+    "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json": "b77ab5feb7b944fb2fe57c512b17c9272f0e9bf9006cfb0812c0097a5f02a88f",
+    "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json": "77b4bb7ade348fac05b0f3c1e849ae74d07f09505934eb0e3dedb6de665a4275",
+    "catalog/distilled/rico-annotation-context/validation-002/shared-id-index/manifest.json": "bfc74bbdea11a49e53ac835bbd4330f2310710a5e7d9a1e9543d41474a640628",
+    "catalog/distilled/rico-annotation-context/test-001/shared-id-delta/manifest.json": "795b0cce549262058389100470b0ea7684eeff4a934806b61408840a06992155",
+    "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+    "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a",
+    "catalog/distilled/uicrit/source-training-candidates-001/manifest.json": "3752cc92e7d7bb3e74666abff8d45cff46a0f67eb0829f0ba4ba6dc609f115c4",
+    "catalog/distilled/rico-annotation-context/train-001/manifest.json": "f7e2bfee2d48e86ba35ba0716d44016ad57151c035e21b143d97c6c727dfe314"
+  },
+  "mandatory_uicrit_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "source_fields": [
+    "screen_id",
+    "screen_elements"
+  ],
+  "element_fields": [
+    "xmin",
+    "ymin",
+    "xmax",
+    "ymax",
+    "label"
+  ],
+  "paper_task_name_mapping": "Grouping filenames have not been independently mapped to the paper label_association task name.",
+  "explicit_source_pairing_ids_available": false,
+  "group_memberships_inferred": false,
+  "selection": "Original region context only for exact screen IDs of existing critique source-task candidates. All source rows support a compact source-locator association index.",
+  "new_critique_tasks": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "native_media_downloaded": 0,
+  "model_training": "not_performed",
+  "limitations": [
+    "Raw JSON is only in ignored cloud cache; this is selected source context and source-locator relationships, not bulk raw JSON in Git.",
+    "GROUP is retained as an original label with a bounding box. No element-pair IDs are present; list position, nearest box or containment is not promoted to original group membership.",
+    "The publisher exporter was read only as documentation; its code license does not determine data licensing and it was not executed.",
+    "Exact RICO IDs establish source references, not screenshot/pixel equality. No visual readiness, authorship, official split or preference promotion.",
+    "Prior critique tasks keep null split and mandatory attribution review. Each annotation source/task split remains separate.",
+    "Cross-source derivative retains CC BY-SA 4.0. Other prior source artifacts keep their own licenses.",
+    "The 62 MB grouping train file is not part of this fixed evaluation slice and has not been downloaded."
+  ],
+  "builder_sha256": "3938470ba2336c8bad7140d8cafdc5c029a4cb6a783f96b3a8c7ca28ebec05c8",
+  "script_sha256": {
+    "distill_rico_grouping_context.py": "3938470ba2336c8bad7140d8cafdc5c029a4cb6a783f96b3a8c7ca28ebec05c8",
+    "collect_rico_grouping_metadata.py": "696db262a0ffb6c25201c7db1be3ff3f0e52853930d2ccb97408413da273b860",
+    "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+    "distill_rico_train_context.py": "ccaf4c5418396c1c3cde8f916854d8c77775a8472417b98085962de4ef01b9a1",
+    "distill_rico_test_annotations.py": "8dc2f578a34b85fb6ffac70a6838fc5481053e16b35e28681e6104fdf5da591b",
+    "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b"
+  },
+  "outputs": [
+    {
+      "path": "val-contexts-000.jsonl",
+      "bytes": 190494,
+      "sha256": "c10b700a7fd2eceadd2ad9551579e946d8de1615b00a48992054ecc5eb13153a"
+    },
+    {
+      "path": "test-contexts-000.jsonl",
+      "bytes": 250725,
+      "sha256": "405f6aedd83c0d2d7db6722a3dfd93a325b0db637927771cf017e693062fa777"
+    },
+    {
+      "path": "shared-id-delta-000.jsonl",
+      "bytes": 2096083,
+      "sha256": "6bc73740b2f82e5fd1526e486d9076881f1a08540b992c8434624c11c5b39872"
+    },
+    {
+      "path": "shared-id-delta-001.jsonl",
+      "bytes": 2097135,
+      "sha256": "c426fd35987de6df85d4ca6ba629d391d65ddebf8408a06d63866461def6cf0c"
+    },
+    {
+      "path": "shared-id-delta-002.jsonl",
+      "bytes": 2096758,
+      "sha256": "5c6854163edc5fb074c533a7e32e1ae03fb914fac024aa38b8fde5933c9aa7e6"
+    },
+    {
+      "path": "shared-id-delta-003.jsonl",
+      "bytes": 1489824,
+      "sha256": "93c3b2d8c04a46d88bbdfb73870ab1f8b8c706e14bf99dd7c8158623e766c47d"
+    }
+  ]
+}
