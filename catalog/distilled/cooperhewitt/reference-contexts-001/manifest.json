@@ -1,0 +1,67 @@
+{
+  "state": "metadata_only_grounded_training_reference_views_prepared",
+  "plan": "intake/discovery/20261031-cooperhewitt-reference-contexts-plan.json",
+  "source_repo": "cooperhewitt/collection",
+  "source_revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "license": "CC0-1.0",
+  "input_fingerprint": {
+    "plan_sha256": "794900f4d7d46a0bbc9e0b13847d84da516c6e0db3bb1024f8f05989aa1e4e82",
+    "parent_manifests": {
+      "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+      "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+      "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81"
+    },
+    "scripts": {
+      "build_cooperhewitt_reference_contexts.py": "11556f5c2f19bd350d3c359a02f01f7aaf594c89789ac847da7e06db6d5d416f",
+      "cooperhewitt_reference_rules.py": "02d6f367ddfb66b24ebcf2106bb5de8410226b0a7ed602172d086bde759e61df"
+    }
+  },
+  "counts": {
+    "reference_only_object_training_contexts": 15,
+    "original_participant_role_contexts": 57,
+    "distinct_original_role_id_label_display_triples": 15,
+    "literal_accession_reference_records": 1,
+    "object_original_knowledge_binding_refs": 32,
+    "participant_profile_knowledge_binding_refs": 16,
+    "participant_profile_field_hold_refs": 2,
+    "separate_existing_endpoint_delta_refs": 3,
+    "frozen_original_entities_referenced": 42,
+    "frozen_original_knowledge_samples_checked": 40
+  },
+  "new_unique_original_knowledge_samples": 0,
+  "new_source_candidates": 0,
+  "new_source_download_bytes": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "All views reference frozen original records. They are not extra original texts, independent source facts or image-grounded examples.",
+    "Exact source person/role IDs and original role labels remain distinct; only existing hash-bound endpoint deltas resolve earlier links. No title/name-based authorship or cross-museum identity inference.",
+    "Accession links are literal complete string mentions, retaining every matching target and exact decoded-text intervals; they do not independently establish visual influence, design or pixel equivalence.",
+    "Held externally quoted fields remain provenance-only. Metadata CC0 does not include image bytes. No generated QA, new human preferences, source instruction execution or student weights."
+  ],
+  "outputs": [
+    {
+      "path": "object-training-contexts.jsonl",
+      "bytes": 56088,
+      "sha256": "e32c4b09fd6febf1f479a9ac39cab80b933abee375e1772c7a563aa725f398cf"
+    },
+    {
+      "path": "role-contexts.jsonl",
+      "bytes": 116692,
+      "sha256": "e7c9a2178876f518a1fafd8d14f799e053f6340a1ccfd9d06ff370c174532900"
+    },
+    {
+      "path": "literal-accession-references.jsonl",
+      "bytes": 1520,
+      "sha256": "f275c131300a63096832e4bfdc8f13fe3fd1a812b1e1d4dccbf0e609a2bb5462"
+    },
+    {
+      "path": "role-index.jsonl",
+      "bytes": 21522,
+      "sha256": "014f04bd231ba00ceef3292ce64a8de92a8736c334793c43a3df2702495e6f59"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "state": "metadata_only_grounded_training_reference_views_prepared",
+  "checked_at": "2026-10-31T18:39:16.468527+00:00",
+  "manifest": "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json",
+  "validation": "catalog/distillation-audits/cooperhewitt-reference-contexts-001-20261031.json",
+  "counts": {
+    "reference_only_object_training_contexts": 15,
+    "original_participant_role_contexts": 57,
+    "distinct_original_role_id_label_display_triples": 15,
+    "literal_accession_reference_records": 1,
+    "object_original_knowledge_binding_refs": 32,
+    "participant_profile_knowledge_binding_refs": 16,
+    "participant_profile_field_hold_refs": 2,
+    "separate_existing_endpoint_delta_refs": 3,
+    "frozen_original_entities_referenced": 42,
+    "frozen_original_knowledge_samples_checked": 40
+  },
+  "new_unique_original_knowledge_samples": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "new_source_download_bytes_for_index": 0,
+  "separate_next_slice_fixed_metadata_bytes_captured_once": 56855,
+  "derived_reference_payload_bytes_excluding_manifest": 195822,
+  "unit_tests_passed": {
+    "complete_accession_boundary_and_repeated_unicode_intervals_and_original_role_scope": 3
+  },
+  "repeat_build": "unchanged_after_parent_source_script_and_output_sha_verification",
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 99,
+    "merge_sha": "5a9f18d0cb4e4e015e192dc1ab26883ee00e0c3a",
+    "all_23_changed_files_read_back_bytes": 707081,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_exact_source_poster_increment_with_original_text_colour_and_entity_reuse",
+    "plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-004-plan.json",
+    "scope": "After normal reference-context PR/main verification, immediately reuse scripts/distill_cooperhewitt_increment.py offline for 16 new fixed metadata files (56,855 bytes): ten source poster records and six person/company profiles with null biographies. Reuse old type/roles/Paul Rand/Saul Bass identities through exact source IDs and record SHA. Preserve the two Santa and two GARBAGE publisher objects independently; compare exact original text and own RGB to all prior entries without asserting image/design equivalence or new independent-design counts. In the Art, Play, Design poster, retain Kenneth Hiebert as original Designer/Donor despite Paul Rand in the title; retain all GARBAGE co-designers and Saul Bass and Associates as Donor in that record. Apply the exact description-field hold for the long signed Paul Rand statement in Quality, retaining its JSON span/value hash without copying the full text into CC0 training knowledge. Preserve nulls, source key/list order, labels, dimensions/dates and inscriptions/copyright notices; images remain URI-only metadata. Validate all source fields/intervals, reuse/new text/RGB relationships and role/person deltas independently, verify unchanged repeat fingerprints, then normal task PR/main readback. Immediately prepare a separate versioned context-reference increment for only these newly materialized source objects and any new exact source bindings; preserve the first 15 context views and every old producer/output fingerprint rather than regenerating them. Continue the next valuable bounded fixed licensed metadata source afterward.",
+    "new_fixed_metadata_files_cached": 16,
+    "new_source_object_metadata_records": 10,
+    "new_source_person_or_company_profiles": 6,
+    "reused_entity_refs": 9,
+    "source_field_scope_holds": 1
+  }
+}
