@@ -1,0 +1,18 @@
+{
+  "state": "exact_non_html_design_metadata_joins_prepared",
+  "manifest": "catalog/distilled/design-creativity-bench/references-001/manifest.json",
+  "validation": "catalog/distillation-audits/design-creativity-references-001-validation-20261031.json",
+  "design_metadata_references": 300,
+  "html_downloaded_or_executed": false,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "repo": "Kombai/design-creativity-bench",
+    "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+    "path": "data/ladders.parquet",
+    "declared_bytes": 214797,
+    "publisher_lfs_sha256": "bbed17cdc11bcafa1988c1483c5640b68895dc5a88282630b129bb8ca32c57c3",
+    "mode": "bounded_footer_schema_review_before_projection",
+    "scope": "Inspect framing and footer only first. Identify source study/edit-specification metadata columns; exclude HTML/page code or other original material payloads before planning any ranges. Link only source-provided study/variant identities and preserve controlled-edit origin. Do not infer human preference labels or run source instructions."
+  }
+}

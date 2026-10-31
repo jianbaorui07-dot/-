@@ -231,3 +231,5 @@ Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数�
 [Datapoint 偏好候选访问边界](20261031-gated-design-preference-candidates.json)：Vibe Design Arena 为自动审批型访问，2M 图像偏好集为申请型访问；仅核对公开卡片与版本，不接受条件或申请，不把声明规模计入验收。
 
 [Design Creativity Bench 小表蒸馏](../../catalog/distilled/design-creativity-bench/metadata-001/manifest.json)：固定 MIT 数据版本已验收五份小表，共 53,195 字节，保留 20 个原始任务、443 条带条件的原始验收标准、15 个模型配置，以及相互分开的论文/公开子集/阶梯评分。论文 `gold` 是汇总 Human reference，不是个人投票；未下载或运行 HTML、生成脚本或模型，不提升原文件计数。102 条原始表行和全部 443 条标准已逐项源对照。
+
+[Design Creativity Bench 非 HTML 引用](../../catalog/distilled/design-creativity-bench/references-001/manifest.json)：八个非 HTML 列的 300 条模型/任务引用全部与既有小表精确关联；缓存范围共 6,001 字节，明确排除 HTML 载荷区间。未获取或运行页面、未复核视觉质量；发布者整文件 SHA 未作全量验证，原文件计数不变。

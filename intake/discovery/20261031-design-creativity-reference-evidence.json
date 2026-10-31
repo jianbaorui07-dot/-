@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-10-31T11:05:25.299732+00:00",
+  "source": {
+    "repo": "Kombai/design-creativity-bench",
+    "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+    "path": "data/designs.parquet",
+    "bytes": 4747078,
+    "publisher_lfs_sha256": "94c6b23abd87efa3c32000d9f02d677c98c5f4f489a2d5500db40f3d92512e05"
+  },
+  "observed_non_html_rows": 300,
+  "unique_model_prompt_pairs": 300,
+  "verified_cached_range_bytes": 6001,
+  "source_column_plan": [
+    {
+      "row_group": 0,
+      "name": "model",
+      "start": 4,
+      "end": 318
+    },
+    {
+      "row_group": 0,
+      "name": "label",
+      "start": 319,
+      "end": 617
+    },
+    {
+      "row_group": 0,
+      "name": "lab",
+      "start": 618,
+      "end": 811
+    },
+    {
+      "row_group": 0,
+      "name": "effort",
+      "start": 812,
+      "end": 934
+    },
+    {
+      "row_group": 0,
+      "name": "prompt_id",
+      "start": 935,
+      "end": 1132
+    },
+    {
+      "row_group": 0,
+      "name": "task",
+      "start": 1133,
+      "end": 1273
+    },
+    {
+      "row_group": 0,
+      "name": "domain",
+      "start": 1274,
+      "end": 1362
+    },
+    {
+      "row_group": 0,
+      "name": "archetype",
+      "start": 1363,
+      "end": 1545
+    },
+    {
+      "row_group": 0,
+      "name": "html",
+      "start": 1546,
+      "end": 4742622
+    }
+  ],
+  "allowed_ranges": [
+    [
+      0,
+      1545
+    ],
+    [
+      4742623,
+      4747077
+    ]
+  ],
+  "html_column_payload_bytes_read": 0,
+  "whole_parquet_sha256_verified": false,
+  "scope": "Eight metadata columns and Parquet framing only. Exact joins reuse prior prompt/model tables; source-generated design references are not archived native assets or independent human preference observations.",
+  "raw_material_counters_advanced": false
+}
