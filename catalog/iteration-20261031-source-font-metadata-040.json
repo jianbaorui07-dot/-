@@ -1,0 +1,22 @@
+{
+  "state": "source_only_family_profiles_and_exact_reference_links_prepared",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-040/manifest.json",
+  "source_family_profiles": 3,
+  "source_only_design_reference_links": 6,
+  "existing_designs_referenced": 6,
+  "prior_reference_duplicates": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "mode": "qualify_family_specific_apache_notices_before_adapter_extension",
+    "candidate_directories": [
+      "apache/droidserif",
+      "apache/tinos"
+    ],
+    "cache": ".collection-work/source-checks/font-apache-review-001",
+    "next_output_candidate": "catalog/distilled/font-knowledge/source-only-batch-041",
+    "scope": "Inspect pinned directory listings and small family METADATA.pb plus adjacent LICENSE/COPYRIGHT text. The existing collector and builder intentionally support OFL only; do not feed Apache families to them or modify historical builder fingerprints. If family-specific data notices are explicit, implement a separate applicable adapter/version and validate exact identities, prior deduplication and no formal/native promotion. Do not infer font rights from a repository-wide code license or download font binaries."
+  }
+}

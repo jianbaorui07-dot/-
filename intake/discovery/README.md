@@ -135,3 +135,9 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 036](../../catalog/distilled/font-knowledge/source-only-batch-036/manifest.json)：Exo 2、Vidaloka、Caveat Brush，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 037](../../catalog/distilled/font-knowledge/source-only-batch-037/manifest.json)：Mansalva、Exo、Lobster Two，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 038](../../catalog/distilled/font-knowledge/source-only-batch-038/manifest.json)：Squada One、Lustria、Eczar，补充 9 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 039](../../catalog/distilled/font-knowledge/source-only-batch-039/manifest.json)：Red Hat Display、Cantata One、Cabin Sketch，补充 8 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 040](../../catalog/distilled/font-knowledge/source-only-batch-040/manifest.json)：Kaushan Script、Patrick Hand、Port Lligat Slab，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
