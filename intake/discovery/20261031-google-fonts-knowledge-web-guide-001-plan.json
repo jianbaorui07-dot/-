@@ -1,0 +1,387 @@
+{
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "data_license": "CC-BY-SA-4.0",
+  "source_qualification": "intake/discovery/20261031-google-fonts-knowledge-qualification.json",
+  "source_qualification_sha256": "66ccc9c477593f24ebcf2286f0c71a19051adeeaa2748028143e45dae46ccf2c",
+  "parent_profile_reference_overlay_manifest": "catalog/distilled/google-fonts-knowledge/source-profile-links-001/manifest.json",
+  "parent_profile_reference_overlay_manifest_sha256": "90206fcd0c069d84a85508a415ea2daa3a44845249b01ef50ee9a66698762802",
+  "prior_guidance_manifests": {
+    "catalog/distilled/uswds/type-spacing-001/manifest.json": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+    "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+    "catalog/distilled/uswds/theme-scope-001/manifest.json": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9",
+    "catalog/distilled/uswds/layout-grid-001/manifest.json": "133c685c5bc5042199ec0aba5b260babc13fc4111a45f946068aa4fd1d81e799",
+    "catalog/distilled/uswds/responsive-scope-001/manifest.json": "b10ab89b039361e2497de7916ded3ccdf03812369479d0f2862ce51653b21f35",
+    "catalog/distilled/uswds/font-guidance-001/manifest.json": "6c3a5443ca9e8dcbd46aa491fcaa46591768b05a8f5a2642b26100eadf041ad0"
+  },
+  "formal_font_manifest": "catalog/distilled/font-knowledge/manifest.json",
+  "formal_font_manifest_sha256": "6b03bb7db5fa8af8d1034b05d4c45538c2c03d124ee2eac6b557d6621fc21384",
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 2097152,
+  "maximum_source_text_file_bytes": 32768,
+  "minimum_free_bytes": 6442450944,
+  "new_source_scope_qualification_records": 0,
+  "new_independent_source_candidates": 0,
+  "new_native_font_or_image_originals": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "state": "next_fixed_cc_by_sa_web_font_guide_ready_with_inert_video_and_attributed_quote_boundaries",
+  "checked_at": "2026-10-31T21:27:16.392009+00:00",
+  "parent_knowledge_manifest": "catalog/distilled/google-fonts-knowledge/checklist-matrix-001/manifest.json",
+  "parent_knowledge_manifest_sha256": "05d250dbc42741d3c219b081216b5d69363dd858b24aa6e9452abe2e64e8d1a8",
+  "selected_lesson_ids_in_original_module_order": [
+    "choosing_web_fonts_beginners_guide"
+  ],
+  "source_files": {
+    "cc-by-sa/README.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "8b683af5de05b513d905ecd74dcebcbacb47623e",
+      "bytes": 398,
+      "sha256": "707e0a5f6d143cba91a8ade1d7827c132ccdada014b5f286fc7e8c4979ac057f",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "connected_GitHub_fixed_ref",
+      "cache": ".collection-work/source-checks/google-fonts-knowledge-001",
+      "already_verified_source_reused": true
+    },
+    "cc-by-sa/LICENSE.txt": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "cc3e2459dc5c46f1936b6e3b54137099063818e0",
+      "bytes": 20137,
+      "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "connected_GitHub_fixed_ref",
+      "cache": ".collection-work/source-checks/google-fonts-knowledge-001",
+      "already_verified_source_reused": true
+    },
+    "cc-by-sa/knowledge/README.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "34850eea30851f1b07daed4defdb216655846353",
+      "bytes": 558,
+      "sha256": "a5bb470ab42e73e40b16f771be07d04c4b8e95a8ff7e126f5c6d0a2d3187f593",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "connected_GitHub_fixed_ref",
+      "cache": ".collection-work/source-checks/google-fonts-knowledge-001",
+      "already_verified_source_reused": true
+    },
+    "cc-by-sa/knowledge/contributors.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "8029fb6c100962866b69dc0396cc2e9cba5f1aec",
+      "bytes": 5587,
+      "sha256": "1cbe7a333b9b4bba82d05b5fc6d5e1c88dac547617a0504783ce721fcfbc4262",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "connected_GitHub_fixed_ref",
+      "cache": ".collection-work/source-checks/google-fonts-knowledge-001",
+      "already_verified_source_reused": true
+    },
+    "cc-by-sa/knowledge/modules/choosing_type/module.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "4a70d0adac06238bd5bde21ef5d164e8b95c3823",
+      "bytes": 1112,
+      "sha256": "66cc22479643dc636f24a102649ff07bfc248f13cba357f44c4f5478ca19fa37",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "connected_GitHub_fixed_ref",
+      "cache": ".collection-work/source-checks/google-fonts-knowledge-001",
+      "already_verified_source_reused": true
+    },
+    "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md": {
+      "bytes": 21626,
+      "git_blob_sha": "be5e56677aa39c0225c26b462f7f485dc435f43f",
+      "sha256": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "cache": ".collection-work/source-checks/google-fonts-knowledge-005",
+      "already_verified_source_reused": false,
+      "original_crlf_pairs": 0
+    },
+    "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/lesson.textproto": {
+      "bytes": 516,
+      "git_blob_sha": "183ec77e68290c5512db1b4cb3ba792fa903654a",
+      "sha256": "c5048d3c42df35d744f9e11e7e75d3b2fc8689914f74a18ac73d7c61554b561e",
+      "cache": ".collection-work/source-checks/google-fonts-knowledge-005",
+      "already_verified_source_reused": false,
+      "original_crlf_pairs": 0
+    }
+  },
+  "source_scope_holds_and_exclusions": [
+    {
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_file_sha256": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "source_span": {
+        "unicode_start": 0,
+        "unicode_end": 434,
+        "utf8_byte_start": 0,
+        "utf8_byte_end": 446,
+        "exact_source_sha256": "cb65e8e4e437c794060aacbb410dd2f212999b9fb27fd3d5752af3ce1b6d07fe"
+      },
+      "scope": "provenance_only_complete_paragraph_containing_external_attributed_inline_quotation",
+      "source_attribution_name_original": "Robert Bringhurst",
+      "reason": "Keep the complete quoted source paragraph and its attribution context provenance-only without copying it to training prose or fetching external writings."
+    },
+    {
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_file_sha256": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "source_span": {
+        "unicode_start": 5157,
+        "unicode_end": 5626,
+        "utf8_byte_start": 5213,
+        "utf8_byte_end": 5694,
+        "exact_source_sha256": "bd52ff7a2291979a75777da81f01b3eb78b92506713c37f3e3de428031321e29"
+      },
+      "scope": "provenance_only_complete_paragraph_containing_external_attributed_inline_quotation",
+      "source_attribution_name_original": "Ellen Lupton",
+      "reason": "Keep the complete quoted source paragraph and its attribution context provenance-only without copying it to training prose or fetching external writings."
+    },
+    {
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_file_sha256": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "source_span": {
+        "unicode_start": 9468,
+        "unicode_end": 9936,
+        "utf8_byte_start": 9576,
+        "utf8_byte_end": 10082,
+        "exact_source_sha256": "e8f48a19bb2fd239ff19be883c3fce8177d9a19e94bb75688a4aeb02606f971a"
+      },
+      "scope": "provenance_only_complete_paragraph_containing_external_attributed_inline_quotation",
+      "source_attribution_name_original": "Octavio Pardo",
+      "reason": "Keep the complete quoted source paragraph and its attribution context provenance-only without copying it to training prose or fetching external writings."
+    },
+    {
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_file_sha256": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "source_span": {
+        "unicode_start": 19153,
+        "unicode_end": 19692,
+        "utf8_byte_start": 19372,
+        "utf8_byte_end": 19923,
+        "exact_source_sha256": "bddeb0a431b0bb1c9dd4bc71b94e25a28b45c7361cab7114ec5663032c556a2a"
+      },
+      "scope": "provenance_only_complete_paragraph_containing_external_attributed_inline_quotation",
+      "source_attribution_name_original": "Yuin Chen",
+      "reason": "Keep the complete quoted source paragraph and its attribution context provenance-only without copying it to training prose or fetching external writings."
+    },
+    {
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_file_sha256": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "source_span": {
+        "unicode_start": 8973,
+        "unicode_end": 9455,
+        "utf8_byte_start": 9071,
+        "utf8_byte_end": 9563,
+        "exact_source_sha256": "0f1a01ce9ffc67023089bbd9fddce83fe889431a7c9baa962d28d24988c54166"
+      },
+      "scope": "provenance_only_attributed_interview_caption_inside_inert_video_figure",
+      "source_attribution_name_original": "Octavio Pardo",
+      "reason": "Original attributed interview caption is held by exact whole block span/hash with speaker context; do not copy the quotation into training prose/caption text or watch/transcribe/request video."
+    },
+    {
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_file_sha256": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "source_span": {
+        "unicode_start": 12040,
+        "unicode_end": 12588,
+        "utf8_byte_start": 12200,
+        "utf8_byte_end": 12760,
+        "exact_source_sha256": "1eac7eb6194dfedddc3f0d04198747360c121840d3bd0461dbbfaa9e51870740"
+      },
+      "scope": "provenance_only_attributed_interview_caption_inside_inert_video_figure",
+      "source_attribution_name_original": "Eben Sorkin",
+      "reason": "Original attributed interview caption is held by exact whole block span/hash with speaker context; do not copy the quotation into training prose/caption text or watch/transcribe/request video."
+    }
+  ],
+  "source_text_quality_observations": [
+    {
+      "kind": "source_diacritic_name_grave_has_original_u00e1_accented_a_example",
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_span": {
+        "unicode_start": 13475,
+        "unicode_end": 13910,
+        "utf8_byte_start": 13655,
+        "utf8_byte_end": 14103,
+        "exact_source_sha256": "9312e849edc1e5af29aeb82eae2daa7bf6e5526953452daf6966eb6b56eafe68"
+      },
+      "observation": "Preserve the original grave (\u00e1) label/example wording. The stored example is Unicode U+00E1; no source text or glyph is repaired or visually certified."
+    },
+    {
+      "kind": "source_quoted_body_attribution_yuin_chen_differs_from_source_reviewer_yuin_chien",
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_span": {
+        "unicode_start": 19153,
+        "unicode_end": 19692,
+        "utf8_byte_start": 19372,
+        "utf8_byte_end": 19923,
+        "exact_source_sha256": "bddeb0a431b0bb1c9dd4bc71b94e25a28b45c7361cab7114ec5663032c556a2a"
+      },
+      "source_reviewer_field": {
+        "source_field_original": "reviewers",
+        "source_field_occurrence_ordinal": 2,
+        "decoded_value_original": "Yuin Chien",
+        "source_lexeme_original": "\"Yuin Chien\"",
+        "source_storage_kind": "textproto_string",
+        "source_value_span": {
+          "unicode_start": 147,
+          "unicode_end": 159,
+          "utf8_byte_start": 147,
+          "utf8_byte_end": 159,
+          "exact_source_sha256": "2db2e9a38d26c207e6512c30f2cdcde39bde35911b762ad909e0a689bbbcfe12"
+        },
+        "source_field_span": {
+          "unicode_start": 136,
+          "unicode_end": 159,
+          "utf8_byte_start": 136,
+          "utf8_byte_end": 159,
+          "exact_source_sha256": "70970de0c5e3564af59092a8507c9333c5081bef4831b485bfd41658542be8cd"
+        }
+      },
+      "observation": "Original body attribution says Yuin Chen, while original reviewer metadata says Yuin Chien. Keep both exact strings in their source roles, with no repair, identity alias or inferred authorship."
+    }
+  ],
+  "reviewed_additional_grammar_boundaries": [
+    {
+      "kind": "inert_relative_mp4_video_figure_with_original_emphasized_markdown_caption",
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_span": {
+        "unicode_start": 8886,
+        "unicode_end": 9466,
+        "utf8_byte_start": 8984,
+        "utf8_byte_end": 9574,
+        "exact_source_sha256": "c366de131a218cf0e0d08c6f2dbcccfdef61582e7786f02868a3cea56c712530"
+      },
+      "source_video_path_original": "images/web-fonts2.mp4",
+      "source_video_tag_span": {
+        "unicode_start": 8896,
+        "unicode_end": 8971,
+        "utf8_byte_start": 8994,
+        "utf8_byte_end": 9069,
+        "exact_source_sha256": "45da314bdd4bf4672c1ef4458323db0eccfbf1682af84323b8942957b1d9af22"
+      },
+      "source_caption_block_span": {
+        "unicode_start": 8973,
+        "unicode_end": 9455,
+        "utf8_byte_start": 9071,
+        "utf8_byte_end": 9563,
+        "exact_source_sha256": "0f1a01ce9ffc67023089bbd9fddce83fe889431a7c9baa962d28d24988c54166"
+      },
+      "source_caption_quoted_attribution_held": true
+    },
+    {
+      "kind": "inert_relative_mp4_video_figure_with_original_emphasized_markdown_caption",
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_span": {
+        "unicode_start": 11953,
+        "unicode_end": 12599,
+        "utf8_byte_start": 12113,
+        "utf8_byte_end": 12771,
+        "exact_source_sha256": "7223d409bace58822a1493bdee1efc39f58e290120c5e88b75f4d4350d810f39"
+      },
+      "source_video_path_original": "images/web-fonts3.mp4",
+      "source_video_tag_span": {
+        "unicode_start": 11963,
+        "unicode_end": 12038,
+        "utf8_byte_start": 12123,
+        "utf8_byte_end": 12198,
+        "exact_source_sha256": "b103917e74fa067e353313211a5a0c81f3aa1ff81b703d0301c36e9d76210295"
+      },
+      "source_caption_block_span": {
+        "unicode_start": 12040,
+        "unicode_end": 12588,
+        "utf8_byte_start": 12200,
+        "utf8_byte_end": 12760,
+        "exact_source_sha256": "1eac7eb6194dfedddc3f0d04198747360c121840d3bd0461dbbfaa9e51870740"
+      },
+      "source_caption_quoted_attribution_held": true
+    },
+    {
+      "kind": "inert_relative_mp4_video_figure_with_original_emphasized_markdown_caption",
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_span": {
+        "unicode_start": 13170,
+        "unicode_end": 13473,
+        "utf8_byte_start": 13350,
+        "utf8_byte_end": 13653,
+        "exact_source_sha256": "bc1fce886c067a0e2c7d969309656613d16df6ec905d3d661d468f1cf188c320"
+      },
+      "source_video_path_original": "images/web-fonts4.mp4",
+      "source_video_tag_span": {
+        "unicode_start": 13180,
+        "unicode_end": 13255,
+        "utf8_byte_start": 13360,
+        "utf8_byte_end": 13435,
+        "exact_source_sha256": "027d1c6e63bf1e14c4d02176e2b4c71952ffa894e12d1c70977af6c9ffddf5a6"
+      },
+      "source_caption_block_span": {
+        "unicode_start": 13257,
+        "unicode_end": 13462,
+        "utf8_byte_start": 13437,
+        "utf8_byte_end": 13642,
+        "exact_source_sha256": "fd6c12d18e8e15dff1065ba5b96e56170352463b54160d5e6ae6f8581cb99419"
+      },
+      "source_caption_quoted_attribution_held": false
+    },
+    {
+      "kind": "inert_relative_mp4_video_figure_with_original_emphasized_markdown_caption",
+      "source_path": "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md",
+      "source_span": {
+        "unicode_start": 17580,
+        "unicode_end": 18045,
+        "utf8_byte_start": 17795,
+        "utf8_byte_end": 18264,
+        "exact_source_sha256": "71d6daffee959d7258a57b05e5f042024c7f884a4f38a6faec6ade33cf94b9fe"
+      },
+      "source_video_path_original": "images/web-fonts5.mp4",
+      "source_video_tag_span": {
+        "unicode_start": 17590,
+        "unicode_end": 17665,
+        "utf8_byte_start": 17805,
+        "utf8_byte_end": 17880,
+        "exact_source_sha256": "0ea18a7c9a2557f8a05fe7df3a20018a560187794c1dc3515385843cdd2b074e"
+      },
+      "source_caption_block_span": {
+        "unicode_start": 17667,
+        "unicode_end": 18034,
+        "utf8_byte_start": 17882,
+        "utf8_byte_end": 18253,
+        "exact_source_sha256": "a0d359be9125b9b827861cbbdfb5bee270d278a486dd62dd9d75f96e6d3e85d4"
+      },
+      "source_caption_quoted_attribution_held": false
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "new_whole_body_quote_paragraph_holds": 4,
+    "new_original_prose_occurrences_not_yet_materialized": 29,
+    "new_original_headings": 8,
+    "new_attributed_video_caption_holds": 2,
+    "new_original_unquoted_video_caption_annotations": 2,
+    "new_inert_source_video_references": 4,
+    "new_source_video_asset_bytes_downloaded": 0,
+    "old_contributor_records_to_reuse": 0,
+    "genuinely_new_contributor_records": 9,
+    "new_author_field_occurrences": 1,
+    "new_reviewer_field_occurrences": 8,
+    "new_source_topic_field_occurrences": 2,
+    "new_original_navigation_edges": 1,
+    "new_unique_original_prose_texts_after_all_prior_sha_check": 29,
+    "old_module_membership_refs_newly_resolvable": 1,
+    "old_navigation_edges_newly_resolvable": 0,
+    "selected_new_article_bodies": 1,
+    "new_source_text_cache_files": 2,
+    "new_source_text_cache_bytes": 22142,
+    "old_notice_module_contributor_files_reused": 5,
+    "old_notice_module_contributor_bytes_reused": 27792
+  },
+  "original_publication_alias_not_new_source": "https://design.google/library/choosing-web-fonts-beginners-guide",
+  "required_rules": [
+    "Immediately after the checklist/font-matrix PR/main verification, implement a new bounded offline original guide adapter; retain all eleven old articles, prior scripts/outputs/record SHA, graph deltas and source wording observations frozen. Two new source texts total 22,142 bytes; five old grant/module/registry texts total 27,792 bytes are reused.",
+    "The same explicit CC-BY-SA-4.0 content grant applies at the pinned google/fonts revision. Preserve Charles Berret original authorship and eight original reviewer occurrences/registry roles. The original Google Design URL is an alias stated in the source, not a new independent source or a fresh corpus count. Do not follow the external publication, font/vendor/contact URLs or font assets.",
+    "All four figures contain a literal relative MP4 video tag with autoplay/muted attributes and emphasized Markdown captions, rather than image syntax/figcaption. Implement a new grammar/schema that preserves exact tag/attribute lexemes/spans, source paths and caption blocks as inert metadata. Do not play, request, transcribe, execute or infer pixels/audio from any video. Image/native/font/video archive counts remain zero.",
+    "Four complete body paragraphs with Robert Bringhurst, Ellen Lupton, Octavio Pardo and Yuin Chen quotations remain provenance-only with original attribution. Two separately pinned interview-caption blocks for Octavio Pardo and Eben Sorkin are also held; do not copy their quotes into prose or caption training text. Two unquoted authored video caption annotations can retain their exact source text/markup, HTML links and source context. Keep caption presence distinct from caption withheld and no caption.",
+    "Preserve complete original paragraphs, headings, qualifier/context order, Unicode/UTF8 and all source field order/absence. Conditional project duration/text length and source 16pt/16-24pt/greater-than-24pt claims are authored recommendations, not measured font metrics, a universal serif/readability rule, automatic px conversion, type compatibility or human preference votes.",
+    "Preserve the source grave (\u00e1) wording with its literal U+00E1 example and the original body Yuin Chen versus reviewer Yuin Chien names. Add only source-span/record-SHA wording observations; no correction, fuzzy font/person alias or independently verified glyph/identity inference. Quote holds still apply to the body attribution paragraph.",
+    "New prose must deduplicate exact source text SHA against all accepted prior knowledge, while each source occurrence, exact old contributor/module ref and new article context remains traceable. Add only previously-null old source graph target resolutions in separate deltas; no old self-edge/known delta or font reference is re-emitted.",
+    "Independently reconstruct all original fields, whole quoted body/caption gaps, literal video attributes and source captions, source wording evidence/old-target absence, original text dedup, licence/attribution and script/output SHA. Add meaningful inert media grammar, quoted-caption withholding versus missing-caption, embedded attribute and no-quote-leak boundaries; unchanged repeat only verifies hashes.",
+    "Normal related task PR/rule/review/latest-head merge/main readback, followed immediately by the next useful already qualified original guide/annotation or exact existing profile-association work. Raw archive cursors, historical queue verification, native originals, human votes and model weights are not advanced."
+  ]
+}
