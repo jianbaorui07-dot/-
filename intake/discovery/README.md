@@ -237,3 +237,5 @@ Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数�
 [Design Creativity Bench 受控编辑说明](../../catalog/distilled/design-creativity-bench/controlled-edits-001/manifest.json)：63 条记录覆盖六个场景，含 54 条原始编辑说明、六个 anchor、三个 seed。`spec` 内嵌完整参考页面，清洗后只保存明确标题边界前的原文；六个去重参考部分仅保留哈希，完整字段留在云端缓存且不执行。54 个变体按 study/facets/level 关联到两组已发表指标，共 108 条关系，模型 judge 与 shipped metric 不混同人类投票。HTML 列载荷未读取，整文件 SHA 未验收，原文件计数不变。
 
 [UICrit 来源冲突覆盖层](../../catalog/distilled/uicrit/attribution-review-001/manifest.json)：进一步逐项核查发现，原 8,230 条 source=human 标签中有 2,171 条文本以 `LLM Comment` 开头。旧计数只是发布字段统计，不能视作已确认人类作者；覆盖层保留原标签，排除显式冲突后有 6,059 条来源字段候选，仍不声称独立作者验证。318 条错位评论继续保留待核。官方 CSV 仅初始提交且 blob 未变，上游问题 #1 未关闭、无修正评论；不猜测修复、不新增评论计数。归属敏感使用须同时读取此覆盖层。
+
+[UICrit 原文片段偏移索引](../../catalog/distilled/uicrit/source-spans-001/manifest.json)：应用来源冲突覆盖层后，在 6,059 条来源字段候选中，3,054 条具备唯一且顺序明确的原始标准/现状/修改建议标记，共建立 9,162 个 Unicode 原文偏移片段；另外 3,005 条保留未分段状态。每个片段只引用原评论哈希与精确偏移，不复制改写为普遍审美规律，不新增评论或人类投票，不声称独立作者验证。
