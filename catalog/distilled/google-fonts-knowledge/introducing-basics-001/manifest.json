@@ -1,0 +1,220 @@
+{
+  "state": "original_cc_by_sa_introducing_type_basics_latin_scope_designer_process_and_inactive_comment_list_structure_prepared",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "license": "CC-BY-SA-4.0",
+  "plan": "intake/discovery/20261031-google-fonts-knowledge-introducing-basics-001-plan.json",
+  "parent_knowledge_manifest": "catalog/distilled/google-fonts-knowledge/using-type-web-variable-001/manifest.json",
+  "input_fingerprint": {
+    "prior_source_boundary_refinement_sha256": {
+      "intake/discovery/20261031-google-fonts-knowledge-using-type-system-001-boundary-refinement.json": "8f046c72ecacb79bbbbd3772b6988b23e6d267d23a943d1fbfff5cd38acc028c"
+    },
+    "additional_source_qualification_sha256": "47ea0a7242fae4869092301aa1e55c34744f6d9737dd566098c2a9dbe4c5fea7",
+    "parent_explicit_name_reference_overlay_manifest_sha256": "a4b94a899803665c6c655f46e9370f2ba4fcaf00a81acc6c10981fd7e8d8fbfa",
+    "plan_sha256": "dd528aa4415cdc8d47fc0add3167b49946260214bf6c56c5bec30701be991dd8",
+    "qualification_sha256": "66ccc9c477593f24ebcf2286f0c71a19051adeeaa2748028143e45dae46ccf2c",
+    "parent_knowledge_manifest_sha256": "01bcd7da7114eee97a7b174f2216a11db0095ef89e52352f4081a8f17d9befd4",
+    "all_prior_knowledge_manifests": {
+      "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json": "e215e664d45d0b51943c5928cd229b3f0991defb3ece704f65d0b8bfbe62e12f",
+      "catalog/distilled/google-fonts-knowledge/weight-width-optical-001/manifest.json": "05e1cddfddc5617b8fc4680ccd08d84acbf7b193b1377fa3c80e752a939f5d48",
+      "catalog/distilled/google-fonts-knowledge/emotive-reliability-xheight-001/manifest.json": "918068aaa474cabec895e065a00af8d0d8680f89c57957a1bf0b56bb8d1a700a",
+      "catalog/distilled/google-fonts-knowledge/checklist-matrix-001/manifest.json": "05d250dbc42741d3c219b081216b5d69363dd858b24aa6e9452abe2e64e8d1a8",
+      "catalog/distilled/google-fonts-knowledge/web-guide-001/manifest.json": "ccb3345594c75d34ee19e428de16e15ca37207b75f869ad23f2c90d2371d1fe0",
+      "catalog/distilled/google-fonts-knowledge/readability-accessibility-001/manifest.json": "ce3f2fd078625971191c9043adbf03ef0c97a9a266b0a721c6b2b785a385be7b",
+      "catalog/distilled/google-fonts-knowledge/docs-guide-001/manifest.json": "53d7307ce2614fcfdbd61ee7e7b645d63d56ba9ca5c27059c5339b0152ccd26a",
+      "catalog/distilled/google-fonts-knowledge/using-type-spacing-001/manifest.json": "295aafffcd3a35217b4227295537ba0e85e39d5e0ec003d5b49de7de8f51379b",
+      "catalog/distilled/google-fonts-knowledge/using-type-wrapping-001/manifest.json": "3d15aa7f2f420fcbfb729b5f5d504e9b1608dc77ab67699d3d09b72a32b472b0",
+      "catalog/distilled/google-fonts-knowledge/using-type-system-001/manifest.json": "b2f02c13659d9d96b37249289fc086c91770280165f58fa5106a181e6ff8a5d2",
+      "catalog/distilled/google-fonts-knowledge/using-type-axes-size-001/manifest.json": "ef9995c3a187b2a6dcee21ecc11dd9a5d96f5944ec2c9fa668386500d11777bc",
+      "catalog/distilled/google-fonts-knowledge/using-type-web-foundations-001/manifest.json": "cef482ab847682558946c7b07b97e8ece539c275b20cbcb1345f6d5f330aa337",
+      "catalog/distilled/google-fonts-knowledge/using-type-web-variable-001/manifest.json": "01bcd7da7114eee97a7b174f2216a11db0095ef89e52352f4081a8f17d9befd4"
+    },
+    "parent_profile_reference_overlay_manifest_sha256": "90206fcd0c069d84a85508a415ea2daa3a44845249b01ef50ee9a66698762802",
+    "prior_guidance_manifests": {
+      "catalog/distilled/uswds/type-spacing-001/manifest.json": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+      "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+      "catalog/distilled/uswds/theme-scope-001/manifest.json": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9",
+      "catalog/distilled/uswds/layout-grid-001/manifest.json": "133c685c5bc5042199ec0aba5b260babc13fc4111a45f946068aa4fd1d81e799",
+      "catalog/distilled/uswds/responsive-scope-001/manifest.json": "b10ab89b039361e2497de7916ded3ccdf03812369479d0f2862ce51653b21f35",
+      "catalog/distilled/uswds/font-guidance-001/manifest.json": "6c3a5443ca9e8dcbd46aa491fcaa46591768b05a8f5a2642b26100eadf041ad0"
+    },
+    "source_file_sha256": {
+      "cc-by-sa/README.md": "707e0a5f6d143cba91a8ade1d7827c132ccdada014b5f286fc7e8c4979ac057f",
+      "cc-by-sa/LICENSE.txt": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+      "cc-by-sa/knowledge/README.md": "a5bb470ab42e73e40b16f771be07d04c4b8e95a8ff7e126f5c6d0a2d3187f593",
+      "cc-by-sa/knowledge/contributors.textproto": "1cbe7a333b9b4bba82d05b5fc6d5e1c88dac547617a0504783ce721fcfbc4262",
+      "cc-by-sa/knowledge/modules/introducing_type/module.textproto": "bd51c2832e0ca4f2ea4290a00e6493b89492f7cfd7ad41f93e336e3788699457",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/why_care_about_typography/content.md": "deef082d8e457ef62e8ed8eb1ee8a4e5e1c3b491f853b3b10850299a1f495772",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/why_care_about_typography/lesson.textproto": "c8bac8913ffb3875bbcc73f50f87bec21c6ef01a71fe1db432a33cc8585b9296",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/content.md": "315333ee9645aa660059892699bdbd8dca8ca77d83f17f27fd0d7d0f895f6cdb",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/an_overview_of_latin_type_anatomy/lesson.textproto": "f3a734ad05dde5fa144f8012b9a2b85902aa13a9a55bcd72187b73e0daccaa82",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/making_sense_of_typographic_classifications/content.md": "c5fcbe31e53afd60038e5bb6d2be9e97ce4dae1cbf221cb253a8e3956d84772e",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/making_sense_of_typographic_classifications/lesson.textproto": "7d1260b0cc6b35d168aea3b67896ba0bb56bef2a154b69a8bb37677ffecd3cbf",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/how_typefaces_are_designed_and_fonts_are_made/content.md": "719a9624da826005bb2b91621440426dd40451460f7b7a2061ece7e942ccd055",
+      "cc-by-sa/knowledge/modules/introducing_type/lessons/how_typefaces_are_designed_and_fonts_are_made/lesson.textproto": "5a4e48430fdb700790d26b4639bca88f0b798201ffc5693f887f04a80e03eca7"
+    },
+    "source_tree_metadata_sha256": {
+      ".collection-work/source-checks/google-fonts-knowledge-014/introducing-type-lessons-tree.json": "5eb1910267a53e370553f334596eba78a8415bc112ac9946c33613ad24693389"
+    },
+    "scripts": {
+      "distill_google_fonts_knowledge_introducing.py": "4b77728c5c4587489f561416cbf987735e91d8eb7d3b6fd9b156e6c5eb830a93",
+      "google_fonts_knowledge_introducing_source.py": "4793ab67319a3d7a04f427faf061f33605cd000df65066affdd89d881ca1dabb",
+      "google_fonts_knowledge_crlf_lists.py": "f4c8987c15d84ced49c97e42a369c50b10f81b1e35feb720915b56371e8573ff",
+      "distill_google_fonts_knowledge_increment.py": "41c0845ea6f4fcfa5dd1d9445dea3c6f987b7eb200e372bf346557ff02c20c50",
+      "google_fonts_knowledge_increment_refs.py": "bc987fe8853cd2f18e67cbd62d290bf63666dcbeac1baca393c61083eba5fd46",
+      "google_fonts_knowledge_source.py": "e5b0e3404033d1baa1f7682ba51dfcbc5522b46888d514462900840a1bb13701",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "new_article_metadata_records": 4,
+    "new_module_metadata_records": 1,
+    "new_contributor_context_records": 1,
+    "old_contributor_records_reused": 16,
+    "new_editorial_attribution_links": 28,
+    "new_source_navigation_edges": 11,
+    "new_source_topic_links": 8,
+    "new_unique_original_author_prose_samples": 50,
+    "new_original_prose_occurrences": 50,
+    "new_original_heading_records": 14,
+    "new_source_figure_metadata_associations": 18,
+    "new_source_caption_annotations": 5,
+    "new_inactive_editorial_comment_line_hold_records": 1,
+    "new_old_module_lesson_reference_resolutions": 0,
+    "new_old_navigation_reference_resolutions": 2,
+    "new_inert_svg_source_paths": 18,
+    "new_inert_jpg_source_paths": 0,
+    "new_original_module_lesson_relations": 11,
+    "new_wrapped_source_figure_references": 18,
+    "new_source_literal_list_records": 6,
+    "new_source_literal_list_items": 23,
+    "remaining_unmaterialized_existing_module_targets": 7,
+    "new_source_list_nested_item_lines": 0,
+    "new_source_list_lead_lines": 0,
+    "new_literal_html_h2_source_headings": 10,
+    "new_adjacent_inactive_comment_and_source_list_contexts": 1,
+    "new_original_author_field_occurrences": 4,
+    "new_article_records_without_original_reviewer_fields": 0,
+    "new_source_wording_observations_without_repair": 0,
+    "new_article_training_context_records": 4,
+    "new_literal_topic_hits": 24,
+    "old_article_metadata_records_frozen": 39
+  },
+  "source_license_reference": {
+    "source_manifest": "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json",
+    "path": "catalog/distilled/google-fonts-knowledge/pairing-001/SOURCE_LICENSE.txt",
+    "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+  },
+  "attribution": "Original Google Fonts Knowledge guides by Elliot Jay Stocks and Jamie Clarke; four original author field occurrences/twenty-four reviewer occurrences, exact source attribution, Latin-scoped/overlap/context and type-design brief/process conditions with structural selection changes preserved. CC-BY-SA-4.0 applies to content, not separate fonts/native assets/software/books. No endorsement implied.",
+  "new_source_text_cache_bytes_reused_for_build": 29694,
+  "old_grant_registry_source_bytes_reused": 26680,
+  "new_source_download_bytes": 0,
+  "new_source_candidates_or_scope_qualifications": 0,
+  "new_native_font_or_image_originals": 0,
+  "new_font_profiles_or_separately_materialized_pairing_annotations": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "old_records_rewritten_or_regenerated": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "One genuinely new exact introducing_type module path/eleven native source lesson fields and four original guide bodies are materialized within the known fixed-revision Google Fonts Knowledge dataset. Eleven original module links preserve four selected article refs/seven nulls. All thirty-nine old articles/three modules/language and axis/CSS tables/cells/feature/name/graph/refinement/producer output SHA stay frozen; only two old navigation targets gain separate deltas. Local module scope never means publisher/global or overall continuous completion.",
+    "Fifty complete original author prose texts/occurrences preserve typography application versus typeface choice, meaning/reading/emphasis/hierarchy, Latin anatomy/vertical metrics, overlap-prone classification frameworks and historical/cultural/intended-contrast conditions. Type designer/client briefs, sketching/drawing/spacing/kerning/interpolation/feature programming/mastering/licensing/specimen process remain attributed author descriptions, not verified universal linguistic/aesthetic/current-market truth, native font checks or human preference votes.",
+    "Ten literal closed source HTML h2 headings and four original Markdown headings retain original markup, level, inner source text, source syntax kind and Unicode/UTF8 spans. No HTML/DOM/rendering/JS/browser operation or arbitrary tag stripping occurred. Six flat source lists/twenty-three item lines preserve exact dash/star markers, full brief questions, bibliography labels and trailing spaces/line endings without category exclusivity, code actions or edited source wording.",
+    "One original Didone / modern editorial line immediately precedes a three-item historical-serif list without a blank line. An explicit source boundary and adjacency context bind the exact inactive comment-line hold, original newline and complete following source list. The comment is never activated as a source genre item/instruction, the list is not dropped with the comment, and neither mixed block becomes author prose.",
+    "Twenty-eight original editorial roles reuse sixteen contributor contexts and add one exact Viviana Monsalve registry context. A source organization/person string is attribution, not an independently certified identity or human preference vote. Source focusses/focussed, flat shade, or or, typography/NBSP/punctuation and all source trailing spaces remain unchanged.",
+    "Eighteen inert SVG source paths/alt refs and five original captions are metadata only, not native fonts/designs/pixels or verified glyph metrics. Source metadata video URLs, font software/sites/install/export/marketing instructions and bibliography references stay inert data; no playback/transcription/native asset/book/software/API/browser/app/contact/purchase/commissioning operation occurred. Bibliography labels are not full book content or book rights.",
+    "Explicit original-folder CC-BY-SA-4.0 grant, original source author/reviewer attribution, ShareAlike and structural selection/annotation changes accompany derived knowledge, separate from individual font/image/software/model/book rights. No original raw queue/cursor, Releases upload/identity/permission/capacity/configuration change, new independent dataset/design/native font count, visual audit or student-weight training is advanced. Continue seven remaining source bodies or another valuable independent source/annotation task after normal PR/main verification."
+  ],
+  "outputs": [
+    {
+      "path": "source-modules.jsonl",
+      "bytes": 9151,
+      "sha256": "01b92f7a94f6ab1b00cf8e5889660fd9f7a147832a08b98c0238d035de2f5ba8"
+    },
+    {
+      "path": "source-contributors.jsonl",
+      "bytes": 1950,
+      "sha256": "40e56bfc5ac0632f4e473775917ae719f3c90101655536e83c9eb7670aeb7e9d"
+    },
+    {
+      "path": "source-articles.jsonl",
+      "bytes": 49890,
+      "sha256": "728263a86291ccb43be95dddd42956d0ac07754674c80677ae9c999bff888533"
+    },
+    {
+      "path": "module-lesson-links.jsonl",
+      "bytes": 15264,
+      "sha256": "4b3c2ace21e19ffe84f2fd531181e52c96563e38e3493909e69240d7874aa928"
+    },
+    {
+      "path": "article-contributor-links.jsonl",
+      "bytes": 43776,
+      "sha256": "de89dbdce4e7abe6465ab43c0fbd69975b756db9ff0e06d4e3fb5d70a060ceab"
+    },
+    {
+      "path": "source-topic-links.jsonl",
+      "bytes": 8666,
+      "sha256": "a75ba4714d007aa907915a8a605c4abcb0b5bb8d4015a7234d13e8ece4dfc95b"
+    },
+    {
+      "path": "source-navigation-links.jsonl",
+      "bytes": 16856,
+      "sha256": "408bb6b440cb88881840ae6746d4b293ccc0f13af0098c5c6308bf9efc37fbb5"
+    },
+    {
+      "path": "prior-source-relation-resolutions.jsonl",
+      "bytes": 2552,
+      "sha256": "d0b654afc2fdc02c0e5617820baa300618264e1c08fe418c8245c21395597baf"
+    },
+    {
+      "path": "source-scope-holds.jsonl",
+      "bytes": 741,
+      "sha256": "f9fada296cedc2478cd724576ce456287f93dd8fd9041c288edf7da477f92031"
+    },
+    {
+      "path": "original-knowledge.jsonl",
+      "bytes": 37371,
+      "sha256": "8e1433a7b33706d5a07a0b61456a5d1ff8f070f119e4881486fc83ac163b02d7"
+    },
+    {
+      "path": "knowledge-occurrences.jsonl",
+      "bytes": 89360,
+      "sha256": "5c6fabca7c3696dda9ef294ca81b7196b46dc3a6f6ad67e0c2137d3318063f9c"
+    },
+    {
+      "path": "figure-source-associations.jsonl",
+      "bytes": 45618,
+      "sha256": "14668f519d149fb666db93da3799678af9c58535d49e6011e38d9cca9ff9d3d7"
+    },
+    {
+      "path": "source-headings.jsonl",
+      "bytes": 17108,
+      "sha256": "e88660cc8cc3a7b3b555baf7694635f484d13497597096af1d9ae83a5e5fcf75"
+    },
+    {
+      "path": "source-literal-lists.jsonl",
+      "bytes": 34457,
+      "sha256": "be3d5efc4e3fa751c7039a9cefff693e70b665c248fa585890d916e75765b702"
+    },
+    {
+      "path": "source-comment-list-adjacencies.jsonl",
+      "bytes": 2270,
+      "sha256": "79102894ff635d205dc872b2a4b1dba9cbbabf14e187526c5d32e7e2a88afbf6"
+    },
+    {
+      "path": "article-training-contexts.jsonl",
+      "bytes": 41672,
+      "sha256": "b79f54b24ba385e7590ae315e7b9e1fd0c412750d9a1780d86519dfe21a694ec"
+    },
+    {
+      "path": "literal-topic-index.jsonl",
+      "bytes": 17510,
+      "sha256": "986d1bb01c0678f2c38e8f8e959ec008563628a24bcd5454be3c2cb61923e042"
+    }
+  ]
+}
