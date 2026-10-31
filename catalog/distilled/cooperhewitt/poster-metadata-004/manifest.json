@@ -1,0 +1,267 @@
+{
+  "state": "fixed_cc0_poster_metadata_increment_with_frozen_reuse_and_field_scope_holds",
+  "source_repo": "cooperhewitt/collection",
+  "source_revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "license": "CC0-1.0",
+  "attribution": "Cooper Hewitt, Smithsonian Design Museum",
+  "plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-004-plan.json",
+  "parent_manifest": "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "e1ca833743d3f260da03cb53b988f896b1505426218d22d722045bbee12f2cff",
+    "parent_manifest_sha256": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+    "source_file_sha256": {
+      "objects/186/373/29/18637329.json": "0cc74674b447d191dff5ce54093fc7bfd623460bbfb254976e4a5cc61fe65616",
+      "objects/186/373/27/18637327.json": "841afc1e64ff38f11775e40b72287161701312621551179f4cfbbadfa6ed4e4f",
+      "objects/186/175/41/18617541.json": "9f1bb47f9a3ce826936f69b4260c384ecb120026f7c69ebc58556f3aadbab685",
+      "objects/186/373/11/18637311.json": "b9f83408541ce91ecba420acb87ce204c01634e86dfe14135a3bc3aa0ab74ce6",
+      "objects/186/373/33/18637333.json": "c24fd003810b3f50583a48265ad0e75b964146e4ab571a6226762045ca41ae53",
+      "objects/186/174/25/18617425.json": "e2bda1c0e72c62fe2b44922398bea72789c011d684e78df699b9e6aeaaaae3d7",
+      "objects/186/373/35/18637335.json": "a506c7eb47cb5fc287157fdeabcb286a13d579fd43559affd879743382dd73b7",
+      "objects/186/373/39/18637339.json": "c0e6be543eeafd2afbb4aa10215c3e9ec1bc745f01e9f93a4f57352be3185b33",
+      "objects/185/051/59/18505159.json": "dca009114b396e23201a8b31d1c89326d228c5502576f1aaedb2ab614b60814b",
+      "objects/186/372/27/18637227.json": "183a936ba66c6fed116d705571671042db69b6cc3e4e666fc8228690f4ba2bf5",
+      "people/180/423/39/18042339.json": "8a4bd349306096bf04da3c2b8dbc7202fc11ba0b265d81ac5fb7d47f93885403",
+      "people/180/424/35/18042435.json": "050a69980cd981cb6d93f5c5034878555a863c56d01179a074e700eaae361a94",
+      "people/180/424/33/18042433.json": "212f99243a94c638b8a09c040491201735d3c88bdee26c4df642f89886c1f5d9",
+      "people/180/424/31/18042431.json": "15a14ffeb763e73d7b90342cce72c30227d855b1d8a7415921e949f6f7458bb7",
+      "people/180/424/41/18042441.json": "7ef584e94631561b143cdf07fe26227bbc5ff73d946ce4d6469061a59221ee8f",
+      "people/687/756/77/68775677.json": "6bfce13c1188a7ceb5be076cd2ecc20501f70225a04531bf5158f93f17c53829"
+    },
+    "frozen_ancestor_manifests": {
+      "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+      "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+      "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81"
+    },
+    "prior_colour_manifests": {
+      "catalog/distilled/radix-colors/manifest.json": "b218a9c7bfca1898efd095f2f354afa32e14d5a59bf4515be4a56e298edd20bb",
+      "catalog/distilled/auric-contrast/knowledge-001/manifest.json": "a213a85e54aeb22a9edadff18bc9c801495281cc9de8d6bf2d367cb858b458aa",
+      "catalog/distilled/colour-dictionary/metadata-001/manifest.json": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365",
+      "catalog/distilled/colour-website/metadata-001/manifest.json": "845dc5fc2365dffed4d3737ca3c23181b6e39026966564d7bf99860cfcfa4a6a",
+      "catalog/distilled/govuk-guidance/colours-001/manifest.json": "efd0024a1545e69dc6ec57e1193da6f043698a0cc396fcb36ca7e1e6a82bec3c",
+      "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354"
+    },
+    "scripts": {
+      "distill_cooperhewitt_increment.py": "56859ce52d4e89d798a66a660f0df4247bedb81b3d98a831f13185b37aec19a1",
+      "cooperhewitt_increment.py": "18aa1c5d4e9a26e96aef6344b97588151afabfae6d0b2de7575d23e41ff2b120",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+      "distill_cooperhewitt_metadata.py": "28ad4f48d934ff276ee9f632252c504384cb0883c93dfeb79488da8bc92fc3e7",
+      "cooperhewitt_source_fields.py": "e7a3b3bcf46f8b63313f7d7695ff3560ddc6f887d5d44e2199884a74bfddd987",
+      "literal_design_tables.py": "b4d0fb6ae571c36427a3b280384a276690dc32a4a17674de292a8c84a0aa3bc2",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_govuk_colours.py": "39dc58b121a52bb535b896ae5c9241872ddbdafcafc2e4fa698d0a12b0380e89",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "sources": {
+    "objects/186/373/29/18637329.json": {
+      "git_blob_sha": "be92941273343b12834d22c2b9ca3a1191ad8643",
+      "bytes": 6093,
+      "sha256": "0cc74674b447d191dff5ce54093fc7bfd623460bbfb254976e4a5cc61fe65616"
+    },
+    "objects/186/373/27/18637327.json": {
+      "git_blob_sha": "626edd5c313a4b7a91367f5add0dbae4565c0d11",
+      "bytes": 5886,
+      "sha256": "841afc1e64ff38f11775e40b72287161701312621551179f4cfbbadfa6ed4e4f"
+    },
+    "objects/186/175/41/18617541.json": {
+      "git_blob_sha": "ff49d4e12c4f871f6e6a35783fad4e40b9d809c2",
+      "bytes": 6163,
+      "sha256": "9f1bb47f9a3ce826936f69b4260c384ecb120026f7c69ebc58556f3aadbab685"
+    },
+    "objects/186/373/11/18637311.json": {
+      "git_blob_sha": "d3cab4ace94042cffcd571b40fe348c34e33f063",
+      "bytes": 6172,
+      "sha256": "b9f83408541ce91ecba420acb87ce204c01634e86dfe14135a3bc3aa0ab74ce6"
+    },
+    "objects/186/373/33/18637333.json": {
+      "git_blob_sha": "681c837c82c8056727c1891657574702d7947cf6",
+      "bytes": 4691,
+      "sha256": "c24fd003810b3f50583a48265ad0e75b964146e4ab571a6226762045ca41ae53"
+    },
+    "objects/186/174/25/18617425.json": {
+      "git_blob_sha": "0b13dfa625fbaf2ed7a920db4d4d9acb8ebc03da",
+      "bytes": 3193,
+      "sha256": "e2bda1c0e72c62fe2b44922398bea72789c011d684e78df699b9e6aeaaaae3d7"
+    },
+    "objects/186/373/35/18637335.json": {
+      "git_blob_sha": "ba75486df065f5d4c750fd0fedd689f0fe306730",
+      "bytes": 7170,
+      "sha256": "a506c7eb47cb5fc287157fdeabcb286a13d579fd43559affd879743382dd73b7"
+    },
+    "objects/186/373/39/18637339.json": {
+      "git_blob_sha": "c101dbf0b38db3dbab7cee190e25ae2d50e5217b",
+      "bytes": 5771,
+      "sha256": "c0e6be543eeafd2afbb4aa10215c3e9ec1bc745f01e9f93a4f57352be3185b33"
+    },
+    "objects/185/051/59/18505159.json": {
+      "git_blob_sha": "00e19d65111e8e6c6783145a17c78adda0a923ed",
+      "bytes": 3152,
+      "sha256": "dca009114b396e23201a8b31d1c89326d228c5502576f1aaedb2ab614b60814b"
+    },
+    "objects/186/372/27/18637227.json": {
+      "git_blob_sha": "4ae669e87629512403969453d83ecd7ff43dc83b",
+      "bytes": 6320,
+      "sha256": "183a936ba66c6fed116d705571671042db69b6cc3e4e666fc8228690f4ba2bf5"
+    },
+    "people/180/423/39/18042339.json": {
+      "git_blob_sha": "dd2791995d9eef4943953b715cee3b3d7465541b",
+      "bytes": 391,
+      "sha256": "8a4bd349306096bf04da3c2b8dbc7202fc11ba0b265d81ac5fb7d47f93885403"
+    },
+    "people/180/424/35/18042435.json": {
+      "git_blob_sha": "e441765e447ab3cbf3ba7fcdf7ec0a5bc114692a",
+      "bytes": 365,
+      "sha256": "050a69980cd981cb6d93f5c5034878555a863c56d01179a074e700eaae361a94"
+    },
+    "people/180/424/33/18042433.json": {
+      "git_blob_sha": "aef2bcb49c90cd5817a158f18d82f2dbd84516b7",
+      "bytes": 361,
+      "sha256": "212f99243a94c638b8a09c040491201735d3c88bdee26c4df642f89886c1f5d9"
+    },
+    "people/180/424/31/18042431.json": {
+      "git_blob_sha": "6a8d0d7f906fbdf408d8723696ef4ef8010581ec",
+      "bytes": 363,
+      "sha256": "15a14ffeb763e73d7b90342cce72c30227d855b1d8a7415921e949f6f7458bb7"
+    },
+    "people/180/424/41/18042441.json": {
+      "git_blob_sha": "5f5cfacb21da6d3d047d2c5aed755a8a662d9cf9",
+      "bytes": 364,
+      "sha256": "7ef584e94631561b143cdf07fe26227bbc5ff73d946ce4d6469061a59221ee8f"
+    },
+    "people/687/756/77/68775677.json": {
+      "git_blob_sha": "4d8dcf4ddaa714eda6061feb52c11af31bec987e",
+      "bytes": 400,
+      "sha256": "6bfce13c1188a7ceb5be076cd2ecc20501f70225a04531bf5158f93f17c53829"
+    }
+  },
+  "counts": {
+    "new_source_entities": 16,
+    "new_selected_metadata_fields": 262,
+    "new_object_metadata_records": 10,
+    "new_person_profiles": 6,
+    "new_role_definitions": 0,
+    "new_unique_original_knowledge_samples": 13,
+    "new_original_knowledge_occurrences": 13,
+    "reused_prior_knowledge_occurrences": 0,
+    "provenance_only_field_scope_holds": 1,
+    "new_literal_topic_hits": 1,
+    "new_object_type_relationships": 10,
+    "new_participant_relationships": 34,
+    "new_endpoint_references_resolving_frozen_relationships": 0,
+    "new_image_variant_locators": 60,
+    "publisher_image_ids_referenced": 12,
+    "new_source_own_colour_observations": 31,
+    "new_museum_rgb_value_records": 30,
+    "own_colour_observations_reusing_museum_rgb": 1,
+    "source_nearest_name_value_fields": 93,
+    "exact_prior_external_own_rgb_value_refs": 0,
+    "new_publisher_counter_fields": 6
+  },
+  "publisher_scale_claims": {
+    "release_fraction_original": "approximately 75% of the documented collection",
+    "type_count_objects_original": "3327",
+    "scope": "Publisher statements in the fixed release/type file; not the number collected, distinct designs established or original files archived."
+  },
+  "new_source_candidates": 0,
+  "new_download_bytes": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "The 2017 fixed CC0 release covers metadata and explicitly excludes image bytes. Selected object references and publisher snapshot counters are separate from observed corpus designs or accepted raw originals.",
+    "Original museum descriptions, gallery/label/inscription text and biography are attributed source statements, with raw JSON-token and decoded-value provenance. Authorship/visual accuracy and universal aesthetic rules are not independently certified.",
+    "Display/raw dimensions, nulls, empty role labels, string counters and the role key url with a trailing space remain unchanged; no source repair or current-web substitution.",
+    "Every participant role and list position stays separate. Unresolved references mean outside the selected slice, not absence from the museum. No Artist/Designer/Manufacturer/Donor role relabelling.",
+    "Own source colours and closest-name fields stay separate. Source list positions carry no area weights or harmony ranking; numeric RGB equality carries no role/licence/pixel/design equivalence.",
+    "Variant locators reference publisher image IDs without downloads, pixel equality, native rights recovery, raw queue advancement, new votes or model weights.",
+    "Only novel fixed source entities, exact original text occurrences and relationship/reference deltas are added. Frozen entities, text, RGB and prior participant endpoints are never overwritten or regenerated.",
+    "Explicit externally attributed source fields with unestablished passage rights stay provenance-only holds. Their exact value is hashed and retained in the ignored source cache without copying the held text into training knowledge."
+  ],
+  "outputs": [
+    {
+      "path": "entity-metadata.jsonl",
+      "bytes": 155863,
+      "sha256": "9e513dbb88c7458b321b5ce0ab4f2f290438e65feec7177a1c21b23ac569a2f9"
+    },
+    {
+      "path": "original-knowledge.jsonl",
+      "bytes": 9424,
+      "sha256": "01f27f12b9a6e5c93951b75ffddc615f93442813da80e685210c983e47b78e76"
+    },
+    {
+      "path": "knowledge-occurrences.jsonl",
+      "bytes": 8881,
+      "sha256": "dc5f636c29c713682e884a4ceb5ce597e43c9053fa274b87129570d5af51b56b"
+    },
+    {
+      "path": "knowledge-value-links.jsonl",
+      "bytes": 7592,
+      "sha256": "4e5a57fbb6bfd568444f685aaaca0334cef0bc9951c7dbb9004beeb3d6c64d4b"
+    },
+    {
+      "path": "field-scope-holds.jsonl",
+      "bytes": 1165,
+      "sha256": "144b376460717dffe17743337ae5962a8fe6d79e8277199bae98e7bf0cc196a8"
+    },
+    {
+      "path": "object-type-links.jsonl",
+      "bytes": 6240,
+      "sha256": "df00eb6bb850cd5280a639382ce4cd0e98f8ebcb633638975bc2980a248ce68b"
+    },
+    {
+      "path": "participant-links.jsonl",
+      "bytes": 62307,
+      "sha256": "12d05488c80deeadeb439d9baf1e0d934c5eb01d565cadc1d67c6a0f432bf364"
+    },
+    {
+      "path": "participant-endpoint-deltas.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "image-locators.jsonl",
+      "bytes": 54688,
+      "sha256": "8adb5070e6d709f0c7b20d73826eb5a03660391333591693a4dde452a2036e7b"
+    },
+    {
+      "path": "source-colours.jsonl",
+      "bytes": 78552,
+      "sha256": "1640eec4d67a02e477c58bfa34cd4565e1dd5b47a4247e29809477565aea900c"
+    },
+    {
+      "path": "rgb-aliases.jsonl",
+      "bytes": 11520,
+      "sha256": "80148abce111efe6696d844c8381765249252dfb7b07f6b361f54fb56f29697f"
+    },
+    {
+      "path": "rgb-value-links.jsonl",
+      "bytes": 18010,
+      "sha256": "93e0c88e961bc6f7bf16801bfbe80906e314c0e565b7ecdfebdcb7c306c9b27b"
+    },
+    {
+      "path": "publisher-counters.jsonl",
+      "bytes": 1620,
+      "sha256": "bd81f47cd148af44bab0a39bbae84aa8d03505599598356af77239c78ff264fd"
+    },
+    {
+      "path": "source-documents.jsonl",
+      "bytes": 6820,
+      "sha256": "8c4cf629234dd85165d6fd9fe545a063885d3545563683a4845d7b4e92f5278d"
+    },
+    {
+      "path": "topic-index.jsonl",
+      "bytes": 329,
+      "sha256": "6507f9477b56ae8e6dd168c7c65872406b0757369850f031a337e6e6d9822324"
+    },
+    {
+      "path": "license-context-ref.jsonl",
+      "bytes": 371,
+      "sha256": "eaa43c423d9d2b328a77348d5e3c98ca87e97c33971e6f1ca4554dcd4345b7b8"
+    }
+  ]
+}
