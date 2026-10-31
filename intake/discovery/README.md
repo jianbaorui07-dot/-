@@ -199,3 +199,15 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 066](../../catalog/distilled/font-knowledge/source-only-batch-066/manifest.json)：Didact Gothic、Coustard、ZCOOL XiaoWei，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 067](../../catalog/distilled/font-knowledge/source-only-batch-067/manifest.json)：Saira、Lacquer、Rufina，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 068](../../catalog/distilled/font-knowledge/source-only-batch-068/manifest.json)：Gochi Hand、Lekton、PT Serif，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 069](../../catalog/distilled/font-knowledge/source-only-batch-069/manifest.json)：Literata、Sorts Mill Goudy、Faustina，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 070](../../catalog/distilled/font-knowledge/source-only-batch-070/manifest.json)：Quando、Economica、Merriweather Sans，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 071](../../catalog/distilled/font-knowledge/source-only-batch-071/manifest.json)：Gamja Flower、Plus Jakarta Sans、Kanit，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 072](../../catalog/distilled/font-knowledge/source-only-batch-072/manifest.json)：Stardos Stencil、Work Sans、Cherry Bomb One，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 073](../../catalog/distilled/font-knowledge/source-only-batch-073/manifest.json)：Crimson Pro、Teko、Inria Serif，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
