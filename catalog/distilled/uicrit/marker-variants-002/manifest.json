@@ -1,0 +1,113 @@
+{
+  "state": "additional_source_original_tasks_from_reviewed_header_families_prepared",
+  "source_repo": "google-research-datasets/uicrit",
+  "source_revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "source_path": "uicrit_public.csv",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "UICrit, Google Research dataset release; UIST 2024, DOI 10.1145/3654777.3676381",
+  "plan": "intake/discovery/20261031-uicrit-reviewed-header-variants-plan.json",
+  "parent_manifest": "catalog/distilled/uicrit/marker-variants-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "422a5a15626cbbd62fafc95176cc4706d7ef36b9b9b9d5d5ff3fddde18c87c03",
+    "parent_manifest_sha256": "fefeefd9a31d015b56b191b21ed3e8815976b874bbe072f0e6a3de799d6718c1",
+    "original_parent_manifests": {
+      "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+      "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a",
+      "catalog/distilled/uicrit/source-spans-001/manifest.json": "511ad1105583741aa819a9586c7ef844703130f50591f63980d8f0ba852fb49c",
+      "catalog/distilled/uicrit/source-training-candidates-001/manifest.json": "3752cc92e7d7bb3e74666abff8d45cff46a0f67eb0829f0ba4ba6dc609f115c4"
+    },
+    "source_text_sha256": {
+      "README.md": "345ff7003120f146016741099dd57b9b1a9ffc54ce1fc90f4d16d61e31d379e6",
+      "uicrit_public.csv": "148646535e0dc5c89a6bac44e050a60e209a258f638e90f4578724f77882d8ce"
+    },
+    "scripts": {
+      "materialize_uicrit_reviewed_headers.py": "307f6a8f90e9d08425b718e3e7dba935efad47c835e44d389f2eeb6df07d6ad9",
+      "uicrit_reviewed_header_variants.py": "0c07b2d563f014c6a22ee39fdc65f3652c33bede3bd7bdb141ce7bcc8a0607b1",
+      "materialize_uicrit_marker_variants.py": "ce5b79198b8fee833eb1136c8984344fe3b6694dbfa9f71722a399a725e4148a",
+      "uicrit_literal_marker_variants.py": "fb32396a7397931ff81f4e790af6c0c91cc75b2f794066c615127f86e23f812f",
+      "materialize_uicrit_source_tasks.py": "6f3de698feee95981fc74dc5efec9b0737b86b984afbd16ceaa9cdda8186466a",
+      "audit_uicrit_attribution.py": "7f0e9959db809b5af1a7b5403c7d649920e2d95037989d87edd21d107b03fe45",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "source_cache": ".collection-work/source-checks/uicrit-001",
+  "existing_remaining_source_comments_checked": 207,
+  "source_training_candidates": 139,
+  "source_section_spans_materialized": 417,
+  "prior_training_candidates_unchanged": 5852,
+  "cumulative_disjoint_structured_source_candidates": 5991,
+  "remaining_unsegmented_source_candidates": 68,
+  "source_variant_states": {
+    "exact_reviewed_header_variant_sections_indexed": 139,
+    "missing_or_multiple_reviewed_source_markers": 62,
+    "unreviewed_source_prefix": 5,
+    "empty_original_source_section": 1
+  },
+  "source_marker_spellings_observed": [
+    {
+      "The expected tandard is": 2,
+      "The expected standard is": 54,
+      "he expected standard is": 12,
+      "The expected  standard is": 49,
+      "The standard is": 16,
+      "The expected standard": 5,
+      "The expected standard  is": 1
+    },
+    {
+      "In the current design": 91,
+      "In the\n current design": 13,
+      "In the current layout": 31,
+      "in the  current design": 1,
+      "The current design": 2,
+      "In this current design": 1
+    },
+    {
+      "To fix this": 123,
+      "To fix it": 13,
+      "To address this": 3
+    }
+  ],
+  "literal_topic_hit_records": 286,
+  "literal_topic_hit_counts": {
+    "contrast": 75,
+    "color": 58,
+    "typography": 32,
+    "spacing": 42,
+    "hierarchy": 19,
+    "alignment": 14,
+    "balance": 14,
+    "consistency": 32
+  },
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "new_screenshots_archived": 0,
+  "new_download_bytes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Only the 207 held parent comments are classified; both earlier task sets and all earlier parsers/outputs remain frozen.",
+    "Observed header families include original whitespace, missing-letter spellings, layout/design and fix-it/address-this wording. Raw matched labels and all source section text are retained without source correction.",
+    "Field-role association is a structural interpretation from explicit original headers; it is not independent authorship, aesthetic correctness or visual verification.",
+    "For icons and other words after the short standard marker remain inside the original source field; applicability text is not dropped.",
+    "Repeated/embedded markers, unavailable labels, nonwhitespace prefixes and empty sections remain held without choosing a target or inventing text.",
+    "Source-human label candidates still require attribution and missing-image review. No universal rules, new comments/designs/votes, native assets or model training."
+  ],
+  "outputs": [
+    {
+      "path": "source-variant-registry-000.jsonl",
+      "bytes": 257560,
+      "sha256": "0e714b7b225e4b2d7b75e9f7ff25841fffb5501ee4434f9635ac585042744fd7"
+    },
+    {
+      "path": "tasks-000.jsonl",
+      "bytes": 329964,
+      "sha256": "1a769910a5eddbd9cbd63b97a2c444719d76469a071331bc9d09a16dd73c64a0"
+    },
+    {
+      "path": "topic-hits-000.jsonl",
+      "bytes": 146060,
+      "sha256": "144a92f4111ba4ec987b62d222fad26ffe62054716d90f580a2f289a6ce1bb37"
+    }
+  ]
+}

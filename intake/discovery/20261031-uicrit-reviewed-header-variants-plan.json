@@ -1,0 +1,65 @@
+{
+  "state": "observed_original_header_variants_qualified_without_source_correction",
+  "repo": "google-research-datasets/uicrit",
+  "revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "data_license": "CC-BY-4.0",
+  "parent_manifest": "catalog/distilled/uicrit/marker-variants-001/manifest.json",
+  "review_plan": "intake/discovery/20261031-uicrit-held-marker-review-plan.json",
+  "literal_marker_patterns": [
+    [
+      "source_expected_standard",
+      "(?:The\\s+expected\\s+(?:standard(?:\\s+is)?|tandard\\s+is)|he\\s+expected\\s+standard\\s+is|The\\s+standard\\s+is)\\b"
+    ],
+    [
+      "source_current_design_observation",
+      "(?:In\\s+(?:the|this)\\s+current\\s+(?:design|layout)|The\\s+current\\s+design)\\b"
+    ],
+    [
+      "source_proposed_fix",
+      "To\\s+(?:fix\\s+(?:this|it)|address\\s+this)\\b"
+    ],
+    [
+      "source_bbox_boundary",
+      "Bounding Box:"
+    ]
+  ],
+  "reviewed_prefix_pattern": "(?:Comment[ \\t]+[0-9]+[ \\t]*\\r?\\n)?[ \\t\\r\\n]*",
+  "maximum_comment_utf8_bytes": 65536,
+  "maximum_new_download_bytes": 0,
+  "source_evidence": {
+    "reviewed_remaining_comments": 207,
+    "preliminary_eligible_comments": 139,
+    "observed_standard_marker_spellings": {
+      "The expected tandard is": 2,
+      "The expected standard is": 54,
+      "he expected standard is": 12,
+      "The expected  standard is": 49,
+      "The standard is": 16,
+      "The expected standard": 5,
+      "The expected standard  is": 1
+    },
+    "observed_observation_marker_spellings": {
+      "In the current design": 91,
+      "In the\n current design": 13,
+      "In the current layout": 31,
+      "in the  current design": 1,
+      "The current design": 2,
+      "In this current design": 1
+    },
+    "observed_fix_marker_spellings": {
+      "To fix this": 123,
+      "To fix it": 13,
+      "To address this": 3
+    }
+  },
+  "correspondence_scope": "These are observed explicit standard/current-design-or-layout/proposed-fix header families in the same original three-part critique format. Field-role association is a source-derived structural interpretation, not an independently certified aesthetic rule or authorship claim. Raw original misspelling, case and whitespace stay in marker spans; no corrected header is inserted into source text.",
+  "scope_preservation": "When the original header is The expected standard for icons is, the marker stops at standard, keeping for icons is in the source expected-standard field rather than dropping that applicability context.",
+  "next_steps": "Verify the frozen prior annotation/attribution/source-span/task/marker-variant manifests, source CSV/README and scripts. Work only on the 207 held parent rows, preserving both earlier task sets (3,054 and 2,798) and all earlier parsers/outputs. Require one nonoverlapping match per reviewed marker family in the correct order, the same strict Comment-number/whitespace prefix and three nonempty source spans. Keep repeated/embedded headers, missing text and nonwhitespace prefixes held. Reuse the frozen original task materializer; retain exact task/rating/bbox/null-split links and source label limitations. Independently reconstruct all selected fields and classify every held row from the original fixed CSV, compare all prior IDs for disjointness, run meaningful header/whitespace/ambiguity/context tests and hash-only repeat checks before normal PR review/merge/main readback.",
+  "independent_eligible_work": "intake/discovery/20261031-uswds-theme-scope-overlay-plan.json",
+  "new_source_candidates": 0,
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "authorship_independently_verified": false,
+  "visual_context_available": false
+}
