@@ -187,3 +187,15 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 060](../../catalog/distilled/font-knowledge/source-only-batch-060/manifest.json)：Secular One、Dorsa、Reenie Beanie，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 061](../../catalog/distilled/font-knowledge/source-only-batch-061/manifest.json)：Rokkitt、Mrs Sheppards、Radley，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 062](../../catalog/distilled/font-knowledge/source-only-batch-062/manifest.json)：Covered By Your Grace、Pattaya、Junge，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 063](../../catalog/distilled/font-knowledge/source-only-batch-063/manifest.json)：Over the Rainbow、Germania One、Sniglet，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 064](../../catalog/distilled/font-knowledge/source-only-batch-064/manifest.json)：DynaPuff、Tangerine、Zhi Mang Xing，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 065](../../catalog/distilled/font-knowledge/source-only-batch-065/manifest.json)：Herr Von Muellerhoff、Monda、Fira Code，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 066](../../catalog/distilled/font-knowledge/source-only-batch-066/manifest.json)：Didact Gothic、Coustard、ZCOOL XiaoWei，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 067](../../catalog/distilled/font-knowledge/source-only-batch-067/manifest.json)：Saira、Lacquer、Rufina，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
