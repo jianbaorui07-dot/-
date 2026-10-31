@@ -1,0 +1,23 @@
+{
+  "state": "existing_github_api_metadata_publication_verified",
+  "checked_at": "2026-10-31T14:24:59.626548+00:00",
+  "repository": "jianbaorui07-dot/-",
+  "normal_git_push_last_observed": "could not read Username for https://github.com: No such device or address",
+  "supported_existing_api_transport": "gh api Git Data endpoints using existing CLI authorization; no explicit credential access/configuration or main ref writes",
+  "verified_example": {
+    "pr": 83,
+    "local_and_remote_commit_sha": "6c8f8d1c75679b05a4630f908442b4cd4e89e74e",
+    "local_and_remote_tree_sha": "c88d775146e258c24e1b67192520e51f46f18b70",
+    "metadata_files_read_back": 33,
+    "metadata_bytes_read_back": 29610256,
+    "all_bytes_and_sha_equal": true,
+    "merged_main_sha": "37d983da39777205e8a266b12fa3afbfe3f67e1b",
+    "public_signed_main_commit_object_imported_after_exact_sha_check": true
+  },
+  "reusable_adapter": "scripts/publish_reviewed_metadata_commit.py",
+  "adapter_scope": "Only a reviewed single-parent metadata/code commit whose parent equals current main. Verify every uploaded blob and complete tree, then publish a commit object without moving any branch ref. Create task branch/PR and merge separately via normal latest-head interfaces. Three guards verify dirty-worktree, changed-main and out-of-scope paths stop before write.",
+  "release_upload_identity_ready": false,
+  "release_upload_authentication_repaired": false,
+  "raw_release_uploads_retried": false,
+  "credentials_permissions_or_cloud_configuration_changed": false
+}
