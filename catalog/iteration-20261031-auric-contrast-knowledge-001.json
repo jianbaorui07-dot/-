@@ -1,0 +1,23 @@
+{
+  "state": "versioned_colour_measurement_knowledge_and_traceable_method_cases_prepared",
+  "manifest": "catalog/distilled/auric-contrast/knowledge-001/manifest.json",
+  "validation": "catalog/distillation-audits/auric-contrast-knowledge-001-20261031.json",
+  "source_color_rows": 148,
+  "source_ordered_measurements_examined": 21904,
+  "materialized_method_context_cases": 650,
+  "new_human_preference_votes": 0,
+  "new_original_materials_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_scipostlayout_exact_id_title_provenance_index",
+    "source_manifest": "catalog/distilled/scipostlayout/provenance-001/manifest.json",
+    "source_cache": ".collection-work/metadata-cache/scipostlayout-provenance/meta.json",
+    "member_path": "scipostlayout/poster/pdf/meta.json",
+    "member_sha256": "582de08afc10f34a70553d3dd5578deaac39e1afdf4387a5a628a6a11ea08380",
+    "member_bytes": 1791633,
+    "existing_metadata_rows": 7855,
+    "newly_observed_exact_title_duplicate_groups": 39,
+    "scope": "Reuse hash-verified existing small metadata without re-downloading/regenerating existing output. Create a new per-ID source path/hash index and exact-title relationship groups, linking existing 1000 official dev/test records by their exact source poster idx. Do not call these new candidates/designs or infer missing train split, same pixels, parent design, poster/paper rights or human preferences from titles/metadata. Dataset metadata CC BY 4.0 stays separate from publisher poster-rights declarations. Keep origin-review and COCO license 0 unresolved. Do not read images/PDFs or large train annotations while this independent offline work is available."
+  }
+}
