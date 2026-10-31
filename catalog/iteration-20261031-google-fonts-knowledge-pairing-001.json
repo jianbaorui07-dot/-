@@ -1,0 +1,198 @@
+{
+  "state": "original_cc_by_sa_pairing_knowledge_attribution_figures_and_source_contexts_independently_verified",
+  "checked_at": "2026-10-31T20:37:27.548434+00:00",
+  "manifest": "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json",
+  "validation": "catalog/distillation-audits/google-fonts-knowledge-pairing-001-20261031.json",
+  "counts": {
+    "source_article_metadata_records": 3,
+    "source_module_metadata_records": 1,
+    "source_contributor_context_records": 14,
+    "original_editorial_attribution_links": 18,
+    "original_module_lesson_links": 13,
+    "original_navigation_edges": 8,
+    "original_self_navigation_edges_retained": 1,
+    "original_source_topic_links": 11,
+    "new_unique_original_author_prose_knowledge_samples": 29,
+    "new_original_prose_occurrences": 29,
+    "source_original_heading_records": 11,
+    "source_figure_metadata_associations": 17,
+    "source_original_alt_annotations": 17,
+    "source_original_caption_annotations": 3,
+    "author_proposed_named_pairing_examples_not_votes": 6,
+    "exact_existing_formal_font_profile_refs": 2,
+    "source_scope_hold_and_comment_records": 4,
+    "grounded_article_context_records": 3,
+    "new_literal_topic_hits": 17
+  },
+  "derived_knowledge_payload_bytes_excluding_manifest": 341790,
+  "source_text_bytes_reused": 44884,
+  "new_source_download_bytes": 0,
+  "boundary_tests_passed": 6,
+  "independent_validation": {
+    "state": "independent_all_literal_metadata_original_prose_figure_context_pairing_and_license_hashes_verified",
+    "manifest": "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json",
+    "manifest_sha256": "e215e664d45d0b51943c5928cd229b3f0991defb3ece704f65d0b8bfbe62e12f",
+    "counts_checked": {
+      "source_article_metadata_records": 3,
+      "source_module_metadata_records": 1,
+      "source_contributor_context_records": 14,
+      "original_editorial_attribution_links": 18,
+      "original_module_lesson_links": 13,
+      "original_navigation_edges": 8,
+      "original_self_navigation_edges_retained": 1,
+      "original_source_topic_links": 11,
+      "new_unique_original_author_prose_knowledge_samples": 29,
+      "new_original_prose_occurrences": 29,
+      "source_original_heading_records": 11,
+      "source_figure_metadata_associations": 17,
+      "source_original_alt_annotations": 17,
+      "source_original_caption_annotations": 3,
+      "author_proposed_named_pairing_examples_not_votes": 6,
+      "exact_existing_formal_font_profile_refs": 2,
+      "source_scope_hold_and_comment_records": 4,
+      "grounded_article_context_records": 3,
+      "new_literal_topic_hits": 17
+    },
+    "all_author_reviewer_module_field_occurrences_empty_values_and_source_self_edge_preserved": true,
+    "all_complete_original_paragraphs_heading_contexts_unicode_utf8_spans_and_prior_dedup_verified": true,
+    "all_17_figure_path_alt_3_caption_and_unread_asset_tree_claims_verified_without_image_reads": true,
+    "all_6_author_pairing_examples_2_exact_formal_font_profile_refs_and_scope_flags_verified": true,
+    "external_book_quote_and_3_editorial_comments_excluded_from_knowledge_with_explicit_ordered_context_gaps": true,
+    "all_source_cc_by_sa_grant_attribution_parent_script_part_and_classification_hashes_verified": true,
+    "source_network_calls": 0,
+    "new_native_fonts_images_or_preference_votes": 0
+  },
+  "repeat_build": "unchanged_after_source_qualification_prior_scripts_and_output_sha_verification",
+  "new_native_font_families_or_metadata_profiles": 0,
+  "new_source_scope_qualification_records": 0,
+  "new_independent_source_candidates": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "new_strict_pairwise_preference_relations": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 107,
+    "merge_sha": "a5e6ace9414508fa6563b9db34c75d290b2f6613",
+    "all_20_changed_files_read_back_bytes": 270133,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "rulesets_read": "HTTP_403_feature_not_available",
+    "branch_protection_read": "HTTP_403_resource_not_accessible",
+    "ci_status_rollup": [],
+    "ci_pass_inferred_from_empty_rollup": false,
+    "review_submissions": [],
+    "unresolved_review_threads": [],
+    "normal_expected_head_merge_used": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "workspace_snapshot": {
+    "checked_at": "2026-10-31T20:37:27.548434+00:00",
+    "disk_free_bytes": 29303566336,
+    "minimum_free_bytes": 6442450944,
+    "pending_archive_limit_bytes": 8589934592,
+    "historical_pending_queue_actual_bytes": null,
+    "historical_pending_queue_reverified": false,
+    "global_single_pipeline_lock": ".collection-work/metadata-cache/rapidata-parquet-reconcile/intake.lock",
+    "global_pipeline_lock_acquirable_after_bounded_builder_and_validator": true,
+    "process_observation_scope": "The bounded original-knowledge builder and independent validator both completed. Repeat checked only source/qualification/prior/script/output hashes. Subsequent preflight read existing accepted source-only metadata parts without downloads or regeneration. No old collector or schedule liveness inferred."
+  },
+  "next_work": {
+    "mode": "exact_existing_source_only_font_profile_reference_backfill_ready",
+    "plan": "intake/discovery/20261031-google-fonts-knowledge-source-profile-links-001-plan.json",
+    "preflight_not_yet_materialized": {
+      "existing_author_proposed_pairs": 6,
+      "names_without_formal_334_profile": 10,
+      "exact_names_found_in_77_accepted_source_only_batches": 8,
+      "new_source_only_profile_refs_available": 8,
+      "remaining_unmatched_names_in_this_review_scope": [
+        "Epilogue",
+        "Quattrocento Sans"
+      ],
+      "matches": [
+        {
+          "name": "Kaushan Script",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-040/manifest.json",
+              "profile_id": "source-font-family-4bfb1c50bbccd4e3f115c7ec",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        },
+        {
+          "name": "Lobster Two",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-037/manifest.json",
+              "profile_id": "source-font-family-ef048fdd7d82dac89a094198",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        },
+        {
+          "name": "Merriweather",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-023/manifest.json",
+              "profile_id": "source-font-family-7e92cd8f9c94929466b45112",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        },
+        {
+          "name": "Merriweather Sans",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-070/manifest.json",
+              "profile_id": "source-font-family-ba2aca16155397f8aa632f36",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        },
+        {
+          "name": "Nunito",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-017/manifest.json",
+              "profile_id": "source-font-family-12a8fd30a2bc5bbecead4a99",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        },
+        {
+          "name": "Nunito Sans",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-004/manifest.json",
+              "profile_id": "source-font-family-ca4deb991f85b7dbbd721755",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        },
+        {
+          "name": "Quattrocento",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-022/manifest.json",
+              "profile_id": "source-font-family-b542ba5319bae6d40d2b167a",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        },
+        {
+          "name": "Roboto Mono",
+          "parents": [
+            {
+              "manifest": "catalog/distilled/font-knowledge/source-only-batch-025/manifest.json",
+              "profile_id": "source-font-family-74c1f05fe80751320b4307ab",
+              "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0"
+            }
+          ]
+        }
+      ]
+    },
+    "scope": "After the current original pairing-knowledge PR/main byte verification, immediately add a separate immutable reference overlay for existing source-only font profiles that match the exact original family labels of the six author-proposed pairing examples. Do not rewrite or regenerate the source prose, figures, pairings, two existing formal-font refs, source-only profiles or any old output. Independently scan the 77 accepted source-only family-profiles outputs and the frozen 334-family formal catalog; pin all manifest/output SHA and preserve historical source/notice references and old producer/parser fingerprints without claiming old raw source rehydration or current native-font verification. The preflight finds eight genuine new source-only profile refs for eight of ten names missing formal refs, all at the same source version. Epilogue and Quattrocento Sans remain unmatched within this exact reviewed materialized scope; this does not mean the upstream fonts or their licenses are absent. Each association must bind the original pairing record and name position/name to the exact old profile record SHA, with repository/revision/source-path scope and explicit family-name-only metadata matching. Keep a separate small index delta only for pairings that actually gain refs and a scoped unresolved-name index. Retain all metadata/source/license status flags, do not infer font-byte, version/visual-design equivalence, typography compatibility, authorship, external font permission or preference votes. Verify all new refs and reverse selection completeness against every accepted parent, reject duplicate/ambiguous/previously linked names, and keep formal versus source-only record types distinct. Use no network, raw font/image download, new glyph/profile counts, archive cursor or weight training. Perform meaningful namespace/duplicate/exact-name/partial-scope boundary validation, full independent reference/hash audit and SHA-only repeat; normal task PR review/expected-head merge/main readback, then immediately choose the next valuable licensed guide/annotation slice from the already recorded source candidates without rediscovering this source."
+  }
+}
