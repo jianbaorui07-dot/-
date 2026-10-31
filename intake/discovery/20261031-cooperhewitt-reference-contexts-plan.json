@@ -1,0 +1,33 @@
+{
+  "state": "offline_frozen_source_reference_training_context_index_ready",
+  "checked_at": "2026-10-31T18:31:06.205730+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "maximum_new_download_bytes": 0,
+  "parent_manifests": {
+    "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+    "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+    "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81"
+  },
+  "scope": "Only reference views of the already accepted museum object metadata, original licensed source knowledge and exact source person/role relationships. Do not copy held fields or raw source files; preserve all old hashes and counts.",
+  "next_steps": "After normal third-slice PR/main verification, immediately assemble traceable metadata-only training context/reference views of the 15 current objects from all three frozen manifests. Link existing original knowledge occurrences to each object and keep Designer, Graphic Designer, Artist, Client, Printer, Publisher, Photographer, Lithographer and Donor roles separate. Apply existing exact-ID endpoint deltas as separate references, never rewrite old links. Index only literal complete accession strings already present in exact original knowledge against observed source object accession fields, retaining all ambiguous targets and source Unicode/UTF8 match intervals; titles/names/nearest colours are not identity evidence. Externally quoted held biography text stays excluded. Verify all references and old source/script/output hashes independently, with meaningful exact-boundary, duplicate/conflict and scope tests; export no duplicated original text, no invented QA or human-preference targets, image/pixel readiness or new unique source fact counts. Then normal task PR/main verification and immediately qualify the next bounded fixed-source poster slice from remaining already-found exact paths rather than regenerate any existing data.",
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "next_source_path_candidates_not_yet_fetched": [
+    "objects/186/373/29/18637329.json",
+    "objects/186/373/27/18637327.json",
+    "objects/186/175/41/18617541.json",
+    "objects/186/373/11/18637311.json",
+    "objects/186/373/33/18637333.json",
+    "objects/186/174/25/18617425.json",
+    "objects/186/373/35/18637335.json",
+    "objects/186/373/39/18637339.json",
+    "objects/185/051/59/18505159.json",
+    "objects/186/372/27/18637227.json"
+  ],
+  "candidate_relationship_note": "Two Santa posters and two GARBAGE posters have distinct publisher object/accession IDs; their image/design identity remains unverified. Deduplicate identical original text/RGB through existing registry without adding independent design counts. A title mentioning Paul Rand need not mean Rand is the designer."
+}
