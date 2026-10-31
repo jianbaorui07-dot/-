@@ -1,0 +1,87 @@
+{
+  "state": "whole_source_original_rating_integrity_overlay_verified_inputs_materialized",
+  "source_repo": "JD-P/simulacra-aesthetic-captions",
+  "source_revision": "5b78f9eee45698ba8629fbaa461952952433553d",
+  "source_database_sha256": "da6fe7ca508982daf27b92d316d8dfa1e6b27e934f1b19495c6175d418f579d3",
+  "license": "CC0-1.0",
+  "plan": "intake/discovery/20261031-sac-review-integrity-001-plan.json",
+  "review_manifest": "catalog/distilled/sac/rating-review-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "48899faeefd7fdfa8932594c4a645d1dd5c063188fd0e0b79bf2ec8ebbc3438e",
+    "review_manifest_sha256": "254c5b8287afb3f9e90b6ddba3c713a18af18b29d1256d1013fed0a8548a692f",
+    "review_independent_audit_sha256": "5c025d3e910d2e1e6be56fa7a15002ecf72b3c58a57a4de30857702a35d31899",
+    "source_database_sha256": "da6fe7ca508982daf27b92d316d8dfa1e6b27e934f1b19495c6175d418f579d3",
+    "scripts": {
+      "build_sac_review_integrity.py": "955edad857da5cb31901c0f944c45cacedbf885b2b0840dd059f8251191fd985",
+      "sac_review_integrity.py": "c390dddfd912e7c970f991c7a9c360efa2284dff66dc808244474fd6ce3f2ed5",
+      "distill_sac_review.py": "33646843cbdf32996c8a8d991ac43474462b691289aee0b0f57945735b5b456b",
+      "sac_annotation_records.py": "87a8d4e75fe259aab35c865a98a5843e5699fe16fad925c9fb4a1ab2b7869b9a",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "collect_sac_annotations.py": "f41889380e44dd9a37fbe67c30b234f4da9004aab06a987e2654bdbcb0dee0f9",
+      "audit_sac_annotations.py": "a3b48a0d6789f2dcb11dd8ac50b76b22f445535994813d35d7bb205c3f9819dd"
+    }
+  },
+  "counts": {
+    "existing_original_rating_samples_referenced": 512,
+    "new_whole_source_pair_integrity_records": 436,
+    "new_sample_integrity_overlays": 512,
+    "source_total_rating_rows_scanned": 176939,
+    "whole_source_observations_for_selected_pairs": 599,
+    "outside_review_observations_for_selected_pairs": 87,
+    "source_pair_status_counts": {
+      "conflicting_original_scores": 116,
+      "single_original_observation": 317,
+      "repeated_consistent_original_score": 3
+    },
+    "source_pair_conflicts_invisible_in_review_only_view": 62,
+    "existing_review_observations_with_global_score_conflict": 189
+  },
+  "outputs": [
+    {
+      "path": "integrity-groups.part-0001.jsonl",
+      "group": "integrity-groups",
+      "records": 436,
+      "bytes": 527819,
+      "sha256": "99db01a18f9335aa689d323d60ae503d73f9f3fb57c8b6866d365dd76c5abc0e"
+    },
+    {
+      "path": "review-usage-overlays.part-0001.jsonl",
+      "group": "review-usage-overlays",
+      "records": 512,
+      "bytes": 597352,
+      "sha256": "b743e6cb533425ec8fd02589740bf177ab28163331d85a1701477afdc2db1424"
+    },
+    {
+      "path": "score-status-index.part-0001.jsonl",
+      "group": "score-status-index",
+      "records": 3,
+      "bytes": 137254,
+      "sha256": "b017e89f59508a07132bb0d1ad3c445c05f1909388ce6b46ee937e50b90a8703"
+    },
+    {
+      "path": "profile-status-index.part-0001.jsonl",
+      "group": "profile-status-index",
+      "records": 3,
+      "bytes": 137291,
+      "sha256": "4b933827dfb0346b32ba8f64ab2889fd06dbaf86f1bdd655e37b238aaa83d839"
+    }
+  ],
+  "new_original_rating_samples": 0,
+  "new_source_candidates": 0,
+  "new_native_image_originals_archived": 0,
+  "new_strict_pairwise_preference_relations": 0,
+  "new_source_download_bytes": 0,
+  "raw_archive_source_cursor_advanced": false,
+  "raw_material_counters_advanced": false,
+  "old_review_rows_or_source_values_rewritten": false,
+  "outside_review_original_rows_exported": false,
+  "source_instructions_executed": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Whole source means only the fixed SQLite snapshot, not future edits, unique human identities, pixel deduplication, latest-vote intent or final voting truth.",
+    "Raw score/verified distributions and ordered row membership hashes describe all original observations for the 436 existing review pairs. Outside-review rows remain hashes/counts, not new rating samples.",
+    "Complete source survey metadata, consistent scores or a single recorded row do not certify humans, universally valid aesthetic judgments, image availability or visual training readiness.",
+    "Apply these separate integrity overlay references alongside the frozen original samples. Preserve all conflicts/repeated rowids and never replace source ratings with means, majorities or a selected final vote.",
+    "No source image, whole raw database/table export, old raw queue recovery, Release upload attempt or model training was performed."
+  ]
+}

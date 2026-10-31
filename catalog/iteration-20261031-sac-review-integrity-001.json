@@ -1,0 +1,102 @@
+{
+  "state": "whole_source_conflict_evidence_attached_to_frozen_original_review_samples",
+  "checked_at": "2026-10-31T19:56:21.653643+00:00",
+  "manifest": "catalog/distilled/sac/review-integrity-001/manifest.json",
+  "validation": "catalog/distillation-audits/sac-review-integrity-001-20261031.json",
+  "counts": {
+    "existing_original_rating_samples_referenced": 512,
+    "new_whole_source_pair_integrity_records": 436,
+    "new_sample_integrity_overlays": 512,
+    "source_total_rating_rows_scanned": 176939,
+    "whole_source_observations_for_selected_pairs": 599,
+    "outside_review_observations_for_selected_pairs": 87,
+    "source_pair_status_counts": {
+      "conflicting_original_scores": 116,
+      "single_original_observation": 317,
+      "repeated_consistent_original_score": 3
+    },
+    "source_pair_conflicts_invisible_in_review_only_view": 62,
+    "existing_review_observations_with_global_score_conflict": 189
+  },
+  "derived_overlay_payload_bytes_excluding_manifest": 1399716,
+  "fixed_source_annotation_bytes_reused": 44748800,
+  "new_source_download_bytes": 0,
+  "new_original_rating_samples": 0,
+  "new_candidate_sources": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_pairwise_preference_relations": 0,
+  "old_review_sample_or_source_values_rewritten": false,
+  "outside_review_raw_rating_rows_exported": false,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "loop_continues": true,
+  "independent_validation": {
+    "state": "independent_whole_source_sql_counts_and_all_typed_membership_refs_overlays_verified",
+    "manifest": "catalog/distilled/sac/review-integrity-001/manifest.json",
+    "manifest_sha256": "6b23c32fb6850665a76fd7c246f0a9f8df34b1c25ab5561e831f0a0fac397ded",
+    "counts": {
+      "existing_original_rating_samples_referenced": 512,
+      "new_whole_source_pair_integrity_records": 436,
+      "new_sample_integrity_overlays": 512,
+      "source_total_rating_rows_scanned": 176939,
+      "whole_source_observations_for_selected_pairs": 599,
+      "outside_review_observations_for_selected_pairs": 87,
+      "source_pair_status_counts": {
+        "conflicting_original_scores": 116,
+        "single_original_observation": 317,
+        "repeated_consistent_original_score": 3
+      },
+      "source_pair_conflicts_invisible_in_review_only_view": 62,
+      "existing_review_observations_with_global_score_conflict": 189
+    },
+    "all_436_whole_source_pair_groups_and_512_frozen_observations_verified": true,
+    "all_ordered_rowid_typed_content_hashes_and_joint_score_verified_distributions_verified": true,
+    "all_outside_review_conflicts_and_source_profile_flags_preserved": true,
+    "old_review_unchanged_by_manifest_script_and_part_sha": true,
+    "all_classification_refs_source_identity_license_plan_and_output_sha_verified": true,
+    "outside_review_raw_rows_exported": false,
+    "source_network_calls": 0,
+    "new_source_ratings_or_images": 0
+  },
+  "boundary_tests_passed": 4,
+  "repeat_build": "unchanged_after_source_prior_script_and_output_sha_verification",
+  "previous_task_pr_verified": {
+    "number": 104,
+    "merge_sha": "168a53989f742229f505fa4c1555b3671e67251b",
+    "all_18_changed_files_read_back_bytes": 2509892,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "rulesets_read": "HTTP_403_feature_not_available",
+    "branch_protection_read": "HTTP_403_resource_not_accessible",
+    "ci_status_rollup": [],
+    "ci_pass_inferred_from_empty_rollup": false,
+    "review_submissions": [],
+    "unresolved_review_threads": [],
+    "normal_expected_head_merge_used": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "workspace_snapshot": {
+    "checked_at": "2026-10-31T19:56:21.653643+00:00",
+    "disk_free_bytes": 29305733120,
+    "minimum_free_bytes": 6442450944,
+    "pending_archive_limit_bytes": 8589934592,
+    "historical_pending_queue_actual_bytes": null,
+    "historical_pending_queue_reverified": false,
+    "global_single_pipeline_lock": ".collection-work/metadata-cache/rapidata-parquet-reconcile/intake.lock",
+    "global_pipeline_lock_acquirable_after_bounded_builder_and_validator": true,
+    "process_observation_scope": "The new bounded overlay builder and independent validator both completed; the subsequent repeat performed only source/prior/script/output checksum verification. A free pipeline lock does not establish old collector or schedule liveness."
+  },
+  "next_work": {
+    "mode": "multi_parent_novel_typography_context_references_ready",
+    "plan": "intake/discovery/20261031-cooperhewitt-reference-contexts-003-plan.json",
+    "preflight_not_yet_materialized": {
+      "existing_object_contexts_frozen": 25,
+      "existing_role_contexts_frozen": 91,
+      "new_object_contexts": 12,
+      "new_role_contexts": 30,
+      "new_object_knowledge_occurrence_refs": 15,
+      "new_object_field_hold_refs": 6
+    },
+    "scope": "After normal SAC review-integrity PR/main verification, implement a separate multi-parent reference-view adapter. Both previous context views are accepted immutable increments: union their object/participant contexts and index/literal/endpoint deltas rather than treating the first view or the latest increment as a complete view. Verify all five original metadata ancestors and actual source-cache/notice/script/output SHA, both reference manifests and their accepted source scopes, plans and outputs. Materialize only the exact twelve fifth-slice object contexts and thirty original participant-role contexts that are absent from the full prior union. Use hash-bound references to existing original text occurrences, unique knowledge and field holds, without copying text or inventing QA/targets. Preserve all raw source IDs, role IDs/names/display strings, original participation order, nulls, descriptive text duplication across objects, Firm/Co-Designer namespaces, held Weingart biography and six publication-inscription transcriptions. Keep font comparison descriptive claims source-attributed and images reference-only. Index additions must reference every relevant prior role-index or role-index-delta row, never rewrite a prior row. Any genuinely new endpoint/accession availability is a separate delta that takes existing deltas into account; do not rediscover or repeat an already represented relation. Exact complete accession matching only; no inferred author, title/design or pixel equivalence. Independently verify every new object/role/knowledge/hold/index pointer and absence/union completeness against source and both old views, test multi-parent collision/overlap and already-resolved-overlay boundaries, then hash-only repeat and normal task PR/main readback. Continue next valuable licensed annotation/source work without bulk originals or old raw cursor advancement."
+  }
+}

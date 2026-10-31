@@ -1,0 +1,53 @@
+{
+  "state": "multi_parent_novel_typography_context_references_ready",
+  "checked_at": "2026-10-31T19:56:21.653643+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "maximum_new_download_bytes": 0,
+  "metadata_parent_manifests": {
+    "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+    "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+    "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+    "catalog/distilled/cooperhewitt/poster-metadata-004/manifest.json": "9efb330414556e7e3f7f4f16854fa40459981e170b7b5796410fd7b30b642bea",
+    "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c"
+  },
+  "reference_parent_manifests": {
+    "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json": "8731f84592fc6a85687f8cb8a4910da4529763df48e89991fcb9440d31e32a49",
+    "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json": "2637e3eb75bfa92156d0cf1995a691a48194774abaeb0eea3908b7d3ae034e3f"
+  },
+  "new_metadata_manifest": "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json",
+  "selected_new_object_ids": [
+    "18787879",
+    "35456725",
+    "18647311",
+    "18647317",
+    "18647315",
+    "18647313",
+    "18673301",
+    "18673533",
+    "18673293",
+    "18673525",
+    "18673295",
+    "18673299"
+  ],
+  "maximum_new_object_contexts": 12,
+  "maximum_new_role_contexts": 30,
+  "maximum_new_payload_bytes": 1048576,
+  "minimum_free_bytes": 6442450944,
+  "preflight_not_yet_materialized": {
+    "existing_object_contexts_frozen": 25,
+    "existing_role_contexts_frozen": 91,
+    "new_object_contexts": 12,
+    "new_role_contexts": 30,
+    "new_object_knowledge_occurrence_refs": 15,
+    "new_object_field_hold_refs": 6
+  },
+  "preserve_all_frozen_producer_and_output_fingerprints": true,
+  "raw_material_counters_advanced": false,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "new_unique_original_knowledge_samples": 0,
+  "next_steps": "After normal SAC review-integrity PR/main verification, implement a separate multi-parent reference-view adapter. Both previous context views are accepted immutable increments: union their object/participant contexts and index/literal/endpoint deltas rather than treating the first view or the latest increment as a complete view. Verify all five original metadata ancestors and actual source-cache/notice/script/output SHA, both reference manifests and their accepted source scopes, plans and outputs. Materialize only the exact twelve fifth-slice object contexts and thirty original participant-role contexts that are absent from the full prior union. Use hash-bound references to existing original text occurrences, unique knowledge and field holds, without copying text or inventing QA/targets. Preserve all raw source IDs, role IDs/names/display strings, original participation order, nulls, descriptive text duplication across objects, Firm/Co-Designer namespaces, held Weingart biography and six publication-inscription transcriptions. Keep font comparison descriptive claims source-attributed and images reference-only. Index additions must reference every relevant prior role-index or role-index-delta row, never rewrite a prior row. Any genuinely new endpoint/accession availability is a separate delta that takes existing deltas into account; do not rediscover or repeat an already represented relation. Exact complete accession matching only; no inferred author, title/design or pixel equivalence. Independently verify every new object/role/knowledge/hold/index pointer and absence/union completeness against source and both old views, test multi-parent collision/overlap and already-resolved-overlay boundaries, then hash-only repeat and normal task PR/main readback. Continue next valuable licensed annotation/source work without bulk originals or old raw cursor advancement."
+}
