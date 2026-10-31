@@ -1,0 +1,67 @@
+{
+  "state": "source_serialized_screen_annotations_prepared",
+  "source_repo": "google-research-datasets/screen_annotation",
+  "source_revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+  "sources": [
+    {
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "path": "README.md",
+      "git_blob_sha": "a95bdd4812c1af7b29eed7817f62063d1a5ffe04",
+      "bytes": 2191,
+      "sha256": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9"
+    },
+    {
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "path": "valid.csv",
+      "git_blob_sha": "31f6a97b26a665ed86e521b35543fcc99bd14b01",
+      "bytes": 2904772,
+      "sha256": "a1f5928168d2dc71e70f41f8dcd7cc8f855d76bde709ddfd4b58e4660aa18457"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "attribution": "ScreenAI: A Vision-Language Model for UI and Infographics Understanding, Baechler et al., 2024, arXiv:2402.04615",
+  "official_source_split": "valid",
+  "observed_rows": 2311,
+  "unique_rico_ids": 2311,
+  "unique_serialized_label_contents": 2311,
+  "publisher_readme_claim": {
+    "validation_screens": 2364,
+    "column_names": [
+      "image_id",
+      "label"
+    ]
+  },
+  "actual_source_columns": [
+    "screen_id",
+    "screen_annotation"
+  ],
+  "raw_material_counters_advanced": false,
+  "screenshots_downloaded": 0,
+  "independent_visual_review": "not_performed",
+  "model_training": "not_performed",
+  "limitations": [
+    "These are annotation records on external RICO screen IDs, not new independent designs, screenshots or human preference votes.",
+    "Original screenshot rights and bytes are not re-established or recovered; only source-declared licensed annotation text is processed.",
+    "Publisher human-verification/origin descriptions are preserved as claims, not independent authorship checks."
+  ],
+  "builder_sha256": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+  "outputs": [
+    {
+      "path": "annotations-000.jsonl",
+      "bytes": 2095791,
+      "sha256": "b22275ff141e576e01c3bfd6f60cba0e371e4e9a81ce2356e884703c1ad5bb6a"
+    },
+    {
+      "path": "annotations-001.jsonl",
+      "bytes": 2095894,
+      "sha256": "be77c2d686ba9ea8d2ea48002c64ed6a736df85ebce1d35f0410e2bddbaecbeb"
+    },
+    {
+      "path": "annotations-002.jsonl",
+      "bytes": 416727,
+      "sha256": "aa5ca3f4ba07a1eea34772ce6467be68588393702403ed4c2491ad5b3e20df6e"
+    }
+  ]
+}

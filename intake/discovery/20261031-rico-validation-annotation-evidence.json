@@ -1,0 +1,104 @@
+{
+  "checked_at": "2026-10-31T11:42:47.403565+00:00",
+  "checked_at_local": "2026-10-31T19:42:47.403565+08:00",
+  "scope": "Two pinned official validation annotation slices; no screenshots or raw archive promotion.",
+  "sources": [
+    {
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "license": "CC-BY-4.0",
+      "receipts": [
+        {
+          "repo": "google-research-datasets/screen_annotation",
+          "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+          "path": "README.md",
+          "git_blob_sha": "a95bdd4812c1af7b29eed7817f62063d1a5ffe04",
+          "bytes": 2191,
+          "sha256": "db749dd869ced469a63b403173d9a69593778afc4afb43aacde4f2149d0485f9"
+        },
+        {
+          "repo": "google-research-datasets/screen_annotation",
+          "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+          "path": "valid.csv",
+          "git_blob_sha": "31f6a97b26a665ed86e521b35543fcc99bd14b01",
+          "bytes": 2904772,
+          "sha256": "a1f5928168d2dc71e70f41f8dcd7cc8f855d76bde709ddfd4b58e4660aa18457"
+        }
+      ],
+      "publisher_readme_validation_screens": 2364,
+      "observed_validation_rows": 2311,
+      "publisher_documented_columns": [
+        "image_id",
+        "label"
+      ],
+      "actual_csv_columns": [
+        "screen_id",
+        "screen_annotation"
+      ],
+      "origin_claim": "Automated annotations verified/corrected by human raters according to publisher; not independent authorship verification."
+    },
+    {
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "license": "CC-BY-SA-4.0",
+      "receipts": [
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "README.md",
+          "git_blob_sha": "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+          "bytes": 5471,
+          "sha256": "444a35d65f55407ffb931c1138e984374833990aa7180f029e2228c2f820112b"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "LICENSE",
+          "git_blob_sha": "e100aff6acc25dad98b144f76c4903419c5e99c1",
+          "bytes": 20139,
+          "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742"
+        },
+        {
+          "repo": "google-research-datasets/rico_semantics",
+          "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+          "path": "data/semantics/val.json",
+          "git_blob_sha": "1de49e77fc81509412f1fce74bf9494b25494b0a",
+          "bytes": 1785762,
+          "sha256": "93388449d7db841ba10b5cc01dbefbafdcc5b810dba496ddf15e2b80716fde2b"
+        }
+      ],
+      "publisher_approximate_all_task_annotation_claims": {
+        "icon_shape": 350000,
+        "icon_semantics": 78000,
+        "label_association_elements": 66000
+      },
+      "observed_icon_semantics_validation": {
+        "screen_records": 4212,
+        "elements": 7816,
+        "empty_screen_records": 913,
+        "unique_label_strings": 36
+      },
+      "origin_claim": "Publisher describes human-rater annotations; no independent authorship check.",
+      "source_citation_note": "README main citation points to arXiv:2210.02663; its embedded structured metadata also lists arXiv:2201.12409. Both are retained as publisher evidence; no silent reconciliation."
+    }
+  ],
+  "new_source_text_files_received": 5,
+  "source_payload_bytes_including_notices": 4718335,
+  "new_original_materials_archived": 0,
+  "shared_external_rico_ids": 246,
+  "source_pair_overlap_counts": {
+    "screen_annotation_valid__rico_semantics_val": 142,
+    "screen_annotation_valid__uicrit_ratings": 41,
+    "rico_semantics_val__uicrit_ratings": 67
+  },
+  "all_three_sources_shared_ids": 2,
+  "deduplication": "Stable sample identity includes repo, revision, source path, source row/design ID and canonical source content hash. No repeated label strings in the Screen Annotation slice or exact repeated elements within a semantic source screen. Shared RICO IDs are references, not newly verified screenshot bytes or independent designs.",
+  "official_source_splits_preserved": [
+    "valid",
+    "val"
+  ],
+  "uicrit_source_split_reassigned": false,
+  "uicrit_comment_attribution_overlay_required": true,
+  "share_alike_scope": "RICO Semantics annotation derivative and cross-source reference index retain CC BY-SA 4.0; Screen Annotation and original UICrit artifacts retain CC BY 4.0.",
+  "raw_material_counters_advanced": false
+}

@@ -1,0 +1,41 @@
+{
+  "state": "exact_cross_source_rico_id_relationships_prepared",
+  "license": "CC-BY-SA-4.0",
+  "source_annotation_licenses": {
+    "Screen Annotation": "CC-BY-4.0",
+    "RICO Semantics": "CC-BY-SA-4.0",
+    "UICrit": "CC-BY-4.0"
+  },
+  "derived_source_manifest_sha256": {
+    "screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+    "rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943"
+  },
+  "prior_manifest_sha256": {
+    "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+    "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a"
+  },
+  "related_uicrit_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "shared_rico_id_records": 246,
+  "source_pair_overlap_counts": {
+    "screen_annotation_valid__rico_semantics_val": 142,
+    "screen_annotation_valid__uicrit_ratings": 41,
+    "rico_semantics_val__uicrit_ratings": 67
+  },
+  "all_three_sources_shared_ids": 2,
+  "limitations": [
+    "Only exact external screen IDs are joined; no byte/pixel equality or visual review is claimed.",
+    "Each source split is retained independently. Shared RICO IDs must be grouped when avoiding downstream split leakage.",
+    "UICrit source attribution overlay is mandatory for comment-sensitive use; no comment authorship or preference labels are repaired.",
+    "The cross-source index retains share-alike attribution; upstream source artifacts keep their respective licences."
+  ],
+  "raw_material_counters_advanced": false,
+  "new_screenshots_archived": 0,
+  "builder_sha256": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+  "outputs": [
+    {
+      "path": "links-000.jsonl",
+      "bytes": 119160,
+      "sha256": "0f538e26e051d62dbeb85392bad006f6e5309147937aa26d90ca51b5fa1a8a65"
+    }
+  ]
+}

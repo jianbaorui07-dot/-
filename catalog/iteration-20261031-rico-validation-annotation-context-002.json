@@ -1,0 +1,45 @@
+{
+  "state": "licensed_source_validation_annotations_and_exact_rico_id_links_prepared",
+  "manifests": [
+    "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json",
+    "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json",
+    "catalog/distilled/rico-annotation-context/validation-002/shared-id-index/manifest.json"
+  ],
+  "validation": "catalog/distillation-audits/rico-annotation-context-validation-002-20261031.json",
+  "screen_annotation_validation_rows": 2311,
+  "semantic_validation_screen_rows": 4212,
+  "semantic_validation_elements": 7816,
+  "empty_semantic_screens_retained": 913,
+  "shared_id_index_records": 246,
+  "new_human_preference_votes": 0,
+  "new_screenshots_archived": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "bounded_official_test_annotation_slices",
+    "collector": "scripts/collect_rico_annotation_metadata.py",
+    "sources": [
+      {
+        "plan": "screen-annotation-test",
+        "repo": "google-research-datasets/screen_annotation",
+        "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+        "path": "test.csv",
+        "git_blob_sha": "8b300ad9f221f33e78cf2b61fcfd8529b7696013",
+        "declared_bytes": 5323569,
+        "cache": ".collection-work/source-checks/screen-annotation-test-001",
+        "reuse_cache": ".collection-work/source-checks/screen-annotation-valid-001"
+      },
+      {
+        "plan": "rico-semantics-test",
+        "repo": "google-research-datasets/rico_semantics",
+        "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+        "path": "data/semantics/test.json",
+        "git_blob_sha": "e95e7132b3030a1f359ec3b44c141f428b2363d2",
+        "declared_bytes": 1822693,
+        "cache": ".collection-work/source-checks/rico-semantics-test-001",
+        "reuse_cache": ".collection-work/source-checks/rico-semantics-val-001"
+      }
+    ],
+    "scope": "One collector and <=8 MiB fixed annotation plan per invocation with >=6 GiB reserve. Reuse verified README/license blobs without refetching. No images, no inference of screenshot rights or human preference. Preserve official test split, empty screens and raw fields. Implement a separate applicable test-slice builder without changing frozen validation artifacts; check exact prior IDs/content hashes and all source split overlaps before aggregation."
+  }
+}
