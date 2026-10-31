@@ -1,0 +1,20 @@
+{
+  "state": "controlled_instruction_prefixes_and_published_metric_links_prepared",
+  "manifests": [
+    "catalog/distilled/design-creativity-bench/controlled-edits-001/manifest.json",
+    "catalog/distilled/design-creativity-bench/controlled-metric-links-001/manifest.json"
+  ],
+  "validation": "catalog/distillation-audits/design-creativity-controlled-edits-001-validation-20261031.json",
+  "source_records": 63,
+  "instruction_prefixes": 54,
+  "metric_relationships": 108,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "repo": "google-research-datasets/uicrit",
+    "path": "uicrit_public.csv",
+    "known_revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+    "mode": "source_authoritative_history_review_for_unresolved_attribution",
+    "scope": "Inspect pinned file history and available publisher corrections first. Only recover bounded older annotation text if there is genuine new evidence. Never repair 83 source-label-count mismatch rows by positional truncation or guessed human labels; any historical relation requires exact screen/comment-content identity and nonconflicting explicit source attribution. If no authoritative mapping exists retain quarantine and move to independently eligible source metadata."
+  }
+}

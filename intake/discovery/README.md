@@ -233,3 +233,5 @@ Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数�
 [Design Creativity Bench 小表蒸馏](../../catalog/distilled/design-creativity-bench/metadata-001/manifest.json)：固定 MIT 数据版本已验收五份小表，共 53,195 字节，保留 20 个原始任务、443 条带条件的原始验收标准、15 个模型配置，以及相互分开的论文/公开子集/阶梯评分。论文 `gold` 是汇总 Human reference，不是个人投票；未下载或运行 HTML、生成脚本或模型，不提升原文件计数。102 条原始表行和全部 443 条标准已逐项源对照。
 
 [Design Creativity Bench 非 HTML 引用](../../catalog/distilled/design-creativity-bench/references-001/manifest.json)：八个非 HTML 列的 300 条模型/任务引用全部与既有小表精确关联；缓存范围共 6,001 字节，明确排除 HTML 载荷区间。未获取或运行页面、未复核视觉质量；发布者整文件 SHA 未作全量验证，原文件计数不变。
+
+[Design Creativity Bench 受控编辑说明](../../catalog/distilled/design-creativity-bench/controlled-edits-001/manifest.json)：63 条记录覆盖六个场景，含 54 条原始编辑说明、六个 anchor、三个 seed。`spec` 内嵌完整参考页面，清洗后只保存明确标题边界前的原文；六个去重参考部分仅保留哈希，完整字段留在云端缓存且不执行。54 个变体按 study/facets/level 关联到两组已发表指标，共 108 条关系，模型 judge 与 shipped metric 不混同人类投票。HTML 列载荷未读取，整文件 SHA 未验收，原文件计数不变。

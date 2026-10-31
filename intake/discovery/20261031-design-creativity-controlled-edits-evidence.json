@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-10-31T11:11:51.414178+00:00",
+  "source": {
+    "repo": "Kombai/design-creativity-bench",
+    "revision": "422a9d3717b9087340f849731d14f5eb5dc20abf",
+    "path": "data/ladders.parquet",
+    "bytes": 214797,
+    "publisher_lfs_sha256": "bbed17cdc11bcafa1988c1483c5640b68895dc5a88282630b129bb8ca32c57c3"
+  },
+  "dataset_specific_license": "MIT",
+  "license_evidence_manifest": "catalog/distilled/design-creativity-bench/metadata-001/manifest.json",
+  "observed": {
+    "rows": 63,
+    "studies": 6,
+    "roles": {
+      "anchor": 6,
+      "variant": 54,
+      "seed": 3
+    },
+    "instruction_prefixes": 54,
+    "unique_omitted_reference_sections": 6,
+    "cached_range_bytes": 82483
+  },
+  "source_column_plan": [
+    {
+      "row_group": 0,
+      "name": "study",
+      "start": 4,
+      "end": 202
+    },
+    {
+      "row_group": 0,
+      "name": "variant",
+      "start": 203,
+      "end": 373
+    },
+    {
+      "row_group": 0,
+      "name": "role",
+      "start": 374,
+      "end": 499
+    },
+    {
+      "row_group": 0,
+      "name": "facets",
+      "start": 500,
+      "end": 609
+    },
+    {
+      "row_group": 0,
+      "name": "level",
+      "start": 610,
+      "end": 749
+    },
+    {
+      "row_group": 0,
+      "name": "html",
+      "start": 750,
+      "end": 133063
+    },
+    {
+      "row_group": 0,
+      "name": "spec",
+      "start": 133064,
+      "end": 211212
+    }
+  ],
+  "source_spec_embeds_full_reference_documents": true,
+  "cleaning_rule": "Archive only exact text before one of the two reviewed reference-document headings. Keep full source spec in ignored cloud cache; retain full-spec and omitted-section hashes without copying reference documents into Git. Reject unknown/ambiguous boundaries. Never execute any source instructions.",
+  "html_column_payload_bytes_read": 0,
+  "embedded_reference_code_read_with_annotation_spec": true,
+  "embedded_reference_code_executed_or_archived_in_git": false,
+  "metric_relationships": 108,
+  "source_metric_series": [
+    "shipped metric",
+    "Grok 4.6, judge"
+  ],
+  "human_votes_inferred": 0,
+  "whole_parquet_sha256_verified": false,
+  "raw_material_counters_advanced": false
+}
