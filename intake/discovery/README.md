@@ -163,3 +163,15 @@ MSC 数据项目及实际数据组件声明 CC0，不能将论文的 NC-ND 许�
 [字体元数据批次 048](../../catalog/distilled/font-knowledge/source-only-batch-048/manifest.json)：Shrikhand、IBM Plex Mono、Marcellus，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
 
 [字体元数据批次 049](../../catalog/distilled/font-knowledge/source-only-batch-049/manifest.json)：Rajdhani、Hammersmith One、Gilda Display，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 050](../../catalog/distilled/font-knowledge/source-only-batch-050/manifest.json)：Fahkwang、IBM Plex Sans、Varela Round，补充 6 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 051](../../catalog/distilled/font-knowledge/source-only-batch-051/manifest.json)：Della Respira、Unna、Mr Dafoe，补充 5 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 052](../../catalog/distilled/font-knowledge/source-only-batch-052/manifest.json)：Nothing You Could Do、Reem Kufi、Contrail One，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 053](../../catalog/distilled/font-knowledge/source-only-batch-053/manifest.json)：Overlock、Copse、Marcellus SC，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 054](../../catalog/distilled/font-knowledge/source-only-batch-054/manifest.json)：Glass Antiqua、Mr De Haviland、Kurale，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
+
+[字体元数据批次 055](../../catalog/distilled/font-knowledge/source-only-batch-055/manifest.json)：Mrs Saint Delafield、Old Standard TT、Julius Sans One，补充 3 条未重复的既有设计字体引用。固定版本元数据、家族专属 OFL、原始名称与字重后缀已核对；正式字体档案与原文件计数不变。
