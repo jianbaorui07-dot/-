@@ -1,0 +1,40 @@
+{
+  "state": "fixed_train_annotation_files_qualified_not_yet_downloaded",
+  "checked_at": "2026-10-31",
+  "source_evidence": "Pinned GitHub trees and the already Git-blob/SHA-verified dataset-specific README and license notices used for validation/test slices.",
+  "sources": [
+    {
+      "key": "screen-annotation-train",
+      "repo": "google-research-datasets/screen_annotation",
+      "revision": "053a4a1c4737969def99fd36084d7adf3715798f",
+      "data_license": "CC-BY-4.0",
+      "annotation_path": "train.csv",
+      "publisher_readme_train_screen_claim": 15743,
+      "reuse_notice_cache": ".collection-work/source-checks/screen-annotation-valid-001",
+      "cache": ".collection-work/source-checks/screen-annotation-train-001",
+      "files": {
+        "README.md": ["a95bdd4812c1af7b29eed7817f62063d1a5ffe04", 2191],
+        "train.csv": ["b3fcd1c56048ca8dc64c39fc735037b13886ec1d", 16993478]
+      }
+    },
+    {
+      "key": "rico-semantics-train",
+      "repo": "google-research-datasets/rico_semantics",
+      "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+      "data_license": "CC-BY-SA-4.0",
+      "annotation_path": "data/semantics/train.json",
+      "reuse_notice_cache": ".collection-work/source-checks/rico-semantics-val-001",
+      "cache": ".collection-work/source-checks/rico-semantics-train-001",
+      "files": {
+        "README.md": ["38d8c64ba7084630b554c3eba4aa6002bfd0d1d7", 5471],
+        "LICENSE": ["e100aff6acc25dad98b144f76c4903419c5e99c1", 20139],
+        "data/semantics/train.json": ["0f3ac3aa1c7b7142a6772d31610028a542b72276", 14131244]
+      }
+    }
+  ],
+  "maximum_new_source_bytes_per_run": 33554432,
+  "maximum_source_file_bytes": 18874368,
+  "download_policy": "One shared collector lock; verify the exact pinned Git blob and byte size, record SHA-256; reuse notices by content hash. Only these explicitly named text files. Keep all raw bytes in the ignored cloud cache, never raw CSV/JSON or screenshots in Git. Preserve at least 6 GiB free and the existing 8 GiB raw archive queue cap. No raw queue takeover or Release upload retry.",
+  "adapter_requirement": "The older 8 MiB RICO collector and validation/test output fingerprints stay frozen. Implement a separate bounded train adapter before reading these files; independently compare all resulting source fields, empty screens, geometry, IDs and official train membership. Reconcile exact IDs against all prior validation/test/UICrit references, preserving every per-source split and reporting train/evaluation overlap; do not infer pixel equality or global splits.",
+  "counts": {"new_source_candidates": 0, "train_rows_observed_here": null, "new_human_preference_votes": 0, "raw_material_counters_advanced": false}
+}

@@ -1,0 +1,22 @@
+{
+  "state": "official_shard25_metadata_source_and_prompt_associations_reconciled",
+  "manifest": "catalog/distilled/rapidata/parquet-batch-026/manifest.json",
+  "validation": "catalog/distillation-audits/rapidata-parquet-batch-026-validation-20261031.json",
+  "source_rows_checked": 3608,
+  "existing_json_annotation_links": 3608,
+  "original_vote_observations_checked": 39839,
+  "new_criterion_preference_relations": 0,
+  "new_annotation_vote_observations": 0,
+  "held_for_source_review_rows": 0,
+  "actual_metadata_range_bytes_downloaded": 1121630,
+  "source_range_responses": 51,
+  "full_source_parquet_sha_verified": false,
+  "native_image_bytes_read": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "licensed_official_rico_train_annotation_intake_and_cross_split_associations",
+    "plan": "intake/discovery/20261031-rico-train-metadata-plan.json",
+    "scope": "Implement a separate bounded train text adapter, leaving previous 8 MiB collector and validation/test fingerprints unchanged. Reuse verified notices, read exactly the pinned train.csv and semantics/train.json under the shared lock, then derive traceable annotations and exact-ID associations to every prior val/test/UICrit occurrence. Verify all source fields and retain per-source official splits, empty screens, exact source IDs, attribution overlay, geometry flags and CC BY-SA scope. Raw files stay in ignored cloud cache; no images, raw Git archives, global split reassignment, new independent designs/votes or Release retry."
+  }
+}
