@@ -1,0 +1,87 @@
+{
+  "state": "additional_uicrit_exact_id_references_to_frozen_existing_contexts_prepared",
+  "checked_at": "2026-10-31T17:23:42.504103+00:00",
+  "manifest": "catalog/distilled/uicrit/existing-context-backfill-001/manifest.json",
+  "validation": "catalog/distillation-audits/uicrit-existing-context-backfill-001-20261031.json",
+  "counts": {
+    "additional_source_tasks_checked": 2937,
+    "frozen_original_tasks_unchanged": 3054,
+    "additional_exact_rico_ids": 891,
+    "new_exact_id_task_context_relationships": 3504,
+    "existing_context_records_referenced": 1085,
+    "existing_semantic_element_references_resolved": 189,
+    "additional_tasks_with_any_existing_context": 2141,
+    "additional_tasks_without_existing_materialized_context": 796,
+    "tasks_with_cross_source_train_evaluation_contexts": 187,
+    "tasks_with_cross_source_validation_test_contexts": 18
+  },
+  "source_context_coverage": {
+    "screen_annotation_valid": {
+      "existing_context_records_checked": 2311,
+      "existing_context_records_referenced": 38,
+      "new_task_context_reference_pairs": 114
+    },
+    "rico_semantics_val": {
+      "existing_context_records_checked": 4212,
+      "existing_context_records_referenced": 60,
+      "new_task_context_reference_pairs": 229
+    },
+    "screen_annotation_test": {
+      "existing_context_records_checked": 4217,
+      "existing_context_records_referenced": 55,
+      "new_task_context_reference_pairs": 169
+    },
+    "rico_semantics_test": {
+      "existing_context_records_checked": 4277,
+      "existing_context_records_referenced": 62,
+      "new_task_context_reference_pairs": 210
+    },
+    "train_contexts": {
+      "existing_context_records_checked": 751,
+      "existing_context_records_referenced": 665,
+      "new_task_context_reference_pairs": 2091
+    },
+    "grouping_contexts": {
+      "existing_context_records_checked": 113,
+      "existing_context_records_referenced": 101,
+      "new_task_context_reference_pairs": 339
+    },
+    "iconnet_contexts": {
+      "existing_context_records_checked": 116,
+      "existing_context_records_referenced": 104,
+      "new_task_context_reference_pairs": 352
+    }
+  },
+  "source_download_bytes": 0,
+  "derived_reference_payload_bytes_excluding_manifest": 6994264,
+  "unit_tests_passed": {
+    "exact_id_leading_zero_split_attribution_readiness_and_duplicate_boundaries": 5
+  },
+  "independent_validation": "Complete forward/reverse exact-ID cross-product, all task/context/element-reference hashes, separate per-source splits/licences and mandatory attribution overlay verified.",
+  "repeat_build": "unchanged_after_source_parent_script_and_output_sha_verification",
+  "prepublication_validation_correction": {
+    "issue": "New frozen-artifact reader did not resolve relative CLI paths before computing repository-relative record locations.",
+    "resolution": "Normalize the new reader path; retain the unvalidated draft in ignored cloud scratch. All five reference payload SHA values remain identical; corrected source fingerprint, independent validator and relative-path repeat build pass. No old source/task/context artifact changed."
+  },
+  "new_training_candidates": 0,
+  "new_source_comments": 0,
+  "new_source_candidates": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 94,
+    "merge_sha": "4a753a93be7357c95f38bcbc75039683f92d1610",
+    "all_21_changed_files_read_back_bytes": 162867,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_materialize_only_genuinely_missing_licensed_cached_source_contexts",
+    "plan": "intake/discovery/20261031-uicrit-cached-context-gap-plan.json",
+    "scope": "Continue the available annotation work offline under the one shared intake lock. Verify the exact existing source caches, receipts/Git blobs/SHA, source-specific data grants and all frozen task/context/backfill/script/output fingerprints. For each of the six fixed source files, select only the 127 exact-ID source rows needed by the later task sets that have no already materialized context in that source/task/split. Never rewrite/copy old context rows or regenerate global split/coordinate indexes. Retain complete selected source annotations, original null/empty/list/serialized-label values, source order, geometry flags and official per-source splits/licences. Add the 581 new exact-ID task/context relationships and a reference delta that will newly contextualize 297 currently unlinked tasks; preliminary remaining unmatched count is 499, not proof that original annotation sources lack them. Where existing global exact-coordinate association records are relevant, reference their verified hashes instead of recreating them, with no new inferred semantic pairings. Keep UICrit attribution/null split/missing-image readiness unchanged. Independently compare every selected source field/element/locator, absence from old contexts, association/forward/reverse reference, source split/license and complete cached-source coverage; run meaningful dedup/schema/empty/split tests, then hash-only repeat verification, normal task PR expected-head merge and main readback. No downloads of deferred grouping/iconnet train files, source images, original raw queue advancement, votes or model weights.",
+    "qualified_missing_context_rows": 127,
+    "qualified_new_task_context_relationships": 581,
+    "qualified_currently_unlinked_tasks_newly_contextualized": 297
+  }
+}

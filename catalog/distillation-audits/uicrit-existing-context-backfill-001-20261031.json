@@ -1,0 +1,60 @@
+{
+  "counts_checked": {
+    "additional_source_tasks_checked": 2937,
+    "frozen_original_tasks_unchanged": 3054,
+    "additional_exact_rico_ids": 891,
+    "new_exact_id_task_context_relationships": 3504,
+    "existing_context_records_referenced": 1085,
+    "existing_semantic_element_references_resolved": 189,
+    "additional_tasks_with_any_existing_context": 2141,
+    "additional_tasks_without_existing_materialized_context": 796,
+    "tasks_with_cross_source_train_evaluation_contexts": 187,
+    "tasks_with_cross_source_validation_test_contexts": 18
+  },
+  "source_context_coverage_checked": {
+    "screen_annotation_valid": {
+      "existing_context_records_checked": 2311,
+      "existing_context_records_referenced": 38,
+      "new_task_context_reference_pairs": 114
+    },
+    "rico_semantics_val": {
+      "existing_context_records_checked": 4212,
+      "existing_context_records_referenced": 60,
+      "new_task_context_reference_pairs": 229
+    },
+    "screen_annotation_test": {
+      "existing_context_records_checked": 4217,
+      "existing_context_records_referenced": 55,
+      "new_task_context_reference_pairs": 169
+    },
+    "rico_semantics_test": {
+      "existing_context_records_checked": 4277,
+      "existing_context_records_referenced": 62,
+      "new_task_context_reference_pairs": 210
+    },
+    "train_contexts": {
+      "existing_context_records_checked": 751,
+      "existing_context_records_referenced": 665,
+      "new_task_context_reference_pairs": 2091
+    },
+    "grouping_contexts": {
+      "existing_context_records_checked": 113,
+      "existing_context_records_referenced": 101,
+      "new_task_context_reference_pairs": 339
+    },
+    "iconnet_contexts": {
+      "existing_context_records_checked": 116,
+      "existing_context_records_referenced": 104,
+      "new_task_context_reference_pairs": 352
+    }
+  },
+  "all_forward_and_reverse_references_and_exact_id_cross_product_independently_reconstructed": true,
+  "all_existing_semantic_element_reference_hashes_resolved_without_copying": true,
+  "source_labels_attribution_filter_official_splits_and_separate_data_licenses_retained": true,
+  "no_visual_authorship_split_or_training_readiness_promotion": true,
+  "all_source_task_overlay_script_parent_and_output_sha_verified": true,
+  "new_source_download_bytes": 0,
+  "new_comments_or_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed"
+}

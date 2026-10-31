@@ -1,0 +1,131 @@
+{
+  "state": "additional_uicrit_exact_id_references_to_frozen_existing_contexts_prepared",
+  "plan": "intake/discovery/20261031-uicrit-additional-existing-context-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "7850c6cba513a763285413cecc53a2b78df37ebf35f9d0cfca907b944c32030e",
+    "source_and_task_manifest_sha256": {
+      "catalog/distilled/uicrit/source-training-candidates-001/manifest.json": "3752cc92e7d7bb3e74666abff8d45cff46a0f67eb0829f0ba4ba6dc609f115c4",
+      "catalog/distilled/uicrit/marker-variants-001/manifest.json": "fefeefd9a31d015b56b191b21ed3e8815976b874bbe072f0e6a3de799d6718c1",
+      "catalog/distilled/uicrit/marker-variants-002/manifest.json": "0ebc018b663105eba2bd94ad46e7eb48a7d28a2908483f1e0741af5889cefbcb",
+      "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+      "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943",
+      "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json": "b77ab5feb7b944fb2fe57c512b17c9272f0e9bf9006cfb0812c0097a5f02a88f",
+      "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json": "77b4bb7ade348fac05b0f3c1e849ae74d07f09505934eb0e3dedb6de665a4275",
+      "catalog/distilled/rico-annotation-context/train-001/manifest.json": "f7e2bfee2d48e86ba35ba0716d44016ad57151c035e21b143d97c6c727dfe314",
+      "catalog/distilled/rico-grouping/context-001/manifest.json": "260af9c62a8f31bd14b5d297048a280fb25d07d6385dba5e16c1ec9f1b349bdf",
+      "catalog/distilled/rico-iconnet/context-001/manifest.json": "787be1bb499631927bf4175968b770b17a7bdb1f6aa71ee4d4a73d59b2e084db",
+      "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+      "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a"
+    },
+    "scripts": {
+      "link_uicrit_existing_contexts.py": "4d40fe9022015fc0d4b1e69d2f6d26ec87b3fade1cea9ee5b8392588f79e4932",
+      "uicrit_context_refs.py": "f47ce246718175893804ec431a28a91fe2689d0e0bcf4b4f4a2f421900f8cecd",
+      "materialize_uicrit_reviewed_headers.py": "307f6a8f90e9d08425b718e3e7dba935efad47c835e44d389f2eeb6df07d6ad9",
+      "materialize_uicrit_marker_variants.py": "ce5b79198b8fee833eb1136c8984344fe3b6694dbfa9f71722a399a725e4148a",
+      "materialize_uicrit_source_tasks.py": "6f3de698feee95981fc74dc5efec9b0737b86b984afbd16ceaa9cdda8186466a",
+      "audit_uicrit_attribution.py": "7f0e9959db809b5af1a7b5403c7d649920e2d95037989d87edd21d107b03fe45",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "additional_source_tasks_checked": 2937,
+    "frozen_original_tasks_unchanged": 3054,
+    "additional_exact_rico_ids": 891,
+    "new_exact_id_task_context_relationships": 3504,
+    "existing_context_records_referenced": 1085,
+    "existing_semantic_element_references_resolved": 189,
+    "additional_tasks_with_any_existing_context": 2141,
+    "additional_tasks_without_existing_materialized_context": 796,
+    "tasks_with_cross_source_train_evaluation_contexts": 187,
+    "tasks_with_cross_source_validation_test_contexts": 18
+  },
+  "source_context_coverage": {
+    "screen_annotation_valid": {
+      "existing_context_records_checked": 2311,
+      "existing_context_records_referenced": 38,
+      "new_task_context_reference_pairs": 114
+    },
+    "rico_semantics_val": {
+      "existing_context_records_checked": 4212,
+      "existing_context_records_referenced": 60,
+      "new_task_context_reference_pairs": 229
+    },
+    "screen_annotation_test": {
+      "existing_context_records_checked": 4217,
+      "existing_context_records_referenced": 55,
+      "new_task_context_reference_pairs": 169
+    },
+    "rico_semantics_test": {
+      "existing_context_records_checked": 4277,
+      "existing_context_records_referenced": 62,
+      "new_task_context_reference_pairs": 210
+    },
+    "train_contexts": {
+      "existing_context_records_checked": 751,
+      "existing_context_records_referenced": 665,
+      "new_task_context_reference_pairs": 2091
+    },
+    "grouping_contexts": {
+      "existing_context_records_checked": 113,
+      "existing_context_records_referenced": 101,
+      "new_task_context_reference_pairs": 339
+    },
+    "iconnet_contexts": {
+      "existing_context_records_checked": 116,
+      "existing_context_records_referenced": 104,
+      "new_task_context_reference_pairs": 352
+    }
+  },
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_scope": "Cross-source reference derivative including CC BY-SA annotation references; each unchanged task/context record keeps its explicitly recorded original data licence.",
+  "attribution": {
+    "uicrit": "UICrit, Google Research dataset release; UIST 2024, DOI 10.1145/3654777.3676381",
+    "screen_annotation": "Baechler et al., ScreenAI, 2024, arXiv:2402.04615",
+    "rico_semantics": "Sunkara et al., Towards Better Semantic Understanding of Mobile Interfaces, 2022, arXiv:2210.02663"
+  },
+  "mandatory_uicrit_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "new_source_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_source_comments": 0,
+  "new_training_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "old_source_rows_copied_or_regenerated": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Only the two later disjoint task sets receive new references. All earlier tasks, annotation/context records, source labels and source geometry remain frozen.",
+    "Exact external RICO IDs are documentary source associations; screenshot bytes/pixels, visual readiness, authorship, bbox or element pairings are not established.",
+    "Every original source split/licence is retained separately; cross-source train/evaluation contexts do not assign any split to UICrit.",
+    "Unmatched tasks mean no already materialized context was referenced, not absence of original annotations. Inspect existing verified raw metadata caches next without redownloading old files."
+  ],
+  "outputs": [
+    {
+      "path": "context-reference-registry-000.jsonl",
+      "bytes": 1178611,
+      "sha256": "513b4d7987b9e93c13dbe9e713511a50b331294664e978c2d8356f9b83c13400"
+    },
+    {
+      "path": "task-context-links-000.jsonl",
+      "bytes": 2097088,
+      "sha256": "34c29bc619dd6b7ad36098f962cef0117b48d55dcbaf517b1b153c9f41d89362"
+    },
+    {
+      "path": "task-context-links-001.jsonl",
+      "bytes": 1359096,
+      "sha256": "d9a37f35aadaca4234c0f99c3326f7b4b4be3eaceda199f226d948fa447ee84c"
+    },
+    {
+      "path": "task-context-index-000.jsonl",
+      "bytes": 2096231,
+      "sha256": "8b06c4c49fee31f721902ac5b00c50ea3ae995eb2ae0ac7cb2dc55a23f94cfa1"
+    },
+    {
+      "path": "task-context-index-001.jsonl",
+      "bytes": 263238,
+      "sha256": "aadbad040c4bec835183734614831916baff31f8171dfb1034edddb9cf27e56a"
+    }
+  ]
+}
