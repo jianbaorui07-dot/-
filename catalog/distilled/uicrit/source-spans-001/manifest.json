@@ -1,0 +1,29 @@
+{
+  "state": "exact_original_critique_section_offset_index_prepared",
+  "builder_sha256": "f98717f01c7013270176b5d25d1293aaeebb66f18f1e4673ce8f4c90d5ef5297",
+  "prior_manifest_sha256": {
+    "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+    "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a"
+  },
+  "existing_comment_candidates_indexed": 6059,
+  "states": {
+    "exact_original_spans_indexed": 3054,
+    "missing_or_ambiguous_exact_source_marker": 3005
+  },
+  "section_spans": 9162,
+  "new_comments_created": 0,
+  "raw_material_counters_advanced": false,
+  "limitations": [
+    "Only exact, unique, ordered source markers are segmented. Unmatched or ambiguous comments remain in the index without guessed spans.",
+    "Spans reference original text by Unicode offsets and SHA-256; they are not rewritten universal aesthetic rules.",
+    "The attribution overlay is mandatory. Source-human candidates are not independently verified authorship.",
+    "Source proposals remain context-dependent opinions; no visual review, training or new preference votes."
+  ],
+  "outputs": [
+    {
+      "path": "section-spans.jsonl",
+      "bytes": 4237780,
+      "sha256": "461bd1fb318e8b529cf1d2524c9a5676cee210bf81302237898e27ad95932b5f"
+    }
+  ]
+}

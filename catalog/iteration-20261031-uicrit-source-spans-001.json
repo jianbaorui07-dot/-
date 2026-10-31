@@ -1,0 +1,26 @@
+{
+  "state": "exact_source_critique_span_index_prepared",
+  "manifest": "catalog/distilled/uicrit/source-spans-001/manifest.json",
+  "validation": "catalog/distillation-audits/uicrit-source-spans-001-validation-20261031.json",
+  "existing_source_candidates": 6059,
+  "exactly_segmented_source_comments": 3054,
+  "source_section_spans": 9162,
+  "unsegmented_candidates_retained": 3005,
+  "new_comments_created": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "evidence_conditioned_next_slice_selection",
+    "completed_current_eligible_slices": [
+      "UICrit pinned ratings/critiques, attribution conflict overlay and exact source section index",
+      "Design Creativity Bench five small annotation tables, 300 non-HTML references, 63 controlled-edit records and 108 metric relations",
+      "Pinned/current and explicitly licensed historical font metadata selected by exact prior design references"
+    ],
+    "resume_conditions": [
+      "Genuine new public data or dataset-specific license evidence for an independent design/designer-preference source",
+      "Publisher-provided attribution correction or unambiguous source evidence for held UICrit records",
+      "Original pending queue files/database plus new supported Release identity readiness evidence for raw archival"
+    ],
+    "scope": "Read latest main and all relevant discovery/license evidence. Verify unchanged artifacts only. Do not guess authorship or section structure, accept gated conditions, retry unchanged upload failures, recreate old queue, or write repeated no-progress state. Preserve current hourly continuation; no permanent collector process is asserted."
+  }
+}
