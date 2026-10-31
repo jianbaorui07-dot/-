@@ -1,0 +1,40 @@
+{
+  "state": "original_font_roles_fallbacks_weights_and_normal_parameters_prepared_offline",
+  "checked_at": "2026-10-31T15:42:07.359857+00:00",
+  "manifest": "catalog/distilled/uswds/font-metadata-001/manifest.json",
+  "validation": "catalog/distillation-audits/uswds-font-metadata-001-20261031.json",
+  "counts": {
+    "source_metadata_rows": 42,
+    "source_scalar_fields": 110,
+    "source_font_entries": 10,
+    "source_type_defaults": 6,
+    "source_role_defaults": 5,
+    "source_fallback_stacks": 4,
+    "source_weight_system_rows": 9,
+    "source_weight_theme_rows": 7,
+    "source_base_normal_rows": 1,
+    "typed_source_relationships": 38,
+    "explicit_false_default_relationships": 7,
+    "exact_prior_family_name_links": 4,
+    "source_font_entries_matching_prior_names": 4
+  },
+  "source_text_bytes_reused": 2427,
+  "new_download_bytes_for_font_build": 0,
+  "separate_next_work_qualification_source_text_bytes": 62875,
+  "derived_payload_bytes_excluding_manifest": 109034,
+  "unit_tests_passed": {
+    "bounded_font_schema_false_and_scalar_source_positions": 3
+  },
+  "repeat_build": "unchanged_after_source_parent_prior_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "formal_font_profiles_promoted": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_original_scoped_colour_role_and_definition_relationships",
+    "plan": "intake/discovery/20261031-uswds-colour-metadata-plan.json",
+    "scope": "Continue offline under the shared intake lock. Verify the four fixed cached blobs and frozen parent outputs/scripts/notices. Inspect full actual schema, then implement a separate bounded grouped-token reader that preserves the frozen earlier readers. Retain all source sets/groups, raw scalar types/quote lexemes/order, special values, value/default/setting presence and exact source positions. Distill selected original colour/role guidance with source-specific conditions; do not execute Liquid/Jekyll/Sass or recompute source claims as new human judgments. Associate literal default-token names using explicitly evidenced target scopes, retaining all candidates and any conflicting scoped values rather than selecting silently. Deduplicate opaque 8-bit RGB values across existing verified indexes while retaining every original role/definition and source licence; never map transparent to opaque RGB. Keep publisher accessibility/grade/harmony statements as attributed source claims, not independently certified rules. Independently reconstruct all rows/fields, guidance spans, default candidates, scoped conflicts, RGB aliases and prior references; meaningful boundary tests and repeat hash verification precede normal task PR review/merge/main readback."
+  }
+}
