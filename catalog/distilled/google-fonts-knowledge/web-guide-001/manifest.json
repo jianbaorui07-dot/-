@@ -1,0 +1,188 @@
+{
+  "state": "original_cc_by_sa_web_font_knowledge_inert_video_captions_quote_holds_and_publication_alias_prepared",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "license": "CC-BY-SA-4.0",
+  "plan": "intake/discovery/20261031-google-fonts-knowledge-web-guide-001-plan.json",
+  "parent_knowledge_manifest": "catalog/distilled/google-fonts-knowledge/checklist-matrix-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "72607efca261ea54f28e6d68df2b5d08ea949a995d7caec2201bd27de016744a",
+    "qualification_sha256": "66ccc9c477593f24ebcf2286f0c71a19051adeeaa2748028143e45dae46ccf2c",
+    "parent_knowledge_manifest_sha256": "05d250dbc42741d3c219b081216b5d69363dd858b24aa6e9452abe2e64e8d1a8",
+    "all_prior_knowledge_manifests": {
+      "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json": "e215e664d45d0b51943c5928cd229b3f0991defb3ece704f65d0b8bfbe62e12f",
+      "catalog/distilled/google-fonts-knowledge/weight-width-optical-001/manifest.json": "05e1cddfddc5617b8fc4680ccd08d84acbf7b193b1377fa3c80e752a939f5d48",
+      "catalog/distilled/google-fonts-knowledge/emotive-reliability-xheight-001/manifest.json": "918068aaa474cabec895e065a00af8d0d8680f89c57957a1bf0b56bb8d1a700a",
+      "catalog/distilled/google-fonts-knowledge/checklist-matrix-001/manifest.json": "05d250dbc42741d3c219b081216b5d69363dd858b24aa6e9452abe2e64e8d1a8"
+    },
+    "parent_profile_reference_overlay_manifest_sha256": "90206fcd0c069d84a85508a415ea2daa3a44845249b01ef50ee9a66698762802",
+    "prior_guidance_manifests": {
+      "catalog/distilled/uswds/type-spacing-001/manifest.json": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+      "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+      "catalog/distilled/uswds/theme-scope-001/manifest.json": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9",
+      "catalog/distilled/uswds/layout-grid-001/manifest.json": "133c685c5bc5042199ec0aba5b260babc13fc4111a45f946068aa4fd1d81e799",
+      "catalog/distilled/uswds/responsive-scope-001/manifest.json": "b10ab89b039361e2497de7916ded3ccdf03812369479d0f2862ce51653b21f35",
+      "catalog/distilled/uswds/font-guidance-001/manifest.json": "6c3a5443ca9e8dcbd46aa491fcaa46591768b05a8f5a2642b26100eadf041ad0"
+    },
+    "source_file_sha256": {
+      "cc-by-sa/README.md": "707e0a5f6d143cba91a8ade1d7827c132ccdada014b5f286fc7e8c4979ac057f",
+      "cc-by-sa/LICENSE.txt": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+      "cc-by-sa/knowledge/README.md": "a5bb470ab42e73e40b16f771be07d04c4b8e95a8ff7e126f5c6d0a2d3187f593",
+      "cc-by-sa/knowledge/contributors.textproto": "1cbe7a333b9b4bba82d05b5fc6d5e1c88dac547617a0504783ce721fcfbc4262",
+      "cc-by-sa/knowledge/modules/choosing_type/module.textproto": "66cc22479643dc636f24a102649ff07bfc248f13cba357f44c4f5478ca19fa37",
+      "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/content.md": "37fd85b4b785426fe38872eeb69b456fa56d329d05c153e34dba837b798ff0c2",
+      "cc-by-sa/knowledge/modules/choosing_type/lessons/choosing_web_fonts_beginners_guide/lesson.textproto": "c5048d3c42df35d744f9e11e7e75d3b2fc8689914f74a18ac73d7c61554b561e"
+    },
+    "source_tree_metadata_sha256": {
+      ".collection-work/source-checks/google-fonts-knowledge-001/choosing-type-tree.json": "dd358de8ba7c52d4ac556449c0b14f6f77245ef04e2fcf812df4f7e7e356e116",
+      ".collection-work/source-checks/google-fonts-knowledge-001/readability-tree.json": "a49a0e188d2e1123da0c5488abb42f2e6f69e088fe6ac761501e83d9cbeee149"
+    },
+    "scripts": {
+      "distill_google_fonts_knowledge_web_guide.py": "201ee0f4b44f68ecaa73920ab18f5f73684d919b75621ac6e1593d3f23dc3ef0",
+      "google_fonts_knowledge_inert_video.py": "c3ae7dba82bcf511ac02fd099f5199dd2b46e296bc25e0b54df45b98759c304e",
+      "google_fonts_knowledge_crlf_lists.py": "f4c8987c15d84ced49c97e42a369c50b10f81b1e35feb720915b56371e8573ff",
+      "distill_google_fonts_knowledge_increment.py": "41c0845ea6f4fcfa5dd1d9445dea3c6f987b7eb200e372bf346557ff02c20c50",
+      "google_fonts_knowledge_increment_refs.py": "bc987fe8853cd2f18e67cbd62d290bf63666dcbeac1baca393c61083eba5fd46",
+      "google_fonts_knowledge_source.py": "e5b0e3404033d1baa1f7682ba51dfcbc5522b46888d514462900840a1bb13701",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "new_article_metadata_records": 1,
+    "new_module_metadata_records": 0,
+    "new_contributor_context_records": 9,
+    "old_contributor_records_reused": 0,
+    "new_editorial_attribution_links": 9,
+    "new_source_navigation_edges": 1,
+    "new_source_topic_links": 2,
+    "new_unique_original_author_prose_samples": 28,
+    "new_original_prose_occurrences": 28,
+    "new_original_heading_records": 8,
+    "new_inert_source_video_associations": 4,
+    "new_original_video_attribute_occurrences": 16,
+    "new_original_unquoted_video_caption_annotations": 2,
+    "new_attributed_video_caption_holds": 2,
+    "new_whole_body_quote_paragraph_holds": 4,
+    "new_source_scope_hold_records": 6,
+    "new_original_publication_alias_records_not_training_prose": 1,
+    "new_old_module_lesson_reference_resolutions": 1,
+    "new_old_navigation_reference_resolutions": 0,
+    "new_source_wording_observations_without_repair": 2,
+    "new_article_training_context_records": 1,
+    "new_literal_topic_hits": 29,
+    "old_article_metadata_records_frozen": 11
+  },
+  "source_license_reference": {
+    "source_manifest": "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json",
+    "path": "catalog/distilled/google-fonts-knowledge/pairing-001/SOURCE_LICENSE.txt",
+    "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+  },
+  "attribution": "Original Google Fonts Knowledge guide by Charles Berret; exact eight reviewer occurrences, source qualifications and changes/selection preserved. Original Google Design publication alias retained without another source count. CC-BY-SA-4.0 applies to content, not separate fonts/media. No endorsement implied.",
+  "new_source_text_cache_bytes_reused_for_build": 22142,
+  "old_grant_module_contributor_source_bytes_reused": 27792,
+  "new_source_download_bytes": 0,
+  "new_source_candidates_or_scope_qualifications": 0,
+  "new_native_font_or_image_originals": 0,
+  "new_font_profiles_or_separately_materialized_pairing_annotations": 0,
+  "new_native_video_originals": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "old_records_rewritten_or_regenerated": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Twenty-eight genuinely new complete original prose samples are retained. The original publication notice is one separate source alias record rather than another aesthetic sample or independent source; all eleven old guide and prior module/contributor/prose/figure/list/wording/graph records remain frozen.",
+    "Four literal relative MP4 tags preserve sixteen original attributes, including boolean autoplay/muted presence and quoted src/type lexemes, as inert source metadata. No video/image/font bytes are requested, played, heard, transcribed, checksum-verified or treated as native originals.",
+    "Four whole quoted body paragraphs and two attributed interview-caption blocks remain provenance-only by exact source span/hash and original attribution. Caption existence with held text remains distinct from absent or empty captions; two unquoted authored captions keep their literal emphasized Markdown/HTML links without execution.",
+    "Project duration, text length, international-script and source point-size recommendations remain conditional author knowledge, never universal aesthetics, font metrics/compatibility, automatic px conversion, script coverage verification or human preference votes.",
+    "The source grave (\u00e1) example and body Yuin Chen versus original reviewer Yuin Chien are preserved with exact evidence bindings and no correction, person alias, independently verified glyph or speaker identity claim.",
+    "CC-BY-SA-4.0 grant, Charles Berret original attribution, eight source reviewer roles, ShareAlike and structuring/selection changes accompany new knowledge. External font/provider/contact links, quoted writings, videos and the publication alias are never fetched as part of the offline build.",
+    "No historical queue/process takeover, raw archive cursor, native font/image/video count, independent design or source, original vote count, source instruction execution or model-weight training is advanced."
+  ],
+  "outputs": [
+    {
+      "path": "source-contributors.jsonl",
+      "bytes": 16813,
+      "sha256": "31e4507d3202dbadd6f3490d28593cba1df03de3791d2ce29f8a0274cb9455c2"
+    },
+    {
+      "path": "source-articles.jsonl",
+      "bytes": 11235,
+      "sha256": "50b332a9723f3b6a6fd3032d52baf284241212b0ccf1b2e2243ddb8855a563a1"
+    },
+    {
+      "path": "article-contributor-links.jsonl",
+      "bytes": 13798,
+      "sha256": "76a2e58efbd4304ac0ae0041eacfcf7f0ef40a455cb702656601b5fedc3dad3c"
+    },
+    {
+      "path": "source-topic-links.jsonl",
+      "bytes": 2132,
+      "sha256": "651363b1aca157c066c08625759d8627e514531c5f2c7f4ad5eab79546443735"
+    },
+    {
+      "path": "source-navigation-links.jsonl",
+      "bytes": 1587,
+      "sha256": "2046f2efcddb1f145ee06b3e9a0a951ef31e831800d33cd0f34a709d74ce14f0"
+    },
+    {
+      "path": "prior-source-relation-resolutions.jsonl",
+      "bytes": 1218,
+      "sha256": "6a1cad56a94328ad3651dc6d71bd2849e14ecc2279635450c96145953301005c"
+    },
+    {
+      "path": "source-scope-holds.jsonl",
+      "bytes": 5158,
+      "sha256": "ef9c2ac716fe942d0b933086a1d2cf0f0600ee28cc16a478c4f4c6078cd72830"
+    },
+    {
+      "path": "source-headings.jsonl",
+      "bytes": 8453,
+      "sha256": "00e2446d0493c149d8ba8c16bb3d3cdc743516dbc0a6272229f89566f73db748"
+    },
+    {
+      "path": "original-knowledge.jsonl",
+      "bytes": 26834,
+      "sha256": "ea4e75b37c4ad4843890c6ddfac0f83bec8b7ffd9c13f5ae105c2e2718dcae9b"
+    },
+    {
+      "path": "knowledge-occurrences.jsonl",
+      "bytes": 48189,
+      "sha256": "cce40a9ecf8a0c34ac74e144a24f14902a81f89ea8b6efcb9bf19081188bf037"
+    },
+    {
+      "path": "video-source-associations.jsonl",
+      "bytes": 20762,
+      "sha256": "f5ece0a2d1edd8ca96fe825f28ac4a78e242936dc922fe307be7376b72351af0"
+    },
+    {
+      "path": "source-publication-aliases.jsonl",
+      "bytes": 1658,
+      "sha256": "271e2ae6509c78c86755cc4a7702189fe126139c245afdcef57f92e0276ff936"
+    },
+    {
+      "path": "source-text-quality-observations.jsonl",
+      "bytes": 5003,
+      "sha256": "c2bbf3201bcbda7c9e6783c20d79f32a486bb62a99192b1c30b6f0a6794f0692"
+    },
+    {
+      "path": "article-training-contexts.jsonl",
+      "bytes": 20064,
+      "sha256": "f64724010f1765087310cc14df459dfaddd59224514d034de1cf72ef7517309b"
+    },
+    {
+      "path": "literal-topic-index.jsonl",
+      "bytes": 20455,
+      "sha256": "768f1e934654d54cc0678e4fec6a166e337f3450391bcd6b1a611d94211cc161"
+    },
+    {
+      "path": "source-modules.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
