@@ -1,0 +1,113 @@
+{
+  "state": "original_responsive_conditions_and_documentary_spacing_scope_prepared_offline",
+  "source_repo": "uswds/uswds-site",
+  "source_revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "sources": {
+    "_includes/utilities/responsive-variants.html": {
+      "git_blob_sha": "5f0754db37e315cca938ff6fb3a3f724e4adb369",
+      "bytes": 4573,
+      "sha256": "6bf6870bbd4817aae607ffcdda004b56f5bf070d6487aa7e823cc858cc023a84"
+    }
+  },
+  "license": "CC0-1.0",
+  "attribution": "U.S. Web Design System documentation project and contributors; no government endorsement is implied.",
+  "plan": "intake/discovery/20261031-uswds-responsive-scope-plan.json",
+  "selection": "intake/discovery/20261031-uswds-responsive-scope-spans.json",
+  "parent_manifest": "catalog/distilled/uswds/layout-grid-001/manifest.json",
+  "existing_spacing_manifest": "catalog/distilled/uswds/type-spacing-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "52c044c83071840e5aa6250cf998930a57bfb80a4a51412c079f17bec76717bb",
+    "selection_sha256": "a5fbed932f00c1b31e0acf3ec26e0d588ce0ec7d7b69801ef1f99ed82cf6d052",
+    "parent_manifest_sha256": "133c685c5bc5042199ec0aba5b260babc13fc4111a45f946068aa4fd1d81e799",
+    "spacing_manifest_sha256": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+    "source_sha256": "6bf6870bbd4817aae607ffcdda004b56f5bf070d6487aa7e823cc858cc023a84",
+    "prior_guidance_manifests": {
+      "catalog/distilled/uswds/type-spacing-001/manifest.json": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+      "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+      "catalog/distilled/uswds/theme-scope-001/manifest.json": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9",
+      "catalog/distilled/uswds/layout-grid-001/manifest.json": "133c685c5bc5042199ec0aba5b260babc13fc4111a45f946068aa4fd1d81e799"
+    },
+    "scripts": {
+      "distill_uswds_responsive_scope.py": "45abed92ebe58e1c2f08e1ced0ff1b486c518b21d1d87dea36c4e5102cef2897",
+      "uswds_responsive_evidence.py": "a88c4996a6a4f9c62a8c7200d417dac8a8d815c33972b1100343b9c3576662cf",
+      "distill_uswds_layout_grid.py": "33600261173f44b67da8babf7baf5d0411b2ad38117f0cd018c10b07bd572eed",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_govuk_tables.py": "758470c8d615302e3498b0424f474c35ffa4521be4ccb3da49825b96bd423b18",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "new_original_guidance_samples": 3,
+    "selected_source_prose_occurrences": 3,
+    "documentary_scope_evidence_fragments": 3,
+    "existing_spacing_reference_relationships": 9,
+    "original_literal_output_list_members": 3,
+    "conditional_original_guidance_paragraphs": 1,
+    "unrendered_dynamic_table_locators": 2,
+    "unexecuted_illustrative_code_locators": 2,
+    "literal_topic_hit_records": 0,
+    "new_spacing_rows": 0,
+    "new_width_values": 0
+  },
+  "new_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Complete original min-width/mobile-first, availability setting and conditional utility-map-default guidance is retained without execution or universal layout claims.",
+    "Nine frozen spacing records receive documentary group/literal-list references only. Original width/token lexemes are retained; membership of the three-name source list does not establish runtime enabled/disabled status.",
+    "The page.utilities guard, undefined map-element defaults, two dynamic table exclusions and two unexecuted code-example locators remain explicit. No source rendering, CSS/Sass/Liquid execution, new widths, native assets, votes or model weights."
+  ],
+  "outputs": [
+    {
+      "path": "guidance-knowledge.jsonl",
+      "bytes": 2550,
+      "sha256": "a3adf18c0e47b1e7f3bdce62ad61f54a9936c03f0d61220d8d312ad7045eee12"
+    },
+    {
+      "path": "guidance-occurrences.jsonl",
+      "bytes": 2238,
+      "sha256": "543d0dcc3dda2367169a47b40488006d174a65577275d71b04e83bc933959cb6"
+    },
+    {
+      "path": "scope-evidence.jsonl",
+      "bytes": 1571,
+      "sha256": "d678ee1781a00e83d2c34087491b04c36b547d4f7704a61c2a8345025acff588"
+    },
+    {
+      "path": "spacing-scope-links.jsonl",
+      "bytes": 9652,
+      "sha256": "6e441110fcf56cbb6fa52b4b62918a1a9d6c78a8d2798ce3eac998be8b176d82"
+    },
+    {
+      "path": "source-exclusions.jsonl",
+      "bytes": 1314,
+      "sha256": "0d9cf28c47d48f5e7d67794420acccc4f33b803675536fa6831606473b6e8929"
+    },
+    {
+      "path": "source-context.jsonl",
+      "bytes": 1013,
+      "sha256": "e27743bb02f3a974614406478db487206476e9a6484d024769e303bc2e538b12"
+    },
+    {
+      "path": "topic-index.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "SOURCE_LICENSE.md",
+      "bytes": 1327,
+      "sha256": "3b2d52ce75f04547eb3fccf52992c57f98760326b6fb255ca18a6b65c29d6e64"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 281,
+      "sha256": "20870ea172b25178d6131dafc3824f89ac11259b81fad64276714dd5b77ffd0f"
+    }
+  ]
+}

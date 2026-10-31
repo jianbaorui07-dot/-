@@ -1,0 +1,153 @@
+{
+  "state": "existing_original_context_backfill_for_new_uicrit_tasks_qualified",
+  "checked_at": "2026-10-31T17:10:35.292563+00:00",
+  "previous_iteration": "catalog/iteration-20261031-uswds-responsive-scope-001.json",
+  "task_manifests": [
+    "catalog/distilled/uicrit/marker-variants-001/manifest.json",
+    "catalog/distilled/uicrit/marker-variants-002/manifest.json"
+  ],
+  "frozen_original_task_manifest": "catalog/distilled/uicrit/source-training-candidates-001/manifest.json",
+  "mandatory_attribution_overlay": "catalog/distilled/uicrit/attribution-review-001/manifest.json",
+  "sources": [
+    {
+      "source_key": "screen_annotation_valid",
+      "manifest": "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json",
+      "record_file_prefixes": [
+        "annotations"
+      ],
+      "source_annotation_license_by_prefix": {
+        "annotations": "CC-BY-4.0"
+      }
+    },
+    {
+      "source_key": "rico_semantics_val",
+      "manifest": "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json",
+      "record_file_prefixes": [
+        "screens"
+      ],
+      "source_annotation_license_by_prefix": {
+        "screens": "CC-BY-SA-4.0"
+      }
+    },
+    {
+      "source_key": "screen_annotation_test",
+      "manifest": "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json",
+      "record_file_prefixes": [
+        "annotations"
+      ],
+      "source_annotation_license_by_prefix": {
+        "annotations": "CC-BY-4.0"
+      }
+    },
+    {
+      "source_key": "rico_semantics_test",
+      "manifest": "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json",
+      "record_file_prefixes": [
+        "screens"
+      ],
+      "source_annotation_license_by_prefix": {
+        "screens": "CC-BY-SA-4.0"
+      }
+    },
+    {
+      "source_key": "train_contexts",
+      "manifest": "catalog/distilled/rico-annotation-context/train-001/manifest.json",
+      "record_file_prefixes": [
+        "screen-contexts",
+        "semantic-contexts"
+      ],
+      "source_annotation_license_by_prefix": {
+        "screen-contexts": "CC-BY-4.0",
+        "semantic-contexts": "CC-BY-SA-4.0"
+      }
+    },
+    {
+      "source_key": "grouping_contexts",
+      "manifest": "catalog/distilled/rico-grouping/context-001/manifest.json",
+      "record_file_prefixes": [
+        "val-contexts",
+        "test-contexts"
+      ],
+      "source_annotation_license_by_prefix": {
+        "val-contexts": "CC-BY-SA-4.0",
+        "test-contexts": "CC-BY-SA-4.0"
+      }
+    },
+    {
+      "source_key": "iconnet_contexts",
+      "manifest": "catalog/distilled/rico-iconnet/context-001/manifest.json",
+      "record_file_prefixes": [
+        "val-contexts",
+        "test-contexts"
+      ],
+      "source_annotation_license_by_prefix": {
+        "val-contexts": "CC-BY-SA-4.0",
+        "test-contexts": "CC-BY-SA-4.0"
+      }
+    }
+  ],
+  "checked_input_manifest_sha256": {
+    "catalog/distilled/uicrit/source-training-candidates-001/manifest.json": "3752cc92e7d7bb3e74666abff8d45cff46a0f67eb0829f0ba4ba6dc609f115c4",
+    "catalog/distilled/uicrit/marker-variants-001/manifest.json": "fefeefd9a31d015b56b191b21ed3e8815976b874bbe072f0e6a3de799d6718c1",
+    "catalog/distilled/uicrit/marker-variants-002/manifest.json": "0ebc018b663105eba2bd94ad46e7eb48a7d28a2908483f1e0741af5889cefbcb",
+    "catalog/distilled/rico-annotation-context/validation-002/screen-annotation-valid/manifest.json": "698368e5d8c12db764e5eec40f8c88ea8dd49ea40861fa5e58173c54734588b4",
+    "catalog/distilled/rico-annotation-context/validation-002/rico-semantics-val/manifest.json": "4b31dca3d33f12105b2ab51289fa3041fff105b9865b3968c9fb96b513a58943",
+    "catalog/distilled/rico-annotation-context/test-001/screen-annotation-test/manifest.json": "b77ab5feb7b944fb2fe57c512b17c9272f0e9bf9006cfb0812c0097a5f02a88f",
+    "catalog/distilled/rico-annotation-context/test-001/rico-semantics-test/manifest.json": "77b4bb7ade348fac05b0f3c1e849ae74d07f09505934eb0e3dedb6de665a4275",
+    "catalog/distilled/rico-annotation-context/train-001/manifest.json": "f7e2bfee2d48e86ba35ba0716d44016ad57151c035e21b143d97c6c727dfe314",
+    "catalog/distilled/rico-grouping/context-001/manifest.json": "260af9c62a8f31bd14b5d297048a280fb25d07d6385dba5e16c1ec9f1b349bdf",
+    "catalog/distilled/rico-iconnet/context-001/manifest.json": "787be1bb499631927bf4175968b770b17a7bdb1f6aa71ee4d4a73d59b2e084db"
+  },
+  "preliminary_coverage": {
+    "additional_uicrit_tasks": 2937,
+    "additional_exact_rico_ids": 891,
+    "additional_tasks_with_any_existing_context": 2141,
+    "total_new_task_context_reference_pairs": 3504,
+    "existing_context_rows_referenced": 1085,
+    "old_source_tasks_frozen": 3054
+  },
+  "preliminary_source_coverage": {
+    "screen_annotation_valid": {
+      "existing_context_records": 2311,
+      "new_task_reference_pairs": 114,
+      "additional_tasks_with_context": 114
+    },
+    "rico_semantics_val": {
+      "existing_context_records": 4212,
+      "new_task_reference_pairs": 229,
+      "additional_tasks_with_context": 229
+    },
+    "screen_annotation_test": {
+      "existing_context_records": 4217,
+      "new_task_reference_pairs": 169,
+      "additional_tasks_with_context": 169
+    },
+    "rico_semantics_test": {
+      "existing_context_records": 4277,
+      "new_task_reference_pairs": 210,
+      "additional_tasks_with_context": 210
+    },
+    "train_contexts": {
+      "existing_context_records": 751,
+      "new_task_reference_pairs": 2091,
+      "additional_tasks_with_context": 1650
+    },
+    "grouping_contexts": {
+      "existing_context_records": 113,
+      "new_task_reference_pairs": 339,
+      "additional_tasks_with_context": 339
+    },
+    "iconnet_contexts": {
+      "existing_context_records": 116,
+      "new_task_reference_pairs": 352,
+      "additional_tasks_with_context": 352
+    }
+  },
+  "maximum_new_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_context_rows_copied_or_regenerated": false,
+  "next_steps": "Prioritize the available annotation backfill. Verify all frozen task, source and attribution manifests/scripts/output hashes and the source-labelled candidate boundaries. Add only new exact-ID references from the two later disjoint UICrit task sets to existing materialized annotation/context records, preserving every original context reference, source split, separate data licence and target record SHA. Resolve existing semantic element references as needed without copying old context rows or new source downloads. Keep old 3,054 tasks and all source outputs frozen; do not claim new comments, authors, votes, images, pixel equality, element pairings or training readiness. Independently reconstruct the full cross-product by exact RICO ID, check every forward and reverse reference and existing links for duplicate pairs, preserve per-source train/evaluation context collisions without assigning a split to UICrit, run meaningful association/guard tests and repeat fingerprints, then normal PR/expected-head merge/main readback. Afterward inspect remaining tasks against the already verified cached original train/region annotations and materialize only genuinely missing source contexts; do not redownload or regenerate old contexts."
+}

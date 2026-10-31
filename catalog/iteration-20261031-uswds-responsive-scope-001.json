@@ -1,0 +1,52 @@
+{
+  "state": "original_responsive_conditions_and_documentary_spacing_scope_prepared_offline",
+  "checked_at": "2026-10-31T17:11:06.537613+00:00",
+  "manifest": "catalog/distilled/uswds/responsive-scope-001/manifest.json",
+  "validation": "catalog/distillation-audits/uswds-responsive-scope-001-20261031.json",
+  "counts": {
+    "new_original_guidance_samples": 3,
+    "selected_source_prose_occurrences": 3,
+    "documentary_scope_evidence_fragments": 3,
+    "existing_spacing_reference_relationships": 9,
+    "original_literal_output_list_members": 3,
+    "conditional_original_guidance_paragraphs": 1,
+    "unrendered_dynamic_table_locators": 2,
+    "unexecuted_illustrative_code_locators": 2,
+    "literal_topic_hit_records": 0,
+    "new_spacing_rows": 0,
+    "new_width_values": 0
+  },
+  "source_text_bytes_reused": 4573,
+  "new_download_bytes": 0,
+  "next_work_qualification_download_bytes": 0,
+  "derived_payload_bytes_excluding_manifest": 19946,
+  "unit_tests_passed": {
+    "bounded_literal_source_scope_nested_guard_and_repeated_or_changed_evidence": 4
+  },
+  "repeat_build": "unchanged_after_source_parent_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 93,
+    "merge_sha": "6fe8df28631d07955f6741c8fba6d1e70d6579c5",
+    "all_20_changed_files_read_back_bytes": 201896,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "priority_existing_annotation_context_backfill_for_additional_uicrit_source_tasks",
+    "plan": "intake/discovery/20261031-uicrit-additional-existing-context-plan.json",
+    "scope": "Prioritize the available annotation backfill. Verify all frozen task, source and attribution manifests/scripts/output hashes and the source-labelled candidate boundaries. Add only new exact-ID references from the two later disjoint UICrit task sets to existing materialized annotation/context records, preserving every original context reference, source split, separate data licence and target record SHA. Resolve existing semantic element references as needed without copying old context rows or new source downloads. Keep old 3,054 tasks and all source outputs frozen; do not claim new comments, authors, votes, images, pixel equality, element pairings or training readiness. Independently reconstruct the full cross-product by exact RICO ID, check every forward and reverse reference and existing links for duplicate pairs, preserve per-source train/evaluation context collisions without assigning a split to UICrit, run meaningful association/guard tests and repeat fingerprints, then normal PR/expected-head merge/main readback. Afterward inspect remaining tasks against the already verified cached original train/region annotations and materialize only genuinely missing source contexts; do not redownload or regenerate old contexts.",
+    "qualified_preliminary_coverage": {
+      "additional_uicrit_tasks": 2937,
+      "additional_exact_rico_ids": 891,
+      "additional_tasks_with_any_existing_context": 2141,
+      "total_new_task_context_reference_pairs": 3504,
+      "existing_context_rows_referenced": 1085,
+      "old_source_tasks_frozen": 3054
+    }
+  }
+}
