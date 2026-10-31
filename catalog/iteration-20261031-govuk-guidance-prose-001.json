@@ -1,0 +1,35 @@
+{
+  "state": "traceable_original_guidance_prose_with_source_conditions_prepared",
+  "manifest": "catalog/distilled/govuk-guidance/prose-001/manifest.json",
+  "validation": "catalog/distillation-audits/govuk-guidance-prose-001-20261031.json",
+  "source_files_verified": 10,
+  "total_source_text_bytes": 36227,
+  "connected_source_bytes_reused": 6822,
+  "new_small_source_text_bytes_this_iteration": 29405,
+  "captured_public_standard_license_text_bytes": 6220,
+  "counts": {
+    "guidance_pages": 7,
+    "source_prose_occurrences": 96,
+    "unique_original_knowledge_samples": 91,
+    "short_context_only_source_blocks": 5,
+    "duplicate_knowledge_text_occurrences": 0,
+    "literal_topic_hit_records": 54,
+    "excluded_structural_source_blocks": 58
+  },
+  "unit_tests_passed": {
+    "guidance_intake_and_spans": 5,
+    "metadata_api_publication_guards": 3
+  },
+  "repeat_collection_new_bytes": 0,
+  "repeat_build": "unchanged_after_input_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "candidate_was_qualified_in_parent_iteration": true,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_original_type_scale_and_spacing_table_metadata_distillation",
+    "plan": "intake/discovery/20261031-govuk-guidance-static-tables-plan.json",
+    "scope": "Read hash-verified existing source and prose manifest only. Parse the two reviewed govukTable argument objects with a bounded non-executing literal-data grammar (quoted strings, arrays, object keys, primitives only), rejecting calls, variables, property lookup, interpolation or unknown syntax. Parse two static spacing HTML tables with a non-rendering standard parser, retaining raw cell/row text, exact source offsets/hashes, captions, source size/line-height units and responsive/static conditions. Preserve source prose/heading references, exceptions and context; source values are GOV.UK guidance rather than universal font/spacing rules. Do not evaluate Nunjucks, Sass, JavaScript, embedded directives or code. Independently reconstruct and audit every source cell/row before new PR/merge/main readback. Reuse existing collector only for cache verification; no source/native asset downloads, new candidate/design/vote counts, raw queue or Release changes."
+  }
+}

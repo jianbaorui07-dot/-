@@ -1,0 +1,52 @@
+{
+  "state": "offline_fixed_source_table_locators_qualified_not_yet_parsed",
+  "repo": "alphagov/govuk-design-system",
+  "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+  "source_manifest": "catalog/distilled/govuk-guidance/prose-001/manifest.json",
+  "source_cache": ".collection-work/source-checks/govuk-guidance-001",
+  "data_license": "OGL-UK-3.0",
+  "source_files_already_sha_and_git_blob_verified": true,
+  "source_table_locators": [
+    {
+      "end": 3448,
+      "exact_source_sha256": "43a4fbc0b9b588fc9d75bda65a0fc70d8f6b66dd909cd933aeb78f3759d3b500",
+      "kind": "literal_template_expression",
+      "source_path": "src/styles/type-scale/index.md",
+      "start": 1369,
+      "source_chars": 2079,
+      "data_kind": "literal_table_macro_argument"
+    },
+    {
+      "end": 5529,
+      "exact_source_sha256": "9278cc29611def9534058cc253153b0b1f8b74ff333ffe0cec1bd944ecf7ff65",
+      "kind": "literal_template_expression",
+      "source_path": "src/styles/type-scale/index.md",
+      "start": 3450,
+      "source_chars": 2079,
+      "data_kind": "literal_table_macro_argument"
+    },
+    {
+      "end": 3335,
+      "exact_source_sha256": "61b220a60e1015c517674ebf9e9cc228f8ee033f032e520a606b63d30073cf11",
+      "kind": "static_source_table",
+      "source_path": "src/styles/spacing/index.md",
+      "start": 632,
+      "source_chars": 2703,
+      "data_kind": "static_html_table"
+    },
+    {
+      "end": 5370,
+      "exact_source_sha256": "35293bae6290c5d75dd922c33661f199b3849165f251d86bfb87b4d50b3b4fa2",
+      "kind": "static_source_table",
+      "source_path": "src/styles/spacing/index.md",
+      "start": 3497,
+      "source_chars": 1873,
+      "data_kind": "static_html_table"
+    }
+  ],
+  "maximum_new_download_bytes": 0,
+  "scope": "Read hash-verified existing source and prose manifest only. Parse the two reviewed govukTable argument objects with a bounded non-executing literal-data grammar (quoted strings, arrays, object keys, primitives only), rejecting calls, variables, property lookup, interpolation or unknown syntax. Parse two static spacing HTML tables with a non-rendering standard parser, retaining raw cell/row text, exact source offsets/hashes, captions, source size/line-height units and responsive/static conditions. Preserve source prose/heading references, exceptions and context; source values are GOV.UK guidance rather than universal font/spacing rules. Do not evaluate Nunjucks, Sass, JavaScript, embedded directives or code. Independently reconstruct and audit every source cell/row before new PR/merge/main readback. Reuse existing collector only for cache verification; no source/native asset downloads, new candidate/design/vote counts, raw queue or Release changes.",
+  "new_source_candidates": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false
+}

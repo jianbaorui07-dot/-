@@ -1,0 +1,157 @@
+{
+  "state": "traceable_original_guidance_prose_with_source_conditions_prepared",
+  "manifest": "catalog/distilled/govuk-guidance/prose-001/manifest.json",
+  "validation": "catalog/distillation-audits/govuk-guidance-prose-001-20261031.json",
+  "source_files_verified": 10,
+  "total_source_text_bytes": 36227,
+  "connected_source_bytes_reused": 6822,
+  "new_small_source_text_bytes_this_iteration": 29405,
+  "captured_public_standard_license_text_bytes": 6220,
+  "counts": {
+    "guidance_pages": 7,
+    "source_prose_occurrences": 96,
+    "unique_original_knowledge_samples": 91,
+    "short_context_only_source_blocks": 5,
+    "duplicate_knowledge_text_occurrences": 0,
+    "literal_topic_hit_records": 54,
+    "excluded_structural_source_blocks": 58
+  },
+  "unit_tests_passed": {
+    "guidance_intake_and_spans": 5,
+    "metadata_api_publication_guards": 3
+  },
+  "repeat_collection_new_bytes": 0,
+  "repeat_build": "unchanged_after_input_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "candidate_was_qualified_in_parent_iteration": true,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_original_type_scale_and_spacing_table_metadata_distillation",
+    "plan": "intake/discovery/20261031-govuk-guidance-static-tables-plan.json",
+    "scope": "Read hash-verified existing source and prose manifest only. Parse the two reviewed govukTable argument objects with a bounded non-executing literal-data grammar (quoted strings, arrays, object keys, primitives only), rejecting calls, variables, property lookup, interpolation or unknown syntax. Parse two static spacing HTML tables with a non-rendering standard parser, retaining raw cell/row text, exact source offsets/hashes, captions, source size/line-height units and responsive/static conditions. Preserve source prose/heading references, exceptions and context; source values are GOV.UK guidance rather than universal font/spacing rules. Do not evaluate Nunjucks, Sass, JavaScript, embedded directives or code. Independently reconstruct and audit every source cell/row before new PR/merge/main readback. Reuse existing collector only for cache verification; no source/native asset downloads, new candidate/design/vote counts, raw queue or Release changes."
+  },
+  "qualification_plan": "intake/discovery/20261031-govuk-guidance-prose-plan.json",
+  "primary_content_license_evidence": {
+    "url": "https://design-system.service.gov.uk/styles/typeface/",
+    "statement": "All content is available under the Open Government Licence v3.0, except where otherwise stated",
+    "copyright": "Crown copyright",
+    "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "body_matches_pinned_source": "The service.gov.uk/GDS Transport conditional prose was checked against the pinned Markdown.",
+    "licence_text_bytes_captured": false
+  },
+  "license_standard": {
+    "repo": "spdx/license-list-data",
+    "revision": "31846481de7ea17d92f2f46fad76abe58b2e9bb0",
+    "path": "text/OGL-UK-3.0.txt",
+    "git_blob_sha": "febac4164b8129279b128c5eabaca5de70d1170c",
+    "bytes": 6220,
+    "sha256": "eb22384c866b63b513254ae3baff6b3bc7d001f559d03e02b6b8b83333a04806",
+    "official_version_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "official_direct_read_status": 403,
+    "proof_scope": "Public standard license text supports the GOV.UK content page explicit OGL v3 grant; it is not a dataset grant derived from a software license, and official URL bytes were not downloaded."
+  },
+  "actual_source_files": [
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "README.md",
+      "git_blob_sha": "8019ac084e9ba11038d867c3fd75585e98d5b509",
+      "bytes": 3951,
+      "sha256": "7acd79b49b381627e2fef61104fde066a98365a09f650ab666c544acb7adea11",
+      "read_transport": "connected_github_fetch_file"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "LICENSE",
+      "git_blob_sha": "add5463120684a333be3ccb5d61f816180d1f98b",
+      "bytes": 1101,
+      "sha256": "9d27c37cd2ea4305d75fceb0ae3a1dd30c3715ac0450572cba7071250505b2d2",
+      "read_transport": "connected_github_fetch_file"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "views/partials/_footer.njk",
+      "git_blob_sha": "cd969a5bb6a8d972f74f1d8b4bf9b9e318ef325c",
+      "bytes": 723,
+      "sha256": "7a66f1fd3deededcf85cb10e6e051ee035b8765c35ccb3da224c7f1368edf9d5",
+      "read_transport": "connected_github_fetch_file"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "src/styles/typeface/index.md",
+      "git_blob_sha": "507dbed627d2467bf5a4705f084b0d82c2705a6f",
+      "bytes": 1047,
+      "sha256": "f924ab6f52fc03fc1630257e3ad86abf3f91508263d13619e097e31171f0da19",
+      "read_transport": "connected_github_fetch_file"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "src/styles/type-scale/index.md",
+      "git_blob_sha": "b3b4c872e1463fe8ce2fcf3a964de80e64c76d57",
+      "bytes": 6436,
+      "sha256": "a2653b67c550994a486ec0c1a2ca4a814b909d4d68a54fdba7a913fc716ef516",
+      "read_transport": "fixed_public_raw_github_text"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "src/styles/headings/index.md",
+      "git_blob_sha": "8afa3eaa6692e5b49240762bc401cbe3a1080371",
+      "bytes": 2137,
+      "sha256": "3333ce20ae1e1869f8383a729b77eeb05371ae3c2560d0cc6bfb54add6df8d96",
+      "read_transport": "fixed_public_raw_github_text"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "src/styles/paragraphs/index.md",
+      "git_blob_sha": "6b88475d1f96aab972f3d40e53ed9daa0a01b038",
+      "bytes": 1126,
+      "sha256": "71ceaf0f4413fbccce619d6813ea6e6484a114abaefc14ae4c5aa57c3d1c6955",
+      "read_transport": "fixed_public_raw_github_text"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "src/styles/spacing/index.md",
+      "git_blob_sha": "3bfeefa4044f7d9b41d6a64480111f40b759bfab",
+      "bytes": 8374,
+      "sha256": "44b65e3ee439a37003fd1ef37facce0f795491abefbc6e5020f903e8828506ca",
+      "read_transport": "fixed_public_raw_github_text"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "src/styles/layout/index.md",
+      "git_blob_sha": "a2c0ed9e3de87ba5fa90d82a7974131ff00e508f",
+      "bytes": 7391,
+      "sha256": "435e2485ecf6156aa70ebefac8134350b734361ecc2152336442b49dea142a34",
+      "read_transport": "fixed_public_raw_github_text"
+    },
+    {
+      "repo": "alphagov/govuk-design-system",
+      "revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+      "path": "src/styles/colour/index.md",
+      "git_blob_sha": "cb48482796ee7aeecdc67298e6325493ffc6ad6a",
+      "bytes": 3941,
+      "sha256": "77840d53fe7df976079fccfde01d6297ea8594485b8fa94f119e9e67b8768315",
+      "read_transport": "fixed_public_raw_github_text"
+    }
+  ],
+  "source_attribution": "GOV.UK Design System team, Government Digital Service; Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "deduplication": "Exact original prose SHA defines unique knowledge within repo/revision; every path/span/heading/neighbor occurrence is preserved. 96 source occurrences comprise 91 unique knowledge samples and 5 short context-only blocks; repeated knowledge-text occurrences are zero. The parent-qualified source candidate is not counted again.",
+  "limitations": [
+    "Exact original prose, source conditions and neighboring-block links are preserved. These GOV.UK statements are not universal aesthetic judgments.",
+    "Short source connective blocks remain context-only. Identical knowledge text is stored once with every original source occurrence.",
+    "Fenced code, templates and static HTML tables remain only in source cache and hashed exclusion locators; nothing is rendered or executed.",
+    "Topic rules are literal source-text search labels reused from prepare_distillation, not independent semantic or human preference labels.",
+    "The website explicitly licenses content under OGL v3. The captured standard license is from the pinned SPDX repository; the canonical official URL returned 403 and its bytes are not claimed captured.",
+    "Font binaries, branding, logos and third-party assets are outside scope. No font license/official endorsement is inferred from prose licensing."
+  ]
+}
