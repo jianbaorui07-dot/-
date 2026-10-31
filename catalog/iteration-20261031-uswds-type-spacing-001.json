@@ -1,0 +1,49 @@
+{
+  "state": "original_token_targets_and_normalization_conditions_prepared",
+  "checked_at": "2026-10-31T15:32:06.899065+00:00",
+  "manifest": "catalog/distilled/uswds/type-spacing-001/manifest.json",
+  "validation": "catalog/distillation-audits/uswds-type-spacing-001-20261031.json",
+  "counts": {
+    "source_token_rows": 91,
+    "source_scalar_fields": 195,
+    "source_token_files": 5,
+    "selected_guidance_occurrences": 24,
+    "unique_original_guidance_samples": 24,
+    "source_guidance_pages": 6,
+    "literal_topic_hit_records": 7,
+    "exact_theme_default_links": 9,
+    "publisher_claim_records": 4,
+    "claim_source_count_differences_retained": 2
+  },
+  "source_file_row_counts": {
+    "_data/tokens/spacing.yml": 41,
+    "_data/tokens/typesetting/size.yml": 30,
+    "_data/tokens/typesetting/line-height.yml": 6,
+    "_data/tokens/typesetting/letterspacing.yml": 7,
+    "_data/tokens/typesetting/measure.yml": 7
+  },
+  "source_text_files_verified": 12,
+  "source_text_bytes_verified": 59127,
+  "source_text_bytes_previously_connected_read": 10593,
+  "source_text_bytes_newly_collected": 48534,
+  "separate_next_work_small_source_text_bytes": 2427,
+  "derived_payload_bytes_excluding_manifest": 246002,
+  "unit_tests_passed": {
+    "bounded_scalar_grouped_token_reader": 3,
+    "metadata_allowlist_offline_and_corrupt_cache_guards": 2
+  },
+  "independent_validation": "Every source field/type/lexeme/unit/offset, all 24 original condition spans, exact typed defaults, source count claims and existing topic rules verified independently.",
+  "repeat_collection_new_bytes": 0,
+  "repeat_build": "unchanged_after_source_selection_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "source_candidate_qualified_in_parent_iteration": true,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "mode": "offline_original_font_role_normalization_and_fallback_relationships",
+    "plan": "intake/discovery/20261031-uswds-font-metadata-plan.json",
+    "scope": "Work offline under the same shared intake lock. Verify all four cached source blobs and the frozen parent outputs/scripts. Implement a separate bounded scalar/grouped-list adapter for the reviewed family/name/stack/normal/weight schemas, preserving the frozen first reader and output. Build original metadata samples and exact typed family->stack, type->font, role->type and weight-default relations; retain false defaults and optional stack-name absence. Reuse exact source normalization-condition references and notices, compare any existing family-name references without inferring same font bytes/version, and independently reconstruct all fields/links/offsets before a normal task PR/merge/main readback."
+  }
+}
