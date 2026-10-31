@@ -1,0 +1,20 @@
+{
+  "state": "source_only_family_profiles_and_exact_reference_links_prepared",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-075/manifest.json",
+  "source_family_profiles": 2,
+  "source_only_design_reference_links": 4,
+  "existing_designs_referenced": 4,
+  "prior_reference_duplicates": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "next_work": {
+    "source": "google/fonts",
+    "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+    "candidate_directories": [
+      "ufl/ubuntu"
+    ],
+    "mode": "review_family_specific_ubuntu_font_license_before_adapter",
+    "cache": ".collection-work/source-checks/font-ubuntu-review-001",
+    "scope": "Read pinned METADATA.pb and adjacent UFL.txt (LICENCE.txt is same Git blob). Verify small text hashes; inspect metadata license and actual font-license text. Existing OFL builder cannot accept UFL. If clear, implement a separate applicable adapter without modifying historical builders. No binaries/native promotion."
+  }
+}
