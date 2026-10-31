@@ -1,0 +1,128 @@
+{
+  "state": "traceable_context_dependent_original_critique_training_candidates_prepared",
+  "source_repo": "google-research-datasets/uicrit",
+  "source_revision": "adc92136cdaecf6a5c8bb85af08594dd9271eb00",
+  "source_path": "uicrit_public.csv",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "UICrit, Google Research dataset release; UIST 2024, DOI 10.1145/3654777.3676381",
+  "prior_manifest_sha256": {
+    "catalog/distilled/uicrit/annotations-001/manifest.json": "b6ceb902182ae90c803f5c1f5cd25b5b11d204997aeddb031e2e6d64b7f156ce",
+    "catalog/distilled/uicrit/attribution-review-001/manifest.json": "d895d0c9de4aa3428f33d0bb568f5c3670d915175b809f598e8b05094c77d38a",
+    "catalog/distilled/uicrit/source-spans-001/manifest.json": "511ad1105583741aa819a9586c7ef844703130f50591f63980d8f0ba852fb49c"
+  },
+  "builder_sha256": "6f3de698feee95981fc74dc5efec9b0737b86b984afbd16ceaa9cdda8186466a",
+  "script_sha256": {
+    "materialize_uicrit_source_tasks.py": "6f3de698feee95981fc74dc5efec9b0737b86b984afbd16ceaa9cdda8186466a",
+    "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324",
+    "audit_uicrit_attribution.py": "7f0e9959db809b5af1a7b5403c7d649920e2d95037989d87edd21d107b03fe45"
+  },
+  "source_training_candidates": 3054,
+  "source_section_spans_materialized": 9162,
+  "existing_unsegmented_source_candidates_retained_in_parent": 3005,
+  "literal_topic_hit_records": 3247,
+  "literal_topic_hit_counts": {
+    "color": 1033,
+    "contrast": 765,
+    "alignment": 363,
+    "hierarchy": 240,
+    "consistency": 307,
+    "balance": 55,
+    "typography": 262,
+    "spacing": 214,
+    "motion": 8
+  },
+  "literal_topic_candidate_counts": {
+    "alignment": 193,
+    "balance": 42,
+    "color": 700,
+    "consistency": 204,
+    "contrast": 498,
+    "hierarchy": 155,
+    "motion": 7,
+    "spacing": 156,
+    "typography": 214
+  },
+  "topic_rules": [
+    {
+      "topic": "hierarchy",
+      "label": "\u89c6\u89c9\u5c42\u7ea7",
+      "regex": "hierarch"
+    },
+    {
+      "topic": "spacing",
+      "label": "\u7559\u767d\u4e0e\u95f4\u8ddd",
+      "regex": "white\\s*space|negative space|spacing"
+    },
+    {
+      "topic": "typography",
+      "label": "\u5b57\u4f53\u4e0e\u53ef\u8bfb\u6027",
+      "regex": "typograph|legib|readab|sans.serif"
+    },
+    {
+      "topic": "color",
+      "label": "\u8272\u5f69\u5173\u7cfb",
+      "regex": "\\bcolou?r\\b|palette"
+    },
+    {
+      "topic": "alignment",
+      "label": "\u5bf9\u9f50\u4e0e\u7ed3\u6784",
+      "regex": "align|\\bgrid\\b|structure"
+    },
+    {
+      "topic": "contrast",
+      "label": "\u5bf9\u6bd4\u4e0e\u5f3a\u8c03",
+      "regex": "contrast|emphas|focal"
+    },
+    {
+      "topic": "balance",
+      "label": "\u5747\u8861\u4e0e\u6784\u56fe",
+      "regex": "balanc|composition|symmetr"
+    },
+    {
+      "topic": "consistency",
+      "label": "\u91cd\u590d\u4e0e\u4e00\u81f4\u6027",
+      "regex": "consisten|repetit|cohesi"
+    },
+    {
+      "topic": "motion",
+      "label": "\u52a8\u6548\u4e0e\u8282\u594f",
+      "regex": "motion|animation|rhythm|transition"
+    }
+  ],
+  "new_source_comments": 0,
+  "new_human_preference_votes": 0,
+  "new_screenshots_archived": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Targets are original context-dependent source proposals, not corrected answers or universal aesthetic rules.",
+    "The attribution overlay excludes explicit LLM-prefix conflicts. Remaining source-human labels do not establish independent human authorship.",
+    "No screenshots are present. These are text field candidates requiring missing visual-context review, not image-conditioned training-ready examples.",
+    "Official split remains null; group by external RICO ID before downstream assignment and respect cross-source split-overlap indexes.",
+    "Topic matches reuse prepare_distillation TOPICS literally; they are an exact source-text search index, not independently verified semantic labels.",
+    "Materializing existing sections does not add new comments, original designs, ratings or individual preference votes."
+  ],
+  "outputs": [
+    {
+      "path": "tasks-000.jsonl",
+      "bytes": 2096081,
+      "sha256": "a97ec64d7d0df0d15c88221c6219f44317cc1faf25f0c72db932e7ffa2898113"
+    },
+    {
+      "path": "tasks-001.jsonl",
+      "bytes": 2095744,
+      "sha256": "2740144dec8ccad3a4e0ebe7fe12d2a2c50df1b3d7dd6efdeb23a43f40e247f0"
+    },
+    {
+      "path": "tasks-002.jsonl",
+      "bytes": 1874614,
+      "sha256": "6d23138887cfbe6b128a0d8fba78dac691192fbc311a76bdae88ad7ef52da90c"
+    },
+    {
+      "path": "topic-hits-000.jsonl",
+      "bytes": 1662605,
+      "sha256": "29b420115b6ff3b946ac1178d42952780cab4dec632ac2d156f9be90f49b0201"
+    }
+  ]
+}

@@ -245,3 +245,7 @@ Baloo Tamma：官方删除提交的父版本保留原家族名、Ek Type 元数�
 [候选许可边界](20261031-ui-and-impressions-candidate-boundaries.json)：Screen2Words 原仓库所查版本尚缺明确数据许可；Enrico 通用 MIT 软件通知不自动扩展为数据/图片授权；Impressions 的 CC BY-NC-SA 4.0 仍作受限参考。本轮未下载这些候选的标注或素材。
 
 [RICO 官方测试标注](../../catalog/iteration-20261031-rico-test-annotation-context-001.json)：Screen Annotation 实测 4,217 行（README 宣称 4,310），RICO Semantics 为 4,277 个界面引用、7,982 个元素，保留 918 个空标注界面。测试触及的关联增量 705 条中，697 个是此前未入关联索引的共享 RICO ID，8 个更新既有关系；不新增独立设计。两来源各自验证/测试无共享 ID，但跨来源有 351 个验证/测试共享 ID，逐来源保留划分并标记，未改成全局划分。原始测试文件只留忽略缓存，源与输出全量对照通过；五项测试及重复执行验证通过，未新增截图、人类投票或原文件归档计数。
+
+[UICrit 原文训练候选](../../catalog/iteration-20261031-uicrit-source-training-candidates-001.json)：将既有 3,054 条评论的 9,162 个已校验原文片段组成“标准/现状→原修改建议”候选，保留原任务、评分关联、坐标、空划分和作者来源限制。复用 prepare_distillation 的字面主题规则建立 3,247 条精确原文命中索引；不视为人工主题标注或普遍审美规则。四项测试及固定 CSV 全量对照通过；未新增评论、投票或截图，缺失视觉上下文仍明确标记。
+
+[配色词典候选](20261031-colour-dictionary-candidate-evidence.json)：固定上游 JSON 数据版本与明确 MIT 通知，下一批核对发布者宣称的 159 色/348 组合。另一个站点宣称的 378 组含 348 组上游复用，不能相加；其所指公开仓库返回 404，尚无可读 Git 固定版本。
