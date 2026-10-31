@@ -1,0 +1,101 @@
+{
+  "state": "traceable_original_functional_colour_and_palette_relationships_prepared_offline",
+  "source_repo": "alphagov/govuk-design-system",
+  "source_revision": "cafbeeac22fcbaadd0112d90c777322e31cd439c",
+  "source_data_path": "data/colours.json",
+  "plan": "intake/discovery/20261031-govuk-functional-palette-plan.json",
+  "sources": {
+    "data/colours.json": {
+      "git_blob_sha": "0bb59cf751b9e422dc63dfb74d34feee1885f8ec",
+      "bytes": 7596,
+      "sha256": "ae2e867f31bd1fbbd49ca6939f9061b0e2ce286f6e7cf532ee7832c6af3e77e0",
+      "connected_read_and_cached": true
+    },
+    "views/macros/_colour-table.njk": {
+      "git_blob_sha": "01b8b746ecf3c7d51b0aa4ffa18ef8a8e6835ca4",
+      "bytes": 1441,
+      "sha256": "679ff716c1106e34f28fcd0f0e068c2da4bbf26de93aaffbf93d8e47d317152c",
+      "connected_read_and_cached": true
+    }
+  },
+  "input_fingerprint": {
+    "plan_sha256": "f8aadf232aede8ecedc76176bd38551944ed5c4fff5dba0c25cfe79bbe95a735",
+    "parent_prose_manifest_sha256": "b2130c58f87631057f2dc824c2cee3e4641b527ec648361ea467701392798017",
+    "parent_tables_manifest_sha256": "ef4407c3909bb7a3e1e8245f4a2b4336a244833a063cf4474b9fd4318064a529",
+    "prior_manifests": {
+      "catalog/distilled/radix-colors/manifest.json": "b218a9c7bfca1898efd095f2f354afa32e14d5a59bf4515be4a56e298edd20bb",
+      "catalog/distilled/auric-contrast/knowledge-001/manifest.json": "a213a85e54aeb22a9edadff18bc9c801495281cc9de8d6bf2d367cb858b458aa",
+      "catalog/distilled/colour-dictionary/metadata-001/manifest.json": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365",
+      "catalog/distilled/colour-website/metadata-001/manifest.json": "845dc5fc2365dffed4d3737ca3c23181b6e39026966564d7bf99860cfcfa4a6a"
+    },
+    "scripts": {
+      "distill_govuk_colours.py": "39dc58b121a52bb535b896ae5c9241872ddbdafcafc2e4fa698d0a12b0380e89",
+      "distill_govuk_tables.py": "758470c8d615302e3498b0424f474c35ffa4521be4ccb3da49825b96bd423b18",
+      "literal_design_tables.py": "b4d0fb6ae571c36427a3b280384a276690dc32a4a17674de292a8c84a0aa3bc2",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "collect_govuk_guidance_metadata.py": "b8f3aa98f7893c1ab60ae1d8d32d6d686c897242b2a11294786c52cdb06af181",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b"
+    }
+  },
+  "license": "OGL-UK-3.0",
+  "attribution": "GOV.UK Design System team, Government Digital Service; Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "counts": {
+    "source_sets": 2,
+    "source_groups": 22,
+    "source_colour_occurrences": 89,
+    "functional_role_occurrences": 21,
+    "palette_variant_occurrences": 68,
+    "unique_opaque_rgb8_values": 69,
+    "source_notes_fields_present": 7,
+    "source_occurrences_hidden_in_page": 1,
+    "exact_prior_value_reference_links": 20,
+    "rgb_values_matching_prior_indexes": 4
+  },
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "new_download_bytes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "The 89 original relationships are source-specific role/variant occurrences, not independent designs or votes.",
+    "All source names, notes, absent fields and group order remain original. Source instructions are quoted data, not actions.",
+    "Print is retained from the source but explicitly hidden in the original colour-page argument. No rendered caption is invented.",
+    "Original web guidance prefers semantic Sass variables for live services; fixed hexadecimal values describe this revision only.",
+    "No Sass/Nunjucks execution, tint formula generation, contrast/accessibility certification, human preference or universal harmony rule.",
+    "The original content grant does not confer brand/logo/third-party organisation rights; no native assets or organisation palette data are collected.",
+    "Exact RGB aliases retain original role relationships and each prior source licence; no pixel or source-reuse claim follows from an RGB match."
+  ],
+  "outputs": [
+    {
+      "path": "source-colours.jsonl",
+      "bytes": 81440,
+      "sha256": "c8422714f9eb4e3b29c31de9bdb95ad9c6cc5378be521a84c735477255a66abd"
+    },
+    {
+      "path": "source-groups.jsonl",
+      "bytes": 11222,
+      "sha256": "892b8d77c5e3654c0ffd9d2f7f86ed9fc49f7de130f1830e3a611c2791d3edf9"
+    },
+    {
+      "path": "rgb-aliases.jsonl",
+      "bytes": 39543,
+      "sha256": "67ac489223648755f33941fa4710f5c08a3721514a846f4ce1ea5c04eadf2e12"
+    },
+    {
+      "path": "guidance-context.jsonl",
+      "bytes": 3436,
+      "sha256": "34c618424017d0507ecd6d9a1ff9d6ceb7029f412a74bab435f40133e62e1286"
+    },
+    {
+      "path": "OGL-UK-3.0.txt",
+      "bytes": 6220,
+      "sha256": "eb22384c866b63b513254ae3baff6b3bc7d001f559d03e02b6b8b83333a04806"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 356,
+      "sha256": "90607d00be71223e0f169b837976e73fc75723b1e80891bc55944235110c4385"
+    }
+  ]
+}

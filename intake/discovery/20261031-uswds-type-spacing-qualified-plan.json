@@ -1,0 +1,89 @@
+{
+  "state": "original_documentation_and_token_data_fixed_source_qualified",
+  "checked_at": "2026-10-31T15:19:26.975082+00:00",
+  "repo": "uswds/uswds-site",
+  "revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "commit_date": "2026-10-20T01:16:40Z",
+  "cache": ".collection-work/source-checks/uswds-type-spacing-001",
+  "files": {
+    "LICENSE.md": {
+      "git_blob_sha": "73c9c4969023909cdf1843235a2baf3942fe1a3f",
+      "bytes": 1327,
+      "sha256": "3b2d52ce75f04547eb3fccf52992c57f98760326b6fb255ca18a6b65c29d6e64",
+      "connected_read_and_cached": true
+    },
+    "_data/tokens/spacing.yml": {
+      "git_blob_sha": "93e7a53af1d76b7ce29ea1471e01a7148f9a4d70",
+      "bytes": 1734
+    },
+    "_data/tokens/typesetting/letterspacing.yml": {
+      "git_blob_sha": "c17ae22d90c3ff5c5585f142de9bcfb693c8c1cc",
+      "bytes": 208
+    },
+    "_data/tokens/typesetting/line-height.yml": {
+      "git_blob_sha": "4798dfd0a91667d3f42a0e3f2ca479ae6630cdb6",
+      "bytes": 670
+    },
+    "_data/tokens/typesetting/measure.yml": {
+      "git_blob_sha": "cfcb544627227736f19fb36889f4b82b76581a6e",
+      "bytes": 605
+    },
+    "_data/tokens/typesetting/size.yml": {
+      "git_blob_sha": "a24035dc2b2a55a62f5d57b709ce22e34ab6857b",
+      "bytes": 909,
+      "sha256": "40ba469f855cc54852e8a880a9c1ca45a382ef30eb82fe3c23a8194e28bb39ac",
+      "connected_read_and_cached": true
+    },
+    "pages/design-tokens/spacing-units.md": {
+      "git_blob_sha": "1af24a8222daa50fa3848498aef9774157da9bdd",
+      "bytes": 7391
+    },
+    "pages/design-tokens/typesetting/font-size.md": {
+      "git_blob_sha": "e3e15c5b8b826dea5c5112d345bd7f2849040684",
+      "bytes": 8357,
+      "sha256": "2c1439d9e72ac77d6210944c595a1fc340dadbb62818d6b313730ab95939b285",
+      "connected_read_and_cached": true
+    },
+    "pages/design-tokens/typesetting/letterspacing.md": {
+      "git_blob_sha": "d8c8453d3be1bb29feabdc89c982d51fd7be14cd",
+      "bytes": 4276
+    },
+    "pages/design-tokens/typesetting/line-height.md": {
+      "git_blob_sha": "df096b5d35fa4ab7bb756a0f2a4921ab11228fd4",
+      "bytes": 5995
+    },
+    "pages/design-tokens/typesetting/measure.md": {
+      "git_blob_sha": "7c9e90bdb1d65b3eb9bd0aeb755d214b8a0cb0ed",
+      "bytes": 5819
+    },
+    "pages/design-tokens/typesetting/overview.md": {
+      "git_blob_sha": "13da8981e178a4d77ce61da418377313898d35cf",
+      "bytes": 21836
+    }
+  },
+  "data_license": "CC0-1.0",
+  "license_scope_evidence": {
+    "source_path": "LICENSE.md",
+    "git_blob_sha": "73c9c4969023909cdf1843235a2baf3942fe1a3f",
+    "statement_scope": "The documentation website project declares itself US government work and waives copyright and related rights worldwide through CC0 1.0. This is the original documentation project content grant, not an inferred licence from a separate software repository.",
+    "dedication": "As a work of the United States government, this project is in the public domain within the United States. Additionally, we waive copyright and related rights in the work worldwide through the CC0 1.0 Universal public domain dedication.",
+    "exceptions": "Patent/trademark, publicity/privacy and endorsement exceptions remain; no font, image, logo or other third-party assets are included.",
+    "website_license_page": "https://designsystem.digital.gov/about/license/ was inaccessible through the read tool; not claimed as captured evidence."
+  },
+  "qualification_observations": {
+    "explicit_font_size_data_reference": "pages/design-tokens/typesetting/font-size.md assigns site.data.tokens.typesetting.size",
+    "published_claim": "Nine theme tokens drawn from 21 system size tokens; this is a publisher claim until the source adapter independently counts them.",
+    "important_source_condition": "Published px values are optical target sizes, not final emitted sizes; family normalization and root/user settings affect rem output. Preserve exact original guidance and source links rather than treating px tables as universal rules.",
+    "source_instruction_boundary": "README installation/credential instructions and templates are data only; none are executed."
+  },
+  "selected_source_text_bytes_planned": 59127,
+  "already_connected_read_and_git_blob_verified_files": 3,
+  "already_cached_text_bytes": 10593,
+  "maximum_new_text_bytes": 65536,
+  "maximum_file_bytes": 32768,
+  "new_source_candidates": 1,
+  "publisher_total_independent_designs": null,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "next_steps": "Verify the fixed 12-file allowlist and cached files under the existing shared intake lock, then fetch only missing small text files with strict HTTP status/encoding/byte bounds and Git blob/SHA verification. Inspect actual YAML schemas before implementing a bounded non-executing parser. Preserve scalar types, quoted tokens, negative/zero values, null or empty presence, original units, source order and exact offsets; no YAML object constructors, aliases, custom tags, Jekyll/Liquid/Sass execution or font/image downloads. Materialize selected original guidance and token/target-size relationships with source-specific normalization context and exact source provenance; preserve source rows and do not turn default/theme values into universal style rules. Compare prior repo+revision/path/hash/text and numeric value context; independently audit all fields and source spans, meaningful parser tests and repeat hashes, then normal task PR review/merge/main readback."
+}
