@@ -1,0 +1,38 @@
+{
+  "state": "fixed_grouping_validation_test_annotation_paths_qualified_schema_not_yet_read",
+  "checked_at": "2026-10-31",
+  "repo": "google-research-datasets/rico_semantics",
+  "revision": "6e1a71f1490a68cc1f4f3109397adeca7c6b58df",
+  "data_license": "CC-BY-SA-4.0",
+  "source_evidence": "Complete pinned GitHub tree (truncated=false) and previously verified dataset-specific README/LICENSE. This is another task slice of the existing dataset, not a new independent source.",
+  "cache": ".collection-work/source-checks/rico-grouping-eval-001",
+  "reuse_notice_cache": ".collection-work/source-checks/rico-semantics-val-001",
+  "files": {
+    "README.md": [
+      "38d8c64ba7084630b554c3eba4aa6002bfd0d1d7",
+      5471
+    ],
+    "LICENSE": [
+      "e100aff6acc25dad98b144f76c4903419c5e99c1",
+      20139
+    ],
+    "data/grouping/val.json": [
+      "fd318f8250bf7d9923203835445563d54d1c91ee",
+      7612718
+    ],
+    "data/grouping/test.json": [
+      "f26a7b38d6b5022c96ad1ed15c009cb6b634a26a",
+      7616926
+    ]
+  },
+  "maximum_new_text_bytes": 16777216,
+  "scope": "Implement a separate reviewed file allowlist using bounded text response helpers without modifying frozen train/val/test adapters. One shared collector lock, at least 6 GiB free. Keep raw JSON only in ignored cloud cache. Inspect actual grouping schema and authoritative task mapping before interpreting association fields. Preserve exact IDs, original grouping/label fields, empty/null/list values, geometry and official val/test. Prefer traceable contexts linked to existing critique candidates and a compact source-locator index rather than whole raw JSON in Git. Join against existing source split indexes, without inferring screenshot equality, split assignments, human preference, authorship or independent designs.",
+  "deferred_train_path": {
+    "path": "data/grouping/train.json",
+    "git_blob_sha": "b4e142de31913e9bc790d0b626e10fa9288a67d5",
+    "bytes": 62280490,
+    "status": "not_downloaded_or_included_in_the_16_MiB_plan"
+  },
+  "new_source_candidates": 0,
+  "raw_material_counters_advanced": false
+}
