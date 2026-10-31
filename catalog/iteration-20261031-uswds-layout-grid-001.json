@@ -1,0 +1,41 @@
+{
+  "state": "original_layout_grid_conditions_and_static_utility_source_rows_prepared_offline",
+  "checked_at": "2026-10-31T17:01:49.366621+00:00",
+  "manifest": "catalog/distilled/uswds/layout-grid-001/manifest.json",
+  "validation": "catalog/distillation-audits/uswds-layout-grid-001-20261031.json",
+  "counts": {
+    "new_original_prose_knowledge_samples": 17,
+    "selected_source_prose_occurrences": 17,
+    "static_source_utility_tables": 1,
+    "source_utility_rows": 5,
+    "source_table_header_cells": 3,
+    "source_table_body_cells": 15,
+    "literal_topic_hit_records": 18,
+    "source_heading_occurrences": 17
+  },
+  "source_text_bytes_reused": 18335,
+  "new_download_bytes_for_layout_build": 0,
+  "separate_next_work_qualification_source_text_bytes": 4573,
+  "derived_payload_bytes_excluding_manifest": 65387,
+  "unit_tests_passed": {
+    "bounded_static_markup_structure_source_offsets_and_inert_content": 4
+  },
+  "repeat_build": "unchanged_after_source_parent_prior_script_and_output_sha_verification",
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "loop_continues": true,
+  "previous_task_pr_verified": {
+    "number": 92,
+    "merge_sha": "aaa0116206576d241610e3e203107c0b451d34db",
+    "all_18_changed_files_read_back_bytes": 176961,
+    "main_handoff_and_manifest_matched_git_blob_sha": true,
+    "task_attachment_confirmation": "unconfirmed_after_bounded_app_call"
+  },
+  "next_work": {
+    "mode": "offline_responsive_documentation_scope_and_existing_spacing_reference_overlay",
+    "plan": "intake/discovery/20261031-uswds-responsive-scope-plan.json",
+    "scope": "Verify frozen layout and token parents, fixed cache and original CC0 grant offline. Materialize complete original responsive/configuration paragraphs with exact source spans and the page.utilities condition for the final paragraph. Add documentary scope relationships for the nine existing spacing rows in the three explicitly referenced positive groups, retaining original token strings, width lexemes and source-row hashes. Record literal-list membership for mobile-lg/tablet/desktop without claiming actual runtime enabled/disabled status or executing Liquid/Sass/CSS. Old spacing rows and previous knowledge remain frozen; new widths/native assets/votes remain zero. Independently reconstruct every source fragment, guard, literal group/list and target reference; run bounded evidence/context tests, repeat hashes and normal PR/main verification."
+  }
+}

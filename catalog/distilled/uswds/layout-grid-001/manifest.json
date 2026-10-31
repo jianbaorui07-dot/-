@@ -1,0 +1,102 @@
+{
+  "state": "original_layout_grid_conditions_and_static_utility_source_rows_prepared_offline",
+  "source_repo": "uswds/uswds-site",
+  "source_revision": "af13d80f071c3d897bee422f51954d9d7d156474",
+  "sources": {
+    "_utilities/layout-grid.md": {
+      "git_blob_sha": "f435e2025e10aa6902b2c79396459baee39c54ca",
+      "bytes": 18335,
+      "sha256": "7cf0468225c34308f2564db1836aff17b8fe0cac83f983f5ce90b7f68a4e90af"
+    }
+  },
+  "license": "CC0-1.0",
+  "attribution": "U.S. Web Design System documentation project and contributors; no government endorsement is implied.",
+  "plan": "intake/discovery/20261031-uswds-layout-grid-plan.json",
+  "selection": "intake/discovery/20261031-uswds-layout-grid-spans.json",
+  "parent_manifest": "catalog/distilled/uswds/theme-scope-001/manifest.json",
+  "input_fingerprint": {
+    "plan_sha256": "e5d680408bd122f7ddd97b626cb089de78e2002f0b31b2e079fa511745f6e617",
+    "selection_sha256": "f7358ba66bcd8f5eb9047ac2b78baadfecaf4697a49b623a6e7a7be4b31edbe7",
+    "parent_manifest_sha256": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9",
+    "source_sha256": "7cf0468225c34308f2564db1836aff17b8fe0cac83f983f5ce90b7f68a4e90af",
+    "prior_guidance_manifests": {
+      "catalog/distilled/uswds/type-spacing-001/manifest.json": "06b811587444baadb543c225b71a44a339eae831e2968c180983d947af44f863",
+      "catalog/distilled/uswds/colour-metadata-001/manifest.json": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+      "catalog/distilled/uswds/theme-scope-001/manifest.json": "bb00e486eebc1519c7e7cedd6bdacc0ab41828134a4e4fa6cc650289603589d9"
+    },
+    "scripts": {
+      "distill_uswds_layout_grid.py": "33600261173f44b67da8babf7baf5d0411b2ad38117f0cd018c10b07bd572eed",
+      "literal_grid_table.py": "715e8a510fb79aa1080e3637d59f1739d2cefc29dc7908c6bafbe703d4ba0e44",
+      "distill_uswds_theme_scope.py": "81737cc017f35cf8abc95f0b1d717e8830ae587916ac33fd3f7bfff4cc29decb",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "distill_uswds_type_spacing.py": "6b64b6a560538b7b097647be7baf782b2ccb8c78582cad9a1deb604e261d3646",
+      "distill_govuk_tables.py": "758470c8d615302e3498b0424f474c35ffa4521be4ccb3da49825b96bd423b18",
+      "distill_govuk_guidance.py": "7c4d2c42d90c52c35c516fef3721f23f84ec1b11ac9882785e1edf39ee8ebd90",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "prepare_distillation.py": "2711ec9ee6ced200b8c0c02cd8f6c0c341bfe5b5233bbce589a4db20afd0f324"
+    }
+  },
+  "counts": {
+    "new_original_prose_knowledge_samples": 17,
+    "selected_source_prose_occurrences": 17,
+    "static_source_utility_tables": 1,
+    "source_utility_rows": 5,
+    "source_table_header_cells": 3,
+    "source_table_body_cells": 15,
+    "literal_topic_hit_records": 18,
+    "source_heading_occurrences": 17
+  },
+  "new_download_bytes": 0,
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Original responsive/minimum-width, default no-gutter, container padding/maximum-width and customization conditions remain in complete source paragraphs/lists with exact heading context.",
+    "Raw inline markup, nested bullet context, class spellings such as 05, original prose typo, missing caption and data-title/header-label differences are preserved without repair.",
+    "Static utility rows are original documentation examples and accepted-value strings. No numeric/unit coercion, code/HTML/Liquid/Sass execution, actual layout measurement, native asset rights or universal poster rules are inferred."
+  ],
+  "outputs": [
+    {
+      "path": "guidance-knowledge.jsonl",
+      "bytes": 18518,
+      "sha256": "40d036e6329b3fa4d57e49a531e14878de2eced5e635be234937bca2c8f1451f"
+    },
+    {
+      "path": "guidance-occurrences.jsonl",
+      "bytes": 15588,
+      "sha256": "82cc34bcff037ac477303a6fc88adf53199f66915bbc93040e3c96e4704ea498"
+    },
+    {
+      "path": "utility-table-rows.jsonl",
+      "bytes": 12518,
+      "sha256": "090ba5e5401faf4fa65b252ed1a0c764c68c03535bdcd7eb4fded9035c657a78"
+    },
+    {
+      "path": "utility-table-context.jsonl",
+      "bytes": 2761,
+      "sha256": "f5208c1e459fd1ea9a5f0493aa55958b69fa9031db84a4a6922b26452220fbe2"
+    },
+    {
+      "path": "source-context.jsonl",
+      "bytes": 5771,
+      "sha256": "6c8ae4fb6012331c54806068e0f1cce5524cd0643120fb5d42e2245820b41f33"
+    },
+    {
+      "path": "topic-index.jsonl",
+      "bytes": 8623,
+      "sha256": "b8603613a996ea3ed9edd47e1e699bf21b278274c7e1362a73f8312d66e9473e"
+    },
+    {
+      "path": "SOURCE_LICENSE.md",
+      "bytes": 1327,
+      "sha256": "3b2d52ce75f04547eb3fccf52992c57f98760326b6fb255ca18a6b65c29d6e64"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "bytes": 281,
+      "sha256": "20870ea172b25178d6131dafc3824f89ac11259b81fad64276714dd5b77ffd0f"
+    }
+  ]
+}
