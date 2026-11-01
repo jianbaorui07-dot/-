@@ -1,0 +1,56 @@
+{
+  "state": "same_revision_original_metadata_notices_and_literal_caption_targets_independently_verified_for_ordered_same_review_batch",
+  "source_only_manifest": "catalog/distilled/font-knowledge/source-only-batch-096/manifest.json",
+  "source_only_manifest_sha256": "37bc8aa8ce8701a901298f4f53134584dffbfda4bbe194636757fa4c9d5195c7",
+  "independent_validation": "catalog/distillation-audits/source-font-metadata-096-validation-20261101.json",
+  "independent_validation_sha256": "e71bd7288ebb8f0ded9ca735a06be925817d84f08ffc0c6c5734cadae617a658",
+  "review_state_before_current_PR": "new_source_only_metadata_independently_validated_for_same_current_PR",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "source_receipts": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/wavefont/METADATA.pb",
+      "git_blob_sha": "d7c3724308cbbd0cffcb27b0ce41c98b7ff6539d",
+      "bytes": 1664,
+      "sha256": "e4c1dc93b12c7d05a11a86361d910787d1b2db46a899a855546157332d230b73"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/wavefont/OFL.txt",
+      "git_blob_sha": "bc64d51ec4eac206aabbc92ccf100c735322a329",
+      "bytes": 4381,
+      "sha256": "739f76be0415d6176ad32a2ce489350c8e8ccc6862728d9dfacddb9b26054ccd"
+    }
+  ],
+  "source_content_grains": {
+    "source_paths": 2,
+    "source_text_bytes": 6045,
+    "source_only_profiles": 1,
+    "declared_variants": 1,
+    "literal_metadata_field_occurrences": 44,
+    "original_message_blocks": 10,
+    "new_design_source_links": 0
+  },
+  "scope": "Complete exact metadata scalars/messages and same-directory OFL notices, no native fonts/defaults/metrics/coverage/individual author counts inferred. Preserve source copyright, designer composite fields and differing educational-versus-family axis ranges without repair. Current-review predecessor is independently validated, not prior-main acceptance.",
+  "producer_reused_without_fingerprint_changes": true,
+  "source_only_repeat_state": "unchanged",
+  "resume_new_download_bytes": 0,
+  "native_fonts_downloaded": 0,
+  "formal_font_profiles_promoted": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "independent_validation_extensions": {
+    "entrypoint": "scripts/validate_source_font_metadata_sample_text.py",
+    "entrypoint_sha256": "2a8fd047e9b2d4da00e90f74e7be712309ec7afb756df237105d7ac383f325aa",
+    "closed_literal_helper": "scripts/google_fonts_family_sample_text.py",
+    "closed_literal_helper_sha256": "9b81d8a471847eeb416ef69cf3432e2949402cdc3c2725f2efe05be1db510377",
+    "sample_text_original_ordered_string_fields": 7,
+    "explicit_registry_default_override_message_occurrences": 2,
+    "root_classification_occurrences": 2,
+    "source_minisite_scripts_URL_sample_text_or_configuration_executed": false,
+    "old_parser_auditor_and_producer_changed": false
+  }
+}
