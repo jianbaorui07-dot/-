@@ -1,0 +1,69 @@
+{
+  "state": "six_fixed_small_family_metadata_and_OFL_notices_verified_with_literal_language_comments_boolean_presence_and_two_categories",
+  "checked_at": "2026-11-01T03:43:30.752876+00:00",
+  "source_repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "sources": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/playfair/METADATA.pb",
+      "git_blob_sha": "124e9de56f32143732a6d87ed303ccceb1e18636",
+      "bytes": 1608,
+      "sha256": "13aa0b9ab0bc2024c44dfefcf7295ebd3e2b5cfd74d94adadef389e64f4a4a90"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/playfair/OFL.txt",
+      "git_blob_sha": "c25278fe2e74792026a3faa3b5021e3b3582ae35",
+      "bytes": 4482,
+      "sha256": "7d16bbb17375beefaa4d1d25c41f860cb161c9e614b44af790983a9fd7102627"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/intertight/METADATA.pb",
+      "git_blob_sha": "0943563da6a852690138f9514b2646613b16e8bf",
+      "bytes": 1393,
+      "sha256": "d1d082a8847a913ee761a380c845808a366a872eeae97ff54bdd0404341e0de9"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/intertight/OFL.txt",
+      "git_blob_sha": "18d0da5dfcf4b1703293ed87f8e3efcf34aa643f",
+      "bytes": 4383,
+      "sha256": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/notoserif/METADATA.pb",
+      "git_blob_sha": "5e878ae462bf8dca275c79b27ed821bef65f32a4",
+      "bytes": 29397,
+      "sha256": "659cf6a2475eabfa3e3bbb92e3ed15c604e6fb035b3b1057d469cc88e67357bb"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/notoserif/OFL.txt",
+      "git_blob_sha": "6843f31878c9945e1e71e1baa275546b4eefead8",
+      "bytes": 4396,
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+    }
+  ],
+  "data_scope": "Six exact family METADATA.pb/OFL.txt small texts, 45,659 bytes, no native font files. Playfair/Inter Tight four texts were retained after the frozen collector stopped at the 29,397-byte Noto Serif metadata member before fetching it; a separately reviewed exact-two-path/blob/size reader finished only Noto metadata and adjacent notice, 33,793 bytes, with a 32 KiB per-file/64 KiB six-file total ceiling, original Git blob/SHA verification and the same nonblocking pipeline lock/disk reserve. Existing collector and caches were not overwritten.",
+  "bounded_completion_collector": "scripts/collect_reviewed_noto_serif_metadata.py",
+  "bounded_completion_collector_sha256": "f4ca2e7f02a3a1ec6a5061aa7efa941ca38ca5bd72f484bace621d792a7a3eb1",
+  "license_scope": "All three metadata files declare OFL and each adjacent family-specific complete notice is headed SIL Open Font License 1.1. Complete bodies and original prefixes are read; guide CC-BY-SA/code/model licenses are not substituted, no native availability or rights promotion is inferred. All source URLs/maps/archive/config/comment strings stay inert. Playfair normal metadata uses clauseggers/Playfair while italic metadata/adjacent notice/source use googlefonts/Playfair; both original copyright occurrences remain separate claims. Inter Tight copyright/notice rsms/inter-tight differs from source.repository_url rsms/inter-gf-tight; scope/identity/repository equivalence is not inferred.",
+  "source_shape_and_grain": [
+    "Three metadata-only profiles/six declared variants/six axes, 914 scalar occurrences/26 message blocks, eleven inert source-file maps/three config paths/one Noto archive URL, no registry overrides and 93 Playfair notice CRLF sequences.",
+    "Noto Serif has 775 ordered repeated languages string declarations, 774 literal inline comments and one explicit is_noto: true boolean. The ak_Latn language occurrence has no comment; original absence must remain absent, not filled from a registry or adjacent label. Existing strict parser rejects unreviewed fields/comments/boolean syntax; add a separate closed source-preserving adapter, do not strip comments or serialize true as a string/number.",
+    "Playfair original categories DISPLAY/SERIF are repeated in that order, separate from stroke SERIF/classifications DISPLAY; Inter Tight category SANS_SERIF/stroke SANS_SERIF/classifications DISPLAY stays separate. Noto language labels, is_noto flag and subsets are publisher metadata claims, not certified glyph coverage, real votes or additional fonts/designs/sources.",
+    "Three exact old mentions yield three existing context-index deltas; original Noto Serif is one unheld caption. Seven earlier resolution manifests/30 edges/27 indexes and historical original knowledge/profile records remain immutable."
+  ],
+  "native_fonts_downloaded": 0,
+  "new_independent_source_candidates": 0,
+  "formal_profiles_and_raw_counters_unchanged": true
+}
