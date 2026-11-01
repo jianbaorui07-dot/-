@@ -1,0 +1,105 @@
+{
+  "state": "novel_grounded_context_references_with_cumulative_exact_role_endpoint_state_prepared",
+  "source_repo": "cooperhewitt/collection",
+  "source_revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "license": "CC0-1.0",
+  "plan": "intake/discovery/20261101-cooperhewitt-reference-contexts-004-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "6f9cb491d94067fefc8624c2f354cf40913fa7bdc15a01ccc11d2c746460e78e",
+    "metadata_parent_manifests": {
+      "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+      "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+      "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+      "catalog/distilled/cooperhewitt/poster-metadata-004/manifest.json": "9efb330414556e7e3f7f4f16854fa40459981e170b7b5796410fd7b30b642bea",
+      "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c",
+      "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json": "266aeda66bd769a8a9e10017acbb918e0be975241f5e0c7317d063f777bb6234"
+    },
+    "reference_parent_manifests": {
+      "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json": "8731f84592fc6a85687f8cb8a4910da4529763df48e89991fcb9440d31e32a49",
+      "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json": "2637e3eb75bfa92156d0cf1995a691a48194774abaeb0eea3908b7d3ae034e3f",
+      "catalog/distilled/cooperhewitt/reference-contexts-003/manifest.json": "6f1c6fee10648e4ae0346732f050aa824eba737e26d0ecedb8a3025eb2043e93"
+    },
+    "scripts": {
+      "build_cooperhewitt_reference_endpoint_increment.py": "2f8d5715895241d605944060e234d52b9267cc2c640bf59c42dc4c0df8623042",
+      "cooperhewitt_reference_endpoint_union.py": "41f1f6b85e080f0543f1d9c5ca1c102efe3f4ddcd2b71524b5d3e94a8362c14b",
+      "cooperhewitt_context_increment.py": "5a1868294af60ce80551b5714ccbca4a17983f58b32b8d4292a6107eedb6f1ba",
+      "cooperhewitt_reference_rules.py": "02d6f367ddfb66b24ebcf2106bb5de8410226b0a7ed602172d086bde759e61df",
+      "distill_cooperhewitt_increment.py": "56859ce52d4e89d798a66a660f0df4247bedb81b3d98a831f13185b37aec19a1",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766"
+    },
+    "effective_prior_endpoint_state_sha256": "fe0d0e984b4f356db018011ba533cad8d555fb61726acca6c111559c73f0d870"
+  },
+  "counts": {
+    "new_reference_only_object_contexts": 2,
+    "new_original_participant_role_contexts": 5,
+    "new_object_knowledge_binding_refs": 4,
+    "new_contexts_without_original_object_knowledge_target": 0,
+    "new_object_field_hold_refs": 0,
+    "new_profile_knowledge_binding_refs": 2,
+    "new_profile_field_hold_refs": 0,
+    "role_index_reference_deltas": 3,
+    "prior_context_endpoint_overlays": 1,
+    "new_literal_accession_mentions": 0,
+    "additional_literal_reference_deltas": 0,
+    "old_object_contexts_frozen": 37,
+    "old_role_contexts_frozen": 121
+  },
+  "effective_endpoint_view_sha256": "01db9c3c3ea15b1d7dd018f2952751af02a722bda68900086c648fec87a77f3c",
+  "cumulative_view_counts": {
+    "object_contexts": 39,
+    "role_contexts": 126,
+    "accepted_context_endpoint_overlays_consumed": 1,
+    "newly_emitted_context_endpoint_overlays": 1,
+    "old_original_context_rows_rewritten": 0
+  },
+  "new_unique_original_knowledge_samples": 0,
+  "new_source_candidates": 0,
+  "new_source_download_bytes": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Only the selected novel source object training contexts and exact original participant-role contexts are reference-only additions; no original text, source fact or raw image is copied or counted again.",
+    "All old accepted view increments and all metadata ancestors remain immutable. Role-index deltas point to every matching older index and index-delta record rather than pretending an increment is the entire collection.",
+    "Six long publication-inscription fields and the quoted Weingart biography remain held. Other original museum descriptions and the Marian Bantjes biography are source-attributed metadata knowledge, not independently measured font or design truth.",
+    "Literal complete accession mentions use exact source spans/all targets. Names, titles and image URI variants never prove independent authorship, designs, pixel equivalence or image-license/training readiness.",
+    "Original context rows and historical nulls stay unchanged. Exact source-backed role endpoint overlays accumulate in separate effective state and are consumed once; replacement, duplicate overlay, unqualified new person-endpoint or nonempty literal-accession-overlay grammars fail closed. The effective view is verified again without re-emitting existing endpoint state.",
+    "No raw queue cursor, archive counts, Release upload, font/image download, source instructions or model-weight training is advanced."
+  ],
+  "outputs": [
+    {
+      "path": "object-training-contexts.jsonl",
+      "bytes": 7261,
+      "sha256": "0f0edd5754c8d94c5770b46a21330ae50c06ae04df0e0cb770c55870fa38a1a9"
+    },
+    {
+      "path": "role-contexts.jsonl",
+      "bytes": 11912,
+      "sha256": "95c2362b4fa257d0db1e1e02ef680d76bcf95de9b104633961d880427bc6e791"
+    },
+    {
+      "path": "role-index-deltas.jsonl",
+      "bytes": 3713,
+      "sha256": "50fb9881c7111cbd4a6ed1f5de15507f72d1773cb009bc030c231437b384d4eb"
+    },
+    {
+      "path": "prior-context-endpoint-deltas.jsonl",
+      "bytes": 1365,
+      "sha256": "53fa4ee79329d5ae050a94afd357d051396bfa759611cdded8c1e04ecb29e1b1"
+    },
+    {
+      "path": "literal-accession-references.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "literal-accession-deltas.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

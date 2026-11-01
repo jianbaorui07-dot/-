@@ -1,0 +1,126 @@
+{
+  "state": "fixed_hofmann_phototypography_posters_and_original_museum_profiles_qualified_with_one_whole_field_transcription_hold",
+  "checked_at": "2026-11-01T19:58:49.402881+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "license_scope": "Fixed original museum metadata only, images/artwork/font bytes and their independent rights excluded. Two separate museum descriptions, two original museum biographies and three short name/credit-only inscription fields are separately eligible source-text samples. The full third description with its long verbatim theater-program transcription remains a provenance-only whole-field hold; no partial extraction or instruction execution. Source present-tense biography and spelling/date claims remain historical original values.",
+  "cache": ".collection-work/source-checks/cooperhewitt-qualification-007",
+  "files": {
+    "objects/186/733/17/18673317.json": {
+      "git_blob_sha": "4f2570410bc049c01b6b80ff682423ddef3bdd62",
+      "bytes": 3566,
+      "sha256": "f99398101de6b50f1e6c43bd84513cbb0e7a6534974c64de553d65cf0ed92e21"
+    },
+    "objects/186/733/13/18673313.json": {
+      "git_blob_sha": "09714eb809a739d897e886cce7a08b934d28ba56",
+      "bytes": 2932,
+      "sha256": "6a7f1253b9f474d72e753acfe08907241f122e08f5059483bfd733bf3cbf40fb"
+    },
+    "objects/186/733/03/18673303.json": {
+      "git_blob_sha": "ba2201ffa936d4d64bfa2bfa900226446bf2f8ca",
+      "bytes": 2982,
+      "sha256": "c9a0414ca0c3d8c32b25cdff696b806e6a32012a9e37a283bd205038c32bcf2e"
+    },
+    "people/180/533/03/18053303.json": {
+      "git_blob_sha": "4b24f99dc3ed61048672298e6fd6baed0c31ed88",
+      "bytes": 1770,
+      "sha256": "5628b9f4f675e4f7835205d5644861d2b8bbadd8e535d95addf443a4f28f2516"
+    },
+    "people/180/533/21/18053321.json": {
+      "git_blob_sha": "6d43098861612223de5419d8a78f5794b156bfef",
+      "bytes": 544,
+      "sha256": "a6168934c8b51bafa8e79bcaf942eadd327490a3f26397d8838bc3370455c6ec"
+    }
+  },
+  "parent_manifest": "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json",
+  "parent_manifest_sha256": "266aeda66bd769a8a9e10017acbb918e0be975241f5e0c7317d063f777bb6234",
+  "parent_plan": "intake/discovery/20261101-cooperhewitt-poster-metadata-006-plan.json",
+  "metadata_grant_source_cache": ".collection-work/source-checks/cooperhewitt-qualification-001",
+  "metadata_grant_source_git_blob_sha": "2d04f5aaf9cada9f1f0aab83d598262766b29aa9",
+  "maximum_new_download_bytes": 0,
+  "connected_fixed_source_document_bytes_captured_once": 11794,
+  "selected_object_ids": [
+    "18673317",
+    "18673313",
+    "18673303"
+  ],
+  "selected_person_ids": [
+    "18053303",
+    "18053321"
+  ],
+  "selected_new_role_ids": [],
+  "reuse_parent_entity_refs": [
+    {
+      "entity_id": "cooperhewitt-source-entity-2803a48e607517ef42f4cbe1",
+      "source_entity_kind": "people",
+      "source_id_original": "18049807",
+      "record_sha256": "f73495cb8c32c12d16c24aec4dbc9576d42cb050331dd6c3bea4f66f6f78335a"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-bc9e3f2fb23fae5d521c4b09",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236631",
+      "record_sha256": "4c9cbacea4db0f979ad739e7b96d3db431a835583c0c80d92a88b9465a20dca3"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-742dd47f41ed2c926c6098a3",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236655",
+      "record_sha256": "eec0493f76bd4c923cc6d9dae406965e72b8ecb74e8885242c6abb557d5b4d6d"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-6d553a418ef3fe4022f29688",
+      "source_entity_kind": "roles",
+      "source_id_original": "35351535",
+      "record_sha256": "0c002643bd5ced0584a41a10f09cdafeb47b52af42cae906dcc630e6e2c43e56"
+    }
+  ],
+  "source_field_holds": [
+    {
+      "source_path": "objects/186/733/17/18673317.json",
+      "json_pointer": "/description",
+      "decoded_value_sha256": "d328a913e310285c20f4c171b0f1a041ed6ce0b55c281b913f79a9bacba0aa65",
+      "minimal_origin_evidence": "the text reads:",
+      "source_text_or_original_field_rewritten": false,
+      "reason": "The full description embeds a substantial verbatim German theater-season program announcement explicitly introduced by the text reads. The metadata CC0 waiver is not independent proof of underlying passage rights in that poster transcription. Keep the entire original field as a value hash and exact JSON interval in the ignored fixed source cache, do not copy this full field into training knowledge or extract its surrounding sentences as independently qualified prose. Other separate museum descriptions, biography fields and short named credit-only inscriptions remain separately scoped metadata."
+    }
+  ],
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "preflight_not_yet_materialized": {
+    "new_publisher_poster_metadata_records": 3,
+    "new_person_profiles": 2,
+    "eligible_original_source_text_occurrences": 7,
+    "eligible_source_field_occurrences_by_original_field": {
+      "inscribed": 3,
+      "description": 2,
+      "biography": 2
+    },
+    "novel_exact_decoded_text_hashes_against_six_prior_batches": 7,
+    "provenance_only_whole_field_transcription_holds": 1,
+    "new_metadata_source_members": 5,
+    "new_metadata_source_bytes": 11794,
+    "new_native_files_or_actual_human_votes": 0
+  },
+  "selection_evidence": {
+    "connected_repository_code_query": "Hofmann",
+    "search_default_branch_results_seen_at_fixed_revision": "4272b8fa73697845507ff40cafeb19310218c896",
+    "limited_topn_results": 8,
+    "selected_exact_source_paths": [
+      "objects/186/733/17/18673317.json",
+      "objects/186/733/13/18673313.json",
+      "objects/186/733/03/18673303.json"
+    ],
+    "all_selected_source_paths_and_IDs_absent_from_the_six_frozen_prior_metadata_batches": true,
+    "person_count_objects_original": "11",
+    "person_counter_is_not_observed_object_or_independent_design_count": true,
+    "new_source_files_verified_by_exact_Gitblob_size_and_SHA256": true
+  },
+  "execution_anchor_context_manifest": "catalog/distilled/cooperhewitt/reference-contexts-004/manifest.json",
+  "execution_anchor_context_manifest_sha256": "d9b4afb8b20f1c78fb46fbf2cfb610dcbfa6f9439a37578ee06c865e0c86d40e",
+  "next_steps": "Immediately after the current endpoint-context004 normal expected-head merge and connected main readback, re-read latest handoff/latest iteration and this exact plan. Reuse unchanged scripts/distill_cooperhewitt_increment.py offline; full independent original JSON/field/null/span/role/typed-ID/source-delta/text and RGB dedup/license/all ancestor/script/source/output audit and SHA-only unchanged repeat. Keep the one exact whole description hold; eligible categories are2 museum descriptions/2 biographies/3 short named credit transcriptions, not7 aesthetic essays or preference votes. Retain varied source spelling, typography/transcription dates, historical present-tense biography and each original Designer/Photographer/Donor participant occurrence; the Merkle credit in one short inscription is not a newly inferred participant or profile. Do not infer photos available, font/image rights or independent design identity. The source-person11-object count, observed search candidates, three selected publisher metadata IDs and native archives remain separate. Then prepare the next bounded cumulative context/reference-view plan against all seven metadata ancestors/four accepted views, preserving and consuming the old Vendor endpoint overlay exactly once; keep qualified reducer grammar boundaries. Normal task PR/main and immediately next useful licensed bounded source/annotation work, no Release retry, old raw queue recreation or overall task completion."
+}
