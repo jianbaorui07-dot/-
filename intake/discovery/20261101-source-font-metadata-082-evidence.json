@@ -1,0 +1,67 @@
+{
+  "state": "three_fixed_family_metadata_and_adjacent_OFL11_notices_verified_with_valid_textproto_escaped_apostrophes_and_original_order",
+  "checked_at": "2026-11-01T02:56:19.071012+00:00",
+  "source_repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "sources": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/carroisgothicsc/METADATA.pb",
+      "git_blob_sha": "c3dc2b3e53d37d7ee514f392ae9530fabc059d48",
+      "bytes": 574,
+      "sha256": "9b6ef25bf06ba130c7962673c29036ab3480022542ac1203285ba28bbeb3b23d"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/carroisgothicsc/OFL.txt",
+      "git_blob_sha": "6f8dad06dda94e0fa316fa534e4be0eaf1d554af",
+      "bytes": 4470,
+      "sha256": "afc1b710d644c1262e1765d2401abcf93a545a4cb051955e2243fbabb8164e25"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/cormorantsc/METADATA.pb",
+      "git_blob_sha": "7b9d9d6d937c7cf830e376609789d86b4704f234",
+      "bytes": 2389,
+      "sha256": "fe17f487579dbdf3873fe604713c03b579abce4f624c756cd73d237970519fe7"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/cormorantsc/OFL.txt",
+      "git_blob_sha": "507d70f4565352dbfcf2dfc9b42eb092b57c0be8",
+      "bytes": 4387,
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/patrickhandsc/METADATA.pb",
+      "git_blob_sha": "a9da938cef3de20623b08f2fefdfa3dea6355adf",
+      "bytes": 661,
+      "sha256": "136ca764da067f1a81fb1e14d401555b51d3848ae2115eec8c2daa6bff4e4b4d"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/patrickhandsc/OFL.txt",
+      "git_blob_sha": "a5418282fe86a9fae35f4dceabde10991fcf91db",
+      "bytes": 4372,
+      "sha256": "b554a7f57d54db7857d4d9b8dc56ebd347dc4f857fb4f1ce1a25c332dfbf484c"
+    }
+  ],
+  "data_scope": "Six exact family METADATA.pb/OFL.txt small texts, 16,853 bytes, no font binaries. Full metadata and complete adjacent copyright prefixes/OFL 1.1 grant bodies read and fixed Git blob/size/SHA-256 verified without changing original bytes.",
+  "license_scope": "Each family has its own adjacent OFL 1.1 notice; guide CC-BY-SA and code/model licenses are not substituted. Carrois original variant copyright valid textproto C-escaped apostrophes around Carrois decode to the literal single-quoted Reserved Font Name in its full adjacent notice prefix. Raw backslash-apostrophe source lexeme and decoded notice text must both remain exact; no font-family alias, modification-name waiver or native permission is inferred.",
+  "source_grammar_extension_needed": [
+    "Carrois copyright uses valid textproto escaped single quotes which the accepted JSON-string-only literal field parser deliberately rejects. Add a separate bounded official-protobuf-CUnescape source adapter and full raw lexeme/Unicode/UTF8 spans without editing old accepted parsers or sanitizing source bytes.",
+    "Carrois source block precedes its fonts block with an original blank line; preserve raw message/field order separately from protobuf descriptor field presence.",
+    "Cormorant metadata five variant strings say Copyright 2015 The Cormorant..., notice prefix says Copyright 2015 the Cormorant...; retain complete original case variants without repair or current identity/rights inference.",
+    "Patrick category HANDWRITING/stroke SANS_SERIF/classifications HANDWRITING are three separate original publisher fields, not measured glyph/visual properties. Six inert upstream file maps/one config YAML field and source emails/URLs are not followed."
+  ],
+  "native_fonts_downloaded": 0,
+  "new_independent_source_candidates": 0,
+  "formal_profiles_and_raw_counters_unchanged": true
+}
