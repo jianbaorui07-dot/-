@@ -1,0 +1,67 @@
+{
+  "state": "three_fixed_family_metadata_and_adjacent_OFL11_notices_verified_with_inline_reserved_names_and_original_classification_fields",
+  "checked_at": "2026-11-01T02:43:06.019473+00:00",
+  "source_repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "sources": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/lobster/METADATA.pb",
+      "git_blob_sha": "d469fc8ee5bc324f9eb34a724fb882b023d224d3",
+      "bytes": 708,
+      "sha256": "f4ec557428a890a5256da9da2aa484a18ac861b36096f09be123eaf6cf0af99e"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/lobster/OFL.txt",
+      "git_blob_sha": "a41143009ff2e05dac1d371d26738bc1c2d7f07c",
+      "bytes": 4430,
+      "sha256": "88aece7d90f2bb7049719f11619a560af22af3451af141f12aa4f46bb157a99b"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/spectral/METADATA.pb",
+      "git_blob_sha": "7679fd368d9fef3557f8ad7386746049ccb8e8cd",
+      "bytes": 5914,
+      "sha256": "e5801c5af1e0cad014ffd493e5f6e3d526db3e34f6ed3d20d840092068d5ad4f"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/spectral/OFL.txt",
+      "git_blob_sha": "163d3a50c1666a69aac8b9f78dfc7142fb319a27",
+      "bytes": 4392,
+      "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/lexend/METADATA.pb",
+      "git_blob_sha": "c5b477547344d0145e4641e849b4d466934e7baf",
+      "bytes": 949,
+      "sha256": "b49d2fc75e302d8961616bb2005309a8bd76c32787f0769fcb910a8b0f10fcb0"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/lexend/OFL.txt",
+      "git_blob_sha": "b1477aae6210797999bd5ad9c13bcae5fc98788b",
+      "bytes": 4436,
+      "sha256": "5da8505887d0fa7fe963445fd58852707fda34adfeb65af25c99d152bab285bd"
+    }
+  ],
+  "data_scope": "Six exact family METADATA.pb/OFL.txt small texts, 20,829 bytes, no font binaries. Full original metadata read and Git blob/size/SHA-256 checked. Complete adjacent copyright prefixes and OFL 1.1 grant body tokens verified without modifying stored bytes.",
+  "license_scope": "Family-specific OFL 1.1 notices are independent of guide CC-BY-SA. Lobster has an inline Reserved Font Name \"Lobster\" statement in both metadata and notice. Lexend notice states 2018 with Reserved Font Name \u201cRevReading Lexend\u201d, while its variant metadata states 2019 with no corresponding RFN phrase. Preserve all strings and name restrictions separately; no source correction, waiver/rights transfer, native permission or Lexend/RevReading alias is inferred.",
+  "original_source_schema_extension_needed": [
+    "Explicitly allow quoted top-level stroke/classifications/primary_script fields, preserve two Lobster and two Spectral original field occurrences, rather than editing accepted earlier parser modules.",
+    "Support complete single-line copyright prefixes with an inline original reserved-name statement; the existing earlier separate-line-only RFN parser deliberately rejects these two new prefixes.",
+    "Preserve Spectral category SERIF/primary_script Latn/stroke SERIF and all declared cyrillic/latin subsets as different publisher fields, not proven glyph coverage; Lobster category DISPLAY/stroke SANS_SERIF/classifications DISPLAY remain distinct fields.",
+    "Seventeen inert upstream source file maps include Spectral lowercase source/destination ofl.txt while the selected google/fonts adjacent notice is OFL.txt; do not change case or infer file equivalence/absence. Two config YAML paths and one minisite URL remain inert source data."
+  ],
+  "native_fonts_downloaded": 0,
+  "new_independent_source_candidates": 0,
+  "formal_profiles_and_raw_counters_unchanged": true
+}
