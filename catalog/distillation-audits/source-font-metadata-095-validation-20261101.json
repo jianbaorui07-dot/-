@@ -1,0 +1,4150 @@
+{
+  "state": "independent_source_only_profile_literal_metadata_notice_provenance_and_empty_design_link_scope_verified",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-095/manifest.json",
+  "manifest_sha256": "1f656d2c9b028eebac12bb6807876704923c956f4832fd74d188761d8534db64",
+  "source_paths": 6,
+  "source_text_bytes": 17356,
+  "source_only_profiles": 3,
+  "declared_variants": 4,
+  "literal_metadata_field_occurrences": 136,
+  "original_message_blocks": 30,
+  "frozen_prior_source_only_manifests": 94,
+  "frozen_prior_source_only_profiles": 265,
+  "new_design_source_links": 0,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "metadata_original_source_contexts": [
+    {
+      "metadata_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/tiny5/METADATA.pb",
+        "git_blob_sha": "fd6f129b129d1ee61608fa21b090a737baa9fba0",
+        "bytes": 1797,
+        "sha256": "b58a562bf64de0dab8cc9d55ecd48cc8b6471eea1f996cf0d8f894e3eb1d4ae6"
+      },
+      "family_notice_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/tiny5/OFL.txt",
+        "git_blob_sha": "4e073c9a2b3f82812331ddd0dfcc5f2a07c27df7",
+        "bytes": 4389,
+        "sha256": "690fda321d0ebce403249c8d61dadddcee09dc8813424cc5a8f982efcff9a9a3"
+      },
+      "literal_scalar_fields_original": [
+        {
+          "source_scope_original": [],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5",
+          "source_lexeme_original": "\"Tiny5\"",
+          "source_value_span": {
+            "unicode_start": 6,
+            "unicode_end": 13,
+            "utf8_byte_start": 6,
+            "utf8_byte_end": 13,
+            "exact_source_sha256": "bdc243a4a324aa85098abb597e3735e1796ca561f966b066902b9c79ddb6886c"
+          },
+          "source_field_span": {
+            "unicode_start": 0,
+            "unicode_end": 13,
+            "utf8_byte_start": 0,
+            "utf8_byte_end": 13,
+            "exact_source_sha256": "fac0d76cac7061cd574f0c9c6ffd4df949e86070366703630188fa1ff6c45823"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "designer",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Stefan Schmidt",
+          "source_lexeme_original": "\"Stefan Schmidt\"",
+          "source_value_span": {
+            "unicode_start": 24,
+            "unicode_end": 40,
+            "utf8_byte_start": 24,
+            "utf8_byte_end": 40,
+            "exact_source_sha256": "a350977880865588128705185d9bb50971216c7920a42311ea28572bd4f0c92d"
+          },
+          "source_field_span": {
+            "unicode_start": 14,
+            "unicode_end": 40,
+            "utf8_byte_start": 14,
+            "utf8_byte_end": 40,
+            "exact_source_sha256": "06f555716f1b200057996e30161a65025282ccc1288146d2d7d013853314b22d"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "license",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL",
+          "source_lexeme_original": "\"OFL\"",
+          "source_value_span": {
+            "unicode_start": 50,
+            "unicode_end": 55,
+            "utf8_byte_start": 50,
+            "utf8_byte_end": 55,
+            "exact_source_sha256": "4e1a713e6ac9fb2c3c7dea103b5a07103a8f426667f981c15c454e5c2f2cbb36"
+          },
+          "source_field_span": {
+            "unicode_start": 41,
+            "unicode_end": 55,
+            "utf8_byte_start": 41,
+            "utf8_byte_end": 55,
+            "exact_source_sha256": "d94436f58046425c73f8fb8655f1628dbdafa77a9a662d16bdf13bafa03c3c33"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "category",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DISPLAY",
+          "source_lexeme_original": "\"DISPLAY\"",
+          "source_value_span": {
+            "unicode_start": 66,
+            "unicode_end": 75,
+            "utf8_byte_start": 66,
+            "utf8_byte_end": 75,
+            "exact_source_sha256": "1e0ba1cf300aa6ef0611643f324187245fc1d6afabb8c7f6ecf34831d5006884"
+          },
+          "source_field_span": {
+            "unicode_start": 56,
+            "unicode_end": 75,
+            "utf8_byte_start": 56,
+            "utf8_byte_end": 75,
+            "exact_source_sha256": "2c9b394341dc17b6c7ab4fe819b90051df65eaae0bb16c30f2e4e90130abf8c6"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "date_added",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2024-04-19",
+          "source_lexeme_original": "\"2024-04-19\"",
+          "source_value_span": {
+            "unicode_start": 88,
+            "unicode_end": 100,
+            "utf8_byte_start": 88,
+            "utf8_byte_end": 100,
+            "exact_source_sha256": "7ebcaa45124fee160041d246f236b420d48105d1f3cfb3ce5161dd905f9c2749"
+          },
+          "source_field_span": {
+            "unicode_start": 76,
+            "unicode_end": 100,
+            "utf8_byte_start": 76,
+            "utf8_byte_end": 100,
+            "exact_source_sha256": "ed4e9c2983414feeb0ca46cb4d497554c81a9bb74ef8eca69dce01995a842283"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5",
+          "source_lexeme_original": "\"Tiny5\"",
+          "source_value_span": {
+            "unicode_start": 117,
+            "unicode_end": 124,
+            "utf8_byte_start": 117,
+            "utf8_byte_end": 124,
+            "exact_source_sha256": "bdc243a4a324aa85098abb597e3735e1796ca561f966b066902b9c79ddb6886c"
+          },
+          "source_field_span": {
+            "unicode_start": 109,
+            "unicode_end": 124,
+            "utf8_byte_start": 109,
+            "utf8_byte_end": 124,
+            "exact_source_sha256": "4ebdbf1939bd4a74dc68437fe20cf0b750a8b605d7fd4156740fcf54967eaf6d"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 134,
+            "unicode_end": 142,
+            "utf8_byte_start": 134,
+            "utf8_byte_end": 142,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 125,
+            "unicode_end": 142,
+            "utf8_byte_start": 125,
+            "utf8_byte_end": 142,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 153,
+            "unicode_end": 156,
+            "utf8_byte_start": 153,
+            "utf8_byte_end": 156,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 143,
+            "unicode_end": 156,
+            "utf8_byte_start": 143,
+            "utf8_byte_end": 156,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5[BLED,JITT,ROND,wdth,wght].ttf",
+          "source_lexeme_original": "\"Tiny5[BLED,JITT,ROND,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 169,
+            "unicode_end": 206,
+            "utf8_byte_start": 169,
+            "utf8_byte_end": 206,
+            "exact_source_sha256": "284ba2521772d5ea3e3ed1bbb228ca9cab167c8dae444d744f544ff051674fc3"
+          },
+          "source_field_span": {
+            "unicode_start": 157,
+            "unicode_end": 206,
+            "utf8_byte_start": 157,
+            "utf8_byte_end": 206,
+            "exact_source_sha256": "c56e0c35dbc97916c61a24a4889464809765f22954d2999f3556c871198018be"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5-Regular",
+          "source_lexeme_original": "\"Tiny5-Regular\"",
+          "source_value_span": {
+            "unicode_start": 227,
+            "unicode_end": 242,
+            "utf8_byte_start": 227,
+            "utf8_byte_end": 242,
+            "exact_source_sha256": "4acdaa6ac930903f9fd317a4eb938fa7ceab6edaac92f7bc80627d47c893af2e"
+          },
+          "source_field_span": {
+            "unicode_start": 207,
+            "unicode_end": 242,
+            "utf8_byte_start": 207,
+            "utf8_byte_end": 242,
+            "exact_source_sha256": "732514df89b0885cf804faaba6b55c7c74f5767c1a1cc095cc247e3d55f8d92a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5 Regular",
+          "source_lexeme_original": "\"Tiny5 Regular\"",
+          "source_value_span": {
+            "unicode_start": 256,
+            "unicode_end": 271,
+            "utf8_byte_start": 256,
+            "utf8_byte_end": 271,
+            "exact_source_sha256": "92aeab93577d8d544352537c437877efed16e5278cc1d1485e28f1848691eafd"
+          },
+          "source_field_span": {
+            "unicode_start": 243,
+            "unicode_end": 271,
+            "utf8_byte_start": 243,
+            "utf8_byte_end": 271,
+            "exact_source_sha256": "60b78d27309531194482eb9d6438223c8c267dd92593619c603668e2cfbd56ae"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)",
+          "source_lexeme_original": "\"Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)\"",
+          "source_value_span": {
+            "unicode_start": 285,
+            "unicode_end": 366,
+            "utf8_byte_start": 285,
+            "utf8_byte_end": 366,
+            "exact_source_sha256": "3be16686af9cce16a1c6d66065bbc8637777c61076ebd28d4590602b1b622727"
+          },
+          "source_field_span": {
+            "unicode_start": 272,
+            "unicode_end": 366,
+            "utf8_byte_start": 272,
+            "utf8_byte_end": 366,
+            "exact_source_sha256": "9f1004f0c8a8463c76642f7d5ba9cb5fee67c68ceb264d2e76732b3d5724aca3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5",
+          "source_lexeme_original": "\"Tiny5\"",
+          "source_value_span": {
+            "unicode_start": 385,
+            "unicode_end": 392,
+            "utf8_byte_start": 385,
+            "utf8_byte_end": 392,
+            "exact_source_sha256": "bdc243a4a324aa85098abb597e3735e1796ca561f966b066902b9c79ddb6886c"
+          },
+          "source_field_span": {
+            "unicode_start": 377,
+            "unicode_end": 392,
+            "utf8_byte_start": 377,
+            "utf8_byte_end": 392,
+            "exact_source_sha256": "4ebdbf1939bd4a74dc68437fe20cf0b750a8b605d7fd4156740fcf54967eaf6d"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "italic",
+          "source_lexeme_original": "\"italic\"",
+          "source_value_span": {
+            "unicode_start": 402,
+            "unicode_end": 410,
+            "utf8_byte_start": 402,
+            "utf8_byte_end": 410,
+            "exact_source_sha256": "2cd63dd677f5fb164924d44bdedf1d94feea31760e83cf61b49987abf671ab8a"
+          },
+          "source_field_span": {
+            "unicode_start": 393,
+            "unicode_end": 410,
+            "utf8_byte_start": 393,
+            "utf8_byte_end": 410,
+            "exact_source_sha256": "dbcbbdf0da0bd31ab621bceb955afcf32f355de44f64956a8da174e0e020dd42"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 421,
+            "unicode_end": 424,
+            "utf8_byte_start": 421,
+            "utf8_byte_end": 424,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 411,
+            "unicode_end": 424,
+            "utf8_byte_start": 411,
+            "utf8_byte_end": 424,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+          "source_lexeme_original": "\"Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 437,
+            "unicode_end": 481,
+            "utf8_byte_start": 437,
+            "utf8_byte_end": 481,
+            "exact_source_sha256": "bff2d54f678a90d741869d77f8a805a3165b0d3be7edf1c73f5a1c55fcb1642f"
+          },
+          "source_field_span": {
+            "unicode_start": 425,
+            "unicode_end": 481,
+            "utf8_byte_start": 425,
+            "utf8_byte_end": 481,
+            "exact_source_sha256": "7408aa4ed06c3c0e2ab9feac76870b6dd27d8c83277bbd5fd44b52c2bc6e9e93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5-Italic",
+          "source_lexeme_original": "\"Tiny5-Italic\"",
+          "source_value_span": {
+            "unicode_start": 502,
+            "unicode_end": 516,
+            "utf8_byte_start": 502,
+            "utf8_byte_end": 516,
+            "exact_source_sha256": "4a05d90b683d209c5f77b97c73d078af4157770b313a411485ca690f7ffafe64"
+          },
+          "source_field_span": {
+            "unicode_start": 482,
+            "unicode_end": 516,
+            "utf8_byte_start": 482,
+            "utf8_byte_end": 516,
+            "exact_source_sha256": "ff978ae814f8ff448a890d23c76408809c88caca6fabfe7ab7d3bfd6b8666144"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5 Italic",
+          "source_lexeme_original": "\"Tiny5 Italic\"",
+          "source_value_span": {
+            "unicode_start": 530,
+            "unicode_end": 544,
+            "utf8_byte_start": 530,
+            "utf8_byte_end": 544,
+            "exact_source_sha256": "89242b1604837a2661cfb4a13a4eeae2cfece00d9a3b69356a9418d5afabfc40"
+          },
+          "source_field_span": {
+            "unicode_start": 517,
+            "unicode_end": 544,
+            "utf8_byte_start": 517,
+            "utf8_byte_end": 544,
+            "exact_source_sha256": "57fe9ccb2f8435b4dd4d850e1581b67ef4a9452ef86b23ba894db0908323f5d3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)",
+          "source_lexeme_original": "\"Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)\"",
+          "source_value_span": {
+            "unicode_start": 558,
+            "unicode_end": 639,
+            "utf8_byte_start": 558,
+            "utf8_byte_end": 639,
+            "exact_source_sha256": "3be16686af9cce16a1c6d66065bbc8637777c61076ebd28d4590602b1b622727"
+          },
+          "source_field_span": {
+            "unicode_start": 545,
+            "unicode_end": 639,
+            "utf8_byte_start": 545,
+            "utf8_byte_end": 639,
+            "exact_source_sha256": "9f1004f0c8a8463c76642f7d5ba9cb5fee67c68ceb264d2e76732b3d5724aca3"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "armenian",
+          "source_lexeme_original": "\"armenian\"",
+          "source_value_span": {
+            "unicode_start": 651,
+            "unicode_end": 661,
+            "utf8_byte_start": 651,
+            "utf8_byte_end": 661,
+            "exact_source_sha256": "2af1141b278e875b2e14babcc33b8f59d2c722eb8bbd412aac0455412be51646"
+          },
+          "source_field_span": {
+            "unicode_start": 642,
+            "unicode_end": 661,
+            "utf8_byte_start": 642,
+            "utf8_byte_end": 661,
+            "exact_source_sha256": "1fe1be5cd0e014f5dc7c1c6b2bc91fbb19d93b9bde00f3e149bd2f83d26e21e6"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 1,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic",
+          "source_lexeme_original": "\"cyrillic\"",
+          "source_value_span": {
+            "unicode_start": 671,
+            "unicode_end": 681,
+            "utf8_byte_start": 671,
+            "utf8_byte_end": 681,
+            "exact_source_sha256": "11357d043b4add7b0638d3c65876a16ecce86443a82fe8fc276b53846f3ebc88"
+          },
+          "source_field_span": {
+            "unicode_start": 662,
+            "unicode_end": 681,
+            "utf8_byte_start": 662,
+            "utf8_byte_end": 681,
+            "exact_source_sha256": "f4310e3b48171b4dcd95229e1905ded8f05016539c1bd19136813839c6cea296"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 2,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic-ext",
+          "source_lexeme_original": "\"cyrillic-ext\"",
+          "source_value_span": {
+            "unicode_start": 691,
+            "unicode_end": 705,
+            "utf8_byte_start": 691,
+            "utf8_byte_end": 705,
+            "exact_source_sha256": "5d7f76687cf30471e90f8640eed954b0bca90a513a3daa728881599056eca1fc"
+          },
+          "source_field_span": {
+            "unicode_start": 682,
+            "unicode_end": 705,
+            "utf8_byte_start": 682,
+            "utf8_byte_end": 705,
+            "exact_source_sha256": "38d9018eefa90f430b397d597ec58d9d3998135a247e89fb28f316411e88549a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 3,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "greek",
+          "source_lexeme_original": "\"greek\"",
+          "source_value_span": {
+            "unicode_start": 715,
+            "unicode_end": 722,
+            "utf8_byte_start": 715,
+            "utf8_byte_end": 722,
+            "exact_source_sha256": "928731adeb5f9ae4b418e5ee949e0b823c71167ab8c8d13ae14b78c5fb7e4bd8"
+          },
+          "source_field_span": {
+            "unicode_start": 706,
+            "unicode_end": 722,
+            "utf8_byte_start": 706,
+            "utf8_byte_end": 722,
+            "exact_source_sha256": "111a73ece4f21c58e60709b1529aea53ddaf98e4f2b0649208ffb6b43daa442a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 4,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "greek-ext",
+          "source_lexeme_original": "\"greek-ext\"",
+          "source_value_span": {
+            "unicode_start": 732,
+            "unicode_end": 743,
+            "utf8_byte_start": 732,
+            "utf8_byte_end": 743,
+            "exact_source_sha256": "c1aa6cab0eaf8cdc41f5dfdd224b292234e2fa8729a51d93c47298d32b7b60af"
+          },
+          "source_field_span": {
+            "unicode_start": 723,
+            "unicode_end": 743,
+            "utf8_byte_start": 723,
+            "utf8_byte_end": 743,
+            "exact_source_sha256": "288776bc3abc0da044b33abb691f633d558061c69529b2f654c1416c05ab7a5d"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 5,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin",
+          "source_lexeme_original": "\"latin\"",
+          "source_value_span": {
+            "unicode_start": 753,
+            "unicode_end": 760,
+            "utf8_byte_start": 753,
+            "utf8_byte_end": 760,
+            "exact_source_sha256": "cd5886521478dbb7470a335f45979caa4e3db02c8343c10e2cd16cae1a4bf972"
+          },
+          "source_field_span": {
+            "unicode_start": 744,
+            "unicode_end": 760,
+            "utf8_byte_start": 744,
+            "utf8_byte_end": 760,
+            "exact_source_sha256": "7d147b4322c9e43b9127dfd593cac381048288e61dcfc87fc90da392e3580730"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 6,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin-ext",
+          "source_lexeme_original": "\"latin-ext\"",
+          "source_value_span": {
+            "unicode_start": 770,
+            "unicode_end": 781,
+            "utf8_byte_start": 770,
+            "utf8_byte_end": 781,
+            "exact_source_sha256": "a37aa4f3c5593ce71eb2dae15f482259308dc4e7cb5e1b7111bf934906fe532d"
+          },
+          "source_field_span": {
+            "unicode_start": 761,
+            "unicode_end": 781,
+            "utf8_byte_start": 761,
+            "utf8_byte_end": 781,
+            "exact_source_sha256": "e96351f358770a68e2eae391e9ce6619174323080171eaf6b709867676e56ebe"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 7,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "menu",
+          "source_lexeme_original": "\"menu\"",
+          "source_value_span": {
+            "unicode_start": 791,
+            "unicode_end": 797,
+            "utf8_byte_start": 791,
+            "utf8_byte_end": 797,
+            "exact_source_sha256": "1706c6e65ba467fae61caec26716cd1037e3ee730e6d5f77f7c971fc63c3a347"
+          },
+          "source_field_span": {
+            "unicode_start": 782,
+            "unicode_end": 797,
+            "utf8_byte_start": 782,
+            "utf8_byte_end": 797,
+            "exact_source_sha256": "c3aff55701d376dd8b0397c241ae860762ada6bf4dc7143521fd5521cc72b176"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 8,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "vietnamese",
+          "source_lexeme_original": "\"vietnamese\"",
+          "source_value_span": {
+            "unicode_start": 807,
+            "unicode_end": 819,
+            "utf8_byte_start": 807,
+            "utf8_byte_end": 819,
+            "exact_source_sha256": "0f652fe7caefbb8772f734bda58962f87734d4044fac8679b99ae8fced74f4a7"
+          },
+          "source_field_span": {
+            "unicode_start": 798,
+            "unicode_end": 819,
+            "utf8_byte_start": 798,
+            "utf8_byte_end": 819,
+            "exact_source_sha256": "844d7ed59c1e4521a00086cede8894196a3c7c4c3ccf11bc7e3be37abe548b93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "BLED",
+          "source_lexeme_original": "\"BLED\"",
+          "source_value_span": {
+            "unicode_start": 834,
+            "unicode_end": 840,
+            "utf8_byte_start": 834,
+            "utf8_byte_end": 840,
+            "exact_source_sha256": "489193ad8ea3270be1fcf3c9fa19b68967ccd4d82553e373d61f6247bd745b73"
+          },
+          "source_field_span": {
+            "unicode_start": 827,
+            "unicode_end": 840,
+            "utf8_byte_start": 827,
+            "utf8_byte_end": 840,
+            "exact_source_sha256": "72ac4c9a20dee51e3879a22c9d7351fdc9077bcf531e748e15c33e1ee75380af"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 854,
+            "unicode_end": 857,
+            "utf8_byte_start": 854,
+            "utf8_byte_end": 857,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 841,
+            "unicode_end": 857,
+            "utf8_byte_start": 841,
+            "utf8_byte_end": 857,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 871,
+            "unicode_end": 876,
+            "utf8_byte_start": 871,
+            "utf8_byte_end": 876,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 858,
+            "unicode_end": 876,
+            "utf8_byte_start": 858,
+            "utf8_byte_end": 876,
+            "exact_source_sha256": "9eacee45cea5f90f535df7b6a93565c930d5ac71ad3eb6c0d786f0bcfd82d173"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "JITT",
+          "source_lexeme_original": "\"JITT\"",
+          "source_value_span": {
+            "unicode_start": 893,
+            "unicode_end": 899,
+            "utf8_byte_start": 893,
+            "utf8_byte_end": 899,
+            "exact_source_sha256": "a5ec0b6c50ef03f800c38fd0285b59a8e846a83f3bc02be13fc823be6f951c78"
+          },
+          "source_field_span": {
+            "unicode_start": 886,
+            "unicode_end": 899,
+            "utf8_byte_start": 886,
+            "utf8_byte_end": 899,
+            "exact_source_sha256": "341613ad2ca7a0ac0783ae601f08bafdab36afbe539e5cea7f48dce1ae74c8a9"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 913,
+            "unicode_end": 916,
+            "utf8_byte_start": 913,
+            "utf8_byte_end": 916,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 900,
+            "unicode_end": 916,
+            "utf8_byte_start": 900,
+            "utf8_byte_end": 916,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 930,
+            "unicode_end": 935,
+            "utf8_byte_start": 930,
+            "utf8_byte_end": 935,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 917,
+            "unicode_end": 935,
+            "utf8_byte_start": 917,
+            "utf8_byte_end": 935,
+            "exact_source_sha256": "9eacee45cea5f90f535df7b6a93565c930d5ac71ad3eb6c0d786f0bcfd82d173"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ROND",
+          "source_lexeme_original": "\"ROND\"",
+          "source_value_span": {
+            "unicode_start": 952,
+            "unicode_end": 958,
+            "utf8_byte_start": 952,
+            "utf8_byte_end": 958,
+            "exact_source_sha256": "9c57a31ee1eda77c8b67296942633038291f435b4d88b943ddeab2bcff99fb2e"
+          },
+          "source_field_span": {
+            "unicode_start": 945,
+            "unicode_end": 958,
+            "utf8_byte_start": 945,
+            "utf8_byte_end": 958,
+            "exact_source_sha256": "522361fd0dcb2af141d77ecc0964eeaa6713da66cb00b29a569662173cb02fc0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 972,
+            "unicode_end": 975,
+            "utf8_byte_start": 972,
+            "utf8_byte_end": 975,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 959,
+            "unicode_end": 975,
+            "utf8_byte_start": 959,
+            "utf8_byte_end": 975,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 989,
+            "unicode_end": 994,
+            "utf8_byte_start": 989,
+            "utf8_byte_end": 994,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 976,
+            "unicode_end": 994,
+            "utf8_byte_start": 976,
+            "utf8_byte_end": 994,
+            "exact_source_sha256": "9eacee45cea5f90f535df7b6a93565c930d5ac71ad3eb6c0d786f0bcfd82d173"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "wdth",
+          "source_lexeme_original": "\"wdth\"",
+          "source_value_span": {
+            "unicode_start": 1011,
+            "unicode_end": 1017,
+            "utf8_byte_start": 1011,
+            "utf8_byte_end": 1017,
+            "exact_source_sha256": "9962e3a848b5e313da38a6cc1f52f0d5c0d349f246eb4570a04063de83386f41"
+          },
+          "source_field_span": {
+            "unicode_start": 1004,
+            "unicode_end": 1017,
+            "utf8_byte_start": 1004,
+            "utf8_byte_end": 1017,
+            "exact_source_sha256": "b3c0003248f19721f909489a1a62f8ec28b7c4bc30b209da89991e05879cc668"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 50.0,
+          "source_lexeme_original": "50.0",
+          "source_value_span": {
+            "unicode_start": 1031,
+            "unicode_end": 1035,
+            "utf8_byte_start": 1031,
+            "utf8_byte_end": 1035,
+            "exact_source_sha256": "f97a13577367c1d604d37c4d2b6242d7193c7ba04aa4d1a64c322b23b2f9bd2a"
+          },
+          "source_field_span": {
+            "unicode_start": 1018,
+            "unicode_end": 1035,
+            "utf8_byte_start": 1018,
+            "utf8_byte_end": 1035,
+            "exact_source_sha256": "1f7984ad0ebf6a9e51f881e42be21c1a0426275119a55bb23afd4df6967ad2a6"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 200.0,
+          "source_lexeme_original": "200.0",
+          "source_value_span": {
+            "unicode_start": 1049,
+            "unicode_end": 1054,
+            "utf8_byte_start": 1049,
+            "utf8_byte_end": 1054,
+            "exact_source_sha256": "f20032c43d0ea68c74fe526050f5ac012e1133635990277db7dace38972dbd22"
+          },
+          "source_field_span": {
+            "unicode_start": 1036,
+            "unicode_end": 1054,
+            "utf8_byte_start": 1036,
+            "utf8_byte_end": 1054,
+            "exact_source_sha256": "afe28f6707b71baea435d2ab2fd0351bb81a05477909690a9e2bf847b37f2dd4"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 4
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "wght",
+          "source_lexeme_original": "\"wght\"",
+          "source_value_span": {
+            "unicode_start": 1071,
+            "unicode_end": 1077,
+            "utf8_byte_start": 1071,
+            "utf8_byte_end": 1077,
+            "exact_source_sha256": "192bf81e8b3135b425f63a307fe649123aa412d3c85292bf4aac5b00c76dedcb"
+          },
+          "source_field_span": {
+            "unicode_start": 1064,
+            "unicode_end": 1077,
+            "utf8_byte_start": 1064,
+            "utf8_byte_end": 1077,
+            "exact_source_sha256": "fc77d0497bed449f26bdc3a7b7820768b65da7e0e11ab222c72fcfba0ffe48b3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 4
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 1091,
+            "unicode_end": 1096,
+            "utf8_byte_start": 1091,
+            "utf8_byte_end": 1096,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 1078,
+            "unicode_end": 1096,
+            "utf8_byte_start": 1078,
+            "utf8_byte_end": 1096,
+            "exact_source_sha256": "bd0883a8e34df31e19e52d2de9db439d0b04c1f21aa04490d3e0f63bc16dad99"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 4
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 900.0,
+          "source_lexeme_original": "900.0",
+          "source_value_span": {
+            "unicode_start": 1110,
+            "unicode_end": 1115,
+            "utf8_byte_start": 1110,
+            "utf8_byte_end": 1115,
+            "exact_source_sha256": "c368f2d57109f065561b97011e66f729c99aacd53f321cbabf04fe72ba059f55"
+          },
+          "source_field_span": {
+            "unicode_start": 1097,
+            "unicode_end": 1115,
+            "utf8_byte_start": 1097,
+            "utf8_byte_end": 1115,
+            "exact_source_sha256": "c64381f9aee2790345ec4f9b97cfb92d744d2a381701548101fc21958e330844"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "repository_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/Gissio/font_tiny5",
+          "source_lexeme_original": "\"https://github.com/Gissio/font_tiny5\"",
+          "source_value_span": {
+            "unicode_start": 1145,
+            "unicode_end": 1183,
+            "utf8_byte_start": 1145,
+            "utf8_byte_end": 1183,
+            "exact_source_sha256": "65058e6a3edf9b822e8c7400f47d8a54117993bfe4e00f6deb531d63515fdc0b"
+          },
+          "source_field_span": {
+            "unicode_start": 1127,
+            "unicode_end": 1183,
+            "utf8_byte_start": 1127,
+            "utf8_byte_end": 1183,
+            "exact_source_sha256": "b267fffca797ff0972a43708b8c0c5a6b5e57e3919de331a5ad268a621a5db5e"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "commit",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cd350d50285f80abb885160e5054353d02397129",
+          "source_lexeme_original": "\"cd350d50285f80abb885160e5054353d02397129\"",
+          "source_value_span": {
+            "unicode_start": 1194,
+            "unicode_end": 1236,
+            "utf8_byte_start": 1194,
+            "utf8_byte_end": 1236,
+            "exact_source_sha256": "ad057ac4a7964d6f8c15b075c33dd4edf447be0f9807af2d44d1e1b191e16c98"
+          },
+          "source_field_span": {
+            "unicode_start": 1184,
+            "unicode_end": 1236,
+            "utf8_byte_start": 1184,
+            "utf8_byte_end": 1236,
+            "exact_source_sha256": "79a522c6bf3ec085f4890a532415bcf09eb405a87363f8949902748a0aa9990b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 1264,
+            "unicode_end": 1273,
+            "utf8_byte_start": 1264,
+            "utf8_byte_end": 1273,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 1247,
+            "unicode_end": 1273,
+            "utf8_byte_start": 1247,
+            "utf8_byte_end": 1273,
+            "exact_source_sha256": "c0c899a8f0e688d8817c84b754e9a6f1ee3f372cfdd08f34ed44eba9f37f5855"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 1289,
+            "unicode_end": 1298,
+            "utf8_byte_start": 1289,
+            "utf8_byte_end": 1298,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 1274,
+            "unicode_end": 1298,
+            "utf8_byte_start": 1274,
+            "utf8_byte_end": 1298,
+            "exact_source_sha256": "cb418a63c10bcac82138dbd5f1d5ec8e6afc913ced9bb1764f34e6f03677d48b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "documentation/ARTICLE.en_us.html",
+          "source_lexeme_original": "\"documentation/ARTICLE.en_us.html\"",
+          "source_value_span": {
+            "unicode_start": 1330,
+            "unicode_end": 1364,
+            "utf8_byte_start": 1330,
+            "utf8_byte_end": 1364,
+            "exact_source_sha256": "2f2a93a513efa79c6a512c67741deb5bbb5cdb6a4259e7203554030b50a265e8"
+          },
+          "source_field_span": {
+            "unicode_start": 1313,
+            "unicode_end": 1364,
+            "utf8_byte_start": 1313,
+            "utf8_byte_end": 1364,
+            "exact_source_sha256": "c5d22ed0832ce1a1791b4dae5e49062356ea2baea74b7edff7e607c9a861fcfa"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ARTICLE.en_us.html",
+          "source_lexeme_original": "\"ARTICLE.en_us.html\"",
+          "source_value_span": {
+            "unicode_start": 1380,
+            "unicode_end": 1400,
+            "utf8_byte_start": 1380,
+            "utf8_byte_end": 1400,
+            "exact_source_sha256": "5c00da8127a1fe49d9d099160614d4c525eda3a2c73c92b031eed6233eb66ef5"
+          },
+          "source_field_span": {
+            "unicode_start": 1365,
+            "unicode_end": 1400,
+            "utf8_byte_start": 1365,
+            "utf8_byte_end": 1400,
+            "exact_source_sha256": "ac025cdb753678d9dfe962cea0182d4557787fb2a67223eb60e37481910d72d2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/variable/Tiny5[BLED,JITT,ROND,wdth,wght].ttf",
+          "source_lexeme_original": "\"fonts/variable/Tiny5[BLED,JITT,ROND,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1432,
+            "unicode_end": 1484,
+            "utf8_byte_start": 1432,
+            "utf8_byte_end": 1484,
+            "exact_source_sha256": "eaa87d6a270900a1770f566ccd7e188de9dc63c6f3c849d16dcb4508db7b7db2"
+          },
+          "source_field_span": {
+            "unicode_start": 1415,
+            "unicode_end": 1484,
+            "utf8_byte_start": 1415,
+            "utf8_byte_end": 1484,
+            "exact_source_sha256": "55a62820fc7181964d86a2ff4da66bbc2d34791416911b360024bf3f351ff68f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5[BLED,JITT,ROND,wdth,wght].ttf",
+          "source_lexeme_original": "\"Tiny5[BLED,JITT,ROND,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1500,
+            "unicode_end": 1537,
+            "utf8_byte_start": 1500,
+            "utf8_byte_end": 1537,
+            "exact_source_sha256": "284ba2521772d5ea3e3ed1bbb228ca9cab167c8dae444d744f544ff051674fc3"
+          },
+          "source_field_span": {
+            "unicode_start": 1485,
+            "unicode_end": 1537,
+            "utf8_byte_start": 1485,
+            "utf8_byte_end": 1537,
+            "exact_source_sha256": "e079afafdb55fec82c0aa3d49e2e569dea74ad0740030a0762e74ab1b78e084f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/variable/Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+          "source_lexeme_original": "\"fonts/variable/Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1569,
+            "unicode_end": 1628,
+            "utf8_byte_start": 1569,
+            "utf8_byte_end": 1628,
+            "exact_source_sha256": "3c01fac621ae963fbed674032808a03f2b80134a8da4ada39481d0cfcdb6a271"
+          },
+          "source_field_span": {
+            "unicode_start": 1552,
+            "unicode_end": 1628,
+            "utf8_byte_start": 1552,
+            "utf8_byte_end": 1628,
+            "exact_source_sha256": "3239791f9d8ee3ed70d7a5545f11384ebdf27e8c7ad0cc0348e3e57d99b70047"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+          "source_lexeme_original": "\"Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1644,
+            "unicode_end": 1688,
+            "utf8_byte_start": 1644,
+            "utf8_byte_end": 1688,
+            "exact_source_sha256": "bff2d54f678a90d741869d77f8a805a3165b0d3be7edf1c73f5a1c55fcb1642f"
+          },
+          "source_field_span": {
+            "unicode_start": 1629,
+            "unicode_end": 1688,
+            "utf8_byte_start": 1629,
+            "utf8_byte_end": 1688,
+            "exact_source_sha256": "02b4587f245f62dcc69883df3ff7093030eb940e1d78196d4a2261f021e21095"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "branch",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "main",
+          "source_lexeme_original": "\"main\"",
+          "source_value_span": {
+            "unicode_start": 1703,
+            "unicode_end": 1709,
+            "utf8_byte_start": 1703,
+            "utf8_byte_end": 1709,
+            "exact_source_sha256": "e4a9e4d8baa71a9d8ebf56ec8ae3ea1e82be9f96ae6fe89e36d701d4a5337f30"
+          },
+          "source_field_span": {
+            "unicode_start": 1693,
+            "unicode_end": 1709,
+            "utf8_byte_start": 1693,
+            "utf8_byte_end": 1709,
+            "exact_source_sha256": "2c414b56ca979d7e7b322be899f4f67dae1ff777fa8ded45eb6b29facabd95f0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "config_yaml",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "sources/config.yaml",
+          "source_lexeme_original": "\"sources/config.yaml\"",
+          "source_value_span": {
+            "unicode_start": 1725,
+            "unicode_end": 1746,
+            "utf8_byte_start": 1725,
+            "utf8_byte_end": 1746,
+            "exact_source_sha256": "01122f879bc52a222245a4ab20b733fe8843fd93584264d5fffd103a01be8d38"
+          },
+          "source_field_span": {
+            "unicode_start": 1710,
+            "unicode_end": 1746,
+            "utf8_byte_start": 1710,
+            "utf8_byte_end": 1746,
+            "exact_source_sha256": "f19b4baa4fc2bbec03e71340699003c9d556f49ee7516c722a661af8de045816"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "stroke",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SANS_SERIF",
+          "source_lexeme_original": "\"SANS_SERIF\"",
+          "source_value_span": {
+            "unicode_start": 1757,
+            "unicode_end": 1769,
+            "utf8_byte_start": 1757,
+            "utf8_byte_end": 1769,
+            "exact_source_sha256": "22615eb811a24cbabbced62c00ccf5f2423cffa06b99cd38abf354033d356aaf"
+          },
+          "source_field_span": {
+            "unicode_start": 1749,
+            "unicode_end": 1769,
+            "utf8_byte_start": 1749,
+            "utf8_byte_end": 1769,
+            "exact_source_sha256": "ba7f45a12367588dcfe3ef5bbafdb8ba256321925de3b4e85e151687f28a046f"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "classifications",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DISPLAY",
+          "source_lexeme_original": "\"DISPLAY\"",
+          "source_value_span": {
+            "unicode_start": 1787,
+            "unicode_end": 1796,
+            "utf8_byte_start": 1787,
+            "utf8_byte_end": 1796,
+            "exact_source_sha256": "1e0ba1cf300aa6ef0611643f324187245fc1d6afabb8c7f6ecf34831d5006884"
+          },
+          "source_field_span": {
+            "unicode_start": 1770,
+            "unicode_end": 1796,
+            "utf8_byte_start": 1770,
+            "utf8_byte_end": 1796,
+            "exact_source_sha256": "74393bb0902a8233851c5e0665dbb084354457a77f7c9e11aea42ba5bd616230"
+          }
+        }
+      ],
+      "message_blocks_original": [
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 101,
+            "unicode_end": 368,
+            "utf8_byte_start": 101,
+            "utf8_byte_end": 368,
+            "exact_source_sha256": "618b2209856326d1ca085af09becb1cd5fc7cd24ad4699fdd01666f46a07eea9"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 369,
+            "unicode_end": 641,
+            "utf8_byte_start": 369,
+            "utf8_byte_end": 641,
+            "exact_source_sha256": "095885f2799653903adbe6b9dd17ef2d866241bf8573b59886ed2533b51c78e9"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 820,
+            "unicode_end": 878,
+            "utf8_byte_start": 820,
+            "utf8_byte_end": 878,
+            "exact_source_sha256": "9d5493168cab002bfe17678128251ca2a6bb69caa7cc63e8bebd066a8523b580"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 879,
+            "unicode_end": 937,
+            "utf8_byte_start": 879,
+            "utf8_byte_end": 937,
+            "exact_source_sha256": "98a8fbd39a45e85e4932450fca70f7e2adbb7eb59b1d480e4b0f3160795708a0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 938,
+            "unicode_end": 996,
+            "utf8_byte_start": 938,
+            "utf8_byte_end": 996,
+            "exact_source_sha256": "990a428abff85f1b5c32a8472f53ec81914257ae3ddad0cb0e9043b93ff97975"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 997,
+            "unicode_end": 1056,
+            "utf8_byte_start": 997,
+            "utf8_byte_end": 1056,
+            "exact_source_sha256": "5d46cfdc59f4ef721997a175ead1785f1305836e8c37e0d0a3c4fb60c95a380f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 4
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1057,
+            "unicode_end": 1117,
+            "utf8_byte_start": 1057,
+            "utf8_byte_end": 1117,
+            "exact_source_sha256": "a24f626e35997365d50d3c226d30010eac0ab1e70af769260a83210355ac9c52"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1118,
+            "unicode_end": 1748,
+            "utf8_byte_start": 1118,
+            "utf8_byte_end": 1748,
+            "exact_source_sha256": "db27ae1fbceb25a64583cfe83b748f5687d0ad578120ae64508be4133fd6d5ba"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1237,
+            "unicode_end": 1302,
+            "utf8_byte_start": 1237,
+            "utf8_byte_end": 1302,
+            "exact_source_sha256": "82540886f111c7a4c8c905083b38271ceea899c277082c6620bc677715b2da78"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1303,
+            "unicode_end": 1404,
+            "utf8_byte_start": 1303,
+            "utf8_byte_end": 1404,
+            "exact_source_sha256": "8ed94fa42271eb7c130b31508a430000b0d3bd40c3a4c66f4c1717c033991505"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1405,
+            "unicode_end": 1541,
+            "utf8_byte_start": 1405,
+            "utf8_byte_end": 1541,
+            "exact_source_sha256": "85a4b67a2ef3f9b5e5d16689e34230d14d254be919a414ddb6321d3a93f3dbc5"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1542,
+            "unicode_end": 1692,
+            "utf8_byte_start": 1542,
+            "utf8_byte_end": 1692,
+            "exact_source_sha256": "bfb306fd10fc706f9cb3b1ed6e7f7edceebd7cb4f19e8566a652c16af421d6ca"
+          }
+        }
+      ],
+      "literal_inline_comments_original": [],
+      "notice_copyright_prefix_original": "Copyright 2022-2024 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)\n\n",
+      "notice_prefix_utf8_bytes": 86,
+      "notice_original_CRLF_count": 0,
+      "source_urls_archives_font_filenames_or_config_paths_executed": false
+    },
+    {
+      "metadata_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/honk/METADATA.pb",
+        "git_blob_sha": "1c37ca038c4f734760b42e845ce9e75a0c4fa7a4",
+        "bytes": 1058,
+        "sha256": "8513dd1647a6fddb37dcf4b908a6ed9d5da0bd37bc34264b0db2c22c1a256492"
+      },
+      "family_notice_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/honk/OFL.txt",
+        "git_blob_sha": "7ceb7e54dea9573f3ae364572aaa01cc2eae496c",
+        "bytes": 4377,
+        "sha256": "0bc7e93bd50c78f58e981cab4d452566f70a425815b7a3a7331f8d9c85ff0e26"
+      },
+      "literal_scalar_fields_original": [
+        {
+          "source_scope_original": [],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Honk",
+          "source_lexeme_original": "\"Honk\"",
+          "source_value_span": {
+            "unicode_start": 6,
+            "unicode_end": 12,
+            "utf8_byte_start": 6,
+            "utf8_byte_end": 12,
+            "exact_source_sha256": "447f389879e18f1e9ee809ac0596f0937b302eaad7de9878a65fe5d71892959c"
+          },
+          "source_field_span": {
+            "unicode_start": 0,
+            "unicode_end": 12,
+            "utf8_byte_start": 0,
+            "utf8_byte_end": 12,
+            "exact_source_sha256": "26bbaa97e2346add4bc0a36505d4c5050d5ecd43638df82f710c9040b39312b4"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "designer",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Ek Type",
+          "source_lexeme_original": "\"Ek Type\"",
+          "source_value_span": {
+            "unicode_start": 23,
+            "unicode_end": 32,
+            "utf8_byte_start": 23,
+            "utf8_byte_end": 32,
+            "exact_source_sha256": "f726694491fa6fcc56b34678c2f0d6dd986c0eb53cf0f56363c193c02ed539e0"
+          },
+          "source_field_span": {
+            "unicode_start": 13,
+            "unicode_end": 32,
+            "utf8_byte_start": 13,
+            "utf8_byte_end": 32,
+            "exact_source_sha256": "3d3316110d9a71bacabef498ef3674eecf81136678dbf95e1eb6e63cfbd03e32"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "license",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL",
+          "source_lexeme_original": "\"OFL\"",
+          "source_value_span": {
+            "unicode_start": 42,
+            "unicode_end": 47,
+            "utf8_byte_start": 42,
+            "utf8_byte_end": 47,
+            "exact_source_sha256": "4e1a713e6ac9fb2c3c7dea103b5a07103a8f426667f981c15c454e5c2f2cbb36"
+          },
+          "source_field_span": {
+            "unicode_start": 33,
+            "unicode_end": 47,
+            "utf8_byte_start": 33,
+            "utf8_byte_end": 47,
+            "exact_source_sha256": "d94436f58046425c73f8fb8655f1628dbdafa77a9a662d16bdf13bafa03c3c33"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "category",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DISPLAY",
+          "source_lexeme_original": "\"DISPLAY\"",
+          "source_value_span": {
+            "unicode_start": 58,
+            "unicode_end": 67,
+            "utf8_byte_start": 58,
+            "utf8_byte_end": 67,
+            "exact_source_sha256": "1e0ba1cf300aa6ef0611643f324187245fc1d6afabb8c7f6ecf34831d5006884"
+          },
+          "source_field_span": {
+            "unicode_start": 48,
+            "unicode_end": 67,
+            "utf8_byte_start": 48,
+            "utf8_byte_end": 67,
+            "exact_source_sha256": "2c9b394341dc17b6c7ab4fe819b90051df65eaae0bb16c30f2e4e90130abf8c6"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "date_added",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2023-11-15",
+          "source_lexeme_original": "\"2023-11-15\"",
+          "source_value_span": {
+            "unicode_start": 80,
+            "unicode_end": 92,
+            "utf8_byte_start": 80,
+            "utf8_byte_end": 92,
+            "exact_source_sha256": "896176c4b5ed5e5b4f354b2b9c2d83adfc070355a9f0f138829d5cf948454d24"
+          },
+          "source_field_span": {
+            "unicode_start": 68,
+            "unicode_end": 92,
+            "utf8_byte_start": 68,
+            "utf8_byte_end": 92,
+            "exact_source_sha256": "8e46a955e3629314479da178ba0f473104ea4501f0cc5d5d599bda99a8023d36"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Honk",
+          "source_lexeme_original": "\"Honk\"",
+          "source_value_span": {
+            "unicode_start": 109,
+            "unicode_end": 115,
+            "utf8_byte_start": 109,
+            "utf8_byte_end": 115,
+            "exact_source_sha256": "447f389879e18f1e9ee809ac0596f0937b302eaad7de9878a65fe5d71892959c"
+          },
+          "source_field_span": {
+            "unicode_start": 101,
+            "unicode_end": 115,
+            "utf8_byte_start": 101,
+            "utf8_byte_end": 115,
+            "exact_source_sha256": "d123c2ce65f73549f3ecbc11481173aaf8111f1fecdd5e5a982599b71743a1b6"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 125,
+            "unicode_end": 133,
+            "utf8_byte_start": 125,
+            "utf8_byte_end": 133,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 116,
+            "unicode_end": 133,
+            "utf8_byte_start": 116,
+            "utf8_byte_end": 133,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 144,
+            "unicode_end": 147,
+            "utf8_byte_start": 144,
+            "utf8_byte_end": 147,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 134,
+            "unicode_end": 147,
+            "utf8_byte_start": 134,
+            "utf8_byte_end": 147,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Honk[MORF,SHLN].ttf",
+          "source_lexeme_original": "\"Honk[MORF,SHLN].ttf\"",
+          "source_value_span": {
+            "unicode_start": 160,
+            "unicode_end": 181,
+            "utf8_byte_start": 160,
+            "utf8_byte_end": 181,
+            "exact_source_sha256": "f6f474827ffdb1507a9149a99a67a958873e5dd0f7a058c5619bb98dbc43d580"
+          },
+          "source_field_span": {
+            "unicode_start": 148,
+            "unicode_end": 181,
+            "utf8_byte_start": 148,
+            "utf8_byte_end": 181,
+            "exact_source_sha256": "28a6783bcbe43a1557884220114b9079f34cf24e4dca323289d79b51b1063e31"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Honk-Regular",
+          "source_lexeme_original": "\"Honk-Regular\"",
+          "source_value_span": {
+            "unicode_start": 202,
+            "unicode_end": 216,
+            "utf8_byte_start": 202,
+            "utf8_byte_end": 216,
+            "exact_source_sha256": "98586c1010179e1f269ce7574a8ae235359d5233d876d8c4e85e6114641799e3"
+          },
+          "source_field_span": {
+            "unicode_start": 182,
+            "unicode_end": 216,
+            "utf8_byte_start": 182,
+            "utf8_byte_end": 216,
+            "exact_source_sha256": "8e7b079a311f9731ca013926b63d4b74b3ae8cfc226a2d49564651d6cc8fe671"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Honk Regular",
+          "source_lexeme_original": "\"Honk Regular\"",
+          "source_value_span": {
+            "unicode_start": 230,
+            "unicode_end": 244,
+            "utf8_byte_start": 230,
+            "utf8_byte_end": 244,
+            "exact_source_sha256": "921127cf8b86d51869f50e9b8d47f65cb05580a81c9d554397a53a20949b5b31"
+          },
+          "source_field_span": {
+            "unicode_start": 217,
+            "unicode_end": 244,
+            "utf8_byte_start": 217,
+            "utf8_byte_end": 244,
+            "exact_source_sha256": "7415f5f7f9be546d5306d3902e94eec1744388e009df0e2a191b5cdb72bae5bb"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2023 The Honk Project Authors (https://github.com/EkType/Honk)",
+          "source_lexeme_original": "\"Copyright 2023 The Honk Project Authors (https://github.com/EkType/Honk)\"",
+          "source_value_span": {
+            "unicode_start": 258,
+            "unicode_end": 332,
+            "utf8_byte_start": 258,
+            "utf8_byte_end": 332,
+            "exact_source_sha256": "7df6ffb2aa8781cde2f66a224c14cee5803cbe360ddef7d51ea2c606a2e47843"
+          },
+          "source_field_span": {
+            "unicode_start": 245,
+            "unicode_end": 332,
+            "utf8_byte_start": 245,
+            "utf8_byte_end": 332,
+            "exact_source_sha256": "54d2f03044b9faa9190b4c7f02e9362aeeab3c18cea439eb6e87e9383972f0d8"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin",
+          "source_lexeme_original": "\"latin\"",
+          "source_value_span": {
+            "unicode_start": 344,
+            "unicode_end": 351,
+            "utf8_byte_start": 344,
+            "utf8_byte_end": 351,
+            "exact_source_sha256": "cd5886521478dbb7470a335f45979caa4e3db02c8343c10e2cd16cae1a4bf972"
+          },
+          "source_field_span": {
+            "unicode_start": 335,
+            "unicode_end": 351,
+            "utf8_byte_start": 335,
+            "utf8_byte_end": 351,
+            "exact_source_sha256": "7d147b4322c9e43b9127dfd593cac381048288e61dcfc87fc90da392e3580730"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 1,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin-ext",
+          "source_lexeme_original": "\"latin-ext\"",
+          "source_value_span": {
+            "unicode_start": 361,
+            "unicode_end": 372,
+            "utf8_byte_start": 361,
+            "utf8_byte_end": 372,
+            "exact_source_sha256": "a37aa4f3c5593ce71eb2dae15f482259308dc4e7cb5e1b7111bf934906fe532d"
+          },
+          "source_field_span": {
+            "unicode_start": 352,
+            "unicode_end": 372,
+            "utf8_byte_start": 352,
+            "utf8_byte_end": 372,
+            "exact_source_sha256": "e96351f358770a68e2eae391e9ce6619174323080171eaf6b709867676e56ebe"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 2,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "math",
+          "source_lexeme_original": "\"math\"",
+          "source_value_span": {
+            "unicode_start": 382,
+            "unicode_end": 388,
+            "utf8_byte_start": 382,
+            "utf8_byte_end": 388,
+            "exact_source_sha256": "2fd062aa1375fef330d2d56011b34e4081d6c9d405efa24616acf3b139246e92"
+          },
+          "source_field_span": {
+            "unicode_start": 373,
+            "unicode_end": 388,
+            "utf8_byte_start": 373,
+            "utf8_byte_end": 388,
+            "exact_source_sha256": "1c2d57c46ad79e8a580e199a05bbc408be5d7d8f38b15a04575627f6dec94554"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 3,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "menu",
+          "source_lexeme_original": "\"menu\"",
+          "source_value_span": {
+            "unicode_start": 398,
+            "unicode_end": 404,
+            "utf8_byte_start": 398,
+            "utf8_byte_end": 404,
+            "exact_source_sha256": "1706c6e65ba467fae61caec26716cd1037e3ee730e6d5f77f7c971fc63c3a347"
+          },
+          "source_field_span": {
+            "unicode_start": 389,
+            "unicode_end": 404,
+            "utf8_byte_start": 389,
+            "utf8_byte_end": 404,
+            "exact_source_sha256": "c3aff55701d376dd8b0397c241ae860762ada6bf4dc7143521fd5521cc72b176"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 4,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "symbols",
+          "source_lexeme_original": "\"symbols\"",
+          "source_value_span": {
+            "unicode_start": 414,
+            "unicode_end": 423,
+            "utf8_byte_start": 414,
+            "utf8_byte_end": 423,
+            "exact_source_sha256": "dcf9a51b9145fcc9fcc7cfcc0ec4837f9c003efea4a0a1fdfa454db0a567d9a1"
+          },
+          "source_field_span": {
+            "unicode_start": 405,
+            "unicode_end": 423,
+            "utf8_byte_start": 405,
+            "utf8_byte_end": 423,
+            "exact_source_sha256": "3638cc5058624df71135ce63c076817351e44547544282957f44c90b481a4fdb"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 5,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "vietnamese",
+          "source_lexeme_original": "\"vietnamese\"",
+          "source_value_span": {
+            "unicode_start": 433,
+            "unicode_end": 445,
+            "utf8_byte_start": 433,
+            "utf8_byte_end": 445,
+            "exact_source_sha256": "0f652fe7caefbb8772f734bda58962f87734d4044fac8679b99ae8fced74f4a7"
+          },
+          "source_field_span": {
+            "unicode_start": 424,
+            "unicode_end": 445,
+            "utf8_byte_start": 424,
+            "utf8_byte_end": 445,
+            "exact_source_sha256": "844d7ed59c1e4521a00086cede8894196a3c7c4c3ccf11bc7e3be37abe548b93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "MORF",
+          "source_lexeme_original": "\"MORF\"",
+          "source_value_span": {
+            "unicode_start": 460,
+            "unicode_end": 466,
+            "utf8_byte_start": 460,
+            "utf8_byte_end": 466,
+            "exact_source_sha256": "a4819175a77b7c6db5b3df383afa50a94c79d61c243d055e93b8a8a72c21c4b3"
+          },
+          "source_field_span": {
+            "unicode_start": 453,
+            "unicode_end": 466,
+            "utf8_byte_start": 453,
+            "utf8_byte_end": 466,
+            "exact_source_sha256": "52a73ac2cc8ce49dd39b958b4d61b18ebabb0846ddf2942de0e6aa81666e75c3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 480,
+            "unicode_end": 483,
+            "utf8_byte_start": 480,
+            "utf8_byte_end": 483,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 467,
+            "unicode_end": 483,
+            "utf8_byte_start": 467,
+            "utf8_byte_end": 483,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 45.0,
+          "source_lexeme_original": "45.0",
+          "source_value_span": {
+            "unicode_start": 497,
+            "unicode_end": 501,
+            "utf8_byte_start": 497,
+            "utf8_byte_end": 501,
+            "exact_source_sha256": "94e634ac63620eab982ebd55f5f8862038782070d9f2e7f3c252b2f4c48d3193"
+          },
+          "source_field_span": {
+            "unicode_start": 484,
+            "unicode_end": 501,
+            "utf8_byte_start": 484,
+            "utf8_byte_end": 501,
+            "exact_source_sha256": "a4bbd4d991e2071c953cf290e0ffe754a527f659a2f39e54df6f2d3f81f529aa"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SHLN",
+          "source_lexeme_original": "\"SHLN\"",
+          "source_value_span": {
+            "unicode_start": 518,
+            "unicode_end": 524,
+            "utf8_byte_start": 518,
+            "utf8_byte_end": 524,
+            "exact_source_sha256": "a43c56d91beb99a996aa8bcf3e491de0795a06835bb0f521c3713e8a1008e3b4"
+          },
+          "source_field_span": {
+            "unicode_start": 511,
+            "unicode_end": 524,
+            "utf8_byte_start": 511,
+            "utf8_byte_end": 524,
+            "exact_source_sha256": "767faa92704bc17d21a8dfcc32bc1547b0639ffcf209c272f0ada599d6f35f68"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 538,
+            "unicode_end": 541,
+            "utf8_byte_start": 538,
+            "utf8_byte_end": 541,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 525,
+            "unicode_end": 541,
+            "utf8_byte_start": 525,
+            "utf8_byte_end": 541,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 555,
+            "unicode_end": 560,
+            "utf8_byte_start": 555,
+            "utf8_byte_end": 560,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 542,
+            "unicode_end": 560,
+            "utf8_byte_start": 542,
+            "utf8_byte_end": 560,
+            "exact_source_sha256": "9eacee45cea5f90f535df7b6a93565c930d5ac71ad3eb6c0d786f0bcfd82d173"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "key",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "MORF",
+          "source_lexeme_original": "\"MORF\"",
+          "source_value_span": {
+            "unicode_start": 599,
+            "unicode_end": 605,
+            "utf8_byte_start": 599,
+            "utf8_byte_end": 605,
+            "exact_source_sha256": "a4819175a77b7c6db5b3df383afa50a94c79d61c243d055e93b8a8a72c21c4b3"
+          },
+          "source_field_span": {
+            "unicode_start": 592,
+            "unicode_end": 605,
+            "utf8_byte_start": 592,
+            "utf8_byte_end": 605,
+            "exact_source_sha256": "7ef3d7aeb4d072044b2b580ee0cabbe7089976657a41b5f8a473d80ca89229ed"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 15.0,
+          "source_lexeme_original": "15.0",
+          "source_value_span": {
+            "unicode_start": 615,
+            "unicode_end": 619,
+            "utf8_byte_start": 615,
+            "utf8_byte_end": 619,
+            "exact_source_sha256": "c72ae9676454d7cc0014583a9d0a2e28553d5c62f087c7562b5307ebd1cc84c8"
+          },
+          "source_field_span": {
+            "unicode_start": 606,
+            "unicode_end": 619,
+            "utf8_byte_start": 606,
+            "utf8_byte_end": 619,
+            "exact_source_sha256": "ffc47c49296e8b6469d8bb3ff6897e3de73cc4382a66424d8f04070b1ab0d8bc"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "repository_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/EkType/Honk",
+          "source_lexeme_original": "\"https://github.com/EkType/Honk\"",
+          "source_value_span": {
+            "unicode_start": 649,
+            "unicode_end": 681,
+            "utf8_byte_start": 649,
+            "utf8_byte_end": 681,
+            "exact_source_sha256": "cb6ab9080f091776eea9256ae9989473084f5c19a1772b053a6c2118a2411b32"
+          },
+          "source_field_span": {
+            "unicode_start": 631,
+            "unicode_end": 681,
+            "utf8_byte_start": 631,
+            "utf8_byte_end": 681,
+            "exact_source_sha256": "a45dace5442b84ab41495a525d57e7f463c57a1e840300d7b0696406ef30ffe5"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "commit",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "964739fca4b7f5485b21525df1e803fffbe6da99",
+          "source_lexeme_original": "\"964739fca4b7f5485b21525df1e803fffbe6da99\"",
+          "source_value_span": {
+            "unicode_start": 692,
+            "unicode_end": 734,
+            "utf8_byte_start": 692,
+            "utf8_byte_end": 734,
+            "exact_source_sha256": "bb6c1ab631d9af2c0a5d18594bf773444058398b457c5570f93e9c5b0f155847"
+          },
+          "source_field_span": {
+            "unicode_start": 682,
+            "unicode_end": 734,
+            "utf8_byte_start": 682,
+            "utf8_byte_end": 734,
+            "exact_source_sha256": "8ad04dab7a473007aac54797740bce323239ba978e7ea082d256293021ec1192"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 762,
+            "unicode_end": 771,
+            "utf8_byte_start": 762,
+            "utf8_byte_end": 771,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 745,
+            "unicode_end": 771,
+            "utf8_byte_start": 745,
+            "utf8_byte_end": 771,
+            "exact_source_sha256": "c0c899a8f0e688d8817c84b754e9a6f1ee3f372cfdd08f34ed44eba9f37f5855"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 787,
+            "unicode_end": 796,
+            "utf8_byte_start": 787,
+            "utf8_byte_end": 796,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 772,
+            "unicode_end": 796,
+            "utf8_byte_start": 772,
+            "utf8_byte_end": 796,
+            "exact_source_sha256": "cb418a63c10bcac82138dbd5f1d5ec8e6afc913ced9bb1764f34e6f03677d48b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/variable/Honk[MORF,SHLN].ttf",
+          "source_lexeme_original": "\"fonts/variable/Honk[MORF,SHLN].ttf\"",
+          "source_value_span": {
+            "unicode_start": 828,
+            "unicode_end": 864,
+            "utf8_byte_start": 828,
+            "utf8_byte_end": 864,
+            "exact_source_sha256": "8087bef763cd60aea9756e5f3a47cfeadba0fead4b0453650a5bd9e975fe9be6"
+          },
+          "source_field_span": {
+            "unicode_start": 811,
+            "unicode_end": 864,
+            "utf8_byte_start": 811,
+            "utf8_byte_end": 864,
+            "exact_source_sha256": "d23e38e0c3e0601d3947b39fd2e493f75cb0113abb474507d3a56a057484d71a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Honk[MORF,SHLN].ttf",
+          "source_lexeme_original": "\"Honk[MORF,SHLN].ttf\"",
+          "source_value_span": {
+            "unicode_start": 880,
+            "unicode_end": 901,
+            "utf8_byte_start": 880,
+            "utf8_byte_end": 901,
+            "exact_source_sha256": "f6f474827ffdb1507a9149a99a67a958873e5dd0f7a058c5619bb98dbc43d580"
+          },
+          "source_field_span": {
+            "unicode_start": 865,
+            "unicode_end": 901,
+            "utf8_byte_start": 865,
+            "utf8_byte_end": 901,
+            "exact_source_sha256": "e037d84eda8fa4541b798307083698ee451f90e38060febd90db4ead86cfcbb7"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DESCRIPTION.en_us.html",
+          "source_lexeme_original": "\"DESCRIPTION.en_us.html\"",
+          "source_value_span": {
+            "unicode_start": 933,
+            "unicode_end": 957,
+            "utf8_byte_start": 933,
+            "utf8_byte_end": 957,
+            "exact_source_sha256": "48f5bd03b07db1d6ac2e7af5c47221db39914e6d3d54a24a8dd625087d0ff29c"
+          },
+          "source_field_span": {
+            "unicode_start": 916,
+            "unicode_end": 957,
+            "utf8_byte_start": 916,
+            "utf8_byte_end": 957,
+            "exact_source_sha256": "41239ecc21e9ea43c2e9462f55f1ed3bf1dfefd6ba7f97ac68aa85fa03407790"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DESCRIPTION.en_us.html",
+          "source_lexeme_original": "\"DESCRIPTION.en_us.html\"",
+          "source_value_span": {
+            "unicode_start": 973,
+            "unicode_end": 997,
+            "utf8_byte_start": 973,
+            "utf8_byte_end": 997,
+            "exact_source_sha256": "48f5bd03b07db1d6ac2e7af5c47221db39914e6d3d54a24a8dd625087d0ff29c"
+          },
+          "source_field_span": {
+            "unicode_start": 958,
+            "unicode_end": 997,
+            "utf8_byte_start": 958,
+            "utf8_byte_end": 997,
+            "exact_source_sha256": "4795d8e161737c0c3982f0eec22fe494e56342db3845347b4dd75fe9c61a0836"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "branch",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "main",
+          "source_lexeme_original": "\"main\"",
+          "source_value_span": {
+            "unicode_start": 1012,
+            "unicode_end": 1018,
+            "utf8_byte_start": 1012,
+            "utf8_byte_end": 1018,
+            "exact_source_sha256": "e4a9e4d8baa71a9d8ebf56ec8ae3ea1e82be9f96ae6fe89e36d701d4a5337f30"
+          },
+          "source_field_span": {
+            "unicode_start": 1002,
+            "unicode_end": 1018,
+            "utf8_byte_start": 1002,
+            "utf8_byte_end": 1018,
+            "exact_source_sha256": "2c414b56ca979d7e7b322be899f4f67dae1ff777fa8ded45eb6b29facabd95f0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "config_yaml",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "sources/config.yaml",
+          "source_lexeme_original": "\"sources/config.yaml\"",
+          "source_value_span": {
+            "unicode_start": 1034,
+            "unicode_end": 1055,
+            "utf8_byte_start": 1034,
+            "utf8_byte_end": 1055,
+            "exact_source_sha256": "01122f879bc52a222245a4ab20b733fe8843fd93584264d5fffd103a01be8d38"
+          },
+          "source_field_span": {
+            "unicode_start": 1019,
+            "unicode_end": 1055,
+            "utf8_byte_start": 1019,
+            "utf8_byte_end": 1055,
+            "exact_source_sha256": "f19b4baa4fc2bbec03e71340699003c9d556f49ee7516c722a661af8de045816"
+          }
+        }
+      ],
+      "message_blocks_original": [
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 93,
+            "unicode_end": 334,
+            "utf8_byte_start": 93,
+            "utf8_byte_end": 334,
+            "exact_source_sha256": "91dc9c21f941d31c5c93bfda067616ccc1fdca5a9fe9cd11cd1e3fea1127e97b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 446,
+            "unicode_end": 503,
+            "utf8_byte_start": 446,
+            "utf8_byte_end": 503,
+            "exact_source_sha256": "f52c95a7daf7412127ea79ded32c08211fe2c2c02b5ef2e942a9f5eaed50bb17"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 504,
+            "unicode_end": 562,
+            "utf8_byte_start": 504,
+            "utf8_byte_end": 562,
+            "exact_source_sha256": "603bbbd29b68415ad0eec42da5b64a224b5f59ea2ced5a02b1d9c3827574b41b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 563,
+            "unicode_end": 621,
+            "utf8_byte_start": 563,
+            "utf8_byte_end": 621,
+            "exact_source_sha256": "7e6b8cba78da36d2b96d7a41f15c70e63b88bfbc510d94fab7814bdcbcbbba5d"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 622,
+            "unicode_end": 1057,
+            "utf8_byte_start": 622,
+            "utf8_byte_end": 1057,
+            "exact_source_sha256": "7098f5bcb5cd218e5374769ce1f88f52052223f204f7e89aa79329b5162e7645"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 735,
+            "unicode_end": 800,
+            "utf8_byte_start": 735,
+            "utf8_byte_end": 800,
+            "exact_source_sha256": "82540886f111c7a4c8c905083b38271ceea899c277082c6620bc677715b2da78"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 801,
+            "unicode_end": 905,
+            "utf8_byte_start": 801,
+            "utf8_byte_end": 905,
+            "exact_source_sha256": "0452fd8ccf5bbaf57d8dd89a24003e44a49a2923d3fcf02991caa2d21f282f11"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 906,
+            "unicode_end": 1001,
+            "utf8_byte_start": 906,
+            "utf8_byte_end": 1001,
+            "exact_source_sha256": "b8c2866d311627649c314d3e942e882c3b08949285199614055a55fa470482cd"
+          }
+        }
+      ],
+      "literal_inline_comments_original": [],
+      "notice_copyright_prefix_original": "Copyright 2023 The Honk Project Authors (https://github.com/EkType/Honk)\n\n",
+      "notice_prefix_utf8_bytes": 74,
+      "notice_original_CRLF_count": 0,
+      "source_urls_archives_font_filenames_or_config_paths_executed": false
+    },
+    {
+      "metadata_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/geologica/METADATA.pb",
+        "git_blob_sha": "cc9e171660d480c5a4ee9a1f90220da84009fe85",
+        "bytes": 1335,
+        "sha256": "eb1146e32b55112aba6e84d2218a26b637c38bd0959a50ecead9b8c5c133dd58"
+      },
+      "family_notice_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/geologica/OFL.txt",
+        "git_blob_sha": "ebe73cf731875468cbc35c1d8857ac037328918f",
+        "bytes": 4400,
+        "sha256": "778186245840aea0e60bec6a46e7fb1442e0cd78e41afeadffcd3e8824b379e0"
+      },
+      "literal_scalar_fields_original": [
+        {
+          "source_scope_original": [],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Geologica",
+          "source_lexeme_original": "\"Geologica\"",
+          "source_value_span": {
+            "unicode_start": 6,
+            "unicode_end": 17,
+            "utf8_byte_start": 6,
+            "utf8_byte_end": 17,
+            "exact_source_sha256": "7ad3438467db37bdb6b5fda65d7ee3618a0de7c9936667190dde9c9f7ee46449"
+          },
+          "source_field_span": {
+            "unicode_start": 0,
+            "unicode_end": 17,
+            "utf8_byte_start": 0,
+            "utf8_byte_end": 17,
+            "exact_source_sha256": "5f5dff8c86c1556d047735bb456094ae5f5aa2173ce2d4921f05dba8a823e737"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "designer",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Monokrom, Sindre Bremnes, Frode Helland",
+          "source_lexeme_original": "\"Monokrom, Sindre Bremnes, Frode Helland\"",
+          "source_value_span": {
+            "unicode_start": 28,
+            "unicode_end": 69,
+            "utf8_byte_start": 28,
+            "utf8_byte_end": 69,
+            "exact_source_sha256": "150de0b5853dcecffe94b8b1c830ac2dd79e992e8f632d710600fff0c832b692"
+          },
+          "source_field_span": {
+            "unicode_start": 18,
+            "unicode_end": 69,
+            "utf8_byte_start": 18,
+            "utf8_byte_end": 69,
+            "exact_source_sha256": "46f00610ee4d905dddca422f3914a9dbf194cf6384946ba01b9d3a7611cf76b1"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "license",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL",
+          "source_lexeme_original": "\"OFL\"",
+          "source_value_span": {
+            "unicode_start": 79,
+            "unicode_end": 84,
+            "utf8_byte_start": 79,
+            "utf8_byte_end": 84,
+            "exact_source_sha256": "4e1a713e6ac9fb2c3c7dea103b5a07103a8f426667f981c15c454e5c2f2cbb36"
+          },
+          "source_field_span": {
+            "unicode_start": 70,
+            "unicode_end": 84,
+            "utf8_byte_start": 70,
+            "utf8_byte_end": 84,
+            "exact_source_sha256": "d94436f58046425c73f8fb8655f1628dbdafa77a9a662d16bdf13bafa03c3c33"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "category",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SANS_SERIF",
+          "source_lexeme_original": "\"SANS_SERIF\"",
+          "source_value_span": {
+            "unicode_start": 95,
+            "unicode_end": 107,
+            "utf8_byte_start": 95,
+            "utf8_byte_end": 107,
+            "exact_source_sha256": "22615eb811a24cbabbced62c00ccf5f2423cffa06b99cd38abf354033d356aaf"
+          },
+          "source_field_span": {
+            "unicode_start": 85,
+            "unicode_end": 107,
+            "utf8_byte_start": 85,
+            "utf8_byte_end": 107,
+            "exact_source_sha256": "05340637b8643da364c67a4fbd1f47fe8332bafb7b11221e91506563413386bf"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "date_added",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2023-04-12",
+          "source_lexeme_original": "\"2023-04-12\"",
+          "source_value_span": {
+            "unicode_start": 120,
+            "unicode_end": 132,
+            "utf8_byte_start": 120,
+            "utf8_byte_end": 132,
+            "exact_source_sha256": "31fb6d28ac205715405c7d2e139d0ecec75ceced751075b85797d19e919188a3"
+          },
+          "source_field_span": {
+            "unicode_start": 108,
+            "unicode_end": 132,
+            "utf8_byte_start": 108,
+            "utf8_byte_end": 132,
+            "exact_source_sha256": "668f6e77fbd1be4f7ea6eba89330ab71df8f6e9fbc4dca275da7f43861337eeb"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Geologica",
+          "source_lexeme_original": "\"Geologica\"",
+          "source_value_span": {
+            "unicode_start": 149,
+            "unicode_end": 160,
+            "utf8_byte_start": 149,
+            "utf8_byte_end": 160,
+            "exact_source_sha256": "7ad3438467db37bdb6b5fda65d7ee3618a0de7c9936667190dde9c9f7ee46449"
+          },
+          "source_field_span": {
+            "unicode_start": 141,
+            "unicode_end": 160,
+            "utf8_byte_start": 141,
+            "utf8_byte_end": 160,
+            "exact_source_sha256": "0a7984b4b29f9070a8d71660352ef4f18df26b36e05c678497e442e960681d89"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 170,
+            "unicode_end": 178,
+            "utf8_byte_start": 170,
+            "utf8_byte_end": 178,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 161,
+            "unicode_end": 178,
+            "utf8_byte_start": 161,
+            "utf8_byte_end": 178,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 189,
+            "unicode_end": 192,
+            "utf8_byte_start": 189,
+            "utf8_byte_end": 192,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 179,
+            "unicode_end": 192,
+            "utf8_byte_start": 179,
+            "utf8_byte_end": 192,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Geologica[CRSV,SHRP,slnt,wght].ttf",
+          "source_lexeme_original": "\"Geologica[CRSV,SHRP,slnt,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 205,
+            "unicode_end": 241,
+            "utf8_byte_start": 205,
+            "utf8_byte_end": 241,
+            "exact_source_sha256": "84ad483e3edcc208a398497ab46525de922d273a1aa716f84b4a129196e0b14a"
+          },
+          "source_field_span": {
+            "unicode_start": 193,
+            "unicode_end": 241,
+            "utf8_byte_start": 193,
+            "utf8_byte_end": 241,
+            "exact_source_sha256": "caa0b43bc0e95aba3886a68f4fc49d8acaccff0628fe59cede1718d4f6aaeeb5"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Geologica-Thin",
+          "source_lexeme_original": "\"Geologica-Thin\"",
+          "source_value_span": {
+            "unicode_start": 262,
+            "unicode_end": 278,
+            "utf8_byte_start": 262,
+            "utf8_byte_end": 278,
+            "exact_source_sha256": "25cf2d091e158614e2a9d125c506d631ba3180b1fe6327eca16354d849c8a019"
+          },
+          "source_field_span": {
+            "unicode_start": 242,
+            "unicode_end": 278,
+            "utf8_byte_start": 242,
+            "utf8_byte_end": 278,
+            "exact_source_sha256": "e337a559cdc0233462f6dd2254a67f250b5fa2abe2444c0efae0ffa79c7752b0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Geologica Thin",
+          "source_lexeme_original": "\"Geologica Thin\"",
+          "source_value_span": {
+            "unicode_start": 292,
+            "unicode_end": 308,
+            "utf8_byte_start": 292,
+            "utf8_byte_end": 308,
+            "exact_source_sha256": "1aa883bf33bfabc60f76797339da1f21f750eb866fce68a6882902d2ad7c5fc2"
+          },
+          "source_field_span": {
+            "unicode_start": 279,
+            "unicode_end": 308,
+            "utf8_byte_start": 279,
+            "utf8_byte_end": 308,
+            "exact_source_sha256": "80fa7a5f3223ef43d29a967a9ebdd675a4ce152284a23d3e58ce6ac67cc8c4ab"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2020 The Geologica Project Authors (https://github.com/googlefonts/geologica)",
+          "source_lexeme_original": "\"Copyright 2020 The Geologica Project Authors (https://github.com/googlefonts/geologica)\"",
+          "source_value_span": {
+            "unicode_start": 322,
+            "unicode_end": 411,
+            "utf8_byte_start": 322,
+            "utf8_byte_end": 411,
+            "exact_source_sha256": "94f3a95b9227a41358229cc449fc6385e1b87d873944f46f037531ecb05733ca"
+          },
+          "source_field_span": {
+            "unicode_start": 309,
+            "unicode_end": 411,
+            "utf8_byte_start": 309,
+            "utf8_byte_end": 411,
+            "exact_source_sha256": "a59905025d0f91c27c12d5a89d845f48de42d2307e7ef21891983408e20baf74"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic",
+          "source_lexeme_original": "\"cyrillic\"",
+          "source_value_span": {
+            "unicode_start": 423,
+            "unicode_end": 433,
+            "utf8_byte_start": 423,
+            "utf8_byte_end": 433,
+            "exact_source_sha256": "11357d043b4add7b0638d3c65876a16ecce86443a82fe8fc276b53846f3ebc88"
+          },
+          "source_field_span": {
+            "unicode_start": 414,
+            "unicode_end": 433,
+            "utf8_byte_start": 414,
+            "utf8_byte_end": 433,
+            "exact_source_sha256": "f4310e3b48171b4dcd95229e1905ded8f05016539c1bd19136813839c6cea296"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 1,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic-ext",
+          "source_lexeme_original": "\"cyrillic-ext\"",
+          "source_value_span": {
+            "unicode_start": 443,
+            "unicode_end": 457,
+            "utf8_byte_start": 443,
+            "utf8_byte_end": 457,
+            "exact_source_sha256": "5d7f76687cf30471e90f8640eed954b0bca90a513a3daa728881599056eca1fc"
+          },
+          "source_field_span": {
+            "unicode_start": 434,
+            "unicode_end": 457,
+            "utf8_byte_start": 434,
+            "utf8_byte_end": 457,
+            "exact_source_sha256": "38d9018eefa90f430b397d597ec58d9d3998135a247e89fb28f316411e88549a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 2,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "greek",
+          "source_lexeme_original": "\"greek\"",
+          "source_value_span": {
+            "unicode_start": 467,
+            "unicode_end": 474,
+            "utf8_byte_start": 467,
+            "utf8_byte_end": 474,
+            "exact_source_sha256": "928731adeb5f9ae4b418e5ee949e0b823c71167ab8c8d13ae14b78c5fb7e4bd8"
+          },
+          "source_field_span": {
+            "unicode_start": 458,
+            "unicode_end": 474,
+            "utf8_byte_start": 458,
+            "utf8_byte_end": 474,
+            "exact_source_sha256": "111a73ece4f21c58e60709b1529aea53ddaf98e4f2b0649208ffb6b43daa442a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 3,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin",
+          "source_lexeme_original": "\"latin\"",
+          "source_value_span": {
+            "unicode_start": 484,
+            "unicode_end": 491,
+            "utf8_byte_start": 484,
+            "utf8_byte_end": 491,
+            "exact_source_sha256": "cd5886521478dbb7470a335f45979caa4e3db02c8343c10e2cd16cae1a4bf972"
+          },
+          "source_field_span": {
+            "unicode_start": 475,
+            "unicode_end": 491,
+            "utf8_byte_start": 475,
+            "utf8_byte_end": 491,
+            "exact_source_sha256": "7d147b4322c9e43b9127dfd593cac381048288e61dcfc87fc90da392e3580730"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 4,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin-ext",
+          "source_lexeme_original": "\"latin-ext\"",
+          "source_value_span": {
+            "unicode_start": 501,
+            "unicode_end": 512,
+            "utf8_byte_start": 501,
+            "utf8_byte_end": 512,
+            "exact_source_sha256": "a37aa4f3c5593ce71eb2dae15f482259308dc4e7cb5e1b7111bf934906fe532d"
+          },
+          "source_field_span": {
+            "unicode_start": 492,
+            "unicode_end": 512,
+            "utf8_byte_start": 492,
+            "utf8_byte_end": 512,
+            "exact_source_sha256": "e96351f358770a68e2eae391e9ce6619174323080171eaf6b709867676e56ebe"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 5,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "menu",
+          "source_lexeme_original": "\"menu\"",
+          "source_value_span": {
+            "unicode_start": 522,
+            "unicode_end": 528,
+            "utf8_byte_start": 522,
+            "utf8_byte_end": 528,
+            "exact_source_sha256": "1706c6e65ba467fae61caec26716cd1037e3ee730e6d5f77f7c971fc63c3a347"
+          },
+          "source_field_span": {
+            "unicode_start": 513,
+            "unicode_end": 528,
+            "utf8_byte_start": 513,
+            "utf8_byte_end": 528,
+            "exact_source_sha256": "c3aff55701d376dd8b0397c241ae860762ada6bf4dc7143521fd5521cc72b176"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 6,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "vietnamese",
+          "source_lexeme_original": "\"vietnamese\"",
+          "source_value_span": {
+            "unicode_start": 538,
+            "unicode_end": 550,
+            "utf8_byte_start": 538,
+            "utf8_byte_end": 550,
+            "exact_source_sha256": "0f652fe7caefbb8772f734bda58962f87734d4044fac8679b99ae8fced74f4a7"
+          },
+          "source_field_span": {
+            "unicode_start": 529,
+            "unicode_end": 550,
+            "utf8_byte_start": 529,
+            "utf8_byte_end": 550,
+            "exact_source_sha256": "844d7ed59c1e4521a00086cede8894196a3c7c4c3ccf11bc7e3be37abe548b93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "CRSV",
+          "source_lexeme_original": "\"CRSV\"",
+          "source_value_span": {
+            "unicode_start": 565,
+            "unicode_end": 571,
+            "utf8_byte_start": 565,
+            "utf8_byte_end": 571,
+            "exact_source_sha256": "812835591a18a16577a9ab876fc13fce4de8a2773617fb99cd7545232345b64c"
+          },
+          "source_field_span": {
+            "unicode_start": 558,
+            "unicode_end": 571,
+            "utf8_byte_start": 558,
+            "utf8_byte_end": 571,
+            "exact_source_sha256": "c8a4a22250f9bbd6f67510c7cecd0c9a96aaa703ba787a24a5ae194d23a4aa49"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 585,
+            "unicode_end": 588,
+            "utf8_byte_start": 585,
+            "utf8_byte_end": 588,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 572,
+            "unicode_end": 588,
+            "utf8_byte_start": 572,
+            "utf8_byte_end": 588,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 1.0,
+          "source_lexeme_original": "1.0",
+          "source_value_span": {
+            "unicode_start": 602,
+            "unicode_end": 605,
+            "utf8_byte_start": 602,
+            "utf8_byte_end": 605,
+            "exact_source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+          },
+          "source_field_span": {
+            "unicode_start": 589,
+            "unicode_end": 605,
+            "utf8_byte_start": 589,
+            "utf8_byte_end": 605,
+            "exact_source_sha256": "2cd01f2e50af8604b178e420302eadb83d6d611136cf0d02183d6acebf01bb33"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SHRP",
+          "source_lexeme_original": "\"SHRP\"",
+          "source_value_span": {
+            "unicode_start": 622,
+            "unicode_end": 628,
+            "utf8_byte_start": 622,
+            "utf8_byte_end": 628,
+            "exact_source_sha256": "300791392f96702f0af9ab15b8b31966f5ce92e96d0e60729ab4d54d66eae594"
+          },
+          "source_field_span": {
+            "unicode_start": 615,
+            "unicode_end": 628,
+            "utf8_byte_start": 615,
+            "utf8_byte_end": 628,
+            "exact_source_sha256": "adaf8869f8d8be68cf7bac316fdb73cb29fa88278916c9394a7125ab848c36f0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 642,
+            "unicode_end": 645,
+            "utf8_byte_start": 642,
+            "utf8_byte_end": 645,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 629,
+            "unicode_end": 645,
+            "utf8_byte_start": 629,
+            "utf8_byte_end": 645,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 659,
+            "unicode_end": 664,
+            "utf8_byte_start": 659,
+            "utf8_byte_end": 664,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 646,
+            "unicode_end": 664,
+            "utf8_byte_start": 646,
+            "utf8_byte_end": 664,
+            "exact_source_sha256": "9eacee45cea5f90f535df7b6a93565c930d5ac71ad3eb6c0d786f0bcfd82d173"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "slnt",
+          "source_lexeme_original": "\"slnt\"",
+          "source_value_span": {
+            "unicode_start": 681,
+            "unicode_end": 687,
+            "utf8_byte_start": 681,
+            "utf8_byte_end": 687,
+            "exact_source_sha256": "212b5c9f42920d90d6a74481269ee3b3ffbcdaf463e65c2cde2a412582b04f2e"
+          },
+          "source_field_span": {
+            "unicode_start": 674,
+            "unicode_end": 687,
+            "utf8_byte_start": 674,
+            "utf8_byte_end": 687,
+            "exact_source_sha256": "b93edcadabedd610024f0b2f406c6bd97d6202b30b599a68c9e20da3023f877f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": -12.0,
+          "source_lexeme_original": "-12.0",
+          "source_value_span": {
+            "unicode_start": 701,
+            "unicode_end": 706,
+            "utf8_byte_start": 701,
+            "utf8_byte_end": 706,
+            "exact_source_sha256": "11a68be99e8c26aabc0b8f35727cf647aac798a6f3beccde0350b0b7d8a344f8"
+          },
+          "source_field_span": {
+            "unicode_start": 688,
+            "unicode_end": 706,
+            "utf8_byte_start": 688,
+            "utf8_byte_end": 706,
+            "exact_source_sha256": "146958b3952c8d486c70e45c9c36603bc15e00ad4fe73e9de424f36675b97f9f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 720,
+            "unicode_end": 723,
+            "utf8_byte_start": 720,
+            "utf8_byte_end": 723,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 707,
+            "unicode_end": 723,
+            "utf8_byte_start": 707,
+            "utf8_byte_end": 723,
+            "exact_source_sha256": "7fbae20dc0cc155d80db86c6fb04ddf7ca593a7942f3c908f25a1e96690cbe7f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "wght",
+          "source_lexeme_original": "\"wght\"",
+          "source_value_span": {
+            "unicode_start": 740,
+            "unicode_end": 746,
+            "utf8_byte_start": 740,
+            "utf8_byte_end": 746,
+            "exact_source_sha256": "192bf81e8b3135b425f63a307fe649123aa412d3c85292bf4aac5b00c76dedcb"
+          },
+          "source_field_span": {
+            "unicode_start": 733,
+            "unicode_end": 746,
+            "utf8_byte_start": 733,
+            "utf8_byte_end": 746,
+            "exact_source_sha256": "fc77d0497bed449f26bdc3a7b7820768b65da7e0e11ab222c72fcfba0ffe48b3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 760,
+            "unicode_end": 765,
+            "utf8_byte_start": 760,
+            "utf8_byte_end": 765,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 747,
+            "unicode_end": 765,
+            "utf8_byte_start": 747,
+            "utf8_byte_end": 765,
+            "exact_source_sha256": "bd0883a8e34df31e19e52d2de9db439d0b04c1f21aa04490d3e0f63bc16dad99"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 900.0,
+          "source_lexeme_original": "900.0",
+          "source_value_span": {
+            "unicode_start": 779,
+            "unicode_end": 784,
+            "utf8_byte_start": 779,
+            "utf8_byte_end": 784,
+            "exact_source_sha256": "c368f2d57109f065561b97011e66f729c99aacd53f321cbabf04fe72ba059f55"
+          },
+          "source_field_span": {
+            "unicode_start": 766,
+            "unicode_end": 784,
+            "utf8_byte_start": 766,
+            "utf8_byte_end": 784,
+            "exact_source_sha256": "c64381f9aee2790345ec4f9b97cfb92d744d2a381701548101fc21958e330844"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "key",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "CRSV",
+          "source_lexeme_original": "\"CRSV\"",
+          "source_value_span": {
+            "unicode_start": 823,
+            "unicode_end": 829,
+            "utf8_byte_start": 823,
+            "utf8_byte_end": 829,
+            "exact_source_sha256": "812835591a18a16577a9ab876fc13fce4de8a2773617fb99cd7545232345b64c"
+          },
+          "source_field_span": {
+            "unicode_start": 816,
+            "unicode_end": 829,
+            "utf8_byte_start": 816,
+            "utf8_byte_end": 829,
+            "exact_source_sha256": "348ef1412f1677eb86aa41de6bc0d4339761a484e1421b48a44b1d2de0d1791f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 839,
+            "unicode_end": 842,
+            "utf8_byte_start": 839,
+            "utf8_byte_end": 842,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 830,
+            "unicode_end": 842,
+            "utf8_byte_start": 830,
+            "utf8_byte_end": 842,
+            "exact_source_sha256": "d6bc49b780ecee3deb5768a528b0a17d44b9755c6f1105e830fc1cc31b796332"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "repository_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/googlefonts/geologica",
+          "source_lexeme_original": "\"https://github.com/googlefonts/geologica\"",
+          "source_value_span": {
+            "unicode_start": 872,
+            "unicode_end": 914,
+            "utf8_byte_start": 872,
+            "utf8_byte_end": 914,
+            "exact_source_sha256": "6ee8e8827bccc542486b9e6dd9608b0404bc705857a7d165c9ae9983a1369948"
+          },
+          "source_field_span": {
+            "unicode_start": 854,
+            "unicode_end": 914,
+            "utf8_byte_start": 854,
+            "utf8_byte_end": 914,
+            "exact_source_sha256": "53600579dd5925da7d49445dac9ad44d7d9f3a671f37c497bd604718fdeafbd1"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "commit",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "685f38d7c9e86b0c8530204c97ddcaf6558dd17b",
+          "source_lexeme_original": "\"685f38d7c9e86b0c8530204c97ddcaf6558dd17b\"",
+          "source_value_span": {
+            "unicode_start": 925,
+            "unicode_end": 967,
+            "utf8_byte_start": 925,
+            "utf8_byte_end": 967,
+            "exact_source_sha256": "4fecc91bb6ba3236d1072f0e2b1a72c43ea9078e86b8f1e16da30efe2a2753b8"
+          },
+          "source_field_span": {
+            "unicode_start": 915,
+            "unicode_end": 967,
+            "utf8_byte_start": 915,
+            "utf8_byte_end": 967,
+            "exact_source_sha256": "77a3c4d8d7625813e5cbf702144af3ec6e9c4b2a58d97d61e3f66fdf3822505a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 995,
+            "unicode_end": 1004,
+            "utf8_byte_start": 995,
+            "utf8_byte_end": 1004,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 978,
+            "unicode_end": 1004,
+            "utf8_byte_start": 978,
+            "utf8_byte_end": 1004,
+            "exact_source_sha256": "c0c899a8f0e688d8817c84b754e9a6f1ee3f372cfdd08f34ed44eba9f37f5855"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 1020,
+            "unicode_end": 1029,
+            "utf8_byte_start": 1020,
+            "utf8_byte_end": 1029,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 1005,
+            "unicode_end": 1029,
+            "utf8_byte_start": 1005,
+            "utf8_byte_end": 1029,
+            "exact_source_sha256": "cb418a63c10bcac82138dbd5f1d5ec8e6afc913ced9bb1764f34e6f03677d48b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "documentation/DESCRIPTION.en_us.html",
+          "source_lexeme_original": "\"documentation/DESCRIPTION.en_us.html\"",
+          "source_value_span": {
+            "unicode_start": 1061,
+            "unicode_end": 1099,
+            "utf8_byte_start": 1061,
+            "utf8_byte_end": 1099,
+            "exact_source_sha256": "6798dad80692c3b4b14768b636b08b4192ee1b30e7a7487c0a67154b12d34059"
+          },
+          "source_field_span": {
+            "unicode_start": 1044,
+            "unicode_end": 1099,
+            "utf8_byte_start": 1044,
+            "utf8_byte_end": 1099,
+            "exact_source_sha256": "4d6e5dffb211ff757ddb06ea41893034015d51850652d548a1310175bb6878d4"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DESCRIPTION.en_us.html",
+          "source_lexeme_original": "\"DESCRIPTION.en_us.html\"",
+          "source_value_span": {
+            "unicode_start": 1115,
+            "unicode_end": 1139,
+            "utf8_byte_start": 1115,
+            "utf8_byte_end": 1139,
+            "exact_source_sha256": "48f5bd03b07db1d6ac2e7af5c47221db39914e6d3d54a24a8dd625087d0ff29c"
+          },
+          "source_field_span": {
+            "unicode_start": 1100,
+            "unicode_end": 1139,
+            "utf8_byte_start": 1100,
+            "utf8_byte_end": 1139,
+            "exact_source_sha256": "4795d8e161737c0c3982f0eec22fe494e56342db3845347b4dd75fe9c61a0836"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/variable/Geologica[CRSV,SHRP,slnt,wght].ttf",
+          "source_lexeme_original": "\"fonts/variable/Geologica[CRSV,SHRP,slnt,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1171,
+            "unicode_end": 1222,
+            "utf8_byte_start": 1171,
+            "utf8_byte_end": 1222,
+            "exact_source_sha256": "9ab92ea36b9027b2fa61b22aa3a2889388b3bae0b587fc6968a7b2819fd8d570"
+          },
+          "source_field_span": {
+            "unicode_start": 1154,
+            "unicode_end": 1222,
+            "utf8_byte_start": 1154,
+            "utf8_byte_end": 1222,
+            "exact_source_sha256": "8f25a944a02317b49b616d3a64dcf32ea4bb7c4e0e1493b1c6578446c7aca35b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Geologica[CRSV,SHRP,slnt,wght].ttf",
+          "source_lexeme_original": "\"Geologica[CRSV,SHRP,slnt,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1238,
+            "unicode_end": 1274,
+            "utf8_byte_start": 1238,
+            "utf8_byte_end": 1274,
+            "exact_source_sha256": "84ad483e3edcc208a398497ab46525de922d273a1aa716f84b4a129196e0b14a"
+          },
+          "source_field_span": {
+            "unicode_start": 1223,
+            "unicode_end": 1274,
+            "utf8_byte_start": 1223,
+            "utf8_byte_end": 1274,
+            "exact_source_sha256": "a4be3a5ba22dfe824c266f723318692d7a8bfc1ca6e70e78314c5f748dc99425"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "branch",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "main",
+          "source_lexeme_original": "\"main\"",
+          "source_value_span": {
+            "unicode_start": 1289,
+            "unicode_end": 1295,
+            "utf8_byte_start": 1289,
+            "utf8_byte_end": 1295,
+            "exact_source_sha256": "e4a9e4d8baa71a9d8ebf56ec8ae3ea1e82be9f96ae6fe89e36d701d4a5337f30"
+          },
+          "source_field_span": {
+            "unicode_start": 1279,
+            "unicode_end": 1295,
+            "utf8_byte_start": 1279,
+            "utf8_byte_end": 1295,
+            "exact_source_sha256": "2c414b56ca979d7e7b322be899f4f67dae1ff777fa8ded45eb6b29facabd95f0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "config_yaml",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "sources/config.yaml",
+          "source_lexeme_original": "\"sources/config.yaml\"",
+          "source_value_span": {
+            "unicode_start": 1311,
+            "unicode_end": 1332,
+            "utf8_byte_start": 1311,
+            "utf8_byte_end": 1332,
+            "exact_source_sha256": "01122f879bc52a222245a4ab20b733fe8843fd93584264d5fffd103a01be8d38"
+          },
+          "source_field_span": {
+            "unicode_start": 1296,
+            "unicode_end": 1332,
+            "utf8_byte_start": 1296,
+            "utf8_byte_end": 1332,
+            "exact_source_sha256": "f19b4baa4fc2bbec03e71340699003c9d556f49ee7516c722a661af8de045816"
+          }
+        }
+      ],
+      "message_blocks_original": [
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 133,
+            "unicode_end": 413,
+            "utf8_byte_start": 133,
+            "utf8_byte_end": 413,
+            "exact_source_sha256": "05544f16a9f871b6b8a94237534252c7ceba3ccfb4686b4405ddb95250f93a48"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 551,
+            "unicode_end": 607,
+            "utf8_byte_start": 551,
+            "utf8_byte_end": 607,
+            "exact_source_sha256": "96e89ad90e8923f6d880fc96eb3f9ad534f31c120e3db1040052cd1e0fab25da"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 608,
+            "unicode_end": 666,
+            "utf8_byte_start": 608,
+            "utf8_byte_end": 666,
+            "exact_source_sha256": "5c2ea088cbc5dbf2080f1aaa966f8e114de2e483e0416a947fb7b91bd9ff3bc3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 667,
+            "unicode_end": 725,
+            "utf8_byte_start": 667,
+            "utf8_byte_end": 725,
+            "exact_source_sha256": "6ea7dfa39fb43cf633fa57f10bb5634fa8c791bec5a1da025aa163bd6e39c3dd"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 726,
+            "unicode_end": 786,
+            "utf8_byte_start": 726,
+            "utf8_byte_end": 786,
+            "exact_source_sha256": "a24f626e35997365d50d3c226d30010eac0ab1e70af769260a83210355ac9c52"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 787,
+            "unicode_end": 844,
+            "utf8_byte_start": 787,
+            "utf8_byte_end": 844,
+            "exact_source_sha256": "a66c7e3242d0caec698c0cac7442b508b2611cb624d3ed6db7bdeeabdf3ff12f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 845,
+            "unicode_end": 1334,
+            "utf8_byte_start": 845,
+            "utf8_byte_end": 1334,
+            "exact_source_sha256": "8d921ea1f54c6953d29c7ae58b5826f72e6c985c8db7245747a11fb527ec58eb"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 968,
+            "unicode_end": 1033,
+            "utf8_byte_start": 968,
+            "utf8_byte_end": 1033,
+            "exact_source_sha256": "82540886f111c7a4c8c905083b38271ceea899c277082c6620bc677715b2da78"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1034,
+            "unicode_end": 1143,
+            "utf8_byte_start": 1034,
+            "utf8_byte_end": 1143,
+            "exact_source_sha256": "d25fe6a4713026c8acd38dee8065c40921271a9ead127c7310b5930570bca6c2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1144,
+            "unicode_end": 1278,
+            "utf8_byte_start": 1144,
+            "utf8_byte_end": 1278,
+            "exact_source_sha256": "f12ae950563b29a89913087fbe61e30b2a646396f7af486735592d2f3e2d242e"
+          }
+        }
+      ],
+      "literal_inline_comments_original": [],
+      "notice_copyright_prefix_original": "Copyright 2020 The Geologisk Project Authors (https://github.com/monokromskriftforlag/geologisk)\n\n",
+      "notice_prefix_utf8_bytes": 98,
+      "notice_original_CRLF_count": 0,
+      "source_urls_archives_font_filenames_or_config_paths_executed": false
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "validator_sha256": "dfd9b34ed66b082c33259c92903c2359c5e92b7fea30ae2d50bd684fb98e5ecc",
+  "independent_literal_source_helper_sha256": "5e2e842e1999fec6fb20a311ac1bc9e4a8556d2d0f3f09e8c8bd73ab242741f0"
+}

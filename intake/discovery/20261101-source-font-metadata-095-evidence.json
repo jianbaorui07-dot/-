@@ -1,0 +1,77 @@
+{
+  "state": "same_revision_original_metadata_notices_and_literal_caption_targets_independently_verified_for_ordered_same_review_batch",
+  "source_only_manifest": "catalog/distilled/font-knowledge/source-only-batch-095/manifest.json",
+  "source_only_manifest_sha256": "1f656d2c9b028eebac12bb6807876704923c956f4832fd74d188761d8534db64",
+  "independent_validation": "catalog/distillation-audits/source-font-metadata-095-validation-20261101.json",
+  "independent_validation_sha256": "8be26da6bba539321ef57e20110f4ea434515bec5df990c5688992619fe732b3",
+  "review_state_before_current_PR": "new_source_only_metadata_independently_validated_for_same_current_PR",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "source_receipts": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/tiny5/METADATA.pb",
+      "git_blob_sha": "fd6f129b129d1ee61608fa21b090a737baa9fba0",
+      "bytes": 1797,
+      "sha256": "b58a562bf64de0dab8cc9d55ecd48cc8b6471eea1f996cf0d8f894e3eb1d4ae6"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/tiny5/OFL.txt",
+      "git_blob_sha": "4e073c9a2b3f82812331ddd0dfcc5f2a07c27df7",
+      "bytes": 4389,
+      "sha256": "690fda321d0ebce403249c8d61dadddcee09dc8813424cc5a8f982efcff9a9a3"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/honk/METADATA.pb",
+      "git_blob_sha": "1c37ca038c4f734760b42e845ce9e75a0c4fa7a4",
+      "bytes": 1058,
+      "sha256": "8513dd1647a6fddb37dcf4b908a6ed9d5da0bd37bc34264b0db2c22c1a256492"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/honk/OFL.txt",
+      "git_blob_sha": "7ceb7e54dea9573f3ae364572aaa01cc2eae496c",
+      "bytes": 4377,
+      "sha256": "0bc7e93bd50c78f58e981cab4d452566f70a425815b7a3a7331f8d9c85ff0e26"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/geologica/METADATA.pb",
+      "git_blob_sha": "cc9e171660d480c5a4ee9a1f90220da84009fe85",
+      "bytes": 1335,
+      "sha256": "eb1146e32b55112aba6e84d2218a26b637c38bd0959a50ecead9b8c5c133dd58"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/geologica/OFL.txt",
+      "git_blob_sha": "ebe73cf731875468cbc35c1d8857ac037328918f",
+      "bytes": 4400,
+      "sha256": "778186245840aea0e60bec6a46e7fb1442e0cd78e41afeadffcd3e8824b379e0"
+    }
+  ],
+  "source_content_grains": {
+    "source_paths": 6,
+    "source_text_bytes": 17356,
+    "source_only_profiles": 3,
+    "declared_variants": 4,
+    "literal_metadata_field_occurrences": 136,
+    "original_message_blocks": 30,
+    "new_design_source_links": 0
+  },
+  "scope": "Complete exact metadata scalars/messages and same-directory OFL notices, no native fonts/defaults/metrics/coverage/individual author counts inferred. Preserve source copyright, designer composite fields and differing educational-versus-family axis ranges without repair. Current-review predecessor is independently validated, not prior-main acceptance.",
+  "producer_reused_without_fingerprint_changes": true,
+  "source_only_repeat_state": "unchanged",
+  "resume_new_download_bytes": 0,
+  "native_fonts_downloaded": 0,
+  "formal_font_profiles_promoted": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed"
+}
