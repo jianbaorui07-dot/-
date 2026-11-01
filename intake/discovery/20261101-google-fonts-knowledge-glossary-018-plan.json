@@ -1,0 +1,560 @@
+{
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "candidate_inventory": "intake/discovery/20261101-google-fonts-knowledge-glossary-term-candidates.json",
+  "candidate_inventory_sha256": "259b3064ccf8ae3b62247c210b67dab4e0dc46c75a7474e36662568498f5097d",
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 524288,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "parent_original_guide_knowledge_manifest": "catalog/distilled/google-fonts-knowledge/syllabics-local-traditions-001/manifest.json",
+  "parent_original_guide_knowledge_manifest_sha256": "e3487bef98656de8150f9d44ed8791df50b227251416a251eab55809c659b559",
+  "all_frozen_original_guide_knowledge_manifests": {
+    "catalog/distilled/google-fonts-knowledge/pairing-001/manifest.json": "e215e664d45d0b51943c5928cd229b3f0991defb3ece704f65d0b8bfbe62e12f",
+    "catalog/distilled/google-fonts-knowledge/weight-width-optical-001/manifest.json": "05e1cddfddc5617b8fc4680ccd08d84acbf7b193b1377fa3c80e752a939f5d48",
+    "catalog/distilled/google-fonts-knowledge/emotive-reliability-xheight-001/manifest.json": "918068aaa474cabec895e065a00af8d0d8680f89c57957a1bf0b56bb8d1a700a",
+    "catalog/distilled/google-fonts-knowledge/checklist-matrix-001/manifest.json": "05d250dbc42741d3c219b081216b5d69363dd858b24aa6e9452abe2e64e8d1a8",
+    "catalog/distilled/google-fonts-knowledge/web-guide-001/manifest.json": "ccb3345594c75d34ee19e428de16e15ca37207b75f869ad23f2c90d2371d1fe0",
+    "catalog/distilled/google-fonts-knowledge/readability-accessibility-001/manifest.json": "ce3f2fd078625971191c9043adbf03ef0c97a9a266b0a721c6b2b785a385be7b",
+    "catalog/distilled/google-fonts-knowledge/docs-guide-001/manifest.json": "53d7307ce2614fcfdbd61ee7e7b645d63d56ba9ca5c27059c5339b0152ccd26a",
+    "catalog/distilled/google-fonts-knowledge/using-type-spacing-001/manifest.json": "295aafffcd3a35217b4227295537ba0e85e39d5e0ec003d5b49de7de8f51379b",
+    "catalog/distilled/google-fonts-knowledge/using-type-wrapping-001/manifest.json": "3d15aa7f2f420fcbfb729b5f5d504e9b1608dc77ab67699d3d09b72a32b472b0",
+    "catalog/distilled/google-fonts-knowledge/using-type-system-001/manifest.json": "b2f02c13659d9d96b37249289fc086c91770280165f58fa5106a181e6ff8a5d2",
+    "catalog/distilled/google-fonts-knowledge/using-type-axes-size-001/manifest.json": "ef9995c3a187b2a6dcee21ecc11dd9a5d96f5944ec2c9fa668386500d11777bc",
+    "catalog/distilled/google-fonts-knowledge/using-type-web-foundations-001/manifest.json": "cef482ab847682558946c7b07b97e8ece539c275b20cbcb1345f6d5f330aa337",
+    "catalog/distilled/google-fonts-knowledge/using-type-web-variable-001/manifest.json": "01bcd7da7114eee97a7b174f2216a11db0095ef89e52352f4081a8f17d9befd4",
+    "catalog/distilled/google-fonts-knowledge/introducing-basics-001/manifest.json": "1d9e00d6e0072c64c7874d9959afeff5d944c771124ca760d540857fda2f302b",
+    "catalog/distilled/google-fonts-knowledge/introducing-features-001/manifest.json": "3713b76a6621c9e6e609e3cf86d32d7ccf45654547c9a27b6aaaccd7a745b8d8",
+    "catalog/distilled/google-fonts-knowledge/punctuation-variable-colour-001/manifest.json": "4da0dc9e3b6467c7fef0ce838c07c8c13de21f132d714a8bdd7e39b0f8b8b177",
+    "catalog/distilled/google-fonts-knowledge/cjk-classification-layout-001/manifest.json": "f597b752f2acfccdeaa530e308e79fe2431a9ab05db681f2a463860f49a3e6d2",
+    "catalog/distilled/google-fonts-knowledge/designing-hangeul-001/manifest.json": "2fe7e4d162f1414293eaae252f71c819e53e434578542c18b5598e062a273c3f",
+    "catalog/distilled/google-fonts-knowledge/ar-vr-foundations-001/manifest.json": "c07a90c757de402edacdaf98d254803897fe7a6426aaff24c0865c8edc620fcb",
+    "catalog/distilled/google-fonts-knowledge/ar-vr-selection-classification-001/manifest.json": "9358a2bb4fa710a0e3cef03a68eda2f3a414f18a81e4612c5508a3790a69d686",
+    "catalog/distilled/google-fonts-knowledge/variable-web-foundations-001/manifest.json": "9962315866e93fb277b19c8a03ca1b6f30db020ef265eb72032993a9773c6c36",
+    "catalog/distilled/google-fonts-knowledge/variable-web-layout-animation-001/manifest.json": "8c1c4f12c9f00b2739debfe4a52cf648fafc00e3d73a6963312c1d31c3a29856",
+    "catalog/distilled/google-fonts-knowledge/latin-history-origins-001/manifest.json": "db28e0a6476cc2e3c29a3c1dfd805bd95a01a66dc7a36b6ead4d9b74ce08998e",
+    "catalog/distilled/google-fonts-knowledge/latin-history-spacing-001/manifest.json": "c639243b03b842be4641672dda5b4e7dbd23fd0ada61687609f03165cd0ee8a2",
+    "catalog/distilled/google-fonts-knowledge/syllabics-introduction-001/manifest.json": "3ed3bac06ba1ab0723fb22c2aa0f49ab4dceb6980cac568b0bec153b18bcb2a1",
+    "catalog/distilled/google-fonts-knowledge/syllabics-local-traditions-001/manifest.json": "e3487bef98656de8150f9d44ed8791df50b227251416a251eab55809c659b559"
+  },
+  "frozen_current_source_profile_resolution_manifest": "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-009/manifest.json",
+  "frozen_current_source_profile_resolution_manifest_sha256": "a62778d5f25356e069a2ec0d74d89c881ba5f9f22e1d9c17eb9c01d6cfd143c7",
+  "frozen_caption_font_profile_manifest": "catalog/distilled/font-knowledge/source-only-batch-080/manifest.json",
+  "frozen_caption_font_profile_manifest_sha256": "24a2e57beedee66879d3e55b043afa9fa6daa0d7acece6ac323474bc04e2e5b8",
+  "literal_caption_font_profile_reference": {
+    "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-080/manifest.json",
+    "path": "catalog/distilled/font-knowledge/source-only-batch-080/family-profiles.jsonl",
+    "record_id": "source-font-family-cf1012f0822f9f9534e9aeea",
+    "record_sha256": "3d38bb026cc87d69b4b62bac902d3ed4d612222b7e706fa791674e71c0f9c09b"
+  },
+  "old_original_guide_mention_reference_overlays": {
+    "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-001/manifest.json": "a4b94a899803665c6c655f46e9370f2ba4fcaf00a81acc6c10981fd7e8d8fbfa",
+    "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/manifest.json": "0dd90237cdab47a187cde73ecc7d117c81ab63c9ec454db0205d3d500cef3fdb",
+    "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-003/manifest.json": "a84ec07164ff9ca50d61f1cc7314a187aa055eeb8119e40d73c8ad2a210449ea"
+  },
+  "old_source_profile_resolution_manifests": {
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-001/manifest.json": "07ecafcf7e1bad47fadd1781733e9660d11b18fa3a7c1aad81aa1fd4c68d6b8b",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-002/manifest.json": "0e710e763e0715f23550fb7934699e1e82768548493f261cb9431c0dc0ed141d",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-003/manifest.json": "b48623faaa71403c16dab39f7f7d91c416996fbc8c423d4f62f51a7ee0afe50a",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-004/manifest.json": "48e6e1bd149c9868dbf9a8ea5cd5c4e2c2f91530084177a0b76acc3b4dff19cd",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-005/manifest.json": "9dee02165ff323a84ae71f7409e1a700fbaba97600ca93f19708d4dc1fe478bb",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-006/manifest.json": "2bee1cd2cd15887d6cd50abeeb61342f48b702a733f8158941401f5169d5f0ff",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-007/manifest.json": "85db68ba5e3b4848fff1bb2b89e130298fa6b27b7f4d2c84cfb0dfb93f2335df",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-008/manifest.json": "c237132d4fba493631c5ff13399153dbb0a6b922136864e4f766fb984b5e135d",
+    "catalog/distilled/google-fonts-knowledge/source-profile-resolutions-009/manifest.json": "a62778d5f25356e069a2ec0d74d89c881ba5f9f22e1d9c17eb9c01d6cfd143c7"
+  },
+  "prior_original_glossary_manifests": {
+    "catalog/distilled/google-fonts-knowledge/glossary-original-001/manifest.json": "8f612aeb5c12f3851c3e8eeb867eb04b700603509ba018797e1927d4521fb465",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-002/manifest.json": "0bd35eb73ef40cc99a9eb416561d8f9a34b8dcc4b2ba1937f32198927f16bb46",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-003/manifest.json": "7a3a835ffce598f3f5026c9fb930baae531ce9b9135d4444ed35a59bc80c74c0",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-004/manifest.json": "f5a7b0ec10892a871d02eb5615595272c8a0f4dd1b00a84950470c7671ae0ae2",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-005/manifest.json": "b696229c41cfa8f6ddf7bc5d84c8bc0a0759606f8f229b798e3797827e5ad259",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-006/manifest.json": "5ab2544cb8f44a538e94ca2275f321d5b5275cb9c09f2a9afe81748c938fab9d",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-007/manifest.json": "f89a0f1d6470cc3e2570fe82edc384053c539a204abb76c2e66950144d59a4db",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-008/manifest.json": "33afe7529e11d4b35b21298b144017dfb9ac75ade8d9061e402e33f2d837740b",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-009/manifest.json": "77ea6802aff137edc3909a253eb62a1404ec65f8853cd50cd4d455b0f84c76a9",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-010/manifest.json": "fcb3a2ab5f0dacd0ce9acf72356c77b5f1e24fb4ed3b9ed6b90829f4225636b7",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-011/manifest.json": "899c31ba8db5bff496bc348f7de49ec17f73205d703a7ca87a5ea096f27587e7",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-012/manifest.json": "ca7ce95a64c250985a6275af33021575e675a5f770ada839d9aab8579837a3e7",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-013/manifest.json": "5a3a831ed70f17d728d6cc1f462632fd8adc820edf664f766ba75175b418bbd8",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-014/manifest.json": "f238d809b6c7bdb816fa811bbd1c0ee01f28475429deda63e34bf7dd5976a0f7",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-015/manifest.json": "75acba6986577120cdd90dc5f4cdb725cf24e5d128d98600d397eef17f764ce8",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-016/manifest.json": "9d9654fc3a56bff8f66e98d00d886d9693ef3362ec00ca0fd64cda866b1cca98",
+    "catalog/distilled/google-fonts-knowledge/glossary-original-017/manifest.json": "9cf16c3980d6ce088208ad174f38fa7bfcf458549b768094922469f18980cd26"
+  },
+  "frozen_native_link_association_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+  "frozen_native_link_association_manifest_sha256": "37a5c07ee05101f7f8abd7efcfc7af4f5a0aff24cad78e2ac3b69e743f93eb1d",
+  "state": "next_original_numeral_punctuation_closed_convention_and_plural_caption_adapter_offline_without_native_or_universal_rule_inference",
+  "checked_at": "2026-11-01T12:13:25.581878+00:00",
+  "source_scope_qualification": "intake/discovery/20261101-google-fonts-knowledge-glossary-018-qualification.json",
+  "source_scope_qualification_sha256": "527f4c3218fb7b08d91c5982b32cf499b041f24c5a876e62a954167cf2399922",
+  "cache": ".collection-work/source-checks/google-fonts-knowledge-glossary-018",
+  "sources": {
+    "cc-by-sa/knowledge/glossary/terms/numerals_figures/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "feb9e702b2db322741c5e548dd97e4fa5c8dd8ff",
+      "bytes": 870,
+      "sha256": "42bd5b5a6656906bc4b3f1d01007a48d6a65810ecc2826985981b22f091c0bb2",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/numerals_figures/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "4ec8edb58470e8c98a418322d431a4732ec90acd",
+      "bytes": 325,
+      "sha256": "b4e43a3a6aeb67afff2b55c59c056b2bb9de92c1b47ee7100bd0f80265571b81",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/fractions/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "bebb8d5daa710ac9e32bb1ac75be74a59dc6e775",
+      "bytes": 876,
+      "sha256": "69dc43620617fb8eb7afc2565627754773105c226bb64bf6765fd53926adf843",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/fractions/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "479e67209c22d2e5df10d06b5e59fb8e106558a9",
+      "bytes": 188,
+      "sha256": "9a0ea488113f952f1755df556a332dc785c7946ad084cff3d2df3f84e8860d38",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/ordinals/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "7c50a6952f5178800957193c49e239fd047bf2b3",
+      "bytes": 1190,
+      "sha256": "c45781cfd2c1a32340f5289051cf2c9c5b163c1a54272c96d4275e0a8e54cb30",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/ordinals/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "28f43260b0282881136f4fbd82c4c513641eba7d",
+      "bytes": 207,
+      "sha256": "860312b593271aebf5da7515da27d7d29ffb75ef8a996550dd0e38fc8b5a3e99",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/superscript_subscript/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "f380fcb2b3e6b3506909c6a36a9af8ed34b1fbbd",
+      "bytes": 1500,
+      "sha256": "91ebc08c843004b3833a8b7dc0e2e865309ec3b5e5ca7089f62af9eb9fb97e6f",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/superscript_subscript/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "95b2e06e9584d2621500d19c03e6c239696ebc46",
+      "bytes": 268,
+      "sha256": "99a15ce085482645ce548c1049ab3437f9a39d74e157723cb6e1c8be8f3e8f51",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/hanging_punctuation/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "5b16acd398c7556e89d4ae847569fa1e03a67f58",
+      "bytes": 928,
+      "sha256": "4285afe9de73e494d23fba4970db8cd04fae98d704010da72569a7ccd29463a0",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/hanging_punctuation/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "90004597cb1133543493c5f2a756385e0d5cb502",
+      "bytes": 246,
+      "sha256": "778c4e8d63f4b02627ec5111fe4455d2e8014a5097a5f40ccda896a56c93d6af",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/quotation_mark/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "e7cfdadacbc74d3dea48c230669322c77ebd4b85",
+      "bytes": 1236,
+      "sha256": "72be035f2181fc8ba679c4bb9b148ac641c8e83ae240a222cd9c981af9384e7f",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/quotation_mark/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "acf1c4325426bf8d798b62a374ff10dd87ef16cf",
+      "bytes": 180,
+      "sha256": "1b07a9ec99cdd6370af8b9965c506802b8ee7df40a009f8b89161b43b4df0682",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/ampersand/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "6ce88b56d234d8447e3b9e2caf57ced24b55012c",
+      "bytes": 739,
+      "sha256": "0c26ff653c853680ceef0070382dadc3a89abb9994eeb427bfd2e58df6625804",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/ampersand/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "2160874b049afe1047980cdb16f9164ed8f5d56f",
+      "bytes": 243,
+      "sha256": "99b52b1c65ad2ae8b3432487d10e0dc4ad2f3d8b3550a47db7118367602a1971",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/dingbat/content.md": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "2b6d9d440f1fa7f028053bddd250caf058c14c1b",
+      "bytes": 652,
+      "sha256": "aacc3397046275c7cb885050aa092a93dcc5ce47e274f942251c5c13de59cef9",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    },
+    "cc-by-sa/knowledge/glossary/terms/dingbat/term.textproto": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "git_blob_sha": "8284b777edeb4c11cc4de55cf45003a70f866d3f",
+      "bytes": 166,
+      "sha256": "af40cbf268b7a85d453465a207f8e8b055800b50577b53bc4f81d7a67abeef61",
+      "data_license": "CC-BY-SA-4.0",
+      "source": "GitHub_fixed_ref"
+    }
+  },
+  "selected_terms_in_original_review_order": [
+    {
+      "term_id_original": "numerals_figures",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/numerals_figures",
+      "source_term_tree_sha": "bd1cb88191f430509641e1c4c9964be9c9b7f3ca",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/numerals_figures/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "feb9e702b2db322741c5e548dd97e4fa5c8dd8ff",
+        "bytes": 870,
+        "sha256": "42bd5b5a6656906bc4b3f1d01007a48d6a65810ecc2826985981b22f091c0bb2",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/numerals_figures/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "4ec8edb58470e8c98a418322d431a4732ec90acd",
+        "bytes": 325,
+        "sha256": "b4e43a3a6aeb67afff2b55c59c056b2bb9de92c1b47ee7100bd0f80265571b81",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Numerals, or figures",
+      "preflight_complete_paragraphs": 2,
+      "preflight_inert_figure_references": 1,
+      "term_author_fields_present": false
+    },
+    {
+      "term_id_original": "fractions",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/fractions",
+      "source_term_tree_sha": "d3ca35d9f141ff3cfc7dabff2f36549e3bc11a70",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/fractions/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "bebb8d5daa710ac9e32bb1ac75be74a59dc6e775",
+        "bytes": 876,
+        "sha256": "69dc43620617fb8eb7afc2565627754773105c226bb64bf6765fd53926adf843",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/fractions/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "479e67209c22d2e5df10d06b5e59fb8e106558a9",
+        "bytes": 188,
+        "sha256": "9a0ea488113f952f1755df556a332dc785c7946ad084cff3d2df3f84e8860d38",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Fractions",
+      "preflight_complete_paragraphs": 3,
+      "preflight_inert_figure_references": 1,
+      "term_author_fields_present": false
+    },
+    {
+      "term_id_original": "ordinals",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/ordinals",
+      "source_term_tree_sha": "c64d2fcb1a2980a760d5df5222c4a114b1acda7e",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/ordinals/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "7c50a6952f5178800957193c49e239fd047bf2b3",
+        "bytes": 1190,
+        "sha256": "c45781cfd2c1a32340f5289051cf2c9c5b163c1a54272c96d4275e0a8e54cb30",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/ordinals/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "28f43260b0282881136f4fbd82c4c513641eba7d",
+        "bytes": 207,
+        "sha256": "860312b593271aebf5da7515da27d7d29ffb75ef8a996550dd0e38fc8b5a3e99",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Ordinals",
+      "preflight_complete_paragraphs": 4,
+      "preflight_inert_figure_references": 1,
+      "term_author_fields_present": false
+    },
+    {
+      "term_id_original": "superscript_subscript",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/superscript_subscript",
+      "source_term_tree_sha": "00de42870c5106e063dc69ef242f9755e08a8d50",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/superscript_subscript/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "f380fcb2b3e6b3506909c6a36a9af8ed34b1fbbd",
+        "bytes": 1500,
+        "sha256": "91ebc08c843004b3833a8b7dc0e2e865309ec3b5e5ca7089f62af9eb9fb97e6f",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/superscript_subscript/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "95b2e06e9584d2621500d19c03e6c239696ebc46",
+        "bytes": 268,
+        "sha256": "99a15ce085482645ce548c1049ab3437f9a39d74e157723cb6e1c8be8f3e8f51",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Superscript & subscript",
+      "preflight_complete_paragraphs": 3,
+      "preflight_inert_figure_references": 2,
+      "term_author_fields_present": false
+    },
+    {
+      "term_id_original": "hanging_punctuation",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/hanging_punctuation",
+      "source_term_tree_sha": "2f8498c819d88831e57dd59ba130023bbdf59ea0",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/hanging_punctuation/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "5b16acd398c7556e89d4ae847569fa1e03a67f58",
+        "bytes": 928,
+        "sha256": "4285afe9de73e494d23fba4970db8cd04fae98d704010da72569a7ccd29463a0",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/hanging_punctuation/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "90004597cb1133543493c5f2a756385e0d5cb502",
+        "bytes": 246,
+        "sha256": "778c4e8d63f4b02627ec5111fe4455d2e8014a5097a5f40ccda896a56c93d6af",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Hanging punctuation",
+      "preflight_complete_paragraphs": 2,
+      "preflight_inert_figure_references": 1,
+      "term_author_fields_present": false
+    },
+    {
+      "term_id_original": "quotation_mark",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/quotation_mark",
+      "source_term_tree_sha": "c210dfd72b645e670f75005573d70ee22c3b67c6",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/quotation_mark/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "e7cfdadacbc74d3dea48c230669322c77ebd4b85",
+        "bytes": 1236,
+        "sha256": "72be035f2181fc8ba679c4bb9b148ac641c8e83ae240a222cd9c981af9384e7f",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/quotation_mark/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "acf1c4325426bf8d798b62a374ff10dd87ef16cf",
+        "bytes": 180,
+        "sha256": "1b07a9ec99cdd6370af8b9965c506802b8ee7df40a009f8b89161b43b4df0682",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Quotation mark",
+      "preflight_complete_paragraphs": 3,
+      "preflight_inert_figure_references": 1,
+      "term_author_fields_present": false
+    },
+    {
+      "term_id_original": "ampersand",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/ampersand",
+      "source_term_tree_sha": "765a5f177e094ecedf727c188f15d1d5c6a6db11",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/ampersand/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "6ce88b56d234d8447e3b9e2caf57ced24b55012c",
+        "bytes": 739,
+        "sha256": "0c26ff653c853680ceef0070382dadc3a89abb9994eeb427bfd2e58df6625804",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/ampersand/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "2160874b049afe1047980cdb16f9164ed8f5d56f",
+        "bytes": 243,
+        "sha256": "99b52b1c65ad2ae8b3432487d10e0dc4ad2f3d8b3550a47db7118367602a1971",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Ampersand (&)",
+      "preflight_complete_paragraphs": 2,
+      "preflight_inert_figure_references": 1,
+      "term_author_fields_present": false
+    },
+    {
+      "term_id_original": "dingbat",
+      "source_directory": "cc-by-sa/knowledge/glossary/terms/dingbat",
+      "source_term_tree_sha": "8d9cfbb81c8bd7b7e52a872f8e9307a252eb0e4e",
+      "body_path": "cc-by-sa/knowledge/glossary/terms/dingbat/content.md",
+      "body_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "2b6d9d440f1fa7f028053bddd250caf058c14c1b",
+        "bytes": 652,
+        "sha256": "aacc3397046275c7cb885050aa092a93dcc5ce47e274f942251c5c13de59cef9",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "metadata_path": "cc-by-sa/knowledge/glossary/terms/dingbat/term.textproto",
+      "metadata_source_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "git_blob_sha": "8284b777edeb4c11cc4de55cf45003a70f866d3f",
+        "bytes": 166,
+        "sha256": "af40cbf268b7a85d453465a207f8e8b055800b50577b53bc4f81d7a67abeef61",
+        "data_license": "CC-BY-SA-4.0",
+        "source": "GitHub_fixed_ref"
+      },
+      "source_term_name_original": "Dingbat",
+      "preflight_complete_paragraphs": 2,
+      "preflight_inert_figure_references": 1,
+      "term_author_fields_present": false
+    }
+  ],
+  "source_text_bytes_already_collected_and_verified": 9814,
+  "output": "catalog/distilled/google-fonts-knowledge/glossary-original-018",
+  "preflight_not_yet_materialized": {
+    "selected_original_terms": 8,
+    "literal_metadata_field_occurrences": 27,
+    "publisher_metadata_excerpt_fields_counted_separately": 8,
+    "new_unique_complete_original_author_paragraphs": 21,
+    "original_author_paragraph_occurrences": 21,
+    "exact_prior_1486_guide_and_glossary_text_reuses": 0,
+    "new_inert_figure_source_references": 9,
+    "original_inside_figure_captions": 1,
+    "original_caption_absences": 8,
+    "exact_related_lesson_occurrences": 11,
+    "unique_existing_related_guide_articles": 7,
+    "new_original_alt_id_metadata_contexts": 0,
+    "new_inert_related_content_url_contexts": 0,
+    "new_complete_inert_css_fence_contexts": 0,
+    "new_source_literal_wording_observation_contexts": 4,
+    "original_literal_wording_or_trailing_whitespace_occurrences": 8,
+    "exact_prior_or_in_batch_prose_reuse_occurrences": 0,
+    "exact_in_batch_prose_reuse_occurrences": 0,
+    "new_glossary_caption_font_metadata_reference_links": 3,
+    "new_complete_original_quotation_convention_contexts": 1,
+    "original_language_convention_list_blocks": 1,
+    "original_language_convention_items_not_universal_rules": 3,
+    "original_quotation_convention_lead_paragraphs_kept_with_list_not_standalone_targets": 1,
+    "exact_prior_quotation_convention_list_markup_string_reuses": 0,
+    "new_native_images_fonts_videos_original_guide_articles_or_preference_votes": 0
+  },
+  "required_rules": [
+    "Sixteen fixed original numeral/punctuation texts9814 bytes collected once/Git blob-size-SHA verified then zero-download resumed. Same single global pipeline lock/free6GiB/pending8GiB/source16members16KiB-per-member64KiB-batch/derived512KiB bounds. All prior17 glossary batches209unique213occ76terms and26 guide parents1277unique1283occ85articles10modules remain frozen by actual manifests/source plans/scripts/output hashes. Original127links72historicalnulls/72 separate target overlays remain unchanged and fixed old-base derived view stays closed; no empty target011 or global completion.",
+    "One whole original English house-style conditional paragraph and three Spanish/French-Russian-Portuguese-Turkish/German unordered list items are a single separate source-convention context. Preserve both-single-or-double wording, style-guide/if-in-doubt conditions, all original language groupings, guillemet direction and inverted-quillemets spelling, three literal bullet markers/order/gaps/all UTF8 spans/following paragraph boundary. The paragraph and dependent language items are not standalone claims or universal typography rules. Source tool/Typographizer recommendations stay inert, including complete source paragraph; no code/URL execution or quote normalization.",
+    "Numeral source four-flavors/lining-oldstyle/proportional-tabular categories and internal guide pointer remain complete source prose, not expanded independent dimensions or actual feature verification. Fractions original usually/desirable/legibility claims, U+2044 versus ASCII slash examples, common/less-common coverage statements and repeated⅜ in the full list remain exact attributed source text, not human votes, measured preference or native Unicode coverage certification. Ordinals house-style/English/French-Spanish/most/optical-sizing/faux-if-glyphs-absent qualifications remain intact; no invented universal publisher rule or font availability.",
+    "Superscript/subscript usual alignment/English uses/chemical compounds, software-controls and if-they-exist anti-faux guidance remain exact source descriptions. Preserve both original SVG references and the complete plural three-font caption; ordinary captions/alt text and missing captions are separately counted and never standalone preference labels. Hanging punctuation retains left-aligned/left-to-right/usually-left conditions and double ASCII space. Ampersand source history/Latin/27th-letter and conditional style-guide advice retain original odd quotes/missing grammar, not independently certified history or automatically executed replacement guidance. Dingbat source most-pictograms/possible-harmonious/usually-shared strokes remains conditional source knowledge without glyph rendering.",
+    "Three exact visible caption labels map to source-only metadata at the same fixed revision: accepted026 EB Garamond, accepted075 Noto Sans, and new independently fully validated088 Space Grotesk in this same review. Preserve all literal URLs, including the broad Noto URL; no URL decoding, casefold, prefix/fuzzy matching, broad-font-family alias or native visual identity inference. All six metadata/OFL source bytes are rechecked from existing verified caches. Old URL-shaped EB Garamond guide mentions and other historical unresolved references remain unchanged. New Space Grotesk source-only profile is separately counted one profile/one declared variant/one300..700wght axis, with original nominal400 and Light full/PostScript names kept unrepaired;37 scalar fields/10 message blocks, source maps/URLs/branch/commit/minisite and notice remain inert. New font metadata1509B plus notice4495B=6004B are separate from original glossary16texts9814B and add no native fonts, design links or formal promotions. CC-BY-SA educational prose and OFL source metadata/notice have separate grant scopes."
+  ],
+  "frozen_native_target_resolution_manifests": {
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-001/manifest.json": "3e6fda7cf3108c98865e91de9ae598597b65f9ec0696c3bcfd4699fdde39d520",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-002/manifest.json": "c0050389eb773e71f6294b395523fed1c9b35d27c68b8ea0c476fc4f89041c7c",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-003/manifest.json": "ad277a7c644a54b418b17c7c6c36c391abb60e3f774c5e140f794d54d6d4a80c",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-004/manifest.json": "79daece4072670997ea7ff5a60a6afff5ac323129ebb0bfce64c49731e36c15d",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-005/manifest.json": "f9fd9dc8e61ca6802ba752552c7f94c31cc2d0131b79d3be2d6fd7bb055d4faf",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-006/manifest.json": "21d475cd269a3a223850bb2f87bdf6503b4a7bca1523379cc5caaf175ce8afb4",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-007/manifest.json": "6d90bc9f58c0fc833b51d98aab5c13852154726e656d61277c96f5eff6ccdb92",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-008/manifest.json": "2603e2c8042fc50d73c9c8c961feb6e9f2c1716cd2bd775cdfad31909f7b7bfe",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-009/manifest.json": "9be29d849c0365544a1be51c6bd873e358116a003fbc4dc777db069a1f390b45",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-010/manifest.json": "6f1f28aca104f9ce36a4e842306256cb92a2e89de145d5b01d37edd329e7a27b"
+  },
+  "plural_caption_metadata_targets": {
+    "EB Garamond": {
+      "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-026/manifest.json",
+      "manifest_sha256": "7de987d7ddf74e0bb4d4b50b678c84cf2ba71ced8c33d51f9232837506e0b61c",
+      "profile_reference": {
+        "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-026/manifest.json",
+        "path": "catalog/distilled/font-knowledge/source-only-batch-026/family-profiles.jsonl",
+        "record_id": "source-font-family-853c431165449fe9346fb115",
+        "record_sha256": "99682d7f408dbc67ab2ebaa39afee94bfb2c2752ed0cb45d37b1d2c96f64ccb6"
+      },
+      "original_source_cache": ".collection-work/source-checks/font-metadata-026",
+      "review_state_before_current_PR": "accepted_on_prior_main"
+    },
+    "Space Grotesk": {
+      "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-088/manifest.json",
+      "manifest_sha256": "7f786ee5b4f8def99602899b4e9e4ae631fc49f0a73a94ef84cc11fe1d4da1ac",
+      "profile_reference": {
+        "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-088/manifest.json",
+        "path": "catalog/distilled/font-knowledge/source-only-batch-088/family-profiles.jsonl",
+        "record_id": "source-font-family-e3a7987679c961af59a0909c",
+        "record_sha256": "921373e24c1c0f951988bdcb8bb24c810c961bea9afa3c465170e01346e96163"
+      },
+      "original_source_cache": ".collection-work/source-checks/font-metadata-088",
+      "review_state_before_current_PR": "new_independently_validated_source_metadata_in_same_review",
+      "independent_validation": "catalog/distillation-audits/source-font-metadata-088-validation-20261101.json",
+      "independent_validation_sha256": "c1a76212fb75beb38d1457095a00d1232bdc85d7f08fcd13eaf8b075be332404"
+    },
+    "Noto Sans": {
+      "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-075/manifest.json",
+      "manifest_sha256": "7b0a72c8208c3d6839da157ae9e004410dfdc96c76efdb458956cb5e867fe054",
+      "profile_reference": {
+        "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-075/manifest.json",
+        "path": "catalog/distilled/font-knowledge/source-only-batch-075/family-profiles.jsonl",
+        "record_id": "source-font-family-4e705e9ce830c3e88a15d6a3",
+        "record_sha256": "b73f80b6c540e7c9788fe5596df902ba577f8afcdc97625dc48fe7c80a129271"
+      },
+      "original_source_cache": ".collection-work/source-checks/font-metadata-075",
+      "review_state_before_current_PR": "accepted_on_prior_main"
+    }
+  }
+}
