@@ -1,0 +1,117 @@
+{
+  "state": "fixed_swiss_grid_typography_poster_metadata_increment_qualified_not_yet_distilled",
+  "checked_at": "2026-11-01T19:33:23.879255+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "license_scope": "Original fixed CC0 museum metadata only; image/font/work bytes and their rights excluded. Four museum-authored object description/label fields are eligible original attributed knowledge; both new organisation profiles have null biographies. No long publication/inscription quotation field is nonempty in these selected objects. Original masterpiece and layout judgments stay attributed museum statements, not independent human preference votes or measured image facts.",
+  "cache": ".collection-work/source-checks/cooperhewitt-qualification-006",
+  "files": {
+    "objects/186/736/45/18673645.json": {
+      "git_blob_sha": "b169a48b8f191c3692ff25fe65fa6e42ccc260d4",
+      "bytes": 5696,
+      "sha256": "a2c2ff4c78f09e76f780738cd0e95d92a3cc0769f29a643f55e347ca8ede8a48"
+    },
+    "objects/186/737/05/18673705.json": {
+      "git_blob_sha": "a31295c3eb5cf0551bede0179e4bc91773feb214",
+      "bytes": 8285,
+      "sha256": "5f994809be4c979c695796df4ae3d2defd8518f094429fa9b79257126f65029e"
+    },
+    "people/180/515/39/18051539.json": {
+      "git_blob_sha": "e5b2452a4ba7f278584021609d01b0782bdfe99c",
+      "bytes": 381,
+      "sha256": "ac9b7b72b3e69f9b1c719c15d7433cc0721e56f836a28f032d03e03040b0d90e"
+    },
+    "people/180/635/57/18063557.json": {
+      "git_blob_sha": "c5f97794acc662db630801f528e76276c7bf0a62",
+      "bytes": 424,
+      "sha256": "8b6a5796769d7ac870a42fa9fd2e42f1d957d8ecf480aa5675490505220dc386"
+    },
+    "roles/353/522/49/35352249.json": {
+      "git_blob_sha": "776c58cab4b38b99497f629f1d029297d832b4d4",
+      "bytes": 234,
+      "sha256": "25f5d08350a933da96e7006f17772ea99178969ed20c6e72b232652f3413011d"
+    }
+  },
+  "parent_manifest": "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json",
+  "parent_manifest_sha256": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c",
+  "parent_plan": "intake/discovery/20261031-cooperhewitt-poster-metadata-005-plan.json",
+  "parent_main_readback_git_blob_sha": "ee349261e832478a22c6114c146ad571728daf06",
+  "metadata_grant_source_cache": ".collection-work/source-checks/cooperhewitt-qualification-001",
+  "metadata_grant_source_git_blob_sha": "2d04f5aaf9cada9f1f0aab83d598262766b29aa9",
+  "maximum_new_download_bytes": 0,
+  "connected_fixed_source_document_bytes_captured_once": 15020,
+  "selected_object_ids": [
+    "18673645",
+    "18673705"
+  ],
+  "selected_person_ids": [
+    "18051539",
+    "18063557"
+  ],
+  "selected_new_role_ids": [
+    "35352249"
+  ],
+  "reuse_parent_entity_refs": [
+    {
+      "entity_id": "cooperhewitt-source-entity-a5b05077b1356eae5e5e9ec0",
+      "source_entity_kind": "people",
+      "source_id_original": "18051541",
+      "record_sha256": "c6fc1a5fc2e7f7b8e91504cb55781028faeb64522dd20dc6617a75846d382e82"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-4b3e7ac6eb7040d1d2a8e904",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236565",
+      "record_sha256": "a8fa521f5fa9f150ecc5f341faab3d52415381823b7d32a639cfff8d99d3ac88"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-f72870d7d4ff54b6495c6013",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236667",
+      "record_sha256": "06b66ae955c4db9b72ace5679f61663d9f8d91e510e956ca6145683a5bec0f00"
+    }
+  ],
+  "source_field_holds": [],
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "preflight_not_yet_materialized": {
+    "new_publisher_poster_metadata_records": 2,
+    "new_organisation_metadata_profiles_with_null_biographies": 2,
+    "new_source_role_definitions": 1,
+    "eligible_original_museum_statement_occurrences": 4,
+    "novel_exact_decoded_text_hashes_against_five_prior_batches": 4,
+    "new_metadata_source_members": 5,
+    "new_metadata_source_bytes": 15020,
+    "new_native_files_or_actual_human_votes": 0
+  },
+  "next_steps": "After the current glossary conditional-context PR normal expected-head merge and connected main readback, re-read latest handoff/iteration and this exact plan. Use unchanged scripts/distill_cooperhewitt_increment.py offline with poster-metadata-006 output, full independent scripts/validate_cooperhewitt_increment.py audit and SHA-only repeat. Preserve exact source Artist/Client/Vendor roles, empty Artist display label, null organisation biographies, Vendor source type donor and original trailing-space url key; do not merge role meanings or infer independent author identity. Source description Akizidence spelling and motorcycle-wheel wording versus car wording in the separate museum label remain intact. Text overlap/letter size/danger/montage/grid claims are original museum interpretation, no image visual review or human preference vote. No font license or Akzidenz Grotesk native availability inferred. Exact source IDs/paths/full SHA de-duplicate the prior37 poster metadata records; these2 new publisher records do not establish2 newly verified independent native designs. Museum publisher3327 poster count remains separate. Verify all old source/script/output fingerprints and actual global single-pipeline lock/free disk. Then review/source classification and context association increments only after appropriate complete audits and normal PR/main; retain the old reference-union adapter boundary and implement a separate version if new nonempty endpoint states require it. Immediately next useful licensed bounded annotation/source work; no raw queue recreation, Release upload retry or overall task completion.",
+  "selection_evidence": {
+    "connected_code_search_queries": [
+      "Muller-Brockmann",
+      "18051541"
+    ],
+    "repository_and_revision": {
+      "repo": "cooperhewitt/collection",
+      "revision": "4272b8fa73697845507ff40cafeb19310218c896"
+    },
+    "fixed_search_paths_considered": [
+      "people/180/515/41/18051541.json",
+      "objects/187/583/13/18758313.json",
+      "objects/186/736/45/18673645.json",
+      "objects/187/583/17/18758317.json",
+      "objects/186/737/05/18673705.json"
+    ],
+    "already_archived_search_object_IDs_excluded": [
+      "18758313",
+      "18758317"
+    ],
+    "candidate_paths_are_not_additional_sources_or_raw_files": true,
+    "all_new_small_source_files_read_at_the_exact_pin_and_verified_by_Gitblob_bytes_and_SHA256": true
+  },
+  "execution_anchor_context_manifest": "catalog/distilled/google-fonts-knowledge/glossary-context-links-001/manifest.json",
+  "execution_anchor_context_manifest_sha256": "685ef88510cec4d3d7586e8c6d29346f069e8aa702e920edaa263588c32360e3"
+}
