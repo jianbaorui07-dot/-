@@ -1,0 +1,1186 @@
+{
+  "state": "independent_source_only_profile_literal_metadata_notice_provenance_and_empty_design_link_scope_verified",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-090/manifest.json",
+  "manifest_sha256": "336533adc45040f67207fd3c88060a0dc467e39598923a26244657ad020ffa79",
+  "source_paths": 2,
+  "source_text_bytes": 5802,
+  "source_only_profiles": 1,
+  "declared_variants": 1,
+  "literal_metadata_field_occurrences": 39,
+  "original_message_blocks": 8,
+  "frozen_prior_source_only_manifests": 89,
+  "frozen_prior_source_only_profiles": 254,
+  "new_design_source_links": 0,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "metadata_original_source_contexts": [
+    {
+      "metadata_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/sciencegothic/METADATA.pb",
+        "git_blob_sha": "a3cfacef04bc97f27ec0a4af6ee843b878327be6",
+        "bytes": 1265,
+        "sha256": "8a82d3b7989d87c2726e7c636b5362c7983efb11021bcc307cb57e56f5f4116c"
+      },
+      "family_notice_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/sciencegothic/OFL.txt",
+        "git_blob_sha": "5b740eb462e0bc9b05172715d5c094ad63f9044b",
+        "bytes": 4537,
+        "sha256": "458d52d8460dc5cb0f6b84cdd7285ef84dbded64183516d156e9bc15cb6c1349"
+      },
+      "literal_scalar_fields_original": [
+        {
+          "source_scope_original": [],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Science Gothic",
+          "source_lexeme_original": "\"Science Gothic\"",
+          "source_value_span": {
+            "unicode_start": 6,
+            "unicode_end": 22,
+            "utf8_byte_start": 6,
+            "utf8_byte_end": 22,
+            "exact_source_sha256": "f8f8da80509e85e7de5c2df043354a584108933625e25146034646181a2de425"
+          },
+          "source_field_span": {
+            "unicode_start": 0,
+            "unicode_end": 22,
+            "utf8_byte_start": 0,
+            "utf8_byte_end": 22,
+            "exact_source_sha256": "bb9f59de0e92dfc59a2b113a4ec7a4ce671c52b324c95061dc4fece22e7e1706"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "designer",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Thomas Phinney, Vassil Kateliev, Brandon Buerkle",
+          "source_lexeme_original": "\"Thomas Phinney, Vassil Kateliev, Brandon Buerkle\"",
+          "source_value_span": {
+            "unicode_start": 33,
+            "unicode_end": 83,
+            "utf8_byte_start": 33,
+            "utf8_byte_end": 83,
+            "exact_source_sha256": "9989686b3d8e5dd553e230abc6be92182257ac409c43f5bb8ed4cf23403f4ce7"
+          },
+          "source_field_span": {
+            "unicode_start": 23,
+            "unicode_end": 83,
+            "utf8_byte_start": 23,
+            "utf8_byte_end": 83,
+            "exact_source_sha256": "11be86c20eba09c3fe011d76ae8b77d4d6a34470155963b16ccac0e46f7c28b9"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "license",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL",
+          "source_lexeme_original": "\"OFL\"",
+          "source_value_span": {
+            "unicode_start": 93,
+            "unicode_end": 98,
+            "utf8_byte_start": 93,
+            "utf8_byte_end": 98,
+            "exact_source_sha256": "4e1a713e6ac9fb2c3c7dea103b5a07103a8f426667f981c15c454e5c2f2cbb36"
+          },
+          "source_field_span": {
+            "unicode_start": 84,
+            "unicode_end": 98,
+            "utf8_byte_start": 84,
+            "utf8_byte_end": 98,
+            "exact_source_sha256": "d94436f58046425c73f8fb8655f1628dbdafa77a9a662d16bdf13bafa03c3c33"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "category",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SANS_SERIF",
+          "source_lexeme_original": "\"SANS_SERIF\"",
+          "source_value_span": {
+            "unicode_start": 109,
+            "unicode_end": 121,
+            "utf8_byte_start": 109,
+            "utf8_byte_end": 121,
+            "exact_source_sha256": "22615eb811a24cbabbced62c00ccf5f2423cffa06b99cd38abf354033d356aaf"
+          },
+          "source_field_span": {
+            "unicode_start": 99,
+            "unicode_end": 121,
+            "utf8_byte_start": 99,
+            "utf8_byte_end": 121,
+            "exact_source_sha256": "05340637b8643da364c67a4fbd1f47fe8332bafb7b11221e91506563413386bf"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "date_added",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2025-08-07",
+          "source_lexeme_original": "\"2025-08-07\"",
+          "source_value_span": {
+            "unicode_start": 134,
+            "unicode_end": 146,
+            "utf8_byte_start": 134,
+            "utf8_byte_end": 146,
+            "exact_source_sha256": "b044b9d9c2a2ce1e1b5d4055b2071f9cd21f31b0e3e02e79b4740ba7d12be24d"
+          },
+          "source_field_span": {
+            "unicode_start": 122,
+            "unicode_end": 146,
+            "utf8_byte_start": 122,
+            "utf8_byte_end": 146,
+            "exact_source_sha256": "80bc50f3e514e9cbe8800b4634f39af46affcdb2294855b0860ac7e7ad68e402"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Science Gothic",
+          "source_lexeme_original": "\"Science Gothic\"",
+          "source_value_span": {
+            "unicode_start": 163,
+            "unicode_end": 179,
+            "utf8_byte_start": 163,
+            "utf8_byte_end": 179,
+            "exact_source_sha256": "f8f8da80509e85e7de5c2df043354a584108933625e25146034646181a2de425"
+          },
+          "source_field_span": {
+            "unicode_start": 155,
+            "unicode_end": 179,
+            "utf8_byte_start": 155,
+            "utf8_byte_end": 179,
+            "exact_source_sha256": "9c14f25e71dda26ba50c77704b7a689b6f2f2f4939e12198a1326c184caa6e13"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 189,
+            "unicode_end": 197,
+            "utf8_byte_start": 189,
+            "utf8_byte_end": 197,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 180,
+            "unicode_end": 197,
+            "utf8_byte_start": 180,
+            "utf8_byte_end": 197,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 208,
+            "unicode_end": 211,
+            "utf8_byte_start": 208,
+            "utf8_byte_end": 211,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 198,
+            "unicode_end": 211,
+            "utf8_byte_start": 198,
+            "utf8_byte_end": 211,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ScienceGothic[CTRS,slnt,wdth,wght].ttf",
+          "source_lexeme_original": "\"ScienceGothic[CTRS,slnt,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 224,
+            "unicode_end": 264,
+            "utf8_byte_start": 224,
+            "utf8_byte_end": 264,
+            "exact_source_sha256": "e770c6b47d3a94f30e5fb756d28678f43be45d1a8a28f72dd12f573fc875fb46"
+          },
+          "source_field_span": {
+            "unicode_start": 212,
+            "unicode_end": 264,
+            "utf8_byte_start": 212,
+            "utf8_byte_end": 264,
+            "exact_source_sha256": "bc2f09d5c590bdf36fb28d7ee0409c57a1a6a57201dc905cf386f2dcf74e7a48"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ScienceGothic-Regular",
+          "source_lexeme_original": "\"ScienceGothic-Regular\"",
+          "source_value_span": {
+            "unicode_start": 285,
+            "unicode_end": 308,
+            "utf8_byte_start": 285,
+            "utf8_byte_end": 308,
+            "exact_source_sha256": "5d8fbde0447e0198d25e62d404fe0a08c9af62bdda7cfa920d85e99b4620f818"
+          },
+          "source_field_span": {
+            "unicode_start": 265,
+            "unicode_end": 308,
+            "utf8_byte_start": 265,
+            "utf8_byte_end": 308,
+            "exact_source_sha256": "0b2a694c2ac5a2cdaae20f4f824159cf3f969d9b28b8ee6447748b9a64a44124"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Science Gothic Regular",
+          "source_lexeme_original": "\"Science Gothic Regular\"",
+          "source_value_span": {
+            "unicode_start": 322,
+            "unicode_end": 346,
+            "utf8_byte_start": 322,
+            "utf8_byte_end": 346,
+            "exact_source_sha256": "6a61ed3eeeb4b51c790a274eed087e6af1e68dc56c81306fde62d570b88c25ad"
+          },
+          "source_field_span": {
+            "unicode_start": 309,
+            "unicode_end": 346,
+            "utf8_byte_start": 309,
+            "utf8_byte_end": 346,
+            "exact_source_sha256": "3ebdcb80428701064ed7ac118329f719c63ad22ae5bab9b8745fe0225b883893"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright © 2025 The Science Gothic Project Authors (https://github.com/googlefonts/science-gothic/blob/main/AUTHORS.txt)",
+          "source_lexeme_original": "\"Copyright © 2025 The Science Gothic Project Authors (https://github.com/googlefonts/science-gothic/blob/main/AUTHORS.txt)\"",
+          "source_value_span": {
+            "unicode_start": 360,
+            "unicode_end": 483,
+            "utf8_byte_start": 360,
+            "utf8_byte_end": 484,
+            "exact_source_sha256": "f97a0e50d1af278758d04d334333f31ee391082a22f848ef64de49b4a2698d44"
+          },
+          "source_field_span": {
+            "unicode_start": 347,
+            "unicode_end": 483,
+            "utf8_byte_start": 347,
+            "utf8_byte_end": 484,
+            "exact_source_sha256": "ca79243d2855f99a8da40c2f87999dcd44e6e891f8a1d4a9de0d606d7fdf0949"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic",
+          "source_lexeme_original": "\"cyrillic\"",
+          "source_value_span": {
+            "unicode_start": 495,
+            "unicode_end": 505,
+            "utf8_byte_start": 496,
+            "utf8_byte_end": 506,
+            "exact_source_sha256": "11357d043b4add7b0638d3c65876a16ecce86443a82fe8fc276b53846f3ebc88"
+          },
+          "source_field_span": {
+            "unicode_start": 486,
+            "unicode_end": 505,
+            "utf8_byte_start": 487,
+            "utf8_byte_end": 506,
+            "exact_source_sha256": "f4310e3b48171b4dcd95229e1905ded8f05016539c1bd19136813839c6cea296"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 1,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic-ext",
+          "source_lexeme_original": "\"cyrillic-ext\"",
+          "source_value_span": {
+            "unicode_start": 515,
+            "unicode_end": 529,
+            "utf8_byte_start": 516,
+            "utf8_byte_end": 530,
+            "exact_source_sha256": "5d7f76687cf30471e90f8640eed954b0bca90a513a3daa728881599056eca1fc"
+          },
+          "source_field_span": {
+            "unicode_start": 506,
+            "unicode_end": 529,
+            "utf8_byte_start": 507,
+            "utf8_byte_end": 530,
+            "exact_source_sha256": "38d9018eefa90f430b397d597ec58d9d3998135a247e89fb28f316411e88549a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 2,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin",
+          "source_lexeme_original": "\"latin\"",
+          "source_value_span": {
+            "unicode_start": 539,
+            "unicode_end": 546,
+            "utf8_byte_start": 540,
+            "utf8_byte_end": 547,
+            "exact_source_sha256": "cd5886521478dbb7470a335f45979caa4e3db02c8343c10e2cd16cae1a4bf972"
+          },
+          "source_field_span": {
+            "unicode_start": 530,
+            "unicode_end": 546,
+            "utf8_byte_start": 531,
+            "utf8_byte_end": 547,
+            "exact_source_sha256": "7d147b4322c9e43b9127dfd593cac381048288e61dcfc87fc90da392e3580730"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 3,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin-ext",
+          "source_lexeme_original": "\"latin-ext\"",
+          "source_value_span": {
+            "unicode_start": 556,
+            "unicode_end": 567,
+            "utf8_byte_start": 557,
+            "utf8_byte_end": 568,
+            "exact_source_sha256": "a37aa4f3c5593ce71eb2dae15f482259308dc4e7cb5e1b7111bf934906fe532d"
+          },
+          "source_field_span": {
+            "unicode_start": 547,
+            "unicode_end": 567,
+            "utf8_byte_start": 548,
+            "utf8_byte_end": 568,
+            "exact_source_sha256": "e96351f358770a68e2eae391e9ce6619174323080171eaf6b709867676e56ebe"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 4,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "menu",
+          "source_lexeme_original": "\"menu\"",
+          "source_value_span": {
+            "unicode_start": 577,
+            "unicode_end": 583,
+            "utf8_byte_start": 578,
+            "utf8_byte_end": 584,
+            "exact_source_sha256": "1706c6e65ba467fae61caec26716cd1037e3ee730e6d5f77f7c971fc63c3a347"
+          },
+          "source_field_span": {
+            "unicode_start": 568,
+            "unicode_end": 583,
+            "utf8_byte_start": 569,
+            "utf8_byte_end": 584,
+            "exact_source_sha256": "c3aff55701d376dd8b0397c241ae860762ada6bf4dc7143521fd5521cc72b176"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 5,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "vietnamese",
+          "source_lexeme_original": "\"vietnamese\"",
+          "source_value_span": {
+            "unicode_start": 593,
+            "unicode_end": 605,
+            "utf8_byte_start": 594,
+            "utf8_byte_end": 606,
+            "exact_source_sha256": "0f652fe7caefbb8772f734bda58962f87734d4044fac8679b99ae8fced74f4a7"
+          },
+          "source_field_span": {
+            "unicode_start": 584,
+            "unicode_end": 605,
+            "utf8_byte_start": 585,
+            "utf8_byte_end": 606,
+            "exact_source_sha256": "844d7ed59c1e4521a00086cede8894196a3c7c4c3ccf11bc7e3be37abe548b93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "CTRS",
+          "source_lexeme_original": "\"CTRS\"",
+          "source_value_span": {
+            "unicode_start": 620,
+            "unicode_end": 626,
+            "utf8_byte_start": 621,
+            "utf8_byte_end": 627,
+            "exact_source_sha256": "24c24109bf060cee81e0ec9941966ea55919181f5bae74efc36efe7fc2d7ee29"
+          },
+          "source_field_span": {
+            "unicode_start": 613,
+            "unicode_end": 626,
+            "utf8_byte_start": 614,
+            "utf8_byte_end": 627,
+            "exact_source_sha256": "a6df8a3d2b40c18f0d09930c9611957a6d6c48bae83486840222d79d1b65e6d7"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 640,
+            "unicode_end": 643,
+            "utf8_byte_start": 641,
+            "utf8_byte_end": 644,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 627,
+            "unicode_end": 643,
+            "utf8_byte_start": 628,
+            "utf8_byte_end": 644,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 85.0,
+          "source_lexeme_original": "85.0",
+          "source_value_span": {
+            "unicode_start": 657,
+            "unicode_end": 661,
+            "utf8_byte_start": 658,
+            "utf8_byte_end": 662,
+            "exact_source_sha256": "cce84368b6d089e0bd359d3167cd71d8d2f4fb7eb55018d07b2b8015f5651597"
+          },
+          "source_field_span": {
+            "unicode_start": 644,
+            "unicode_end": 661,
+            "utf8_byte_start": 645,
+            "utf8_byte_end": 662,
+            "exact_source_sha256": "cf3621ff787fb5232fecc65583e1315ab038723034a69c96cf6aaa2807dd8724"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "slnt",
+          "source_lexeme_original": "\"slnt\"",
+          "source_value_span": {
+            "unicode_start": 678,
+            "unicode_end": 684,
+            "utf8_byte_start": 679,
+            "utf8_byte_end": 685,
+            "exact_source_sha256": "212b5c9f42920d90d6a74481269ee3b3ffbcdaf463e65c2cde2a412582b04f2e"
+          },
+          "source_field_span": {
+            "unicode_start": 671,
+            "unicode_end": 684,
+            "utf8_byte_start": 672,
+            "utf8_byte_end": 685,
+            "exact_source_sha256": "b93edcadabedd610024f0b2f406c6bd97d6202b30b599a68c9e20da3023f877f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": -10.0,
+          "source_lexeme_original": "-10.0",
+          "source_value_span": {
+            "unicode_start": 698,
+            "unicode_end": 703,
+            "utf8_byte_start": 699,
+            "utf8_byte_end": 704,
+            "exact_source_sha256": "a0fd81aca156d77a7053dd967407e0be6141f4745a8c5c0b7947179338bb2ebb"
+          },
+          "source_field_span": {
+            "unicode_start": 685,
+            "unicode_end": 703,
+            "utf8_byte_start": 686,
+            "utf8_byte_end": 704,
+            "exact_source_sha256": "f9d99aab489d35a2612cc32411a4cac56a050ea8dd2ea819f73bbc8fb1bedb1d"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 717,
+            "unicode_end": 720,
+            "utf8_byte_start": 718,
+            "utf8_byte_end": 721,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 704,
+            "unicode_end": 720,
+            "utf8_byte_start": 705,
+            "utf8_byte_end": 721,
+            "exact_source_sha256": "7fbae20dc0cc155d80db86c6fb04ddf7ca593a7942f3c908f25a1e96690cbe7f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "wdth",
+          "source_lexeme_original": "\"wdth\"",
+          "source_value_span": {
+            "unicode_start": 737,
+            "unicode_end": 743,
+            "utf8_byte_start": 738,
+            "utf8_byte_end": 744,
+            "exact_source_sha256": "9962e3a848b5e313da38a6cc1f52f0d5c0d349f246eb4570a04063de83386f41"
+          },
+          "source_field_span": {
+            "unicode_start": 730,
+            "unicode_end": 743,
+            "utf8_byte_start": 731,
+            "utf8_byte_end": 744,
+            "exact_source_sha256": "b3c0003248f19721f909489a1a62f8ec28b7c4bc30b209da89991e05879cc668"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 50.0,
+          "source_lexeme_original": "50.0",
+          "source_value_span": {
+            "unicode_start": 757,
+            "unicode_end": 761,
+            "utf8_byte_start": 758,
+            "utf8_byte_end": 762,
+            "exact_source_sha256": "f97a13577367c1d604d37c4d2b6242d7193c7ba04aa4d1a64c322b23b2f9bd2a"
+          },
+          "source_field_span": {
+            "unicode_start": 744,
+            "unicode_end": 761,
+            "utf8_byte_start": 745,
+            "utf8_byte_end": 762,
+            "exact_source_sha256": "1f7984ad0ebf6a9e51f881e42be21c1a0426275119a55bb23afd4df6967ad2a6"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 200.0,
+          "source_lexeme_original": "200.0",
+          "source_value_span": {
+            "unicode_start": 775,
+            "unicode_end": 780,
+            "utf8_byte_start": 776,
+            "utf8_byte_end": 781,
+            "exact_source_sha256": "f20032c43d0ea68c74fe526050f5ac012e1133635990277db7dace38972dbd22"
+          },
+          "source_field_span": {
+            "unicode_start": 762,
+            "unicode_end": 780,
+            "utf8_byte_start": 763,
+            "utf8_byte_end": 781,
+            "exact_source_sha256": "afe28f6707b71baea435d2ab2fd0351bb81a05477909690a9e2bf847b37f2dd4"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "wght",
+          "source_lexeme_original": "\"wght\"",
+          "source_value_span": {
+            "unicode_start": 797,
+            "unicode_end": 803,
+            "utf8_byte_start": 798,
+            "utf8_byte_end": 804,
+            "exact_source_sha256": "192bf81e8b3135b425f63a307fe649123aa412d3c85292bf4aac5b00c76dedcb"
+          },
+          "source_field_span": {
+            "unicode_start": 790,
+            "unicode_end": 803,
+            "utf8_byte_start": 791,
+            "utf8_byte_end": 804,
+            "exact_source_sha256": "fc77d0497bed449f26bdc3a7b7820768b65da7e0e11ab222c72fcfba0ffe48b3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 817,
+            "unicode_end": 822,
+            "utf8_byte_start": 818,
+            "utf8_byte_end": 823,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 804,
+            "unicode_end": 822,
+            "utf8_byte_start": 805,
+            "utf8_byte_end": 823,
+            "exact_source_sha256": "bd0883a8e34df31e19e52d2de9db439d0b04c1f21aa04490d3e0f63bc16dad99"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 900.0,
+          "source_lexeme_original": "900.0",
+          "source_value_span": {
+            "unicode_start": 836,
+            "unicode_end": 841,
+            "utf8_byte_start": 837,
+            "utf8_byte_end": 842,
+            "exact_source_sha256": "c368f2d57109f065561b97011e66f729c99aacd53f321cbabf04fe72ba059f55"
+          },
+          "source_field_span": {
+            "unicode_start": 823,
+            "unicode_end": 841,
+            "utf8_byte_start": 824,
+            "utf8_byte_end": 842,
+            "exact_source_sha256": "c64381f9aee2790345ec4f9b97cfb92d744d2a381701548101fc21958e330844"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "repository_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/googlefonts/science-gothic",
+          "source_lexeme_original": "\"https://github.com/googlefonts/science-gothic\"",
+          "source_value_span": {
+            "unicode_start": 871,
+            "unicode_end": 918,
+            "utf8_byte_start": 872,
+            "utf8_byte_end": 919,
+            "exact_source_sha256": "ccdff7f3a0fbdaea5b7061f7a6a30794275907d6e02d8727c7cf9edfc9e09a67"
+          },
+          "source_field_span": {
+            "unicode_start": 853,
+            "unicode_end": 918,
+            "utf8_byte_start": 854,
+            "utf8_byte_end": 919,
+            "exact_source_sha256": "a6d392e2126b0a4162e96dd7984848d03696bf8d895f1a8aa1405549eace19f9"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "commit",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "9eae80c1fe8f937e4f7009629c8248a959735c77",
+          "source_lexeme_original": "\"9eae80c1fe8f937e4f7009629c8248a959735c77\"",
+          "source_value_span": {
+            "unicode_start": 929,
+            "unicode_end": 971,
+            "utf8_byte_start": 930,
+            "utf8_byte_end": 972,
+            "exact_source_sha256": "cb865f6c18f5a17c3b1cb489ef4ca6f21dcf6cbb13f3288c2f829f624fee3742"
+          },
+          "source_field_span": {
+            "unicode_start": 919,
+            "unicode_end": 971,
+            "utf8_byte_start": 920,
+            "utf8_byte_end": 972,
+            "exact_source_sha256": "fc1aa1d3a892b3b93618246e1ca0d2895299810d5380e8271011b4a7671f2273"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 999,
+            "unicode_end": 1008,
+            "utf8_byte_start": 1000,
+            "utf8_byte_end": 1009,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 982,
+            "unicode_end": 1008,
+            "utf8_byte_start": 983,
+            "utf8_byte_end": 1009,
+            "exact_source_sha256": "c0c899a8f0e688d8817c84b754e9a6f1ee3f372cfdd08f34ed44eba9f37f5855"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 1024,
+            "unicode_end": 1033,
+            "utf8_byte_start": 1025,
+            "utf8_byte_end": 1034,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 1009,
+            "unicode_end": 1033,
+            "utf8_byte_start": 1010,
+            "utf8_byte_end": 1034,
+            "exact_source_sha256": "cb418a63c10bcac82138dbd5f1d5ec8e6afc913ced9bb1764f34e6f03677d48b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/variable/ScienceGothic[CTRS,slnt,wdth,wght].ttf",
+          "source_lexeme_original": "\"fonts/variable/ScienceGothic[CTRS,slnt,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1065,
+            "unicode_end": 1120,
+            "utf8_byte_start": 1066,
+            "utf8_byte_end": 1121,
+            "exact_source_sha256": "7afc49d46d8960f7468295e15504b7080d5601bd46e390d3ed1648fbfe54a505"
+          },
+          "source_field_span": {
+            "unicode_start": 1048,
+            "unicode_end": 1120,
+            "utf8_byte_start": 1049,
+            "utf8_byte_end": 1121,
+            "exact_source_sha256": "35f88c9282baaf214777bc92fceb15bbb1e1a3eb4907793dc2e3ddd834cd9ab6"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ScienceGothic[CTRS,slnt,wdth,wght].ttf",
+          "source_lexeme_original": "\"ScienceGothic[CTRS,slnt,wdth,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1136,
+            "unicode_end": 1176,
+            "utf8_byte_start": 1137,
+            "utf8_byte_end": 1177,
+            "exact_source_sha256": "e770c6b47d3a94f30e5fb756d28678f43be45d1a8a28f72dd12f573fc875fb46"
+          },
+          "source_field_span": {
+            "unicode_start": 1121,
+            "unicode_end": 1176,
+            "utf8_byte_start": 1122,
+            "utf8_byte_end": 1177,
+            "exact_source_sha256": "673edd391793dc8a1313c3da3bf122033d9dc508fee46eab6975e0afa72051f0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "branch",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "main",
+          "source_lexeme_original": "\"main\"",
+          "source_value_span": {
+            "unicode_start": 1191,
+            "unicode_end": 1197,
+            "utf8_byte_start": 1192,
+            "utf8_byte_end": 1198,
+            "exact_source_sha256": "e4a9e4d8baa71a9d8ebf56ec8ae3ea1e82be9f96ae6fe89e36d701d4a5337f30"
+          },
+          "source_field_span": {
+            "unicode_start": 1181,
+            "unicode_end": 1197,
+            "utf8_byte_start": 1182,
+            "utf8_byte_end": 1198,
+            "exact_source_sha256": "2c414b56ca979d7e7b322be899f4f67dae1ff777fa8ded45eb6b29facabd95f0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "config_yaml",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "sources/build-config.yaml",
+          "source_lexeme_original": "\"sources/build-config.yaml\"",
+          "source_value_span": {
+            "unicode_start": 1213,
+            "unicode_end": 1240,
+            "utf8_byte_start": 1214,
+            "utf8_byte_end": 1241,
+            "exact_source_sha256": "ac329614861461063fcda324eb507abb07b8c9924a15ff54ec5f9130736d56d2"
+          },
+          "source_field_span": {
+            "unicode_start": 1198,
+            "unicode_end": 1240,
+            "utf8_byte_start": 1199,
+            "utf8_byte_end": 1241,
+            "exact_source_sha256": "9333ab28c35ecf49a3a8511d9d95e1c12d8f4b9d83604f98afa7e04d75175990"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "stroke",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SANS_SERIF",
+          "source_lexeme_original": "\"SANS_SERIF\"",
+          "source_value_span": {
+            "unicode_start": 1251,
+            "unicode_end": 1263,
+            "utf8_byte_start": 1252,
+            "utf8_byte_end": 1264,
+            "exact_source_sha256": "22615eb811a24cbabbced62c00ccf5f2423cffa06b99cd38abf354033d356aaf"
+          },
+          "source_field_span": {
+            "unicode_start": 1243,
+            "unicode_end": 1263,
+            "utf8_byte_start": 1244,
+            "utf8_byte_end": 1264,
+            "exact_source_sha256": "ba7f45a12367588dcfe3ef5bbafdb8ba256321925de3b4e85e151687f28a046f"
+          }
+        }
+      ],
+      "message_blocks_original": [
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 147,
+            "unicode_end": 485,
+            "utf8_byte_start": 147,
+            "utf8_byte_end": 486,
+            "exact_source_sha256": "f6a15ba5a86dff5ce60017e4e829d46b241337ad58e900a6dfe5d0d34c821646"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 606,
+            "unicode_end": 663,
+            "utf8_byte_start": 607,
+            "utf8_byte_end": 664,
+            "exact_source_sha256": "57568a60adb47c22ea88873cb14c19c1a8416ee4dad1cabdc22edc719d2c97f1"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 664,
+            "unicode_end": 722,
+            "utf8_byte_start": 665,
+            "utf8_byte_end": 723,
+            "exact_source_sha256": "56af6a04ddd07d1420eb62ebd69a567ebb9f9e40f8feb5068ec69b7a3e965424"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 723,
+            "unicode_end": 782,
+            "utf8_byte_start": 724,
+            "utf8_byte_end": 783,
+            "exact_source_sha256": "5d46cfdc59f4ef721997a175ead1785f1305836e8c37e0d0a3c4fb60c95a380f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 783,
+            "unicode_end": 843,
+            "utf8_byte_start": 784,
+            "utf8_byte_end": 844,
+            "exact_source_sha256": "a24f626e35997365d50d3c226d30010eac0ab1e70af769260a83210355ac9c52"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 844,
+            "unicode_end": 1242,
+            "utf8_byte_start": 845,
+            "utf8_byte_end": 1243,
+            "exact_source_sha256": "9e498dafbc4a45860066d36f4f46b449861ab1811018885eb4836fcea2282552"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 972,
+            "unicode_end": 1037,
+            "utf8_byte_start": 973,
+            "utf8_byte_end": 1038,
+            "exact_source_sha256": "82540886f111c7a4c8c905083b38271ceea899c277082c6620bc677715b2da78"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1038,
+            "unicode_end": 1180,
+            "utf8_byte_start": 1039,
+            "utf8_byte_end": 1181,
+            "exact_source_sha256": "c5281a14c9a77ad8d5a2b50ae7ce1ad560834a7f898abada1149d27acc708f13"
+          }
+        }
+      ],
+      "literal_inline_comments_original": [],
+      "notice_copyright_prefix_original": "Copyright 2024 Font Detective LLC <https://github.com/googlefonts/science-gothic/OFL.txt>\n\n",
+      "notice_prefix_utf8_bytes": 91,
+      "notice_original_CRLF_count": 0,
+      "source_urls_archives_font_filenames_or_config_paths_executed": false
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "validator_sha256": "dfd9b34ed66b082c33259c92903c2359c5e92b7fea30ae2d50bd684fb98e5ecc",
+  "independent_literal_source_helper_sha256": "5e2e842e1999fec6fb20a311ac1bc9e4a8556d2d0f3f09e8c8bd73ab242741f0"
+}
