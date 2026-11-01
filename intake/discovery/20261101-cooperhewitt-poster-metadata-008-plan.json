@@ -1,0 +1,125 @@
+{
+  "state": "fixed_hofmann_type_photo_grid_poster_metadata_qualified_with_whole_field_program_quote_hold",
+  "checked_at": "2026-11-01T20:23:26.253143+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "license_scope": "Original fixed CC0 museum metadata only; photos, poster work and fonts have no newly inferred native rights. Two original museum descriptions and three short named-credit inscriptions are eligible source text, separately typed; one full description containing a long program transcription remains a whole-field provenance hold without partial extraction.",
+  "cache": ".collection-work/source-checks/cooperhewitt-qualification-008",
+  "files": {
+    "objects/186/733/05/18673305.json": {
+      "git_blob_sha": "3d01c4e3e3500a555b216b26051a8287b3b0bd52",
+      "bytes": 3383,
+      "sha256": "6bce9a55f38b8fa00e1fa3386ddb5f7b1e9eb913dc0b985d619437880dd6aa7c"
+    },
+    "objects/186/733/11/18673311.json": {
+      "git_blob_sha": "b367fce0d0644da9b8f82967d5679b18dffedc28",
+      "bytes": 3770,
+      "sha256": "ccc1cb4d0b3966516e194a6d0c1be3252086aeda1ace55aa135b1b8aa885018f"
+    },
+    "objects/186/733/09/18673309.json": {
+      "git_blob_sha": "5ac0ef3dbfa5cb7f37f39e92ad90e89409467cf7",
+      "bytes": 3122,
+      "sha256": "411db2d4e74fe2cc6d92c1670b8857b2dc22b168cef68ba938738481d751e803"
+    }
+  },
+  "parent_manifest": "catalog/distilled/cooperhewitt/poster-metadata-007/manifest.json",
+  "parent_manifest_sha256": "1b21f5249950c31e4df1383fbfe540ddcdddf630246cb11418b81e281d1f531f",
+  "parent_plan": "intake/discovery/20261101-cooperhewitt-poster-metadata-007-plan.json",
+  "metadata_grant_source_cache": ".collection-work/source-checks/cooperhewitt-qualification-001",
+  "metadata_grant_source_git_blob_sha": "2d04f5aaf9cada9f1f0aab83d598262766b29aa9",
+  "maximum_new_download_bytes": 0,
+  "connected_fixed_source_document_bytes_captured_once": 10275,
+  "selected_object_ids": [
+    "18673305",
+    "18673311",
+    "18673309"
+  ],
+  "selected_person_ids": [],
+  "selected_new_role_ids": [],
+  "reuse_parent_entity_refs": [
+    {
+      "entity_id": "cooperhewitt-source-entity-2803a48e607517ef42f4cbe1",
+      "source_entity_kind": "people",
+      "source_id_original": "18049807",
+      "record_sha256": "f73495cb8c32c12d16c24aec4dbc9576d42cb050331dd6c3bea4f66f6f78335a"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-4c5192bf89009431e649f5ee",
+      "source_entity_kind": "people",
+      "source_id_original": "18053303",
+      "record_sha256": "f6a365ed3ea220f8f762564e05a7b7cd058f233682cbbbd716a02fc0825d8185"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-72c98e5c4f8188c50f8fd996",
+      "source_entity_kind": "people",
+      "source_id_original": "18053321",
+      "record_sha256": "03d33b2fe2f2dad891165de57f9234a9853c8004e01a8956708f2927fe773cd0"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-bc9e3f2fb23fae5d521c4b09",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236631",
+      "record_sha256": "4c9cbacea4db0f979ad739e7b96d3db431a835583c0c80d92a88b9465a20dca3"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-742dd47f41ed2c926c6098a3",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236655",
+      "record_sha256": "eec0493f76bd4c923cc6d9dae406965e72b8ecb74e8885242c6abb557d5b4d6d"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-6d553a418ef3fe4022f29688",
+      "source_entity_kind": "roles",
+      "source_id_original": "35351535",
+      "record_sha256": "0c002643bd5ced0584a41a10f09cdafeb47b52af42cae906dcc630e6e2c43e56"
+    }
+  ],
+  "source_field_holds": [
+    {
+      "source_path": "objects/186/733/11/18673311.json",
+      "json_pointer": "/description",
+      "decoded_value_sha256": "e499f55571a4c21434e7766bfb065d93011f962c5dd70468750212b56546019d",
+      "minimal_origin_evidence": "Integral to the design is a second block of text at left which reads:",
+      "source_text_or_original_field_rewritten": false,
+      "reason": "This entire description embeds the longer verbatim German theater-season program announcement explicitly introduced by a second block of text which reads. Underlying passage rights are not independently established by the metadata waiver. Keep the complete original field as exact value hash and JSON interval in the fixed ignored source cache, without copying the full field or partly extracting its surrounding description as a training target. Other separate museum descriptions and short named credit-only inscription fields remain separately eligible."
+    }
+  ],
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "preflight_not_yet_materialized": {
+    "new_publisher_poster_metadata_records": 3,
+    "new_person_profiles": 0,
+    "eligible_original_source_text_occurrences": 5,
+    "eligible_source_field_occurrences_by_original_field": {
+      "description": 2,
+      "inscribed": 3
+    },
+    "novel_exact_decoded_text_hashes_against_seven_prior_batches": 5,
+    "provenance_only_whole_field_transcription_holds": 1,
+    "new_metadata_source_members": 3,
+    "new_metadata_source_bytes": 10275,
+    "new_native_files_or_actual_human_votes": 0
+  },
+  "selection_evidence": {
+    "connected_code_search_query": "18053303",
+    "fixed_revision_seen_in_search_results": "4272b8fa73697845507ff40cafeb19310218c896",
+    "limited_topn_results_requested": 15,
+    "source_object_paths_seen": 9,
+    "selected_new_source_paths": [
+      "objects/186/733/05/18673305.json",
+      "objects/186/733/11/18673311.json",
+      "objects/186/733/09/18673309.json"
+    ],
+    "publisher_person_count_objects_original": "11",
+    "limited_candidate_results_not_treated_as_full_publisher_count_or_distinct_designs": true,
+    "all_selected_source_IDs_paths_and_hashes_absent_from_the_seven_prior_metadata_batches": true,
+    "related_profiles_and_roles_already_verified_are_reused_not_fetched_again": true
+  },
+  "execution_anchor_context_manifest": "catalog/distilled/cooperhewitt/reference-contexts-005/manifest.json",
+  "execution_anchor_context_manifest_sha256": "ad2a43d0c524ba9183a1e4136c259840fa7dd86d9695b6989c1859a6ad926e84",
+  "next_steps": "After context005 normal expected-head merge and connected main readback, follow latest handoff/latest iteration and this exact plan. Reuse unchanged scripts/distill_cooperhewitt_increment.py offline, independently audit all original JSON fields/spans/nulls/roles/whole-field hold/text and RGB dedup/grant/source-ancestor-script-output hashes, and SHA-only repeat. Eligible text is2 museum descriptions/3 short named credits, not5 original aesthetic essays or actual preferences. Keep the entire long German-program description held, including its surrounding museum wording; do not partially extract or execute its announcement. Preserve all original words including alligned, lettrs, Entwuft and Wassenmann; no text correction or inferred photographer/printer participants beyond native source role rows. All participant profiles/roles already exist and must be hash-bound reused, without refetch/count duplication. Publisher11-object profile counter,9 observed candidate paths,3 selected metadata IDs and native archive counts remain separate. Then prepare a complete cumulative context plan against8 metadata/five earlier views, preserve the original Vendor null and consume its overlay once without re-emission. Normal task PR/main, then next useful licensed bounded source/annotation work, no old raw queue/DB/Release/weights or overall completion."
+}
