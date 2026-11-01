@@ -1,0 +1,116 @@
+{
+  "state": "novel_grounded_context_references_with_cumulative_exact_people_null_profile_endpoint_state_prepared",
+  "source_repo": "cooperhewitt/collection",
+  "source_revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "license": "CC0-1.0",
+  "plan": "intake/discovery/20261101-cooperhewitt-reference-contexts-008-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "a60842ffb5d5449fe047c15dceef24ae64d6fe8dfcf59d5e25c1f422cf732fff",
+    "metadata_parent_manifests": {
+      "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+      "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+      "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+      "catalog/distilled/cooperhewitt/poster-metadata-004/manifest.json": "9efb330414556e7e3f7f4f16854fa40459981e170b7b5796410fd7b30b642bea",
+      "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c",
+      "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json": "266aeda66bd769a8a9e10017acbb918e0be975241f5e0c7317d063f777bb6234",
+      "catalog/distilled/cooperhewitt/poster-metadata-007/manifest.json": "1b21f5249950c31e4df1383fbfe540ddcdddf630246cb11418b81e281d1f531f",
+      "catalog/distilled/cooperhewitt/poster-metadata-008/manifest.json": "8046b7ad2c5c3d0d5ea43f6658ea81fd599a8b7dbbcaa7485e0730654e4d5805",
+      "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json": "6664f99169c413b40c5a8194a1867ffe2d9138b06c38e8621a473aae0f7a1a16",
+      "catalog/distilled/cooperhewitt/poster-metadata-010/manifest.json": "0db5523f9b9cabc370e38885d7608ea813790e175ad95b5c2e96f8f845d8ef1a"
+    },
+    "reference_parent_manifests": {
+      "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json": "8731f84592fc6a85687f8cb8a4910da4529763df48e89991fcb9440d31e32a49",
+      "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json": "2637e3eb75bfa92156d0cf1995a691a48194774abaeb0eea3908b7d3ae034e3f",
+      "catalog/distilled/cooperhewitt/reference-contexts-003/manifest.json": "6f1c6fee10648e4ae0346732f050aa824eba737e26d0ecedb8a3025eb2043e93",
+      "catalog/distilled/cooperhewitt/reference-contexts-004/manifest.json": "d9b4afb8b20f1c78fb46fbf2cfb610dcbfa6f9439a37578ee06c865e0c86d40e",
+      "catalog/distilled/cooperhewitt/reference-contexts-005/manifest.json": "ad2a43d0c524ba9183a1e4136c259840fa7dd86d9695b6989c1859a6ad926e84",
+      "catalog/distilled/cooperhewitt/reference-contexts-006/manifest.json": "25bc93b1dcb7a81ce739352af950171df29cba7dea855e653a95787fcfa0d1a1",
+      "catalog/distilled/cooperhewitt/reference-contexts-007/manifest.json": "eb395f6064d6ca0a45ccc2d721df840dc29cfe679cf7bf1bc6a125416404a239"
+    },
+    "scripts": {
+      "build_cooperhewitt_reference_people_increment.py": "628ee9a8326ca1db09680f8996424c2713facab3281c0edddfa2458e87fdd430",
+      "cooperhewitt_reference_people_endpoint_union.py": "17f2dcf4d2c754b7bbf10324d29a6728247d686338bd1db6b11e7b8fcd0a1bdf",
+      "cooperhewitt_context_increment.py": "5a1868294af60ce80551b5714ccbca4a17983f58b32b8d4292a6107eedb6f1ba",
+      "cooperhewitt_reference_rules.py": "02d6f367ddfb66b24ebcf2106bb5de8410226b0a7ed602172d086bde759e61df",
+      "distill_cooperhewitt_increment.py": "56859ce52d4e89d798a66a660f0df4247bedb81b3d98a831f13185b37aec19a1",
+      "distill_rico_annotation_metadata.py": "5ec6e0aae4f12e576e6c0abdfd7c86eb67f9e92d7fa310ea14b57c169979381b",
+      "distill_uswds_font_metadata.py": "8151f562640cff0cf3538d2f553d021f0153988b1cf1c61f1c8136c01e0f613e",
+      "collect_rico_train_metadata.py": "61358888687b807c0f218162489644e5f8a90c48dbf831a016458fe4e79a4766"
+    },
+    "effective_prior_endpoint_state_sha256": "d5a045950be52750bf2baede78561c27eae9f9caa217309abd8c96fdab71a651"
+  },
+  "counts": {
+    "new_reference_only_object_contexts": 2,
+    "new_original_participant_role_contexts": 9,
+    "new_object_knowledge_binding_refs": 4,
+    "new_contexts_without_original_object_knowledge_target": 0,
+    "new_object_field_hold_refs": 0,
+    "new_profile_knowledge_binding_refs": 3,
+    "new_profile_field_hold_refs": 0,
+    "role_index_reference_deltas": 6,
+    "prior_context_endpoint_overlays": 5,
+    "prior_people_endpoint_overlays": 3,
+    "prior_role_endpoint_overlays": 2,
+    "people_overlay_original_null_profile_bindings_preserved": 3,
+    "new_literal_accession_mentions": 0,
+    "additional_literal_reference_deltas": 0,
+    "old_object_contexts_frozen": 48,
+    "old_role_contexts_frozen": 150
+  },
+  "effective_endpoint_view_sha256": "da837d34db34470101529a893b553b70dbfea5d17cef0599448c03c474f5a4c1",
+  "cumulative_view_counts": {
+    "object_contexts": 50,
+    "role_contexts": 159,
+    "accepted_context_endpoint_overlays_consumed": 9,
+    "newly_emitted_context_endpoint_overlays": 5,
+    "old_original_context_rows_rewritten": 0
+  },
+  "new_unique_original_knowledge_samples": 0,
+  "new_source_candidates": 0,
+  "new_source_download_bytes": 0,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "limitations": [
+    "Only the selected novel source object training contexts and exact original participant-role contexts are reference-only additions; no original text, source fact or raw image is copied or counted again.",
+    "All old accepted view increments and all metadata ancestors remain immutable. Role-index deltas point to every matching older index and index-delta record rather than pretending an increment is the entire collection.",
+    "All source-level whole-field passage/biography holds remain intact and separately referenced. Original museum descriptions, labels, short credits and eligible biographies retain their separate source categories and are not independently measured design truth or actual preference votes.",
+    "Literal complete accession mentions use exact source spans/all targets. Names, titles and image URI variants never prove independent authorship, designs, pixel equivalence or image-license/training readiness.",
+    "Original context rows and historical nulls stay unchanged. Exact source-backed people and role endpoint overlays accumulate in separate effective state and are consumed once. People overlays are qualified only for the observed original null biography profile scope; missing, empty, nonempty or held biographies need a separately qualified extension. Replacement, duplicate overlay or nonempty literal-accession-overlay grammars fail closed. The effective view is verified again without re-emitting existing endpoint state.",
+    "No raw queue cursor, archive counts, Release upload, font/image download, source instructions or model-weight training is advanced."
+  ],
+  "outputs": [
+    {
+      "path": "object-training-contexts.jsonl",
+      "bytes": 7483,
+      "sha256": "0b4d8392f1fc2242527a4c67e0ab0f7e6d458b0e68a6deb5623b9d17d0e6af7b"
+    },
+    {
+      "path": "role-contexts.jsonl",
+      "bytes": 20819,
+      "sha256": "4b629362d4e5a8b0f4197653e55ae21e109e8e50cffd0681d0d644f4d7f36f4f"
+    },
+    {
+      "path": "role-index-deltas.jsonl",
+      "bytes": 10179,
+      "sha256": "7f79dc6dc3c464d2bfccc582f0f084226c964bc739bdfdda04e881215134defa"
+    },
+    {
+      "path": "prior-context-endpoint-deltas.jsonl",
+      "bytes": 6828,
+      "sha256": "e3502f36f9acf12f8cbdd8006d29415ee0d6caf139f12bcca1ea71685cd4eecf"
+    },
+    {
+      "path": "literal-accession-references.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "literal-accession-deltas.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
