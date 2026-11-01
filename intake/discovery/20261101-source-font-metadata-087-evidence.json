@@ -1,0 +1,57 @@
+{
+  "state": "same_revision_Roboto_Serif_metadata_notice_profile_and_exact_original_Grade_caption_target_independently_verified",
+  "checked_at": "2026-11-01T09:57:31.919268+00:00",
+  "source_repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "sources": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/robotoserif/METADATA.pb",
+      "git_blob_sha": "682781ebf5fe358c7701b825583c2e8ce3330fe1",
+      "bytes": 1744,
+      "sha256": "5f5893410acc682cefc0eef3c6be921fde33c6e78a052fc763ca949ddb102eee"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/robotoserif/OFL.txt",
+      "git_blob_sha": "b1f7050462033a09986a55da4f6190d94195402b",
+      "bytes": 4489,
+      "sha256": "34dbfbb43e0b4fdeef445d77b9ac0b988e5ad7a9bbf16808c97b66c66d51f553"
+    }
+  ],
+  "source_only_manifest": "catalog/distilled/font-knowledge/source-only-batch-087/manifest.json",
+  "source_only_manifest_sha256": "911b96747fcc37ee526546ead8a2cd2d1880a5a5a58e81923f6a61f56734e420",
+  "source_only_profile_reference": {
+    "source_manifest": "catalog/distilled/font-knowledge/source-only-batch-087/manifest.json",
+    "path": "catalog/distilled/font-knowledge/source-only-batch-087/family-profiles.jsonl",
+    "record_id": "source-font-family-9508762e93563fe88a55001b",
+    "record_sha256": "b8d8ce7d64d8ae40b51c9efe76d85e93739478230909099866d2a15fc4fb3a9e"
+  },
+  "independent_validation": "catalog/distillation-audits/source-font-metadata-087-validation-20261101.json",
+  "independent_validation_sha256": "a67d810cf448c29e8a0a3254dec38657376c73338a7eabd55abed26b3541cd5c",
+  "source_content_grains": {
+    "source_paths": 2,
+    "source_text_bytes": 6233,
+    "distinct_source_blobs": 2,
+    "new_source_only_profiles": 1,
+    "declared_variants_not_downloaded_fonts": 2,
+    "declared_axes_not_observed_native_metrics": 4,
+    "original_scalar_fields": 47,
+    "original_message_blocks": 9,
+    "new_design_source_links": 0
+  },
+  "scope": "One Roboto Serif metadata-only profile, two declared variants/four original GRAD/opsz/wdth/wght ranges. Source strings retain Commercial Type, Greg Gazdowicz designer,2020 copyright in both variant fields and notice, capitalization-different copyright/source repository URLs, source commit/archive/two file maps/branch/config/minisite strings and source field order. Notice CRLF93 and all47 original scalar/message byte spans are retained in the independent audit. No URL/archive/config/font/minisite execution or relationship/ownership repair; no default axis values invented and nominal400 weights do not limit variable ranges.",
+  "license_scope": "Metadata explicitly declares OFL and the same fixed family directory provides the complete exact SIL Open Font License1.1 notice and matching2020 copyright prefix. This is publisher metadata/notice evidence retained separately from CC-BY-SA Grade text/caption, not a code/model-license substitution, legal/visual review, native availability or permission inference for any fetched font. No font binaries requested.",
+  "caption_scope": "Only the exact original Grade visible Typeface label Roboto Serif may reference this same-version metadata name after normal task PR/main verification. Original encoded Google Fonts URL, source spans and metadata profile record SHA remain intact. No URL decoding,casefold,name-prefix/fuzzy matching,Source Serif version bridge or visual/native identity inference.",
+  "source_small_text_transfer": "Two connected GitHub fixed-ref text reads were saved from the returned exact UTF8/CRLF content with original Git blob/size/SHA verification, with no second blob fetch. Verified prior font cache lookup found zero matching known blobs; the accepted bounded cached collector then resumed with zero network/download bytes.",
+  "producer_reused_without_fingerprint_changes": true,
+  "source_only_repeat_state": "unchanged",
+  "boundary_tests_passed": 4,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "new_independent_source_candidates": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed"
+}
