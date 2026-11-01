@@ -1,0 +1,128 @@
+{
+  "state": "remaining_original_null_links_have_exact_new_accepted_original_term_targets_preflight_only",
+  "checked_at": "2026-11-01T08:20:37.811154+00:00",
+  "repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "data_license": "CC-BY-SA-4.0",
+  "canonical_scope_key": "google/fonts@e7db6ca603fd4862010383ff17ffd6cc4ffac1c0:glossary-term-relations-001-after-target-004-to-glossary-original-010",
+  "existing_original_content_qualification": "intake/discovery/20261031-google-fonts-knowledge-qualification.json",
+  "existing_original_content_qualification_sha256": "66ccc9c477593f24ebcf2286f0c71a19051adeeaa2748028143e45dae46ccf2c",
+  "explicit_grant_source": "cc-by-sa/README.md",
+  "explicit_grant_sha256": "707e0a5f6d143cba91a8ade1d7827c132ccdada014b5f286fc7e8c4979ac057f",
+  "license_legal_text_source": "cc-by-sa/LICENSE.txt",
+  "license_legal_text_sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+  "frozen_base_native_link_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+  "frozen_base_native_link_manifest_sha256": "37a5c07ee05101f7f8abd7efcfc7af4f5a0aff24cad78e2ac3b69e743f93eb1d",
+  "frozen_prior_native_target_resolution_manifests": {
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-001/manifest.json": "3e6fda7cf3108c98865e91de9ae598597b65f9ec0696c3bcfd4699fdde39d520",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-002/manifest.json": "c0050389eb773e71f6294b395523fed1c9b35d27c68b8ea0c476fc4f89041c7c",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-003/manifest.json": "ad277a7c644a54b418b17c7c6c36c391abb60e3f774c5e140f794d54d6d4a80c",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-004/manifest.json": "79daece4072670997ea7ff5a60a6afff5ac323129ebb0bfce64c49731e36c15d"
+  },
+  "prepared_new_target_original_glossary_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-010/manifest.json",
+  "prepared_new_target_original_glossary_manifest_sha256": "fcb3a2ab5f0dacd0ce9acf72356c77b5f1e24fb4ed3b9ed6b90829f4225636b7",
+  "parent_PR_main_verification_required_before_execution": true,
+  "prepared_target_term_ids_in_source_order": [
+    "hyphenation",
+    "widows_orphans",
+    "rag",
+    "baseline"
+  ],
+  "source_exact_native_ID_target_proofs_preflight": [
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-42d430d6a6e947741d29390d",
+        "record_sha256": "7757c63e4acad6201424570406321dfde6fc977a1e884f90ac6dae2740f415e5"
+      },
+      "source_native_term_id_original": "alignment_justification",
+      "source_link_native_term_id_original": "hyphenation",
+      "source_link_label_original": "hyphenation",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-010/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-010/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-2d89e7bcbfdd57e3ef43c926",
+        "record_sha256": "6f1d2743595c142efa3b2b5034bea482e6a720dab319bf8174bde5aafa8346bd"
+      }
+    },
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-22eb727d1652bccd8164b3f3",
+        "record_sha256": "3009b442a08f98db46a14a5653b1a7a49fd63c4c2596f855ee3bb979032580d3"
+      },
+      "source_native_term_id_original": "alignment_justification",
+      "source_link_native_term_id_original": "widows_orphans",
+      "source_link_label_original": "orphans",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-010/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-010/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-8ee04eca217016d95b336035",
+        "record_sha256": "b8bf31b48fbdd1a176b8e43392bbd9f0b120eeac225549a86fc8f3c295016711"
+      }
+    },
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-16c4f492206ea58108a6c84b",
+        "record_sha256": "53d7885ba07770cb998b2e52ce0d7e8032086bfc97c80cc94d44caa7833b51a7"
+      },
+      "source_native_term_id_original": "line_height_leading",
+      "source_link_native_term_id_original": "baseline",
+      "source_link_label_original": "baseline",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-010/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-010/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-3207043c6bfd3e7786c1b138",
+        "record_sha256": "5df06d83fd55f6d1a109fa4de2ffde966b0626942b978b41433a8b370a02b144"
+      }
+    },
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-10fd39c42805014c459de859",
+        "record_sha256": "02ec86a78a7b1c5319e3ee631e3f26d7921008c2613a2c5b2063399bff1a76a2"
+      },
+      "source_native_term_id_original": "spaces",
+      "source_link_native_term_id_original": "widows_orphans",
+      "source_link_label_original": "orphans",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-010/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-010/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-8ee04eca217016d95b336035",
+        "record_sha256": "b8bf31b48fbdd1a176b8e43392bbd9f0b120eeac225549a86fc8f3c295016711"
+      }
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "frozen_base_source_link_occurrences": 127,
+    "frozen_base_exact_existing_target_link_occurrences": 55,
+    "frozen_base_null_target_link_occurrences": 72,
+    "frozen_prior_target_resolution_manifests": 4,
+    "frozen_prior_target_resolution_edges": 49,
+    "cumulative_resolution_overlay_edges_only_in_frozen_base_scope": 53,
+    "new_accepted_target_term_records_referenced": 3,
+    "new_exact_native_ID_target_resolution_edges": 4,
+    "new_directed_source_target_pair_index_deltas": 4,
+    "cumulative_resolved_links_only_in_frozen_base_scope": 108,
+    "remaining_unresolved_links_only_in_frozen_base_scope": 19,
+    "remaining_unresolved_literal_IDs_only_in_frozen_base_scope": 18,
+    "new_original_source_link_occurrences": 0,
+    "new_original_paragraph_samples_occurrences_or_term_definitions": 0,
+    "new_source_candidates_native_assets_or_real_preference_votes": 0
+  },
+  "new_raw_or_native_files_downloaded": 0,
+  "new_materialized_resolution_edges_in_this_qualification": 0,
+  "new_independent_source_candidates_or_datasets": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "scope_notes": [
+    "After the target original-knowledge batch normal task PR/main verification, append only 4 exact native-ID target references/4 directed pair deltas, excluding all 49 previously resolved original source IDs. All127 original links/72 historical nulls/37 initial unresolved-ID indexes and every prior overlay remain immutable; no new body/conditional-context source links, paragraphs or definitions are introduced.",
+    "Only original literal URL-native IDs may select the newly accepted same-revision CC-BY-SA canonical term metadata records. Preserve original labels, source and target record SHA/spans/provenance; do not URL-decode, casefold, redirect metadata alt IDs, repair font/quote wording or merge semantic concepts. Target source occurrence distribution: {\"baseline\": 1, \"hyphenation\": 1, \"widows_orphans\": 2}.",
+    "Only the fixed original127-link scope would derive 53 cumulative overlay edges/108 resolved links/19 unresolved links/18 literal IDs after the future batch. This qualification materializes zero new edges/native assets/votes/models or source discoveries and does not rewrite any old null/index/counter."
+  ]
+}
