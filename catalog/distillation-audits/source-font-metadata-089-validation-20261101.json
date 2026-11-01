@@ -1,0 +1,1394 @@
+{
+  "state": "independent_source_only_profile_literal_metadata_notice_provenance_and_empty_design_link_scope_verified",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-089/manifest.json",
+  "manifest_sha256": "c07d04d3c771da26a10d7a419d81f35e352c504a33105c79d007871a5d6d3b6c",
+  "source_paths": 2,
+  "source_text_bytes": 6414,
+  "source_only_profiles": 1,
+  "declared_variants": 3,
+  "literal_metadata_field_occurrences": 46,
+  "original_message_blocks": 8,
+  "frozen_prior_source_only_manifests": 88,
+  "frozen_prior_source_only_profiles": 253,
+  "new_design_source_links": 0,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "metadata_original_source_contexts": [
+    {
+      "metadata_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/davidlibre/METADATA.pb",
+        "git_blob_sha": "d2178952e37e454859f471de538b8cc445c44da1",
+        "bytes": 1872,
+        "sha256": "d5ca2ecfc865c71df27b9ec5a8d52d646506e455ed30fbc72a434ecd08a883b0"
+      },
+      "family_notice_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/davidlibre/OFL.txt",
+        "git_blob_sha": "6fa7b797dcd31236b624564f6865fde340bd026f",
+        "bytes": 4542,
+        "sha256": "01f227b494c348ca8daeeaecbb1e08988b222673ca4bdad1681e49ba4cc8a592"
+      },
+      "literal_scalar_fields_original": [
+        {
+          "source_scope_original": [],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "David Libre",
+          "source_lexeme_original": "\"David Libre\"",
+          "source_value_span": {
+            "unicode_start": 6,
+            "unicode_end": 19,
+            "utf8_byte_start": 6,
+            "utf8_byte_end": 19,
+            "exact_source_sha256": "5166b44fa4f3797f9efcd6ee556266c0bb7b70cb19fb393de512f788a8b3d35a"
+          },
+          "source_field_span": {
+            "unicode_start": 0,
+            "unicode_end": 19,
+            "utf8_byte_start": 0,
+            "utf8_byte_end": 19,
+            "exact_source_sha256": "0633c73d8263306fcb4554ea16484c1cc2d9c30d337c8c099c7201c79a3a347d"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "designer",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Monotype Imaging Inc., SIL International, Meir Sadan",
+          "source_lexeme_original": "\"Monotype Imaging Inc., SIL International, Meir Sadan\"",
+          "source_value_span": {
+            "unicode_start": 30,
+            "unicode_end": 84,
+            "utf8_byte_start": 30,
+            "utf8_byte_end": 84,
+            "exact_source_sha256": "4b0903c228691debe1ef23b8d4c619c71f5c034928f3e18d4dc0daee279dda35"
+          },
+          "source_field_span": {
+            "unicode_start": 20,
+            "unicode_end": 84,
+            "utf8_byte_start": 20,
+            "utf8_byte_end": 84,
+            "exact_source_sha256": "a72f3af6a110e5d349d91ec91acaa265d39b9d23c8b929529fbeb943fcc65165"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "license",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL",
+          "source_lexeme_original": "\"OFL\"",
+          "source_value_span": {
+            "unicode_start": 94,
+            "unicode_end": 99,
+            "utf8_byte_start": 94,
+            "utf8_byte_end": 99,
+            "exact_source_sha256": "4e1a713e6ac9fb2c3c7dea103b5a07103a8f426667f981c15c454e5c2f2cbb36"
+          },
+          "source_field_span": {
+            "unicode_start": 85,
+            "unicode_end": 99,
+            "utf8_byte_start": 85,
+            "utf8_byte_end": 99,
+            "exact_source_sha256": "d94436f58046425c73f8fb8655f1628dbdafa77a9a662d16bdf13bafa03c3c33"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "category",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SERIF",
+          "source_lexeme_original": "\"SERIF\"",
+          "source_value_span": {
+            "unicode_start": 110,
+            "unicode_end": 117,
+            "utf8_byte_start": 110,
+            "utf8_byte_end": 117,
+            "exact_source_sha256": "c58a55c6ea33d34a2b8156a556f08f40de231dcb7ce1c09c406aeefdcd2ee94f"
+          },
+          "source_field_span": {
+            "unicode_start": 100,
+            "unicode_end": 117,
+            "utf8_byte_start": 100,
+            "utf8_byte_end": 117,
+            "exact_source_sha256": "10cf33fb1c0b0cfb5f25970462b6904b888d8d0612a2b88630127f4243a3e6e8"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "date_added",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2021-07-23",
+          "source_lexeme_original": "\"2021-07-23\"",
+          "source_value_span": {
+            "unicode_start": 130,
+            "unicode_end": 142,
+            "utf8_byte_start": 130,
+            "utf8_byte_end": 142,
+            "exact_source_sha256": "daeed27a212cdfd807cb89207569357102adc38670fe4524639cb0884e9c605c"
+          },
+          "source_field_span": {
+            "unicode_start": 118,
+            "unicode_end": 142,
+            "utf8_byte_start": 118,
+            "utf8_byte_end": 142,
+            "exact_source_sha256": "14cd71fd4c341b13c2664ea01954b4c3f2bcb63635dd29f88d4cfa2b8c92ff35"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "David Libre",
+          "source_lexeme_original": "\"David Libre\"",
+          "source_value_span": {
+            "unicode_start": 159,
+            "unicode_end": 172,
+            "utf8_byte_start": 159,
+            "utf8_byte_end": 172,
+            "exact_source_sha256": "5166b44fa4f3797f9efcd6ee556266c0bb7b70cb19fb393de512f788a8b3d35a"
+          },
+          "source_field_span": {
+            "unicode_start": 151,
+            "unicode_end": 172,
+            "utf8_byte_start": 151,
+            "utf8_byte_end": 172,
+            "exact_source_sha256": "2f29f92c76c7e7eda0bb484f9c7d49ed4a88f37f075d08b14d54b97c54a2a93c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 182,
+            "unicode_end": 190,
+            "utf8_byte_start": 182,
+            "utf8_byte_end": 190,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 173,
+            "unicode_end": 190,
+            "utf8_byte_start": 173,
+            "utf8_byte_end": 190,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 201,
+            "unicode_end": 204,
+            "utf8_byte_start": 201,
+            "utf8_byte_end": 204,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 191,
+            "unicode_end": 204,
+            "utf8_byte_start": 191,
+            "utf8_byte_end": 204,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Regular.ttf",
+          "source_lexeme_original": "\"DavidLibre-Regular.ttf\"",
+          "source_value_span": {
+            "unicode_start": 217,
+            "unicode_end": 241,
+            "utf8_byte_start": 217,
+            "utf8_byte_end": 241,
+            "exact_source_sha256": "58fb53a9ffd7ddca403a7d1b78a7c329f7206c4888971fbe2e3980a87d37ac58"
+          },
+          "source_field_span": {
+            "unicode_start": 205,
+            "unicode_end": 241,
+            "utf8_byte_start": 205,
+            "utf8_byte_end": 241,
+            "exact_source_sha256": "9f436cbe8c177f4fa00dad82ade056615d8ff064b834407c264d314cd31a2baa"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Regular",
+          "source_lexeme_original": "\"DavidLibre-Regular\"",
+          "source_value_span": {
+            "unicode_start": 262,
+            "unicode_end": 282,
+            "utf8_byte_start": 262,
+            "utf8_byte_end": 282,
+            "exact_source_sha256": "69086aca15b1539e0feb38921a93fd1b807a5baba5e37de9fb8459c30e1c6ca3"
+          },
+          "source_field_span": {
+            "unicode_start": 242,
+            "unicode_end": 282,
+            "utf8_byte_start": 242,
+            "utf8_byte_end": 282,
+            "exact_source_sha256": "38f10b9d40d98ccd7c5d186545d260f77bf7366a44bfb79053ad32fea82b6023"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "David Libre Regular",
+          "source_lexeme_original": "\"David Libre Regular\"",
+          "source_value_span": {
+            "unicode_start": 296,
+            "unicode_end": 317,
+            "utf8_byte_start": 296,
+            "utf8_byte_end": 317,
+            "exact_source_sha256": "30c0d6b46b662e236a01c256b33b2fc85538706ec2fc3186442988bebe312a0e"
+          },
+          "source_field_span": {
+            "unicode_start": 283,
+            "unicode_end": 317,
+            "utf8_byte_start": 283,
+            "utf8_byte_end": 317,
+            "exact_source_sha256": "d41239990055eefc4e574e28870c202f2ebd647a7415535b45ab635c74d4a216"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \"Hadash\", \"Gentium\" and 'SIL'.",
+          "source_lexeme_original": "\"Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \\\"Hadash\\\", \\\"Gentium\\\" and \\'SIL\\'.\"",
+          "source_value_span": {
+            "unicode_start": 331,
+            "unicode_end": 484,
+            "utf8_byte_start": 331,
+            "utf8_byte_end": 484,
+            "exact_source_sha256": "cd3eac7f3ecc99566665c8515dc333f47f61ed43ecce1b4936cdbe90974ffc8e"
+          },
+          "source_field_span": {
+            "unicode_start": 318,
+            "unicode_end": 484,
+            "utf8_byte_start": 318,
+            "utf8_byte_end": 484,
+            "exact_source_sha256": "70f149b54e8a8dacd4da9c12d6072303702940f680439e44181e628c89d02f3b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "David Libre",
+          "source_lexeme_original": "\"David Libre\"",
+          "source_value_span": {
+            "unicode_start": 503,
+            "unicode_end": 516,
+            "utf8_byte_start": 503,
+            "utf8_byte_end": 516,
+            "exact_source_sha256": "5166b44fa4f3797f9efcd6ee556266c0bb7b70cb19fb393de512f788a8b3d35a"
+          },
+          "source_field_span": {
+            "unicode_start": 495,
+            "unicode_end": 516,
+            "utf8_byte_start": 495,
+            "utf8_byte_end": 516,
+            "exact_source_sha256": "2f29f92c76c7e7eda0bb484f9c7d49ed4a88f37f075d08b14d54b97c54a2a93c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 526,
+            "unicode_end": 534,
+            "utf8_byte_start": 526,
+            "utf8_byte_end": 534,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 517,
+            "unicode_end": 534,
+            "utf8_byte_start": 517,
+            "utf8_byte_end": 534,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 500,
+          "source_lexeme_original": "500",
+          "source_value_span": {
+            "unicode_start": 545,
+            "unicode_end": 548,
+            "utf8_byte_start": 545,
+            "utf8_byte_end": 548,
+            "exact_source_sha256": "0604cd3138feed202ef293e062da2f4720f77a05d25ee036a7a01c9cfcdd1f0a"
+          },
+          "source_field_span": {
+            "unicode_start": 535,
+            "unicode_end": 548,
+            "utf8_byte_start": 535,
+            "utf8_byte_end": 548,
+            "exact_source_sha256": "770890cfee8b9ae395b3475da054476949889e6a1307ca7cbad5e712b463ee45"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Medium.ttf",
+          "source_lexeme_original": "\"DavidLibre-Medium.ttf\"",
+          "source_value_span": {
+            "unicode_start": 561,
+            "unicode_end": 584,
+            "utf8_byte_start": 561,
+            "utf8_byte_end": 584,
+            "exact_source_sha256": "f3052aaa73c8c29e5dd7fdd6cde9ab8572fa374b1c20a99b7cace9575f7d855a"
+          },
+          "source_field_span": {
+            "unicode_start": 549,
+            "unicode_end": 584,
+            "utf8_byte_start": 549,
+            "utf8_byte_end": 584,
+            "exact_source_sha256": "62e1c8a3225c9e2986ee4948f389dc3a02d5a9d80ca05fb9d9cff63ce5769b8e"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Medium",
+          "source_lexeme_original": "\"DavidLibre-Medium\"",
+          "source_value_span": {
+            "unicode_start": 605,
+            "unicode_end": 624,
+            "utf8_byte_start": 605,
+            "utf8_byte_end": 624,
+            "exact_source_sha256": "c17358529e95a3fba10d5fba8d8f8165661709058a40ca2a64a0511f1b930a2b"
+          },
+          "source_field_span": {
+            "unicode_start": 585,
+            "unicode_end": 624,
+            "utf8_byte_start": 585,
+            "utf8_byte_end": 624,
+            "exact_source_sha256": "08edd22ccc23d0e1e6e08aba3b8c0ebbfafd29af5c3d542aa011c3ff65eac9d6"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "David Libre Medium",
+          "source_lexeme_original": "\"David Libre Medium\"",
+          "source_value_span": {
+            "unicode_start": 638,
+            "unicode_end": 658,
+            "utf8_byte_start": 638,
+            "utf8_byte_end": 658,
+            "exact_source_sha256": "d573a59f92c3e602e78ddf1ce7374af4b03e6ed0effa71e5713eab74f53767d6"
+          },
+          "source_field_span": {
+            "unicode_start": 625,
+            "unicode_end": 658,
+            "utf8_byte_start": 625,
+            "utf8_byte_end": 658,
+            "exact_source_sha256": "45a2216ddf9ad1a1c1bb85d6373167945009d363f097443e9b534bed6082b16f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \"Hadash\", \"Gentium\" and 'SIL'.",
+          "source_lexeme_original": "\"Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \\\"Hadash\\\", \\\"Gentium\\\" and \\'SIL\\'.\"",
+          "source_value_span": {
+            "unicode_start": 672,
+            "unicode_end": 825,
+            "utf8_byte_start": 672,
+            "utf8_byte_end": 825,
+            "exact_source_sha256": "cd3eac7f3ecc99566665c8515dc333f47f61ed43ecce1b4936cdbe90974ffc8e"
+          },
+          "source_field_span": {
+            "unicode_start": 659,
+            "unicode_end": 825,
+            "utf8_byte_start": 659,
+            "utf8_byte_end": 825,
+            "exact_source_sha256": "70f149b54e8a8dacd4da9c12d6072303702940f680439e44181e628c89d02f3b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "David Libre",
+          "source_lexeme_original": "\"David Libre\"",
+          "source_value_span": {
+            "unicode_start": 844,
+            "unicode_end": 857,
+            "utf8_byte_start": 844,
+            "utf8_byte_end": 857,
+            "exact_source_sha256": "5166b44fa4f3797f9efcd6ee556266c0bb7b70cb19fb393de512f788a8b3d35a"
+          },
+          "source_field_span": {
+            "unicode_start": 836,
+            "unicode_end": 857,
+            "utf8_byte_start": 836,
+            "utf8_byte_end": 857,
+            "exact_source_sha256": "2f29f92c76c7e7eda0bb484f9c7d49ed4a88f37f075d08b14d54b97c54a2a93c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 867,
+            "unicode_end": 875,
+            "utf8_byte_start": 867,
+            "utf8_byte_end": 875,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 858,
+            "unicode_end": 875,
+            "utf8_byte_start": 858,
+            "utf8_byte_end": 875,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 700,
+          "source_lexeme_original": "700",
+          "source_value_span": {
+            "unicode_start": 886,
+            "unicode_end": 889,
+            "utf8_byte_start": 886,
+            "utf8_byte_end": 889,
+            "exact_source_sha256": "99ee50221221864d50c60baea6f14d8ac2e235cc6e78be6088cd40cc97fca394"
+          },
+          "source_field_span": {
+            "unicode_start": 876,
+            "unicode_end": 889,
+            "utf8_byte_start": 876,
+            "utf8_byte_end": 889,
+            "exact_source_sha256": "2cc3053191244da86c36cb5eb6a71d1c611e047df6c8e766767708ea2d4b14d8"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Bold.ttf",
+          "source_lexeme_original": "\"DavidLibre-Bold.ttf\"",
+          "source_value_span": {
+            "unicode_start": 902,
+            "unicode_end": 923,
+            "utf8_byte_start": 902,
+            "utf8_byte_end": 923,
+            "exact_source_sha256": "268531a9cc556faa21c1b36ae808d05b0ac2cc221f2c6617619a5972ad057a7d"
+          },
+          "source_field_span": {
+            "unicode_start": 890,
+            "unicode_end": 923,
+            "utf8_byte_start": 890,
+            "utf8_byte_end": 923,
+            "exact_source_sha256": "8afa98e94193758db91b7f69b87f53c0579cfcd1414443938dadd2ff47eb3ce0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Bold",
+          "source_lexeme_original": "\"DavidLibre-Bold\"",
+          "source_value_span": {
+            "unicode_start": 944,
+            "unicode_end": 961,
+            "utf8_byte_start": 944,
+            "utf8_byte_end": 961,
+            "exact_source_sha256": "0e5cfffbeb2e8d77e6300ace4c253d7a1d2d24828a7e1e0569fbfc88b1560343"
+          },
+          "source_field_span": {
+            "unicode_start": 924,
+            "unicode_end": 961,
+            "utf8_byte_start": 924,
+            "utf8_byte_end": 961,
+            "exact_source_sha256": "ff9560484854dfdd31a6dcca11d6b6994d1069d9110e8dc42b13b876a46d2408"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "David Libre Bold",
+          "source_lexeme_original": "\"David Libre Bold\"",
+          "source_value_span": {
+            "unicode_start": 975,
+            "unicode_end": 993,
+            "utf8_byte_start": 975,
+            "utf8_byte_end": 993,
+            "exact_source_sha256": "613260796bf8a137fc26e0a484173c779aae848211f7f3271ece37d5b82f7721"
+          },
+          "source_field_span": {
+            "unicode_start": 962,
+            "unicode_end": 993,
+            "utf8_byte_start": 962,
+            "utf8_byte_end": 993,
+            "exact_source_sha256": "16ceadf0a47939393f96382c311986121a4c84fae59b35896c945e7da291e5d0"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \"Hadash\", \"Gentium\" and 'SIL'.",
+          "source_lexeme_original": "\"Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \\\"Hadash\\\", \\\"Gentium\\\" and \\'SIL\\'.\"",
+          "source_value_span": {
+            "unicode_start": 1007,
+            "unicode_end": 1160,
+            "utf8_byte_start": 1007,
+            "utf8_byte_end": 1160,
+            "exact_source_sha256": "cd3eac7f3ecc99566665c8515dc333f47f61ed43ecce1b4936cdbe90974ffc8e"
+          },
+          "source_field_span": {
+            "unicode_start": 994,
+            "unicode_end": 1160,
+            "utf8_byte_start": 994,
+            "utf8_byte_end": 1160,
+            "exact_source_sha256": "70f149b54e8a8dacd4da9c12d6072303702940f680439e44181e628c89d02f3b"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "hebrew",
+          "source_lexeme_original": "\"hebrew\"",
+          "source_value_span": {
+            "unicode_start": 1172,
+            "unicode_end": 1180,
+            "utf8_byte_start": 1172,
+            "utf8_byte_end": 1180,
+            "exact_source_sha256": "662168a0f1920551cf3956060b0a7fdfdae6fb3fe093f93aa452f86e78fa4b45"
+          },
+          "source_field_span": {
+            "unicode_start": 1163,
+            "unicode_end": 1180,
+            "utf8_byte_start": 1163,
+            "utf8_byte_end": 1180,
+            "exact_source_sha256": "59861f985d61666ba39638c70cdcf5feb9441355d7736f9db639541ad5a78310"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 1,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin",
+          "source_lexeme_original": "\"latin\"",
+          "source_value_span": {
+            "unicode_start": 1190,
+            "unicode_end": 1197,
+            "utf8_byte_start": 1190,
+            "utf8_byte_end": 1197,
+            "exact_source_sha256": "cd5886521478dbb7470a335f45979caa4e3db02c8343c10e2cd16cae1a4bf972"
+          },
+          "source_field_span": {
+            "unicode_start": 1181,
+            "unicode_end": 1197,
+            "utf8_byte_start": 1181,
+            "utf8_byte_end": 1197,
+            "exact_source_sha256": "7d147b4322c9e43b9127dfd593cac381048288e61dcfc87fc90da392e3580730"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 2,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin-ext",
+          "source_lexeme_original": "\"latin-ext\"",
+          "source_value_span": {
+            "unicode_start": 1207,
+            "unicode_end": 1218,
+            "utf8_byte_start": 1207,
+            "utf8_byte_end": 1218,
+            "exact_source_sha256": "a37aa4f3c5593ce71eb2dae15f482259308dc4e7cb5e1b7111bf934906fe532d"
+          },
+          "source_field_span": {
+            "unicode_start": 1198,
+            "unicode_end": 1218,
+            "utf8_byte_start": 1198,
+            "utf8_byte_end": 1218,
+            "exact_source_sha256": "e96351f358770a68e2eae391e9ce6619174323080171eaf6b709867676e56ebe"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 3,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "math",
+          "source_lexeme_original": "\"math\"",
+          "source_value_span": {
+            "unicode_start": 1228,
+            "unicode_end": 1234,
+            "utf8_byte_start": 1228,
+            "utf8_byte_end": 1234,
+            "exact_source_sha256": "2fd062aa1375fef330d2d56011b34e4081d6c9d405efa24616acf3b139246e92"
+          },
+          "source_field_span": {
+            "unicode_start": 1219,
+            "unicode_end": 1234,
+            "utf8_byte_start": 1219,
+            "utf8_byte_end": 1234,
+            "exact_source_sha256": "1c2d57c46ad79e8a580e199a05bbc408be5d7d8f38b15a04575627f6dec94554"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 4,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "menu",
+          "source_lexeme_original": "\"menu\"",
+          "source_value_span": {
+            "unicode_start": 1244,
+            "unicode_end": 1250,
+            "utf8_byte_start": 1244,
+            "utf8_byte_end": 1250,
+            "exact_source_sha256": "1706c6e65ba467fae61caec26716cd1037e3ee730e6d5f77f7c971fc63c3a347"
+          },
+          "source_field_span": {
+            "unicode_start": 1235,
+            "unicode_end": 1250,
+            "utf8_byte_start": 1235,
+            "utf8_byte_end": 1250,
+            "exact_source_sha256": "c3aff55701d376dd8b0397c241ae860762ada6bf4dc7143521fd5521cc72b176"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 5,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "symbols",
+          "source_lexeme_original": "\"symbols\"",
+          "source_value_span": {
+            "unicode_start": 1260,
+            "unicode_end": 1269,
+            "utf8_byte_start": 1260,
+            "utf8_byte_end": 1269,
+            "exact_source_sha256": "dcf9a51b9145fcc9fcc7cfcc0ec4837f9c003efea4a0a1fdfa454db0a567d9a1"
+          },
+          "source_field_span": {
+            "unicode_start": 1251,
+            "unicode_end": 1269,
+            "utf8_byte_start": 1251,
+            "utf8_byte_end": 1269,
+            "exact_source_sha256": "3638cc5058624df71135ce63c076817351e44547544282957f44c90b481a4fdb"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 6,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "vietnamese",
+          "source_lexeme_original": "\"vietnamese\"",
+          "source_value_span": {
+            "unicode_start": 1279,
+            "unicode_end": 1291,
+            "utf8_byte_start": 1279,
+            "utf8_byte_end": 1291,
+            "exact_source_sha256": "0f652fe7caefbb8772f734bda58962f87734d4044fac8679b99ae8fced74f4a7"
+          },
+          "source_field_span": {
+            "unicode_start": 1270,
+            "unicode_end": 1291,
+            "utf8_byte_start": 1270,
+            "utf8_byte_end": 1291,
+            "exact_source_sha256": "844d7ed59c1e4521a00086cede8894196a3c7c4c3ccf11bc7e3be37abe548b93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "repository_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/meirsadan/david-libre",
+          "source_lexeme_original": "\"https://github.com/meirsadan/david-libre\"",
+          "source_value_span": {
+            "unicode_start": 1319,
+            "unicode_end": 1361,
+            "utf8_byte_start": 1319,
+            "utf8_byte_end": 1361,
+            "exact_source_sha256": "3dda2fce9a8059a392307021250b47bf331c64b411a936899be38fe0e1081b9e"
+          },
+          "source_field_span": {
+            "unicode_start": 1301,
+            "unicode_end": 1361,
+            "utf8_byte_start": 1301,
+            "utf8_byte_end": 1361,
+            "exact_source_sha256": "defc8e789d4cac3e96b2a54ee6b69915e7ae149186eb2767209a9a013a8592e4"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "commit",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "15496c1be77e35f3fa3d0df14a2c2c6f9adfd297",
+          "source_lexeme_original": "\"15496c1be77e35f3fa3d0df14a2c2c6f9adfd297\"",
+          "source_value_span": {
+            "unicode_start": 1372,
+            "unicode_end": 1414,
+            "utf8_byte_start": 1372,
+            "utf8_byte_end": 1414,
+            "exact_source_sha256": "b2acb2ccc93a2f82f4bc8b6fdd35562b5aa8dc8afa498394cd2ec1d7b31b74bb"
+          },
+          "source_field_span": {
+            "unicode_start": 1362,
+            "unicode_end": 1414,
+            "utf8_byte_start": 1362,
+            "utf8_byte_end": 1414,
+            "exact_source_sha256": "2cdd3befb6912e9c238da7b3cf34ac45c14444377e3b8daa60d798b6f1ff4838"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 1442,
+            "unicode_end": 1451,
+            "utf8_byte_start": 1442,
+            "utf8_byte_end": 1451,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 1425,
+            "unicode_end": 1451,
+            "utf8_byte_start": 1425,
+            "utf8_byte_end": 1451,
+            "exact_source_sha256": "c0c899a8f0e688d8817c84b754e9a6f1ee3f372cfdd08f34ed44eba9f37f5855"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 1467,
+            "unicode_end": 1476,
+            "utf8_byte_start": 1467,
+            "utf8_byte_end": 1476,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 1452,
+            "unicode_end": 1476,
+            "utf8_byte_start": 1452,
+            "utf8_byte_end": 1476,
+            "exact_source_sha256": "cb418a63c10bcac82138dbd5f1d5ec8e6afc913ced9bb1764f34e6f03677d48b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/ttf/DavidLibre-Regular.ttf",
+          "source_lexeme_original": "\"fonts/ttf/DavidLibre-Regular.ttf\"",
+          "source_value_span": {
+            "unicode_start": 1508,
+            "unicode_end": 1542,
+            "utf8_byte_start": 1508,
+            "utf8_byte_end": 1542,
+            "exact_source_sha256": "b21ea3e19de5be63089a54fba6f95980a7570df3ce5b5c6bb3a602b7e2fe8b76"
+          },
+          "source_field_span": {
+            "unicode_start": 1491,
+            "unicode_end": 1542,
+            "utf8_byte_start": 1491,
+            "utf8_byte_end": 1542,
+            "exact_source_sha256": "be6af20a92358253047d11b61cf77a45f5250968c20f5de4410aa49da7cf2193"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Regular.ttf",
+          "source_lexeme_original": "\"DavidLibre-Regular.ttf\"",
+          "source_value_span": {
+            "unicode_start": 1558,
+            "unicode_end": 1582,
+            "utf8_byte_start": 1558,
+            "utf8_byte_end": 1582,
+            "exact_source_sha256": "58fb53a9ffd7ddca403a7d1b78a7c329f7206c4888971fbe2e3980a87d37ac58"
+          },
+          "source_field_span": {
+            "unicode_start": 1543,
+            "unicode_end": 1582,
+            "utf8_byte_start": 1543,
+            "utf8_byte_end": 1582,
+            "exact_source_sha256": "a199e3fa22e235949ece27665172bba374f0796a3932e732f59bc7ee8b4f1832"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/ttf/DavidLibre-Medium.ttf",
+          "source_lexeme_original": "\"fonts/ttf/DavidLibre-Medium.ttf\"",
+          "source_value_span": {
+            "unicode_start": 1614,
+            "unicode_end": 1647,
+            "utf8_byte_start": 1614,
+            "utf8_byte_end": 1647,
+            "exact_source_sha256": "6556759d6dac5cedba0d868a12ff43c344aa3943c96ffcb629a3d99ff0842ed2"
+          },
+          "source_field_span": {
+            "unicode_start": 1597,
+            "unicode_end": 1647,
+            "utf8_byte_start": 1597,
+            "utf8_byte_end": 1647,
+            "exact_source_sha256": "9568f6bbd89f41a9fca3c2a7941225e4473b125dccf9cc5998c8fb94bb5fc480"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Medium.ttf",
+          "source_lexeme_original": "\"DavidLibre-Medium.ttf\"",
+          "source_value_span": {
+            "unicode_start": 1663,
+            "unicode_end": 1686,
+            "utf8_byte_start": 1663,
+            "utf8_byte_end": 1686,
+            "exact_source_sha256": "f3052aaa73c8c29e5dd7fdd6cde9ab8572fa374b1c20a99b7cace9575f7d855a"
+          },
+          "source_field_span": {
+            "unicode_start": 1648,
+            "unicode_end": 1686,
+            "utf8_byte_start": 1648,
+            "utf8_byte_end": 1686,
+            "exact_source_sha256": "a4d4302b450183227b023a7551b713d7ed8f0b95f96027408d79e0843a03c64c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/ttf/DavidLibre-Bold.ttf",
+          "source_lexeme_original": "\"fonts/ttf/DavidLibre-Bold.ttf\"",
+          "source_value_span": {
+            "unicode_start": 1718,
+            "unicode_end": 1749,
+            "utf8_byte_start": 1718,
+            "utf8_byte_end": 1749,
+            "exact_source_sha256": "c34400efc129af3a2e0ddef7fdcd0c7962a2d7931f11a43fc2b26654d10fa274"
+          },
+          "source_field_span": {
+            "unicode_start": 1701,
+            "unicode_end": 1749,
+            "utf8_byte_start": 1701,
+            "utf8_byte_end": 1749,
+            "exact_source_sha256": "a0e815f05ec8048eab578fc8a60fd9cdd6c8d5c6c82a736cb83e59a1c8122c2b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DavidLibre-Bold.ttf",
+          "source_lexeme_original": "\"DavidLibre-Bold.ttf\"",
+          "source_value_span": {
+            "unicode_start": 1765,
+            "unicode_end": 1786,
+            "utf8_byte_start": 1765,
+            "utf8_byte_end": 1786,
+            "exact_source_sha256": "268531a9cc556faa21c1b36ae808d05b0ac2cc221f2c6617619a5972ad057a7d"
+          },
+          "source_field_span": {
+            "unicode_start": 1750,
+            "unicode_end": 1786,
+            "utf8_byte_start": 1750,
+            "utf8_byte_end": 1786,
+            "exact_source_sha256": "8cc7b38ba515dc8b7c2eca1cfa798241dee86df5df41518568e8bc4258645713"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "branch",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "master",
+          "source_lexeme_original": "\"master\"",
+          "source_value_span": {
+            "unicode_start": 1801,
+            "unicode_end": 1809,
+            "utf8_byte_start": 1801,
+            "utf8_byte_end": 1809,
+            "exact_source_sha256": "fb0c284bf3e3ce017b395ae5f36004dd07e5fd7ab990e8dea222fecea35952cb"
+          },
+          "source_field_span": {
+            "unicode_start": 1791,
+            "unicode_end": 1809,
+            "utf8_byte_start": 1791,
+            "utf8_byte_end": 1809,
+            "exact_source_sha256": "8b206c1144223efae0c603f49430677fcad2f18b41be658112a47fc8cef473d6"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "config_yaml",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "sources/config.yaml",
+          "source_lexeme_original": "\"sources/config.yaml\"",
+          "source_value_span": {
+            "unicode_start": 1825,
+            "unicode_end": 1846,
+            "utf8_byte_start": 1825,
+            "utf8_byte_end": 1846,
+            "exact_source_sha256": "01122f879bc52a222245a4ab20b733fe8843fd93584264d5fffd103a01be8d38"
+          },
+          "source_field_span": {
+            "unicode_start": 1810,
+            "unicode_end": 1846,
+            "utf8_byte_start": 1810,
+            "utf8_byte_end": 1846,
+            "exact_source_sha256": "f19b4baa4fc2bbec03e71340699003c9d556f49ee7516c722a661af8de045816"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "primary_script",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Hebr",
+          "source_lexeme_original": "\"Hebr\"",
+          "source_value_span": {
+            "unicode_start": 1865,
+            "unicode_end": 1871,
+            "utf8_byte_start": 1865,
+            "utf8_byte_end": 1871,
+            "exact_source_sha256": "58fe6de2b7909ce63737c21c697886e92ee19dbfdc362bcf66bdc672d850af54"
+          },
+          "source_field_span": {
+            "unicode_start": 1849,
+            "unicode_end": 1871,
+            "utf8_byte_start": 1849,
+            "utf8_byte_end": 1871,
+            "exact_source_sha256": "f85d7301169b7a26d9380142c3e4ffe3c750ac35b0306dd5ede30c7ced7b13f4"
+          }
+        }
+      ],
+      "message_blocks_original": [
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 143,
+            "unicode_end": 486,
+            "utf8_byte_start": 143,
+            "utf8_byte_end": 486,
+            "exact_source_sha256": "c0175c635a45221c797bccdd949773e4bf0ef22374028285a362d0162712f844"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 487,
+            "unicode_end": 827,
+            "utf8_byte_start": 487,
+            "utf8_byte_end": 827,
+            "exact_source_sha256": "7795ca8795ae2ca7656e285b407f01d1e0e19164dbf5c5e689843109b8db4142"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 828,
+            "unicode_end": 1162,
+            "utf8_byte_start": 828,
+            "utf8_byte_end": 1162,
+            "exact_source_sha256": "8adcc366f7b4b190e5ffdd2d416971a36680f66336aed930a92ffd81094d30fe"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1292,
+            "unicode_end": 1848,
+            "utf8_byte_start": 1292,
+            "utf8_byte_end": 1848,
+            "exact_source_sha256": "b6fd5516e63006e95e965b40a66673181486797ba21fd5d10847bbb1db1f81c2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1415,
+            "unicode_end": 1480,
+            "utf8_byte_start": 1415,
+            "utf8_byte_end": 1480,
+            "exact_source_sha256": "82540886f111c7a4c8c905083b38271ceea899c277082c6620bc677715b2da78"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1481,
+            "unicode_end": 1586,
+            "utf8_byte_start": 1481,
+            "utf8_byte_end": 1586,
+            "exact_source_sha256": "92a1f4c5df7af03cbe5974a4a95e71285741cfc2afcd5a24d38a533c9adca9d3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1587,
+            "unicode_end": 1690,
+            "utf8_byte_start": 1587,
+            "utf8_byte_end": 1690,
+            "exact_source_sha256": "79d174ff5061a96478d5e1db84eafe5196d955d9b332d14c9937d9fad8d8dd2c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 3
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 1691,
+            "unicode_end": 1790,
+            "utf8_byte_start": 1691,
+            "utf8_byte_end": 1790,
+            "exact_source_sha256": "222a923217c55a58a6f80683606c039d652986af4ece3d5208a9f07e892179c9"
+          }
+        }
+      ],
+      "literal_inline_comments_original": [],
+      "notice_copyright_prefix_original": "Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \"Hadash\", \"Gentium\" and 'SIL'.\r\n\r\n",
+      "notice_prefix_utf8_bytes": 149,
+      "notice_original_CRLF_count": 92,
+      "source_urls_archives_font_filenames_or_config_paths_executed": false
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "validator_sha256": "dfd9b34ed66b082c33259c92903c2359c5e92b7fea30ae2d50bd684fb98e5ecc",
+  "independent_literal_source_helper_sha256": "5e2e842e1999fec6fb20a311ac1bc9e4a8556d2d0f3f09e8c8bd73ab242741f0"
+}
