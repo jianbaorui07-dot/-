@@ -1,0 +1,74 @@
+{
+  "state": "six_metadata_three_frozen_views_require_separate_cumulative_endpoint_reference_adapter",
+  "checked_at": "2026-11-01T19:39:42.438191+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "maximum_new_download_bytes": 0,
+  "metadata_parent_manifests": {
+    "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+    "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+    "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+    "catalog/distilled/cooperhewitt/poster-metadata-004/manifest.json": "9efb330414556e7e3f7f4f16854fa40459981e170b7b5796410fd7b30b642bea",
+    "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c",
+    "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json": "266aeda66bd769a8a9e10017acbb918e0be975241f5e0c7317d063f777bb6234"
+  },
+  "reference_parent_manifests": {
+    "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json": "8731f84592fc6a85687f8cb8a4910da4529763df48e89991fcb9440d31e32a49",
+    "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json": "2637e3eb75bfa92156d0cf1995a691a48194774abaeb0eea3908b7d3ae034e3f",
+    "catalog/distilled/cooperhewitt/reference-contexts-003/manifest.json": "6f1c6fee10648e4ae0346732f050aa824eba737e26d0ecedb8a3025eb2043e93"
+  },
+  "new_metadata_manifest": "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json",
+  "selected_new_object_ids": [
+    "18673645",
+    "18673705"
+  ],
+  "maximum_new_object_contexts": 2,
+  "maximum_new_role_contexts": 5,
+  "maximum_new_payload_bytes": 524288,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "preflight_not_yet_materialized": {
+    "existing_object_contexts_frozen": 37,
+    "existing_role_contexts_frozen": 121,
+    "new_object_contexts": 2,
+    "new_role_contexts": 5,
+    "new_object_knowledge_occurrence_refs": 4,
+    "new_source_metadata_endpoint_delta_occurrences": 1,
+    "new_prior_context_endpoint_overlay_candidates": 1,
+    "existing_prior_context_endpoint_overlays": 0,
+    "existing_prior_literal_accession_deltas": 0
+  },
+  "exact_original_endpoint_overlay_candidate_evidence_not_materialized": [
+    {
+      "old_role_context_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/reference-contexts-001/role-contexts.jsonl",
+        "record_id": "cooperhewitt-role-context-e34fdbc5b661f7b6690f402a",
+        "record_sha256": "92e7e68ea77bc74a66e6804015a44020a1077b43f1576b010f7a2187b9b757cb"
+      },
+      "endpoint_kind": "roles",
+      "old_effective_entity_ref_original": null,
+      "source_metadata_endpoint_delta_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-006/participant-endpoint-deltas.jsonl",
+        "record_id": "cooperhewitt-endpoint-resolution-f97a8255c6a1b574b01450ed",
+        "record_sha256": "a1180b95fd7d5f5dc209e164a4a59e0c87bb07082a74f31c346e5c10069f56a0"
+      },
+      "new_exact_entity_ref": {
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-006/entity-metadata.jsonl",
+        "record_id": "cooperhewitt-source-entity-1d39241ba68fe38a985bb239",
+        "record_sha256": "2c5b461d00ddf84f7b5acaa568194de17d61a5d28fd96e07b15b7e8bc4d719e4",
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json"
+      },
+      "old_original_record_or_null_rewritten": false
+    }
+  ],
+  "preserve_all_frozen_producer_and_output_fingerprints": true,
+  "raw_material_counters_advanced": false,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "new_unique_original_knowledge_samples": 0,
+  "next_steps": "After the Cooper Hewitt006 metadata batch normal expected-head merge and connected main readback, re-read latest handoff/latest iteration and this exact plan. Accepted old union builder remains immutable: it explicitly reviews only five metadata slices/two views, and the old reducer refuses nonempty previous endpoint/accession overlays. Implement a separate producer and full independent auditor for the exact six metadata ancestors/three disjoint frozen views and the observed one new role endpoint. Union all37 old objects121 role contexts and all prior index rows; add only2 new object contexts5 role contexts with4 original object-knowledge references. Emit one append-only old-context roles endpoint overlay from the exact original null via the existing metadata endpoint-delta record, retaining the historical raw role context and native source name/display strings. Implement an explicit effective endpoint reducer separate from original row/RR identities, consuming prior endpoint overlays once, rejecting duplicate/conflicting/resolved endpoint replacement or unbound source targets; test that the new overlay state survives a subsequent read without re-emitting or mutating old records. Original all-existing literal-accession-overlay state is empty; preserve it and fail closed if a newly observed nonempty literal-delta grammar is unqualified. Full old/source/grant/script/output hash validation and independent reconstruction of every new object/role/knowledge/index/overlay ref, source order, endpoint identity and whole effective view; meaningful reducer/mutation tests and SHA-only unchanged repeat. No duplicate text or inferred author/role equivalence/design/image/font-rights/votes. Normal task PR/main, then immediately next valuable licensed bounded source or annotation work; keep overall continuous goal open."
+}
