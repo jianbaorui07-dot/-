@@ -1,0 +1,34 @@
+{
+  "state": "complete_independent_guide_metadata_field_native_target_and_cross_evidence_index_audit_passed",
+  "manifest": "catalog/distilled/google-fonts-knowledge/guide-metadata-terms-001/manifest.json",
+  "manifest_sha256": "358918deae417f6415fa3251b974dc3d5233600bea4de72d2ffe9ea5771967e9",
+  "counts": {
+    "existing_source_articles": 85,
+    "canonical_glossary_terms": 185,
+    "original_active_related_terms_field_occurrences": 288,
+    "exact_native_target_field_occurrences": 288,
+    "unresolved_native_field_occurrences": 0,
+    "distinct_article_term_endpoint_pairs": 288,
+    "endpoint_pairs_also_present_in_completed_paragraph_links": 180,
+    "endpoint_pairs_also_present_in_reverse_glossary_related_lesson_fields": 72
+  },
+  "target_index_records": 91,
+  "all_original_active_metadata_fields_lexemes_positions_ordinals_spans_targets_cross_evidence_refs_and_index_rows_independently_reconstructed": true,
+  "existing_inactive_metadata_comment_refs_verified_not_activated": [
+    {
+      "source_manifest": "catalog/distilled/google-fonts-knowledge/using-type-web-foundations-001/manifest.json",
+      "path": "catalog/distilled/google-fonts-knowledge/using-type-web-foundations-001/source-metadata-comment-contexts.jsonl",
+      "record_id": "gf-knowledge-inactive-metadata-comment-ed6fa7efe06a5c55d60a7925",
+      "record_sha256": "dc88c29a9f72e858fd8b737b71d86ebb92911fffe080943337ba9cbe7677d57f"
+    }
+  ],
+  "original_source_identity_absences_and_source_line_endings_preserved": true,
+  "old_source_paragraph_graphs_reverse_fields_raw_counters_authorship_and_human_votes_advanced": false,
+  "validator_sha256": "0a852ea18e75361715e3175dd0b9536dd8444cea778f3076c8897e86dc5f0b2e",
+  "independent_helper_fingerprints": {
+    "validate_google_fonts_guide_article_metadata.py": "447e6a09c53130854f508586940a22e9790181ff1974c30b4e93ddf0a6dea000",
+    "validate_google_fonts_guide_source_receipts_line_endings.py": "623b1889773bed768124c32daf766f1e8d54cb9377bf7aff907fd35e940e8c24",
+    "validate_google_fonts_knowledge.py": "aa3c08a74581ca95525a344a84f8da3534d5f8c9ee55b6cb51ffc58c96b1a109",
+    "validate_uswds_font_metadata.py": "fbc9df71cfa769f42fee28f61916750632ffb1b5fd5752878811aad8cd4ec531"
+  }
+}
