@@ -1,0 +1,29 @@
+{
+  "state": "explicit_bounded_derived_metadata_provenance_payload_refinement_only",
+  "checked_at": "2026-11-01T03:49:31.437709+00:00",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "plan": "intake/discovery/20261101-google-fonts-knowledge-source-profile-resolutions-008-plan.json",
+  "plan_sha256": "e1a804561c51288f4ca5d4f71aa4f1a809857ccd5f7cd79346dfee246a102936",
+  "source_scope_qualification": "intake/discovery/20261101-source-font-metadata-085-evidence.json",
+  "source_scope_qualification_sha256": "798e3f6e89a0d1e93cd2d5a887359d53b7ad7a9e8d419d479f6fd45f8b9ed508",
+  "source_original_sha256": {
+    "ofl/playfair/METADATA.pb": "13aa0b9ab0bc2024c44dfefcf7295ebd3e2b5cfd74d94adadef389e64f4a4a90",
+    "ofl/playfair/OFL.txt": "7d16bbb17375beefaa4d1d25c41f860cb161c9e614b44af790983a9fd7102627",
+    "ofl/intertight/METADATA.pb": "d1d082a8847a913ee761a380c845808a366a872eeae97ff54bdd0404341e0de9",
+    "ofl/intertight/OFL.txt": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58",
+    "ofl/notoserif/METADATA.pb": "659cf6a2475eabfa3e3bbb92e3ed15c604e6fb035b3b1057d469cc88e67357bb",
+    "ofl/notoserif/OFL.txt": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+  },
+  "previous_maximum_new_payload_bytes": 524288,
+  "maximum_new_derived_payload_bytes_including_profile_manifest_and_outputs": 1572864,
+  "maximum_single_derived_file_bytes": 1048576,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_source_download_bytes_authorized": 0,
+  "new_native_original_files_authorized": 0,
+  "scope": "Only structured original metadata fields/comments/boolean/source associations and exact old-mention references for Playfair/Inter Tight/Noto Serif at the fixed source revision. Full fidelity of 914 scalar occurrences/26 messages/775 language declarations/774 literal comments and their Unicode/UTF8/gap spans yielded 1,247,453 derived bytes plus 19,639 profile bytes during an in-memory dry run, exceeding the original 512 KiB batch guard before any provenance output was written. A 1.5 MiB combined derived/profile cap and 1 MiB individual-file cap retain original evidence without dropping comment/absence/type facts; current largest preflight provenance file is 1,036,726 bytes. The frozen original plan and accepted old outputs remain immutable. No source/native/raw archive acquisition or Release upload is authorized by this refinement.",
+  "old_original_knowledge_or_profile_records_rewritten": false,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed"
+}

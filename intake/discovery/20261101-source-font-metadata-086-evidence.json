@@ -1,0 +1,148 @@
+{
+  "state": "three_original_IM_Fell_metadata_families_one_exact_guide_name_two_case_holds_shared_notice_and_cross_batch_reuse_gap_verified",
+  "checked_at": "2026-11-01T03:58:52.862149+00:00",
+  "source_repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "sources": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/imfelldwpica/METADATA.pb",
+      "git_blob_sha": "b6e5b01b89c038b557b47ddaa80a527474aa02a7",
+      "bytes": 878,
+      "sha256": "3aed1b81d6f36b52fdb50c433fa44b3bdd8b5be7a8c3c2a371e192866e1b36be"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/imfelldwpica/OFL.txt",
+      "git_blob_sha": "68632c17836e943c708fa94b0ac067265867d1bf",
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/imfellgreatprimer/METADATA.pb",
+      "git_blob_sha": "45a3f031e40fee65b9b263cba90ef841d9db84a7",
+      "bytes": 928,
+      "sha256": "892f11cf5324cfc0148cc56eeaeb555e5ab310eb9dd2b4715d1fb73de9402ae8"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/imfellgreatprimer/OFL.txt",
+      "git_blob_sha": "68632c17836e943c708fa94b0ac067265867d1bf",
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/imfellenglish/METADATA.pb",
+      "git_blob_sha": "92204495c3ac1fe41fc79c11a28c59ec072b7eeb",
+      "bytes": 879,
+      "sha256": "61f6d6866e5da1e9aea7ab866cd04970c5c9d4c20e7fcc8bb75e166b39a220a0"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/imfellenglish/OFL.txt",
+      "git_blob_sha": "68632c17836e943c708fa94b0ac067265867d1bf",
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773"
+    }
+  ],
+  "data_scope": "Six fixed metadata/OFL source paths, 16,041 path-scoped text bytes, only four unique blobs/7,137 bytes within this batch. Three identical 4,452-byte OFL source paths retain their own directory provenance. That same notice was already checked in batch 047; the frozen within-batch-only collector redundantly requested it once (4,452 bytes), so only three metadata blobs/2,685 bytes are new content relative to earlier local receipts. No native files or original archive counters are advanced.",
+  "source_content_grains": {
+    "source_paths": 6,
+    "path_scoped_text_bytes": 16041,
+    "distinct_batch_blobs": 4,
+    "distinct_batch_blob_bytes": 7137,
+    "new_content_blobs_relative_to_prior_local_receipts": 3,
+    "new_content_bytes_relative_to_prior_local_receipts": 2685,
+    "already_verified_notice_blob_bytes": 4452,
+    "redundantly_requested_known_notice_bytes_before_cache_adapter": 4452,
+    "shared_notice_path_references": 3,
+    "distinct_shared_notice_blobs": 1,
+    "path_scoped_notice_crlf": 279,
+    "unique_notice_blob_crlf": 93
+  },
+  "actual_cross_batch_notice_lookup_evidence": {
+    "cached_source_receipt": "font-metadata-047/sources.json",
+    "cached_source_reference": {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/imfellenglishsc/OFL.txt",
+      "git_blob_sha": "68632c17836e943c708fa94b0ac067265867d1bf",
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773"
+    }
+  },
+  "future_small_metadata_collector": "scripts/collect_source_font_metadata_cached.py",
+  "future_small_metadata_collector_sha256": "99cf3a72c00401b19499500059d1a2b7230be763f178386c81ced76143542f70",
+  "cross_batch_cache_fix_validation": "Three meaningful tests prove verified identical content from distinct source paths is reused with preserved provenance and no blob GET, a resume makes no request, corrupt known bytes are rejected without fetch fallback, and identical bytes from an older revision retain that original revision in the reuse evidence. An actual read-only lookup resolves this notice to batch 047. Accepted old collector/output fingerprints remain unchanged.",
+  "license_scope": "All metadata declare OFL and all three adjacent source paths identify the same exact complete SIL Open Font License 1.1 notice blob; its body is read once after SHA verification and each path reference is retained. Six original variant copyright strings begin \u00a9 2007 and contain capitalized With Reserved Font Name plus distinct Roman/Italic names; the complete notice prefix says Copyright (c) 2010, Igino Marini with no specific RFN names. Preserve both source claims and original Unicode/UTF8 spans; no date/case/entity/ownership repair, RFN waiver, code/model grant substitution or native-rights inference.",
+  "literal_name_boundaries": [
+    {
+      "original_guide_name": "IM FELL DW Pica",
+      "original_metadata_family_name": "IM Fell DW Pica",
+      "original_scoped_unresolved_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/scope-unresolved-font-mentions.jsonl",
+        "record_id": "gf-explicit-family-current-scope-unresolved-774585fd4f888308210a515d",
+        "record_sha256": "499856c96bcdf4bccdc480181e4e5200ef981a3b00fb6285d56847548a43f951"
+      },
+      "original_source_font_mention_ref": {
+        "path": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/source-font-mentions.jsonl",
+        "record_id": "gf-knowledge-explicit-family-mention-b469503d6d11be4940674880",
+        "record_sha256": "a2a688374f50574c03974debff8b7c7deaa9bd4bbb976573e8690ac6df16405f",
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/manifest.json"
+      },
+      "candidate_metadata_source_reference_only": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/imfelldwpica/METADATA.pb",
+        "git_blob_sha": "b6e5b01b89c038b557b47ddaa80a527474aa02a7",
+        "bytes": 878,
+        "sha256": "3aed1b81d6f36b52fdb50c433fa44b3bdd8b5be7a8c3c2a371e192866e1b36be"
+      },
+      "literal_exact_family_name_match": false,
+      "case_normalization_or_alias_reference_edge_authorized": false
+    },
+    {
+      "original_guide_name": "IM FELL Great Primer",
+      "original_metadata_family_name": "IM Fell Great Primer",
+      "original_scoped_unresolved_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/scope-unresolved-font-mentions.jsonl",
+        "record_id": "gf-explicit-family-current-scope-unresolved-272f332485cae80fe3a5b833",
+        "record_sha256": "78845fcd4a330968515d53fbb114e6e9959aac0bbfc78a244cead8683c8ca378"
+      },
+      "original_source_font_mention_ref": {
+        "path": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/source-font-mentions.jsonl",
+        "record_id": "gf-knowledge-explicit-family-mention-d750613b15d9892ef0fab118",
+        "record_sha256": "0bd73f8df3d9308215f758da29c2868736939cf5b007b06bc8108785688c1956",
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/explicit-name-profiles-002/manifest.json"
+      },
+      "candidate_metadata_source_reference_only": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/imfellgreatprimer/METADATA.pb",
+        "git_blob_sha": "45a3f031e40fee65b9b263cba90ef841d9db84a7",
+        "bytes": 928,
+        "sha256": "892f11cf5324cfc0148cc56eeaeb555e5ab310eb9dd2b4715d1fb73de9402ae8"
+      },
+      "literal_exact_family_name_match": false,
+      "case_normalization_or_alias_reference_edge_authorized": false
+    }
+  ],
+  "source_shape_and_grain": [
+    "Three metadata-only profiles/six declared variants/no axes, 69 scalar occurrences/nine message blocks, no classifications/languages/bool/maps/config/archive/registry fields. Original source repository/commit and emails/URLs remain inert.",
+    "Only IM Fell English is exactly equal to an immutable old guide name. IM FELL DW Pica and IM FELL Great Primer differ from metadata family names IM Fell DW Pica and IM Fell Great Primer; retain both old unresolved records and create no case-folded or full-name-prefix family edge. Three new metadata profiles therefore yield only one exact old-mention ref/one existing context delta.",
+    "Eight prior resolution manifests/33 edges/30 index deltas remain immutable, including exact original Noto language/comment output and the SHA-pinned derived-only 1.5 MiB/1 MiB payload refinement. Current batch returns to the original 512 KiB derived cap; prior refinement is not broadened to later batches."
+  ],
+  "native_fonts_downloaded": 0,
+  "new_independent_source_candidates": 0,
+  "formal_profiles_and_raw_counters_unchanged": true
+}
