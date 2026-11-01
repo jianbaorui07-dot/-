@@ -1,0 +1,2133 @@
+{
+  "state": "independent_source_only_profile_literal_metadata_notice_provenance_and_empty_design_link_scope_verified",
+  "manifest": "catalog/distilled/font-knowledge/source-only-batch-092/manifest.json",
+  "manifest_sha256": "5109cfbb91f2d83d41f096135b7891df90145ad2ddd2ce7310eacdb1a54082ee",
+  "source_paths": 4,
+  "source_text_bytes": 10953,
+  "source_only_profiles": 2,
+  "declared_variants": 2,
+  "literal_metadata_field_occurrences": 73,
+  "original_message_blocks": 13,
+  "frozen_prior_source_only_manifests": 91,
+  "frozen_prior_source_only_profiles": 258,
+  "new_design_source_links": 0,
+  "formal_font_profiles_promoted": 0,
+  "native_fonts_downloaded": 0,
+  "metadata_original_source_contexts": [
+    {
+      "metadata_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/nabla/METADATA.pb",
+        "git_blob_sha": "106f5e96988b907ed5445c6fd2eb30df78aa16a5",
+        "bytes": 1001,
+        "sha256": "6f29f1164df2e76cb31ba2b88907c58b4046584bbc7b9f585b7c105f065c024c"
+      },
+      "family_notice_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/nabla/OFL.txt",
+        "git_blob_sha": "aa35c01274249f9b137ccf0013f1329307f53e50",
+        "bytes": 4385,
+        "sha256": "999d3ace5ea7f04761689794a9c877b0a5fc8b22a469518ffad78b4facb2e61b"
+      },
+      "literal_scalar_fields_original": [
+        {
+          "source_scope_original": [],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Nabla",
+          "source_lexeme_original": "\"Nabla\"",
+          "source_value_span": {
+            "unicode_start": 6,
+            "unicode_end": 13,
+            "utf8_byte_start": 6,
+            "utf8_byte_end": 13,
+            "exact_source_sha256": "de1b9a794a828b1be5c3f43cc622ddc8be0debc8c10a1ac0a2c198563bc9c24c"
+          },
+          "source_field_span": {
+            "unicode_start": 0,
+            "unicode_end": 13,
+            "utf8_byte_start": 0,
+            "utf8_byte_end": 13,
+            "exact_source_sha256": "d8f011207f48b228643fec4d5353bc91dd1dfbbcc876f982cde9b801b06d10c0"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "designer",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Arthur Reinders Folmer, Just van Rossum",
+          "source_lexeme_original": "\"Arthur Reinders Folmer, Just van Rossum\"",
+          "source_value_span": {
+            "unicode_start": 24,
+            "unicode_end": 65,
+            "utf8_byte_start": 24,
+            "utf8_byte_end": 65,
+            "exact_source_sha256": "db7212313678a7bdde928a26098a329461347b50ff83408c9dc8abac8f1a45b9"
+          },
+          "source_field_span": {
+            "unicode_start": 14,
+            "unicode_end": 65,
+            "utf8_byte_start": 14,
+            "utf8_byte_end": 65,
+            "exact_source_sha256": "8ef0a46044928a08baa113af6cc1a00b36b6e599a0ccee02ba4a4bf109d199e3"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "license",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL",
+          "source_lexeme_original": "\"OFL\"",
+          "source_value_span": {
+            "unicode_start": 75,
+            "unicode_end": 80,
+            "utf8_byte_start": 75,
+            "utf8_byte_end": 80,
+            "exact_source_sha256": "4e1a713e6ac9fb2c3c7dea103b5a07103a8f426667f981c15c454e5c2f2cbb36"
+          },
+          "source_field_span": {
+            "unicode_start": 66,
+            "unicode_end": 80,
+            "utf8_byte_start": 66,
+            "utf8_byte_end": 80,
+            "exact_source_sha256": "d94436f58046425c73f8fb8655f1628dbdafa77a9a662d16bdf13bafa03c3c33"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "category",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DISPLAY",
+          "source_lexeme_original": "\"DISPLAY\"",
+          "source_value_span": {
+            "unicode_start": 91,
+            "unicode_end": 100,
+            "utf8_byte_start": 91,
+            "utf8_byte_end": 100,
+            "exact_source_sha256": "1e0ba1cf300aa6ef0611643f324187245fc1d6afabb8c7f6ecf34831d5006884"
+          },
+          "source_field_span": {
+            "unicode_start": 81,
+            "unicode_end": 100,
+            "utf8_byte_start": 81,
+            "utf8_byte_end": 100,
+            "exact_source_sha256": "2c9b394341dc17b6c7ab4fe819b90051df65eaae0bb16c30f2e4e90130abf8c6"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "date_added",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2022-08-15",
+          "source_lexeme_original": "\"2022-08-15\"",
+          "source_value_span": {
+            "unicode_start": 113,
+            "unicode_end": 125,
+            "utf8_byte_start": 113,
+            "utf8_byte_end": 125,
+            "exact_source_sha256": "20de7e308b592916732169676a0f9aaa49fa174517b71629f68a9ae4039068ff"
+          },
+          "source_field_span": {
+            "unicode_start": 101,
+            "unicode_end": 125,
+            "utf8_byte_start": 101,
+            "utf8_byte_end": 125,
+            "exact_source_sha256": "c31dcc5665d5a2604abb98fb64d18c4fdb16bbb6d14ff74eacf01e4660ef4fa9"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Nabla",
+          "source_lexeme_original": "\"Nabla\"",
+          "source_value_span": {
+            "unicode_start": 142,
+            "unicode_end": 149,
+            "utf8_byte_start": 142,
+            "utf8_byte_end": 149,
+            "exact_source_sha256": "de1b9a794a828b1be5c3f43cc622ddc8be0debc8c10a1ac0a2c198563bc9c24c"
+          },
+          "source_field_span": {
+            "unicode_start": 134,
+            "unicode_end": 149,
+            "utf8_byte_start": 134,
+            "utf8_byte_end": 149,
+            "exact_source_sha256": "60e94f0b7ddc2bf6110207ec642c1802dff5017a388746c94815b529c5c54991"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 159,
+            "unicode_end": 167,
+            "utf8_byte_start": 159,
+            "utf8_byte_end": 167,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 150,
+            "unicode_end": 167,
+            "utf8_byte_start": 150,
+            "utf8_byte_end": 167,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 178,
+            "unicode_end": 181,
+            "utf8_byte_start": 178,
+            "utf8_byte_end": 181,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 168,
+            "unicode_end": 181,
+            "utf8_byte_start": 168,
+            "utf8_byte_end": 181,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Nabla[EDPT,EHLT].ttf",
+          "source_lexeme_original": "\"Nabla[EDPT,EHLT].ttf\"",
+          "source_value_span": {
+            "unicode_start": 194,
+            "unicode_end": 216,
+            "utf8_byte_start": 194,
+            "utf8_byte_end": 216,
+            "exact_source_sha256": "8c16400dea913e9308c4dd83ae1e3d882cd96f8dddf744fd77c94222082c8a13"
+          },
+          "source_field_span": {
+            "unicode_start": 182,
+            "unicode_end": 216,
+            "utf8_byte_start": 182,
+            "utf8_byte_end": 216,
+            "exact_source_sha256": "f71c3d42f78789f373df39a682d13c8336151628c5ecd3a9cada95c54c87ce14"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Nabla-Regular",
+          "source_lexeme_original": "\"Nabla-Regular\"",
+          "source_value_span": {
+            "unicode_start": 237,
+            "unicode_end": 252,
+            "utf8_byte_start": 237,
+            "utf8_byte_end": 252,
+            "exact_source_sha256": "bb2dc615950693d2c0c88ae493bb23f5b8c2db3074811fda0750d7c64ae0fe80"
+          },
+          "source_field_span": {
+            "unicode_start": 217,
+            "unicode_end": 252,
+            "utf8_byte_start": 217,
+            "utf8_byte_end": 252,
+            "exact_source_sha256": "394b03611f480a6a14ce187889486be78a62110fb705c736f8822ba2e3861f74"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Nabla Regular",
+          "source_lexeme_original": "\"Nabla Regular\"",
+          "source_value_span": {
+            "unicode_start": 266,
+            "unicode_end": 281,
+            "utf8_byte_start": 266,
+            "utf8_byte_end": 281,
+            "exact_source_sha256": "3c0fa803d0bdc67f1f95f199b09f216ca50c37392ee19f96e1ecfb78311c98a1"
+          },
+          "source_field_span": {
+            "unicode_start": 253,
+            "unicode_end": 281,
+            "utf8_byte_start": 253,
+            "utf8_byte_end": 281,
+            "exact_source_sha256": "d33c1f0534afc99e3ac6094455ad478cbadc4f6b939c6954323abedee8788603"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2022 The Nabla Project Authors (https://github.com/justvanrossum/nabla)",
+          "source_lexeme_original": "\"Copyright 2022 The Nabla Project Authors (https://github.com/justvanrossum/nabla)\"",
+          "source_value_span": {
+            "unicode_start": 295,
+            "unicode_end": 378,
+            "utf8_byte_start": 295,
+            "utf8_byte_end": 378,
+            "exact_source_sha256": "b19c85f4ea63019c52f4b3bb7a2aeb0e43b2b271ae7a253935554985846342cc"
+          },
+          "source_field_span": {
+            "unicode_start": 282,
+            "unicode_end": 378,
+            "utf8_byte_start": 282,
+            "utf8_byte_end": 378,
+            "exact_source_sha256": "7af5b7c7718d356f41174937302ac5acc5bc4b54ad6d275a9a2e415aa74ad7c9"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic-ext",
+          "source_lexeme_original": "\"cyrillic-ext\"",
+          "source_value_span": {
+            "unicode_start": 390,
+            "unicode_end": 404,
+            "utf8_byte_start": 390,
+            "utf8_byte_end": 404,
+            "exact_source_sha256": "5d7f76687cf30471e90f8640eed954b0bca90a513a3daa728881599056eca1fc"
+          },
+          "source_field_span": {
+            "unicode_start": 381,
+            "unicode_end": 404,
+            "utf8_byte_start": 381,
+            "utf8_byte_end": 404,
+            "exact_source_sha256": "38d9018eefa90f430b397d597ec58d9d3998135a247e89fb28f316411e88549a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 1,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin",
+          "source_lexeme_original": "\"latin\"",
+          "source_value_span": {
+            "unicode_start": 414,
+            "unicode_end": 421,
+            "utf8_byte_start": 414,
+            "utf8_byte_end": 421,
+            "exact_source_sha256": "cd5886521478dbb7470a335f45979caa4e3db02c8343c10e2cd16cae1a4bf972"
+          },
+          "source_field_span": {
+            "unicode_start": 405,
+            "unicode_end": 421,
+            "utf8_byte_start": 405,
+            "utf8_byte_end": 421,
+            "exact_source_sha256": "7d147b4322c9e43b9127dfd593cac381048288e61dcfc87fc90da392e3580730"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 2,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin-ext",
+          "source_lexeme_original": "\"latin-ext\"",
+          "source_value_span": {
+            "unicode_start": 431,
+            "unicode_end": 442,
+            "utf8_byte_start": 431,
+            "utf8_byte_end": 442,
+            "exact_source_sha256": "a37aa4f3c5593ce71eb2dae15f482259308dc4e7cb5e1b7111bf934906fe532d"
+          },
+          "source_field_span": {
+            "unicode_start": 422,
+            "unicode_end": 442,
+            "utf8_byte_start": 422,
+            "utf8_byte_end": 442,
+            "exact_source_sha256": "e96351f358770a68e2eae391e9ce6619174323080171eaf6b709867676e56ebe"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 3,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "math",
+          "source_lexeme_original": "\"math\"",
+          "source_value_span": {
+            "unicode_start": 452,
+            "unicode_end": 458,
+            "utf8_byte_start": 452,
+            "utf8_byte_end": 458,
+            "exact_source_sha256": "2fd062aa1375fef330d2d56011b34e4081d6c9d405efa24616acf3b139246e92"
+          },
+          "source_field_span": {
+            "unicode_start": 443,
+            "unicode_end": 458,
+            "utf8_byte_start": 443,
+            "utf8_byte_end": 458,
+            "exact_source_sha256": "1c2d57c46ad79e8a580e199a05bbc408be5d7d8f38b15a04575627f6dec94554"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 4,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "menu",
+          "source_lexeme_original": "\"menu\"",
+          "source_value_span": {
+            "unicode_start": 468,
+            "unicode_end": 474,
+            "utf8_byte_start": 468,
+            "utf8_byte_end": 474,
+            "exact_source_sha256": "1706c6e65ba467fae61caec26716cd1037e3ee730e6d5f77f7c971fc63c3a347"
+          },
+          "source_field_span": {
+            "unicode_start": 459,
+            "unicode_end": 474,
+            "utf8_byte_start": 459,
+            "utf8_byte_end": 474,
+            "exact_source_sha256": "c3aff55701d376dd8b0397c241ae860762ada6bf4dc7143521fd5521cc72b176"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 5,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "vietnamese",
+          "source_lexeme_original": "\"vietnamese\"",
+          "source_value_span": {
+            "unicode_start": 484,
+            "unicode_end": 496,
+            "utf8_byte_start": 484,
+            "utf8_byte_end": 496,
+            "exact_source_sha256": "0f652fe7caefbb8772f734bda58962f87734d4044fac8679b99ae8fced74f4a7"
+          },
+          "source_field_span": {
+            "unicode_start": 475,
+            "unicode_end": 496,
+            "utf8_byte_start": 475,
+            "utf8_byte_end": 496,
+            "exact_source_sha256": "844d7ed59c1e4521a00086cede8894196a3c7c4c3ccf11bc7e3be37abe548b93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "EDPT",
+          "source_lexeme_original": "\"EDPT\"",
+          "source_value_span": {
+            "unicode_start": 511,
+            "unicode_end": 517,
+            "utf8_byte_start": 511,
+            "utf8_byte_end": 517,
+            "exact_source_sha256": "84119f00fcae0a3793fca303ae511bcd9adb0acce105d13ccd63f40406b0df9b"
+          },
+          "source_field_span": {
+            "unicode_start": 504,
+            "unicode_end": 517,
+            "utf8_byte_start": 504,
+            "utf8_byte_end": 517,
+            "exact_source_sha256": "eade284649b83333dba2c4945480f6800b7df1ffbb121f51574bdc4e3f7e284a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 531,
+            "unicode_end": 534,
+            "utf8_byte_start": 531,
+            "utf8_byte_end": 534,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 518,
+            "unicode_end": 534,
+            "utf8_byte_start": 518,
+            "utf8_byte_end": 534,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 200.0,
+          "source_lexeme_original": "200.0",
+          "source_value_span": {
+            "unicode_start": 548,
+            "unicode_end": 553,
+            "utf8_byte_start": 548,
+            "utf8_byte_end": 553,
+            "exact_source_sha256": "f20032c43d0ea68c74fe526050f5ac012e1133635990277db7dace38972dbd22"
+          },
+          "source_field_span": {
+            "unicode_start": 535,
+            "unicode_end": 553,
+            "utf8_byte_start": 535,
+            "utf8_byte_end": 553,
+            "exact_source_sha256": "afe28f6707b71baea435d2ab2fd0351bb81a05477909690a9e2bf847b37f2dd4"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "EHLT",
+          "source_lexeme_original": "\"EHLT\"",
+          "source_value_span": {
+            "unicode_start": 570,
+            "unicode_end": 576,
+            "utf8_byte_start": 570,
+            "utf8_byte_end": 576,
+            "exact_source_sha256": "8448f6fc09794e2ece3a831f4649c7a66974a11cd5d62a3abeaea3016c5829e7"
+          },
+          "source_field_span": {
+            "unicode_start": 563,
+            "unicode_end": 576,
+            "utf8_byte_start": 563,
+            "utf8_byte_end": 576,
+            "exact_source_sha256": "6398996dacfc60f9b106691136e966abd010204936e71ea7bf86bdf41ed75d43"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 590,
+            "unicode_end": 593,
+            "utf8_byte_start": 590,
+            "utf8_byte_end": 593,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 577,
+            "unicode_end": 593,
+            "utf8_byte_start": 577,
+            "utf8_byte_end": 593,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 24.0,
+          "source_lexeme_original": "24.0",
+          "source_value_span": {
+            "unicode_start": 607,
+            "unicode_end": 611,
+            "utf8_byte_start": 607,
+            "utf8_byte_end": 611,
+            "exact_source_sha256": "dce81cca484053ef71096b308cb234b77b4ff19b507b7e033677c6a3827eaeef"
+          },
+          "source_field_span": {
+            "unicode_start": 594,
+            "unicode_end": 611,
+            "utf8_byte_start": 594,
+            "utf8_byte_end": 611,
+            "exact_source_sha256": "fcbf6fffd842c942721031679bdc089b93e3e20f3d3453861b3b4dc6f54de06d"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "commit",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2a06e9f735390a7988d0ef190981ce4abf4dfd28",
+          "source_lexeme_original": "\"2a06e9f735390a7988d0ef190981ce4abf4dfd28\"",
+          "source_value_span": {
+            "unicode_start": 633,
+            "unicode_end": 675,
+            "utf8_byte_start": 633,
+            "utf8_byte_end": 675,
+            "exact_source_sha256": "d2a14d17a65223252d6bd06c6e20af555892b55cdb981aa6e40435943f6dabd6"
+          },
+          "source_field_span": {
+            "unicode_start": 623,
+            "unicode_end": 675,
+            "utf8_byte_start": 623,
+            "utf8_byte_end": 675,
+            "exact_source_sha256": "3023fa4dab5bb3025e1ecfb8bd774d37404adcd0f20c6d0596a5453866f4643c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "repository_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/justvanrossum/nabla",
+          "source_lexeme_original": "\"https://github.com/justvanrossum/nabla\"",
+          "source_value_span": {
+            "unicode_start": 694,
+            "unicode_end": 734,
+            "utf8_byte_start": 694,
+            "utf8_byte_end": 734,
+            "exact_source_sha256": "266ab0740332d21ce2ff99368519fb241a96cf14059c20ebb9d0d984f51e72ac"
+          },
+          "source_field_span": {
+            "unicode_start": 676,
+            "unicode_end": 734,
+            "utf8_byte_start": 676,
+            "utf8_byte_end": 734,
+            "exact_source_sha256": "fe386a2c69ddc3e6167e62ab08bf9d5d8fd71fbb190143bc92a374ef3dd0f657"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "archive_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/justvanrossum/nabla/releases/download/v1.002/nabla-fonts.zip",
+          "source_lexeme_original": "\"https://github.com/justvanrossum/nabla/releases/download/v1.002/nabla-fonts.zip\"",
+          "source_value_span": {
+            "unicode_start": 750,
+            "unicode_end": 831,
+            "utf8_byte_start": 750,
+            "utf8_byte_end": 831,
+            "exact_source_sha256": "509f21eba163e02b2afc8609acfcf4922043880cd890cbd1bc9ff3babbc180ba"
+          },
+          "source_field_span": {
+            "unicode_start": 735,
+            "unicode_end": 831,
+            "utf8_byte_start": 735,
+            "utf8_byte_end": 831,
+            "exact_source_sha256": "69b573a367eac3a0b6fb073fdcb44c5eade3851a78c226db0c84e7c33b9479da"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "nabla-fonts/Nabla[EDPT,EHLT].ttf",
+          "source_lexeme_original": "\"nabla-fonts/Nabla[EDPT,EHLT].ttf\"",
+          "source_value_span": {
+            "unicode_start": 859,
+            "unicode_end": 893,
+            "utf8_byte_start": 859,
+            "utf8_byte_end": 893,
+            "exact_source_sha256": "444bf76a148422b538e7b4601e2262e340015c01ea326d611072f3672da7f28b"
+          },
+          "source_field_span": {
+            "unicode_start": 842,
+            "unicode_end": 893,
+            "utf8_byte_start": 842,
+            "utf8_byte_end": 893,
+            "exact_source_sha256": "5144340d30b64bc7554ed88fb153f8c0824f31ac0c1d19fa563b9a01a0ec96d9"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Nabla[EDPT,EHLT].ttf",
+          "source_lexeme_original": "\"Nabla[EDPT,EHLT].ttf\"",
+          "source_value_span": {
+            "unicode_start": 909,
+            "unicode_end": 931,
+            "utf8_byte_start": 909,
+            "utf8_byte_end": 931,
+            "exact_source_sha256": "8c16400dea913e9308c4dd83ae1e3d882cd96f8dddf744fd77c94222082c8a13"
+          },
+          "source_field_span": {
+            "unicode_start": 894,
+            "unicode_end": 931,
+            "utf8_byte_start": 894,
+            "utf8_byte_end": 931,
+            "exact_source_sha256": "a9ed9a0261e23636c935428ecb451ce761874db4122a9ca98abf93d969da09e3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "branch",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "main",
+          "source_lexeme_original": "\"main\"",
+          "source_value_span": {
+            "unicode_start": 946,
+            "unicode_end": 952,
+            "utf8_byte_start": 946,
+            "utf8_byte_end": 952,
+            "exact_source_sha256": "e4a9e4d8baa71a9d8ebf56ec8ae3ea1e82be9f96ae6fe89e36d701d4a5337f30"
+          },
+          "source_field_span": {
+            "unicode_start": 936,
+            "unicode_end": 952,
+            "utf8_byte_start": 936,
+            "utf8_byte_end": 952,
+            "exact_source_sha256": "2c414b56ca979d7e7b322be899f4f67dae1ff777fa8ded45eb6b29facabd95f0"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "minisite_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://nabla.typearture.com/",
+          "source_lexeme_original": "\"https://nabla.typearture.com/\"",
+          "source_value_span": {
+            "unicode_start": 969,
+            "unicode_end": 1000,
+            "utf8_byte_start": 969,
+            "utf8_byte_end": 1000,
+            "exact_source_sha256": "f5c63a96d1ceb1a90b28078f4ca7dd4427f2966551c064b01e3b95e6032bf01b"
+          },
+          "source_field_span": {
+            "unicode_start": 955,
+            "unicode_end": 1000,
+            "utf8_byte_start": 955,
+            "utf8_byte_end": 1000,
+            "exact_source_sha256": "f0e4c10e21009ca173288ded12ae5620e780f5f4ec158100e56107e617012cd6"
+          }
+        }
+      ],
+      "message_blocks_original": [
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 126,
+            "unicode_end": 380,
+            "utf8_byte_start": 126,
+            "utf8_byte_end": 380,
+            "exact_source_sha256": "3f6d168c16b0684c9d75d26fa4ff684360e6ae16e7e9a498a18e63051fe3b5d8"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 497,
+            "unicode_end": 555,
+            "utf8_byte_start": 497,
+            "utf8_byte_end": 555,
+            "exact_source_sha256": "cf17b2b596e53d842f038ef734ac2d22ed0f0637b9cd46017e0a3f7eeaf3e3f2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 556,
+            "unicode_end": 613,
+            "utf8_byte_start": 556,
+            "utf8_byte_end": 613,
+            "exact_source_sha256": "da2042e7ccb92785c8787ea00cb1a4bd1733ae46d6d9ab386e5341f00934f808"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 614,
+            "unicode_end": 954,
+            "utf8_byte_start": 614,
+            "utf8_byte_end": 954,
+            "exact_source_sha256": "55f56050a98814c443aae48c635b2d08d328031f5fabf2e0e80e13ba248a2455"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 832,
+            "unicode_end": 935,
+            "utf8_byte_start": 832,
+            "utf8_byte_end": 935,
+            "exact_source_sha256": "6f00281c97a1061ebdd6faa727eac4d478e66a7ace676a9e360c0b1ed9c710cd"
+          }
+        }
+      ],
+      "literal_inline_comments_original": [],
+      "notice_copyright_prefix_original": "Copyright 2022 The Nabla Project Authors (https://github.com/justvanrossum/nabla)\n\n",
+      "notice_prefix_utf8_bytes": 83,
+      "notice_original_CRLF_count": 0,
+      "source_urls_archives_font_filenames_or_config_paths_executed": false
+    },
+    {
+      "metadata_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/handjet/METADATA.pb",
+        "git_blob_sha": "b96266797708a445587cad53368e3224a8104c28",
+        "bytes": 1178,
+        "sha256": "7f311930abd99315b43d135991ad5dbb16fed3ff3aff245fe68466563808ecd6"
+      },
+      "family_notice_reference": {
+        "repo": "google/fonts",
+        "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+        "path": "ofl/handjet/OFL.txt",
+        "git_blob_sha": "316f93d5d998793b932096e87de6a26c656fd9d4",
+        "bytes": 4389,
+        "sha256": "934a45d3b43276e1f857301e9cb07e00b829cca3d0c13e8e6f8c6790dd6c8a2c"
+      },
+      "literal_scalar_fields_original": [
+        {
+          "source_scope_original": [],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Handjet",
+          "source_lexeme_original": "\"Handjet\"",
+          "source_value_span": {
+            "unicode_start": 6,
+            "unicode_end": 15,
+            "utf8_byte_start": 6,
+            "utf8_byte_end": 15,
+            "exact_source_sha256": "23df90343c700044fa3c4f5fc439d303ce8abc8da2b83b0723def5c5b677b3b8"
+          },
+          "source_field_span": {
+            "unicode_start": 0,
+            "unicode_end": 15,
+            "utf8_byte_start": 0,
+            "utf8_byte_end": 15,
+            "exact_source_sha256": "290dc166a2b43e11738e267066bde3535969a86ca9f22b6033c6b79f1f465d8a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "designer",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Rosetta, David Březina",
+          "source_lexeme_original": "\"Rosetta, David Březina\"",
+          "source_value_span": {
+            "unicode_start": 26,
+            "unicode_end": 50,
+            "utf8_byte_start": 26,
+            "utf8_byte_end": 51,
+            "exact_source_sha256": "39f97793b53a5408f5d9f519a2560d545a2c4eff73da6b9b247278f2218c1736"
+          },
+          "source_field_span": {
+            "unicode_start": 16,
+            "unicode_end": 50,
+            "utf8_byte_start": 16,
+            "utf8_byte_end": 51,
+            "exact_source_sha256": "54c873f6a485d0cf395a4790d497c6f2f01bfcd8f3d0de2d08f7894e0a95af35"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "license",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL",
+          "source_lexeme_original": "\"OFL\"",
+          "source_value_span": {
+            "unicode_start": 60,
+            "unicode_end": 65,
+            "utf8_byte_start": 61,
+            "utf8_byte_end": 66,
+            "exact_source_sha256": "4e1a713e6ac9fb2c3c7dea103b5a07103a8f426667f981c15c454e5c2f2cbb36"
+          },
+          "source_field_span": {
+            "unicode_start": 51,
+            "unicode_end": 65,
+            "utf8_byte_start": 52,
+            "utf8_byte_end": 66,
+            "exact_source_sha256": "d94436f58046425c73f8fb8655f1628dbdafa77a9a662d16bdf13bafa03c3c33"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "category",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DISPLAY",
+          "source_lexeme_original": "\"DISPLAY\"",
+          "source_value_span": {
+            "unicode_start": 76,
+            "unicode_end": 85,
+            "utf8_byte_start": 77,
+            "utf8_byte_end": 86,
+            "exact_source_sha256": "1e0ba1cf300aa6ef0611643f324187245fc1d6afabb8c7f6ecf34831d5006884"
+          },
+          "source_field_span": {
+            "unicode_start": 66,
+            "unicode_end": 85,
+            "utf8_byte_start": 67,
+            "utf8_byte_end": 86,
+            "exact_source_sha256": "2c9b394341dc17b6c7ab4fe819b90051df65eaae0bb16c30f2e4e90130abf8c6"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "date_added",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "2020-09-11",
+          "source_lexeme_original": "\"2020-09-11\"",
+          "source_value_span": {
+            "unicode_start": 98,
+            "unicode_end": 110,
+            "utf8_byte_start": 99,
+            "utf8_byte_end": 111,
+            "exact_source_sha256": "b8505589292495e81085cf054566b82b97c404fcae19c7d80b06d7a855f7d909"
+          },
+          "source_field_span": {
+            "unicode_start": 86,
+            "unicode_end": 110,
+            "utf8_byte_start": 87,
+            "utf8_byte_end": 111,
+            "exact_source_sha256": "08d306fedceea2bee78db01c16e7baf3e3612edb5424a6b874421e899cce9fc1"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Handjet",
+          "source_lexeme_original": "\"Handjet\"",
+          "source_value_span": {
+            "unicode_start": 127,
+            "unicode_end": 136,
+            "utf8_byte_start": 128,
+            "utf8_byte_end": 137,
+            "exact_source_sha256": "23df90343c700044fa3c4f5fc439d303ce8abc8da2b83b0723def5c5b677b3b8"
+          },
+          "source_field_span": {
+            "unicode_start": 119,
+            "unicode_end": 136,
+            "utf8_byte_start": 120,
+            "utf8_byte_end": 137,
+            "exact_source_sha256": "a1b2cb615d601ac65598f92391b4355c8d549edb3c0f8f4da187b0d9e1e25df6"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "style",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "normal",
+          "source_lexeme_original": "\"normal\"",
+          "source_value_span": {
+            "unicode_start": 146,
+            "unicode_end": 154,
+            "utf8_byte_start": 147,
+            "utf8_byte_end": 155,
+            "exact_source_sha256": "82fbb169e798324839513347c048ecc9c91a6574588e1760f13d6b9650c328bf"
+          },
+          "source_field_span": {
+            "unicode_start": 137,
+            "unicode_end": 154,
+            "utf8_byte_start": 138,
+            "utf8_byte_end": 155,
+            "exact_source_sha256": "c418e3ff28e6b7d1aba288a6b6590cafd3160a6669899d3313caf20de358f279"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "weight",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 400,
+          "source_lexeme_original": "400",
+          "source_value_span": {
+            "unicode_start": 165,
+            "unicode_end": 168,
+            "utf8_byte_start": 166,
+            "utf8_byte_end": 169,
+            "exact_source_sha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+          },
+          "source_field_span": {
+            "unicode_start": 155,
+            "unicode_end": 168,
+            "utf8_byte_start": 156,
+            "utf8_byte_end": 169,
+            "exact_source_sha256": "121ead247794ab73483d00c656df9bcfbc47a9cd1f592d31fb22b2846ac26a2a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "filename",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Handjet[ELGR,ELSH,wght].ttf",
+          "source_lexeme_original": "\"Handjet[ELGR,ELSH,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 181,
+            "unicode_end": 210,
+            "utf8_byte_start": 182,
+            "utf8_byte_end": 211,
+            "exact_source_sha256": "1089fe5f4ea110c56d34c32b626a8b59ca0636d1c9e3153a276533fb0215d016"
+          },
+          "source_field_span": {
+            "unicode_start": 169,
+            "unicode_end": 210,
+            "utf8_byte_start": 170,
+            "utf8_byte_end": 211,
+            "exact_source_sha256": "acaf3128cd50565deda1ab69f1cc9c1db9f441ac1d6cc3f582d3fb8a712814fc"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "post_script_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Handjet-Regular",
+          "source_lexeme_original": "\"Handjet-Regular\"",
+          "source_value_span": {
+            "unicode_start": 231,
+            "unicode_end": 248,
+            "utf8_byte_start": 232,
+            "utf8_byte_end": 249,
+            "exact_source_sha256": "20527ca290ae0427cf8c6f4b00ae10d4e7a3690f852224d701bb1155df0fa5ac"
+          },
+          "source_field_span": {
+            "unicode_start": 211,
+            "unicode_end": 248,
+            "utf8_byte_start": 212,
+            "utf8_byte_end": 249,
+            "exact_source_sha256": "73ca853b2cb112be5fe20f31538037ac908be42a211d9eb84c4e19b74075778a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "full_name",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Handjet Regular",
+          "source_lexeme_original": "\"Handjet Regular\"",
+          "source_value_span": {
+            "unicode_start": 262,
+            "unicode_end": 279,
+            "utf8_byte_start": 263,
+            "utf8_byte_end": 280,
+            "exact_source_sha256": "3d67447d8d33747387aa72a5073eddbcd7c6f09e18cc462e549a09a8df8b9c87"
+          },
+          "source_field_span": {
+            "unicode_start": 249,
+            "unicode_end": 279,
+            "utf8_byte_start": 250,
+            "utf8_byte_end": 280,
+            "exact_source_sha256": "2abcfce3777eac032e428a9b1235209594347f561f31509f9bbb835ad20f7c86"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "copyright",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)",
+          "source_lexeme_original": "\"Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)\"",
+          "source_value_span": {
+            "unicode_start": 293,
+            "unicode_end": 379,
+            "utf8_byte_start": 294,
+            "utf8_byte_end": 380,
+            "exact_source_sha256": "8dbee9ab9a41bdfe72374ee350c0f8f10ed2b29804ede84aabc2282e583b8213"
+          },
+          "source_field_span": {
+            "unicode_start": 280,
+            "unicode_end": 379,
+            "utf8_byte_start": 281,
+            "utf8_byte_end": 380,
+            "exact_source_sha256": "fa449d33708649d18cb853b1c024254d634b18321359875263dbe5ca6d433f93"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "arabic",
+          "source_lexeme_original": "\"arabic\"",
+          "source_value_span": {
+            "unicode_start": 391,
+            "unicode_end": 399,
+            "utf8_byte_start": 392,
+            "utf8_byte_end": 400,
+            "exact_source_sha256": "646c544206212cac58c586edb4501cd81b7d17d7097a618cf10eed63477a30a9"
+          },
+          "source_field_span": {
+            "unicode_start": 382,
+            "unicode_end": 399,
+            "utf8_byte_start": 383,
+            "utf8_byte_end": 400,
+            "exact_source_sha256": "4d33b4d6d46546a2ed7f4b91033807ee868acdc013c8d0841fe3133c203f3f80"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 1,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "armenian",
+          "source_lexeme_original": "\"armenian\"",
+          "source_value_span": {
+            "unicode_start": 409,
+            "unicode_end": 419,
+            "utf8_byte_start": 410,
+            "utf8_byte_end": 420,
+            "exact_source_sha256": "2af1141b278e875b2e14babcc33b8f59d2c722eb8bbd412aac0455412be51646"
+          },
+          "source_field_span": {
+            "unicode_start": 400,
+            "unicode_end": 419,
+            "utf8_byte_start": 401,
+            "utf8_byte_end": 420,
+            "exact_source_sha256": "1fe1be5cd0e014f5dc7c1c6b2bc91fbb19d93b9bde00f3e149bd2f83d26e21e6"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 2,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic",
+          "source_lexeme_original": "\"cyrillic\"",
+          "source_value_span": {
+            "unicode_start": 429,
+            "unicode_end": 439,
+            "utf8_byte_start": 430,
+            "utf8_byte_end": 440,
+            "exact_source_sha256": "11357d043b4add7b0638d3c65876a16ecce86443a82fe8fc276b53846f3ebc88"
+          },
+          "source_field_span": {
+            "unicode_start": 420,
+            "unicode_end": 439,
+            "utf8_byte_start": 421,
+            "utf8_byte_end": 440,
+            "exact_source_sha256": "f4310e3b48171b4dcd95229e1905ded8f05016539c1bd19136813839c6cea296"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 3,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "cyrillic-ext",
+          "source_lexeme_original": "\"cyrillic-ext\"",
+          "source_value_span": {
+            "unicode_start": 449,
+            "unicode_end": 463,
+            "utf8_byte_start": 450,
+            "utf8_byte_end": 464,
+            "exact_source_sha256": "5d7f76687cf30471e90f8640eed954b0bca90a513a3daa728881599056eca1fc"
+          },
+          "source_field_span": {
+            "unicode_start": 440,
+            "unicode_end": 463,
+            "utf8_byte_start": 441,
+            "utf8_byte_end": 464,
+            "exact_source_sha256": "38d9018eefa90f430b397d597ec58d9d3998135a247e89fb28f316411e88549a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 4,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "greek",
+          "source_lexeme_original": "\"greek\"",
+          "source_value_span": {
+            "unicode_start": 473,
+            "unicode_end": 480,
+            "utf8_byte_start": 474,
+            "utf8_byte_end": 481,
+            "exact_source_sha256": "928731adeb5f9ae4b418e5ee949e0b823c71167ab8c8d13ae14b78c5fb7e4bd8"
+          },
+          "source_field_span": {
+            "unicode_start": 464,
+            "unicode_end": 480,
+            "utf8_byte_start": 465,
+            "utf8_byte_end": 481,
+            "exact_source_sha256": "111a73ece4f21c58e60709b1529aea53ddaf98e4f2b0649208ffb6b43daa442a"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 5,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "hebrew",
+          "source_lexeme_original": "\"hebrew\"",
+          "source_value_span": {
+            "unicode_start": 490,
+            "unicode_end": 498,
+            "utf8_byte_start": 491,
+            "utf8_byte_end": 499,
+            "exact_source_sha256": "662168a0f1920551cf3956060b0a7fdfdae6fb3fe093f93aa452f86e78fa4b45"
+          },
+          "source_field_span": {
+            "unicode_start": 481,
+            "unicode_end": 498,
+            "utf8_byte_start": 482,
+            "utf8_byte_end": 499,
+            "exact_source_sha256": "59861f985d61666ba39638c70cdcf5feb9441355d7736f9db639541ad5a78310"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 6,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin",
+          "source_lexeme_original": "\"latin\"",
+          "source_value_span": {
+            "unicode_start": 508,
+            "unicode_end": 515,
+            "utf8_byte_start": 509,
+            "utf8_byte_end": 516,
+            "exact_source_sha256": "cd5886521478dbb7470a335f45979caa4e3db02c8343c10e2cd16cae1a4bf972"
+          },
+          "source_field_span": {
+            "unicode_start": 499,
+            "unicode_end": 515,
+            "utf8_byte_start": 500,
+            "utf8_byte_end": 516,
+            "exact_source_sha256": "7d147b4322c9e43b9127dfd593cac381048288e61dcfc87fc90da392e3580730"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 7,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "latin-ext",
+          "source_lexeme_original": "\"latin-ext\"",
+          "source_value_span": {
+            "unicode_start": 525,
+            "unicode_end": 536,
+            "utf8_byte_start": 526,
+            "utf8_byte_end": 537,
+            "exact_source_sha256": "a37aa4f3c5593ce71eb2dae15f482259308dc4e7cb5e1b7111bf934906fe532d"
+          },
+          "source_field_span": {
+            "unicode_start": 516,
+            "unicode_end": 536,
+            "utf8_byte_start": 517,
+            "utf8_byte_end": 537,
+            "exact_source_sha256": "e96351f358770a68e2eae391e9ce6619174323080171eaf6b709867676e56ebe"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 8,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "menu",
+          "source_lexeme_original": "\"menu\"",
+          "source_value_span": {
+            "unicode_start": 546,
+            "unicode_end": 552,
+            "utf8_byte_start": 547,
+            "utf8_byte_end": 553,
+            "exact_source_sha256": "1706c6e65ba467fae61caec26716cd1037e3ee730e6d5f77f7c971fc63c3a347"
+          },
+          "source_field_span": {
+            "unicode_start": 537,
+            "unicode_end": 552,
+            "utf8_byte_start": 538,
+            "utf8_byte_end": 553,
+            "exact_source_sha256": "c3aff55701d376dd8b0397c241ae860762ada6bf4dc7143521fd5521cc72b176"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "subsets",
+          "source_field_occurrence_ordinal": 9,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "vietnamese",
+          "source_lexeme_original": "\"vietnamese\"",
+          "source_value_span": {
+            "unicode_start": 562,
+            "unicode_end": 574,
+            "utf8_byte_start": 563,
+            "utf8_byte_end": 575,
+            "exact_source_sha256": "0f652fe7caefbb8772f734bda58962f87734d4044fac8679b99ae8fced74f4a7"
+          },
+          "source_field_span": {
+            "unicode_start": 553,
+            "unicode_end": 574,
+            "utf8_byte_start": 554,
+            "utf8_byte_end": 575,
+            "exact_source_sha256": "844d7ed59c1e4521a00086cede8894196a3c7c4c3ccf11bc7e3be37abe548b93"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ELGR",
+          "source_lexeme_original": "\"ELGR\"",
+          "source_value_span": {
+            "unicode_start": 589,
+            "unicode_end": 595,
+            "utf8_byte_start": 590,
+            "utf8_byte_end": 596,
+            "exact_source_sha256": "aa8a2c391140dd72b0d869abb04e935fab7dd5dc3acd9c9ee35d2265473873d6"
+          },
+          "source_field_span": {
+            "unicode_start": 582,
+            "unicode_end": 595,
+            "utf8_byte_start": 583,
+            "utf8_byte_end": 596,
+            "exact_source_sha256": "28436c697dbb277f2518d36b4a1d2188da95fb99e35e15e57a1300392fbe45d3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 1.0,
+          "source_lexeme_original": "1.0",
+          "source_value_span": {
+            "unicode_start": 609,
+            "unicode_end": 612,
+            "utf8_byte_start": 610,
+            "utf8_byte_end": 613,
+            "exact_source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+          },
+          "source_field_span": {
+            "unicode_start": 596,
+            "unicode_end": 612,
+            "utf8_byte_start": 597,
+            "utf8_byte_end": 613,
+            "exact_source_sha256": "f9f690d18db377229fdfa0de8f3262596e08cd44ad4c11e055250afcc82ceb0f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 2.0,
+          "source_lexeme_original": "2.0",
+          "source_value_span": {
+            "unicode_start": 626,
+            "unicode_end": 629,
+            "utf8_byte_start": 627,
+            "utf8_byte_end": 630,
+            "exact_source_sha256": "d84bdb34d4eeef4034d77e5403f850e35bc4a51b1143e3a83510e1aaad839748"
+          },
+          "source_field_span": {
+            "unicode_start": 613,
+            "unicode_end": 629,
+            "utf8_byte_start": 614,
+            "utf8_byte_end": 630,
+            "exact_source_sha256": "8627f445568ed68f5ea376eb3210b2761da6ea104961d3a072f624892ae120a7"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ELSH",
+          "source_lexeme_original": "\"ELSH\"",
+          "source_value_span": {
+            "unicode_start": 646,
+            "unicode_end": 652,
+            "utf8_byte_start": 647,
+            "utf8_byte_end": 653,
+            "exact_source_sha256": "c7944fcb1cdb1fb4f097aadf4e366577ebaa5f692e0305305da1e79297529d9e"
+          },
+          "source_field_span": {
+            "unicode_start": 639,
+            "unicode_end": 652,
+            "utf8_byte_start": 640,
+            "utf8_byte_end": 653,
+            "exact_source_sha256": "c2b416ffbcd810560ed2f7c36b480dd5f5b11dd6dbdba62473a2f3ddda76ec5c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 0.0,
+          "source_lexeme_original": "0.0",
+          "source_value_span": {
+            "unicode_start": 666,
+            "unicode_end": 669,
+            "utf8_byte_start": 667,
+            "utf8_byte_end": 670,
+            "exact_source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+          },
+          "source_field_span": {
+            "unicode_start": 653,
+            "unicode_end": 669,
+            "utf8_byte_start": 654,
+            "utf8_byte_end": 670,
+            "exact_source_sha256": "1f284977b8817461c074ea3df070c7340701f2c93af443b54707a7aa2742dda2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 16.0,
+          "source_lexeme_original": "16.0",
+          "source_value_span": {
+            "unicode_start": 683,
+            "unicode_end": 687,
+            "utf8_byte_start": 684,
+            "utf8_byte_end": 688,
+            "exact_source_sha256": "e38e216cb55bf07f1b4188684ef9d47945ad0247c1bb6314fe03f2b99a0c7145"
+          },
+          "source_field_span": {
+            "unicode_start": 670,
+            "unicode_end": 687,
+            "utf8_byte_start": 671,
+            "utf8_byte_end": 688,
+            "exact_source_sha256": "d82c40f7f924e16742b43f2ea642743d556da6904b68554b4f83034835e78ce1"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "tag",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "wght",
+          "source_lexeme_original": "\"wght\"",
+          "source_value_span": {
+            "unicode_start": 704,
+            "unicode_end": 710,
+            "utf8_byte_start": 705,
+            "utf8_byte_end": 711,
+            "exact_source_sha256": "192bf81e8b3135b425f63a307fe649123aa412d3c85292bf4aac5b00c76dedcb"
+          },
+          "source_field_span": {
+            "unicode_start": 697,
+            "unicode_end": 710,
+            "utf8_byte_start": 698,
+            "utf8_byte_end": 711,
+            "exact_source_sha256": "fc77d0497bed449f26bdc3a7b7820768b65da7e0e11ab222c72fcfba0ffe48b3"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "min_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 100.0,
+          "source_lexeme_original": "100.0",
+          "source_value_span": {
+            "unicode_start": 724,
+            "unicode_end": 729,
+            "utf8_byte_start": 725,
+            "utf8_byte_end": 730,
+            "exact_source_sha256": "43b87f618caab482ebe4976c92bcd6ad308b48055f1c27b4c574f3e31d7683e0"
+          },
+          "source_field_span": {
+            "unicode_start": 711,
+            "unicode_end": 729,
+            "utf8_byte_start": 712,
+            "utf8_byte_end": 730,
+            "exact_source_sha256": "bd0883a8e34df31e19e52d2de9db439d0b04c1f21aa04490d3e0f63bc16dad99"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_field_original": "max_value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 900.0,
+          "source_lexeme_original": "900.0",
+          "source_value_span": {
+            "unicode_start": 743,
+            "unicode_end": 748,
+            "utf8_byte_start": 744,
+            "utf8_byte_end": 749,
+            "exact_source_sha256": "c368f2d57109f065561b97011e66f729c99aacd53f321cbabf04fe72ba059f55"
+          },
+          "source_field_span": {
+            "unicode_start": 730,
+            "unicode_end": 748,
+            "utf8_byte_start": 731,
+            "utf8_byte_end": 749,
+            "exact_source_sha256": "c64381f9aee2790345ec4f9b97cfb92d744d2a381701548101fc21958e330844"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "key",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "ELSH",
+          "source_lexeme_original": "\"ELSH\"",
+          "source_value_span": {
+            "unicode_start": 787,
+            "unicode_end": 793,
+            "utf8_byte_start": 788,
+            "utf8_byte_end": 794,
+            "exact_source_sha256": "c7944fcb1cdb1fb4f097aadf4e366577ebaa5f692e0305305da1e79297529d9e"
+          },
+          "source_field_span": {
+            "unicode_start": 780,
+            "unicode_end": 793,
+            "utf8_byte_start": 781,
+            "utf8_byte_end": 794,
+            "exact_source_sha256": "5232a0919c65b7c417e137f5551f157828f6959900e31784e7d692efc2b90773"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "value",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_numeric_literal",
+          "decoded_value_original": 2.0,
+          "source_lexeme_original": "2.0",
+          "source_value_span": {
+            "unicode_start": 803,
+            "unicode_end": 806,
+            "utf8_byte_start": 804,
+            "utf8_byte_end": 807,
+            "exact_source_sha256": "d84bdb34d4eeef4034d77e5403f850e35bc4a51b1143e3a83510e1aaad839748"
+          },
+          "source_field_span": {
+            "unicode_start": 794,
+            "unicode_end": 806,
+            "utf8_byte_start": 795,
+            "utf8_byte_end": 807,
+            "exact_source_sha256": "302c10d3b1624b4e8f4d9f2a7b70d4cdc187a366aee2ebba2f883529085f6f3a"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "repository_url",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "https://github.com/rosettatype/handjet",
+          "source_lexeme_original": "\"https://github.com/rosettatype/handjet\"",
+          "source_value_span": {
+            "unicode_start": 836,
+            "unicode_end": 876,
+            "utf8_byte_start": 837,
+            "utf8_byte_end": 877,
+            "exact_source_sha256": "d0e4eaf4cbd06fbecf676bd7f41c0a1839b9b5c562f44e49e416c3097d552ce0"
+          },
+          "source_field_span": {
+            "unicode_start": 818,
+            "unicode_end": 876,
+            "utf8_byte_start": 819,
+            "utf8_byte_end": 877,
+            "exact_source_sha256": "29c49859aa18e0ada6de58131ffb6a907619882a92c0aed4355a037c3b92c69c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "commit",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "3918b7798e06c81da6bc558e88dfddd5a6b49807",
+          "source_lexeme_original": "\"3918b7798e06c81da6bc558e88dfddd5a6b49807\"",
+          "source_value_span": {
+            "unicode_start": 887,
+            "unicode_end": 929,
+            "utf8_byte_start": 888,
+            "utf8_byte_end": 930,
+            "exact_source_sha256": "3f3a16fcbf1f2526382222d53e3edd4bcc4db2fe8e4335613fc72ceb9025f241"
+          },
+          "source_field_span": {
+            "unicode_start": 877,
+            "unicode_end": 929,
+            "utf8_byte_start": 878,
+            "utf8_byte_end": 930,
+            "exact_source_sha256": "15c9bf30e10615f38a33eb5d5cba1254d06800cfd63ac9089de1c6611a6f736c"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 957,
+            "unicode_end": 966,
+            "utf8_byte_start": 958,
+            "utf8_byte_end": 967,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 940,
+            "unicode_end": 966,
+            "utf8_byte_start": 941,
+            "utf8_byte_end": 967,
+            "exact_source_sha256": "c0c899a8f0e688d8817c84b754e9a6f1ee3f372cfdd08f34ed44eba9f37f5855"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "OFL.txt",
+          "source_lexeme_original": "\"OFL.txt\"",
+          "source_value_span": {
+            "unicode_start": 982,
+            "unicode_end": 991,
+            "utf8_byte_start": 983,
+            "utf8_byte_end": 992,
+            "exact_source_sha256": "bc922972fbd29593c74f9f265bfc6cdb6acc452413ad6a26d6a9b2e6e19c8ac5"
+          },
+          "source_field_span": {
+            "unicode_start": 967,
+            "unicode_end": 991,
+            "utf8_byte_start": 968,
+            "utf8_byte_end": 992,
+            "exact_source_sha256": "cb418a63c10bcac82138dbd5f1d5ec8e6afc913ced9bb1764f34e6f03677d48b"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "source_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "fonts/Handjet[ELGR,ELSH,wght].ttf",
+          "source_lexeme_original": "\"fonts/Handjet[ELGR,ELSH,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1023,
+            "unicode_end": 1058,
+            "utf8_byte_start": 1024,
+            "utf8_byte_end": 1059,
+            "exact_source_sha256": "5250f4866edef1c91d0b848b86b9b88e33a75355e49176251b67dcb1d40d0615"
+          },
+          "source_field_span": {
+            "unicode_start": 1006,
+            "unicode_end": 1058,
+            "utf8_byte_start": 1007,
+            "utf8_byte_end": 1059,
+            "exact_source_sha256": "7abca660326179db2f768faf42d1be5eeb7b9a5619a1ed94ac95b1d4fa845135"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_field_original": "dest_file",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "Handjet[ELGR,ELSH,wght].ttf",
+          "source_lexeme_original": "\"Handjet[ELGR,ELSH,wght].ttf\"",
+          "source_value_span": {
+            "unicode_start": 1074,
+            "unicode_end": 1103,
+            "utf8_byte_start": 1075,
+            "utf8_byte_end": 1104,
+            "exact_source_sha256": "1089fe5f4ea110c56d34c32b626a8b59ca0636d1c9e3153a276533fb0215d016"
+          },
+          "source_field_span": {
+            "unicode_start": 1059,
+            "unicode_end": 1103,
+            "utf8_byte_start": 1060,
+            "utf8_byte_end": 1104,
+            "exact_source_sha256": "e2e94d7bec4a02234836cfad8b122327e10684fc6377febce09227043ab95a1f"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_field_original": "branch",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "master",
+          "source_lexeme_original": "\"master\"",
+          "source_value_span": {
+            "unicode_start": 1118,
+            "unicode_end": 1126,
+            "utf8_byte_start": 1119,
+            "utf8_byte_end": 1127,
+            "exact_source_sha256": "fb0c284bf3e3ce017b395ae5f36004dd07e5fd7ab990e8dea222fecea35952cb"
+          },
+          "source_field_span": {
+            "unicode_start": 1108,
+            "unicode_end": 1126,
+            "utf8_byte_start": 1109,
+            "utf8_byte_end": 1127,
+            "exact_source_sha256": "8b206c1144223efae0c603f49430677fcad2f18b41be658112a47fc8cef473d6"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "stroke",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "SANS_SERIF",
+          "source_lexeme_original": "\"SANS_SERIF\"",
+          "source_value_span": {
+            "unicode_start": 1137,
+            "unicode_end": 1149,
+            "utf8_byte_start": 1138,
+            "utf8_byte_end": 1150,
+            "exact_source_sha256": "22615eb811a24cbabbced62c00ccf5f2423cffa06b99cd38abf354033d356aaf"
+          },
+          "source_field_span": {
+            "unicode_start": 1129,
+            "unicode_end": 1149,
+            "utf8_byte_start": 1130,
+            "utf8_byte_end": 1150,
+            "exact_source_sha256": "ba7f45a12367588dcfe3ef5bbafdb8ba256321925de3b4e85e151687f28a046f"
+          }
+        },
+        {
+          "source_scope_original": [],
+          "source_field_original": "classifications",
+          "source_field_occurrence_ordinal": 0,
+          "source_storage_kind": "textproto_string",
+          "decoded_value_original": "DISPLAY",
+          "source_lexeme_original": "\"DISPLAY\"",
+          "source_value_span": {
+            "unicode_start": 1167,
+            "unicode_end": 1176,
+            "utf8_byte_start": 1168,
+            "utf8_byte_end": 1177,
+            "exact_source_sha256": "1e0ba1cf300aa6ef0611643f324187245fc1d6afabb8c7f6ecf34831d5006884"
+          },
+          "source_field_span": {
+            "unicode_start": 1150,
+            "unicode_end": 1176,
+            "utf8_byte_start": 1151,
+            "utf8_byte_end": 1177,
+            "exact_source_sha256": "74393bb0902a8233851c5e0665dbb084354457a77f7c9e11aea42ba5bd616230"
+          }
+        }
+      ],
+      "message_blocks_original": [
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "fonts",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 111,
+            "unicode_end": 381,
+            "utf8_byte_start": 112,
+            "utf8_byte_end": 382,
+            "exact_source_sha256": "8ca8d3c58a7df139ef4789e22a19d31baa6f6b7fa5c0fe3fd1b5ff43b0430026"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 575,
+            "unicode_end": 631,
+            "utf8_byte_start": 576,
+            "utf8_byte_end": 632,
+            "exact_source_sha256": "98a22b8c7ff4c8cbfdf73e3a039d0ceda76ad9653540820b06c4772d4e3f5e7d"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 632,
+            "unicode_end": 689,
+            "utf8_byte_start": 633,
+            "utf8_byte_end": 690,
+            "exact_source_sha256": "2ce878ba0ed952f00b78806d8ead3cafa7de8641e2a035f5879b5bb12c7ba751"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "axes",
+              "message_occurrence_ordinal": 2
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 690,
+            "unicode_end": 750,
+            "utf8_byte_start": 691,
+            "utf8_byte_end": 751,
+            "exact_source_sha256": "a24f626e35997365d50d3c226d30010eac0ab1e70af769260a83210355ac9c52"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "registry_default_overrides",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 751,
+            "unicode_end": 808,
+            "utf8_byte_start": 752,
+            "utf8_byte_end": 809,
+            "exact_source_sha256": "7801831c2ad09797a21cbeafef4363d32a97524c1f9bfc7acd756f2778208419"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 809,
+            "unicode_end": 1128,
+            "utf8_byte_start": 810,
+            "utf8_byte_end": 1129,
+            "exact_source_sha256": "b1884a988ca30dbafa21621ce6481ec0c7f4cd039c0f31a61a2726ce0e066df2"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 0
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 930,
+            "unicode_end": 995,
+            "utf8_byte_start": 931,
+            "utf8_byte_end": 996,
+            "exact_source_sha256": "82540886f111c7a4c8c905083b38271ceea899c277082c6620bc677715b2da78"
+          }
+        },
+        {
+          "source_scope_original": [
+            {
+              "message_name_original": "source",
+              "message_occurrence_ordinal": 0
+            },
+            {
+              "message_name_original": "files",
+              "message_occurrence_ordinal": 1
+            }
+          ],
+          "source_block_span": {
+            "unicode_start": 996,
+            "unicode_end": 1107,
+            "utf8_byte_start": 997,
+            "utf8_byte_end": 1108,
+            "exact_source_sha256": "c06ee40eb361943679598c0ae2d37748186aa50862d258cdd7cea59598368809"
+          }
+        }
+      ],
+      "literal_inline_comments_original": [],
+      "notice_copyright_prefix_original": "Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)\n\n",
+      "notice_prefix_utf8_bytes": 86,
+      "notice_original_CRLF_count": 0,
+      "source_urls_archives_font_filenames_or_config_paths_executed": false
+    }
+  ],
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "validator_sha256": "dfd9b34ed66b082c33259c92903c2359c5e92b7fea30ae2d50bd684fb98e5ecc",
+  "independent_literal_source_helper_sha256": "5e2e842e1999fec6fb20a311ac1bc9e4a8556d2d0f3f09e8c8bd73ab242741f0"
+}
