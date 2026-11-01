@@ -1,0 +1,139 @@
+{
+  "state": "complete_cumulative_museum_people_endpoint_extension_source_qualified_adapter_implementation_required",
+  "checked_at": "2026-11-01T20:48:12.772002+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "maximum_new_download_bytes": 0,
+  "metadata_parent_manifests": {
+    "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+    "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+    "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+    "catalog/distilled/cooperhewitt/poster-metadata-004/manifest.json": "9efb330414556e7e3f7f4f16854fa40459981e170b7b5796410fd7b30b642bea",
+    "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c",
+    "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json": "266aeda66bd769a8a9e10017acbb918e0be975241f5e0c7317d063f777bb6234",
+    "catalog/distilled/cooperhewitt/poster-metadata-007/manifest.json": "1b21f5249950c31e4df1383fbfe540ddcdddf630246cb11418b81e281d1f531f",
+    "catalog/distilled/cooperhewitt/poster-metadata-008/manifest.json": "8046b7ad2c5c3d0d5ea43f6658ea81fd599a8b7dbbcaa7485e0730654e4d5805",
+    "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json": "6664f99169c413b40c5a8194a1867ffe2d9138b06c38e8621a473aae0f7a1a16"
+  },
+  "reference_parent_manifests": {
+    "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json": "8731f84592fc6a85687f8cb8a4910da4529763df48e89991fcb9440d31e32a49",
+    "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json": "2637e3eb75bfa92156d0cf1995a691a48194774abaeb0eea3908b7d3ae034e3f",
+    "catalog/distilled/cooperhewitt/reference-contexts-003/manifest.json": "6f1c6fee10648e4ae0346732f050aa824eba737e26d0ecedb8a3025eb2043e93",
+    "catalog/distilled/cooperhewitt/reference-contexts-004/manifest.json": "d9b4afb8b20f1c78fb46fbf2cfb610dcbfa6f9439a37578ee06c865e0c86d40e",
+    "catalog/distilled/cooperhewitt/reference-contexts-005/manifest.json": "ad2a43d0c524ba9183a1e4136c259840fa7dd86d9695b6989c1859a6ad926e84",
+    "catalog/distilled/cooperhewitt/reference-contexts-006/manifest.json": "25bc93b1dcb7a81ce739352af950171df29cba7dea855e653a95787fcfa0d1a1"
+  },
+  "new_metadata_manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+  "selected_new_object_ids": [
+    "18673315",
+    "18758301",
+    "18673307"
+  ],
+  "maximum_new_object_contexts": 3,
+  "maximum_new_role_contexts": 9,
+  "maximum_new_payload_bytes": 524288,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "preflight_not_yet_materialized": {
+    "existing_object_contexts_frozen": 45,
+    "existing_role_contexts_frozen": 141,
+    "new_object_contexts": 3,
+    "new_role_contexts": 9,
+    "new_object_knowledge_occurrence_refs": 5,
+    "new_object_field_hold_refs": 2,
+    "new_source_metadata_endpoint_delta_occurrences": 3,
+    "new_prior_context_endpoint_overlay_candidates": 3,
+    "existing_prior_context_endpoint_overlays": 1,
+    "existing_prior_literal_accession_deltas": 0,
+    "new_people_overlay_profile_knowledge_or_hold_refs": 0,
+    "source_people_namespace_does_not_imply_human_person_or_vote": true
+  },
+  "exact_original_endpoint_overlay_candidate_evidence_not_materialized": [
+    {
+      "old_role_context_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/reference-contexts-001/role-contexts.jsonl",
+        "record_id": "cooperhewitt-role-context-f6636a410a8a83c61b38ff7f",
+        "record_sha256": "1165bd766568b49a052660017d914b3d16dbdb5da4dc153eb287cc7fc6f6441e"
+      },
+      "endpoint_kind": "people",
+      "old_effective_entity_ref_original": null,
+      "source_metadata_endpoint_delta_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-009/participant-endpoint-deltas.jsonl",
+        "record_id": "cooperhewitt-endpoint-resolution-33194736c6b29d7cb4242949",
+        "record_sha256": "4cf39c91b7076cafb3f2a8cf8c8d2d5690ea181cee8bfe53a54686dd3ba05c27"
+      },
+      "new_exact_entity_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-009/entity-metadata.jsonl",
+        "record_id": "cooperhewitt-source-entity-7831f1b08154713d42b0265e",
+        "record_sha256": "28f842d61c77b07a3ff1334d599317588b4109fc6b3c444b2b687c585fec1129"
+      },
+      "old_original_record_or_null_rewritten": false
+    },
+    {
+      "old_role_context_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/reference-contexts-001/role-contexts.jsonl",
+        "record_id": "cooperhewitt-role-context-b412c27a1b36bcdc3eff42ec",
+        "record_sha256": "d2a4990a22f198ef3253f620ca7d2fb6469964be6cd64e7568abbdd474fdbd24"
+      },
+      "endpoint_kind": "people",
+      "old_effective_entity_ref_original": null,
+      "source_metadata_endpoint_delta_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-009/participant-endpoint-deltas.jsonl",
+        "record_id": "cooperhewitt-endpoint-resolution-a3bde3d3b9ab8a6dbebb5c82",
+        "record_sha256": "59dda7da2750f5b6ae86fa3e827ad5a55d57fdeb13d590765be2916d62f132ff"
+      },
+      "new_exact_entity_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-009/entity-metadata.jsonl",
+        "record_id": "cooperhewitt-source-entity-7831f1b08154713d42b0265e",
+        "record_sha256": "28f842d61c77b07a3ff1334d599317588b4109fc6b3c444b2b687c585fec1129"
+      },
+      "old_original_record_or_null_rewritten": false
+    },
+    {
+      "old_role_context_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/reference-contexts-001/role-contexts.jsonl",
+        "record_id": "cooperhewitt-role-context-3b5b246b6e4ded680e2e21e4",
+        "record_sha256": "5f7ec1e86fd86146827cbd89c21b6084683b899650a7a9bfc6523e76ba83c448"
+      },
+      "endpoint_kind": "people",
+      "old_effective_entity_ref_original": null,
+      "source_metadata_endpoint_delta_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-009/participant-endpoint-deltas.jsonl",
+        "record_id": "cooperhewitt-endpoint-resolution-4404eb8327a59d8d0209a03c",
+        "record_sha256": "826c710bad808491798d40585c55431166408359ca4f8d242a5279effdbae9a4"
+      },
+      "new_exact_entity_ref": {
+        "source_manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+        "path": "catalog/distilled/cooperhewitt/poster-metadata-009/entity-metadata.jsonl",
+        "record_id": "cooperhewitt-source-entity-4fbd6bbdf5477277c16c12e9",
+        "record_sha256": "6de31ac3509ee876b9dff427881a2c529e7b13a43d058f0c8f4d7e271e69d222"
+      },
+      "old_original_record_or_null_rewritten": false
+    }
+  ],
+  "prior_effective_endpoint_state_sha256": "4b33523d523ab7d0f30ce66fc93a234c1f00b5f16497e1cb4503bf1f7197e352",
+  "preserve_all_frozen_producer_and_output_fingerprints": true,
+  "raw_material_counters_advanced": false,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "new_unique_original_knowledge_samples": 0,
+  "next_steps": "After metadata009 normal expected-head PR merge and connected main readback, follow latest handoff/latest iteration and this exact source qualification. Implement separately versioned people-endpoint/profile-binding cumulative reducer, offline producer and full independent auditor; preserve every accepted script/output fingerprint. Freeze all nine metadata ancestors and six disjoint prior context views. Consume old Vendor role overlay once and emit only the three exact source-ID/metadata-delta-backed Client/Printer people-namespace overlays listed here; original nulls/row bytes/source labels remain unchanged. Preserve null biographies, whole-field holds and every original text binding. Keep profile knowledge/holds scoped to their actual source entity, never infer from names or organisation namespace. Full independently reconstructed source/field/role/profile/index/RR/overlay/effective-state audit, meaningful type/ID/profile/null/hold/mutation/idempotency and previous-grammar rejection tests, SHA-only repeat, normal PR/main, then immediately next useful licensed bounded source/annotation work. No duplicate original prose, native photo/font permissions, independent designs, votes, raw queue/DB/Release or model weights; continuous task remains open.",
+  "adapter_qualification": {
+    "existing_role_only_reducer_verified_all_six_prior_views": true,
+    "existing_role_only_reducer_rejects_new_people_delta_scope": true,
+    "separate_versioned_people_endpoint_producer_reducer_and_independent_auditor_required": true,
+    "profile_scope": "Three new organisation profiles have original null biographies. All new context overlays must reference original profile rows and preserve source-null/empty/held/knowledge distinctions. No invented biography, role renaming, independent authorship or actual human votes.",
+    "meaningful_extension_tests_required_before_context_materialization_acceptance": true,
+    "new_contexts_or_people_overlays_already_materialized": 0
+  }
+}
