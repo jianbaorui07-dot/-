@@ -1,0 +1,133 @@
+{
+  "state": "remaining_original_null_links_have_exact_new_accepted_original_term_targets_preflight_only",
+  "checked_at": "2026-11-01T11:01:10.528488+00:00",
+  "repo": "google/fonts",
+  "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "data_license": "CC-BY-SA-4.0",
+  "canonical_scope_key": "google/fonts@e7db6ca603fd4862010383ff17ffd6cc4ffac1c0:glossary-term-relations-001-after-target-009-to-glossary-original-015",
+  "existing_original_content_qualification": "intake/discovery/20261031-google-fonts-knowledge-qualification.json",
+  "existing_original_content_qualification_sha256": "66ccc9c477593f24ebcf2286f0c71a19051adeeaa2748028143e45dae46ccf2c",
+  "explicit_grant_source": "cc-by-sa/README.md",
+  "explicit_grant_sha256": "707e0a5f6d143cba91a8ade1d7827c132ccdada014b5f286fc7e8c4979ac057f",
+  "license_legal_text_source": "cc-by-sa/LICENSE.txt",
+  "license_legal_text_sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+  "frozen_base_native_link_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+  "frozen_base_native_link_manifest_sha256": "37a5c07ee05101f7f8abd7efcfc7af4f5a0aff24cad78e2ac3b69e743f93eb1d",
+  "frozen_prior_native_target_resolution_manifests": {
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-001/manifest.json": "3e6fda7cf3108c98865e91de9ae598597b65f9ec0696c3bcfd4699fdde39d520",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-002/manifest.json": "c0050389eb773e71f6294b395523fed1c9b35d27c68b8ea0c476fc4f89041c7c",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-003/manifest.json": "ad277a7c644a54b418b17c7c6c36c391abb60e3f774c5e140f794d54d6d4a80c",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-004/manifest.json": "79daece4072670997ea7ff5a60a6afff5ac323129ebb0bfce64c49731e36c15d",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-005/manifest.json": "f9fd9dc8e61ca6802ba752552c7f94c31cc2d0131b79d3be2d6fd7bb055d4faf",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-006/manifest.json": "21d475cd269a3a223850bb2f87bdf6503b4a7bca1523379cc5caaf175ce8afb4",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-007/manifest.json": "6d90bc9f58c0fc833b51d98aab5c13852154726e656d61277c96f5eff6ccdb92",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-008/manifest.json": "2603e2c8042fc50d73c9c8c961feb6e9f2c1716cd2bd775cdfad31909f7b7bfe",
+    "catalog/distilled/google-fonts-knowledge/glossary-native-target-resolutions-009/manifest.json": "9be29d849c0365544a1be51c6bd873e358116a003fbc4dc777db069a1f390b45"
+  },
+  "prepared_new_target_original_glossary_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-015/manifest.json",
+  "prepared_new_target_original_glossary_manifest_sha256": "75acba6986577120cdd90dc5f4cdb725cf24e5d128d98600d397eef17f764ce8",
+  "parent_PR_main_verification_required_before_execution": true,
+  "prepared_target_term_ids_in_source_order": [
+    "em",
+    "unit",
+    "unicode",
+    "dashes"
+  ],
+  "source_exact_native_ID_target_proofs_preflight": [
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-2debf639a3fa87e4d992c5b5",
+        "record_sha256": "2ddd9a3add4b263e4ca48c59136d517b001cb1bbb0970a44d8880e0f5d68f05c"
+      },
+      "source_native_term_id_original": "line_height_leading",
+      "source_link_native_term_id_original": "unit",
+      "source_link_label_original": "units",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-015/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-015/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-e241909cd6a65bc98b7c29d0",
+        "record_sha256": "dae5a2ebf1bbc6a645fff2f523b950335cd80da2b1dace3f89012968c841c1a1"
+      }
+    },
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-8539e77c6ba767737f2a1ed7",
+        "record_sha256": "37499dff2855e812ff26ecac76b46081c9e746b54a724c723c5aa5e42a5b0be0"
+      },
+      "source_native_term_id_original": "spaces",
+      "source_link_native_term_id_original": "unicode",
+      "source_link_label_original": "unicode",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-015/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-015/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-31fc87bcc6ff39248a143b8a",
+        "record_sha256": "33d863a408f38a50058e190768dd66398da3d19c21b613ff34f19176b9f4a9f4"
+      }
+    },
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-8e68dbfddba8cad4e1e1d29e",
+        "record_sha256": "a317f42ed5a98a6be380d1e41132256bc978cd19dc24410b3dda5fb7150b76f7"
+      },
+      "source_native_term_id_original": "spaces",
+      "source_link_native_term_id_original": "dashes",
+      "source_link_label_original": "en dash or em dash",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-015/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-015/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-517427ddc0568a15c72ca791",
+        "record_sha256": "67811fb3be7059d9e927170e69a9ec11d37ff57478b6447ed3417cb1f6db8ca9"
+      }
+    },
+    {
+      "original_unresolved_source_link_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-term-relations-001/source-native-link-occurrences.jsonl",
+        "record_id": "gf-glossary-native-link-occurrence-f56ac51c4fd7a97a92677c24",
+        "record_sha256": "2e41d5fdcb7055fea7db616cada73235a59624b76c0a3b5a06731d59964f1e71"
+      },
+      "source_native_term_id_original": "spaces",
+      "source_link_native_term_id_original": "em",
+      "source_link_label_original": "em",
+      "prepared_new_target_term_ref": {
+        "source_manifest": "catalog/distilled/google-fonts-knowledge/glossary-original-015/manifest.json",
+        "path": "catalog/distilled/google-fonts-knowledge/glossary-original-015/source-glossary-terms.jsonl",
+        "record_id": "gf-glossary-original-term-822f95afa5feaa30e9d636b3",
+        "record_sha256": "ec66ee870db557b5d10091fd26eadde8acabc8e0bc46733a8475cf147dfa2327"
+      }
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "frozen_base_source_link_occurrences": 127,
+    "frozen_base_exact_existing_target_link_occurrences": 55,
+    "frozen_base_null_target_link_occurrences": 72,
+    "frozen_prior_target_resolution_manifests": 9,
+    "frozen_prior_target_resolution_edges": 68,
+    "cumulative_resolution_overlay_edges_only_in_frozen_base_scope": 72,
+    "new_accepted_target_term_records_referenced": 4,
+    "new_exact_native_ID_target_resolution_edges": 4,
+    "new_directed_source_target_pair_index_deltas": 4,
+    "cumulative_resolved_links_only_in_frozen_base_scope": 127,
+    "remaining_unresolved_links_only_in_frozen_base_scope": 0,
+    "remaining_unresolved_literal_IDs_only_in_frozen_base_scope": 0,
+    "new_original_source_link_occurrences": 0,
+    "new_original_paragraph_samples_occurrences_or_term_definitions": 0,
+    "new_source_candidates_native_assets_or_real_preference_votes": 0
+  },
+  "new_raw_or_native_files_downloaded": 0,
+  "new_materialized_resolution_edges_in_this_qualification": 0,
+  "new_independent_source_candidates_or_datasets": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "scope_notes": [
+    "After the target original-knowledge batch normal task PR/main verification, append only 4 exact native-ID target references/4 directed pair deltas, excluding all 68 previously resolved original source IDs. All127 original links/72 historical nulls/37 initial unresolved-ID indexes and every prior overlay remain immutable; no new body/conditional-context source links, paragraphs or definitions are introduced.",
+    "Only original literal URL-native IDs may select the newly accepted same-revision CC-BY-SA canonical term metadata records. Preserve original labels, source and target record SHA/spans/provenance; do not URL-decode, casefold, redirect metadata alt IDs, repair font/quote wording or merge semantic concepts. Target source occurrence distribution: {\"dashes\": 1, \"em\": 1, \"unicode\": 1, \"unit\": 1}.",
+    "Only the fixed original127-link scope would derive 72 cumulative overlay edges/127 resolved links/0 unresolved links/0 literal IDs after the future batch. This qualification materializes zero new edges/native assets/votes/models or source discoveries and does not rewrite any old null/index/counter."
+  ]
+}
