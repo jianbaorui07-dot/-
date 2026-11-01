@@ -1,0 +1,77 @@
+{
+  "state": "same_revision_original_metadata_notices_and_literal_caption_targets_independently_verified_for_ordered_same_review_batch",
+  "source_only_manifest": "catalog/distilled/font-knowledge/source-only-batch-091/manifest.json",
+  "source_only_manifest_sha256": "5c073b02ea046161fcec2f58d5728197b47db3549d1d46f2e123d007162c2a28",
+  "independent_validation": "catalog/distillation-audits/source-font-metadata-091-validation-20261101.json",
+  "independent_validation_sha256": "657b254370add8ec2f14eb71eeb025c4ca20ad9c143a4c6020c43575eca8cdc8",
+  "review_state_before_current_PR": "new_source_only_metadata_independently_validated_for_same_current_PR",
+  "source_repo": "google/fonts",
+  "source_revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+  "source_receipts": [
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/aronesans/METADATA.pb",
+      "git_blob_sha": "b307ede8e802379de4ef5718dbafc841d429d811",
+      "bytes": 1051,
+      "sha256": "be822ab5015f6d10f86aba0dd711f2c00361318d38b0728cedbf50176df39680"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/aronesans/OFL.txt",
+      "git_blob_sha": "7dc1110f549f31baa0cd9a9de86b0309474f1afd",
+      "bytes": 4393,
+      "sha256": "c1bec22a6baf0cc6365b3f049694559f171a92ffa6eef2ddb26b0950ff6a4693"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/workbench/METADATA.pb",
+      "git_blob_sha": "49c8ffa8e2919d1639d9f6146d8764aaef834ff7",
+      "bytes": 1228,
+      "sha256": "399a5cad8860aaaf7a72b4aa6fef39b57d23e1a292cacd852fe6aa2dc20622f2"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/workbench/OFL.txt",
+      "git_blob_sha": "823765ee325f5752d6bad9b5289186c0be1f8364",
+      "bytes": 4401,
+      "sha256": "c46bda9181c8f01cf430e8b4d769a2fa8b19369f9f01b947c0d400939147e700"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/shantellsans/METADATA.pb",
+      "git_blob_sha": "0aa803b6004090d4d910ac11d64bc066c2ee5231",
+      "bytes": 1865,
+      "sha256": "410d5514420e5c77f8ef0ad4d94d72673f98785ec4a4932aa59f724609475b2b"
+    },
+    {
+      "repo": "google/fonts",
+      "revision": "e7db6ca603fd4862010383ff17ffd6cc4ffac1c0",
+      "path": "ofl/shantellsans/OFL.txt",
+      "git_blob_sha": "5a9d52518e5deb7df3a087470ab17e6d961d0c35",
+      "bytes": 4397,
+      "sha256": "ebfce7d104d597c385b71e9fbf8f0e2034e73320f857086105dc265b82c05caa"
+    }
+  ],
+  "source_content_grains": {
+    "source_paths": 6,
+    "source_text_bytes": 17335,
+    "source_only_profiles": 3,
+    "declared_variants": 4,
+    "literal_metadata_field_occurrences": 118,
+    "original_message_blocks": 25,
+    "new_design_source_links": 0
+  },
+  "scope": "Complete exact metadata scalars/messages and same-directory OFL notices, no native fonts/defaults/metrics/coverage/individual author counts inferred. Preserve source copyright, designer composite fields and differing educational-versus-family axis ranges without repair. Current-review predecessor is independently validated, not prior-main acceptance.",
+  "producer_reused_without_fingerprint_changes": true,
+  "source_only_repeat_state": "unchanged",
+  "resume_new_download_bytes": 0,
+  "native_fonts_downloaded": 0,
+  "formal_font_profiles_promoted": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed"
+}
