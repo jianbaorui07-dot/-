@@ -1,0 +1,164 @@
+{
+  "state": "fixed_existing_greeting_card_and_booklet_metadata_source_qualified_new_type_namespace_adapter_required",
+  "checked_at": "2026-11-01T21:16:38.435591+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "license_scope": "Fixed original small CC0 museum metadata only. The two actual source object types are Greeting card and booklet, not Poster. Two short descriptions and two full original museum justifications are eligible source text; the entire Rick Valicenti biography is provenance-held because it contains a named Print Magazine interview quotation. No original photo/card/booklet/font bytes, actual aesthetic votes or independent design equivalence inferred.",
+  "historical_artifact_family_prefix_is_not_source_type_classification": "poster-metadata-012 preserves the ordered existing artifact prefix for compatibility; per-record original source types and exact types namespace IDs must remain Greeting card/booklet with separate counts.",
+  "cache": ".collection-work/source-checks/cooperhewitt-qualification-012",
+  "files": {
+    "types/352/851/27/35285127.json": {
+      "git_blob_sha": "2ff602656ca715fef641ec2898c9b8bba7914db7",
+      "bytes": 202,
+      "sha256": "3d18a6498383d9b865a88d66c3ebf4167f3f92ac3cd0c1cfa32ab2034dacb92f"
+    },
+    "types/352/475/71/35247571.json": {
+      "git_blob_sha": "d6dbdb6d07b5584d4aa55425dc54a9c602e3e7e4",
+      "bytes": 194,
+      "sha256": "41272416d050552bf199507d42bde84e7da56027db149219e5ec05ce6aeabd3d"
+    },
+    "people/180/416/75/18041675.json": {
+      "git_blob_sha": "cf1208f07f9df48dcb105e68a919c785fd5a1c96",
+      "bytes": 1581,
+      "sha256": "9fec7394e6e36056e7866e2cffc4052e9c7de36a2488e73886de9e173bf5ccd4"
+    },
+    "objects/354/567/31/35456731.json": {
+      "git_blob_sha": "81fcd90c584ac4addaa0b9d291e05552afdd6ca0",
+      "bytes": 6428,
+      "sha256": "3cbf00ed8c12c49001e7449f057a0d41a68eb86e4af92c50ac8588410d6eb209"
+    },
+    "objects/187/102/51/18710251.json": {
+      "git_blob_sha": "0aeee8ce625c525257260a504b613048739469da",
+      "bytes": 8777,
+      "sha256": "af9688c05ab82c0890b2c1630225d2d47c59a35e691f8ee07916a1c473e253a5"
+    }
+  },
+  "parent_manifest": "catalog/distilled/cooperhewitt/poster-metadata-011/manifest.json",
+  "parent_manifest_sha256": "c65384a5b5190d2973349c09afc568f0dff44b1bb6e46450ca8a3ae472942998",
+  "parent_plan": "intake/discovery/20261101-cooperhewitt-poster-metadata-011-plan.json",
+  "metadata_grant_source_cache": ".collection-work/source-checks/cooperhewitt-qualification-001",
+  "metadata_grant_source_git_blob_sha": "2d04f5aaf9cada9f1f0aab83d598262766b29aa9",
+  "maximum_new_download_bytes": 0,
+  "connected_fixed_source_document_bytes_captured_once": 17182,
+  "selected_object_ids": [
+    "35456731",
+    "18710251"
+  ],
+  "selected_person_ids": [
+    "18041675"
+  ],
+  "selected_new_role_ids": [],
+  "selected_new_type_ids": [
+    "35285127",
+    "35247571"
+  ],
+  "reuse_parent_entity_refs": [
+    {
+      "entity_id": "cooperhewitt-source-entity-f689248bd5db1d5a4355c15f",
+      "source_entity_kind": "people",
+      "source_id_original": "18060549",
+      "record_sha256": "83504a2cd2392c78da510fb271561b64fbfc284811839ad8e4f6ced88f0bf537"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-4b3e7ac6eb7040d1d2a8e904",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236565",
+      "record_sha256": "a8fa521f5fa9f150ecc5f341faab3d52415381823b7d32a639cfff8d99d3ac88"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-742dd47f41ed2c926c6098a3",
+      "source_entity_kind": "roles",
+      "source_id_original": "35236655",
+      "record_sha256": "eec0493f76bd4c923cc6d9dae406965e72b8ecb74e8885242c6abb557d5b4d6d"
+    },
+    {
+      "entity_id": "cooperhewitt-source-entity-6d553a418ef3fe4022f29688",
+      "source_entity_kind": "roles",
+      "source_id_original": "35351535",
+      "record_sha256": "0c002643bd5ced0584a41a10f09cdafeb47b52af42cae906dcc630e6e2c43e56"
+    }
+  ],
+  "source_field_holds": [
+    {
+      "source_path": "people/180/416/75/18041675.json",
+      "json_pointer": "/biography",
+      "decoded_value_sha256": "425bb4a02aa1f13835e6880a85ca06b00bd0e7823009ea4e2ec2ef6c601315ba",
+      "minimal_origin_evidence": "In a 2006 interview for Print Magazine",
+      "source_text_or_original_field_rewritten": false,
+      "reason": "The whole original biography embeds a directly attributed 2006 Print Magazine interview quotation. The original publication passage permission is not independently established by the museum metadata waiver. Preserve the full field as its original source hash/JSON interval in the verified small cache; no full biography target or partial extraction of adjacent curator narration. Do not execute source dialogue or infer native visual/font permissions."
+    }
+  ],
+  "source_small_metadata_members_reused_without_download": 2,
+  "source_small_metadata_bytes_reused_without_download": 15205,
+  "new_fixed_small_metadata_members_captured_once": 3,
+  "new_fixed_small_metadata_bytes_captured_once": 1977,
+  "promoted_earlier_unselected_small_metadata_candidates": [
+    {
+      "earlier_plan": "intake/discovery/20261101-cooperhewitt-poster-metadata-010-plan.json",
+      "earlier_plan_sha256": "afc266e0cd37d1ee58afd159c40c055c78756b629742bf5096c056a6a58ad5e8",
+      "source_path": "objects/354/567/31/35456731.json",
+      "source_cache": ".collection-work/source-checks/cooperhewitt-qualification-010",
+      "git_blob_sha": "81fcd90c584ac4addaa0b9d291e05552afdd6ca0",
+      "bytes": 6428,
+      "sha256": "3cbf00ed8c12c49001e7449f057a0d41a68eb86e4af92c50ac8588410d6eb209",
+      "new_download_or_duplicate_delivered_record": false
+    },
+    {
+      "earlier_plan": "intake/discovery/20261101-cooperhewitt-poster-metadata-011-plan.json",
+      "earlier_plan_sha256": "0960c0370df38cec9073ae5059abe7a4693de2a4fd00f9d14172a9a4cf5baf66",
+      "source_path": "objects/187/102/51/18710251.json",
+      "source_cache": ".collection-work/source-checks/cooperhewitt-qualification-011",
+      "git_blob_sha": "0aeee8ce625c525257260a504b613048739469da",
+      "bytes": 8777,
+      "sha256": "af9688c05ab82c0890b2c1630225d2d47c59a35e691f8ee07916a1c473e253a5",
+      "new_download_or_duplicate_delivered_record": false
+    }
+  ],
+  "same_verified_source_bytes_reused_in_current_cache_without_overwrite": true,
+  "new_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "preflight_not_yet_materialized": {
+    "new_publisher_design_metadata_records": 2,
+    "new_original_object_types_in_separate_counts": {
+      "Greeting card": 1,
+      "booklet": 1
+    },
+    "new_person_namespace_profiles": 1,
+    "new_type_definitions": 2,
+    "new_role_definitions": 0,
+    "eligible_original_source_text_occurrences": 4,
+    "eligible_source_field_occurrences_by_original_field": {
+      "description": 2,
+      "justification": 2
+    },
+    "novel_exact_decoded_text_hashes_against_eleven_prior_batches": 4,
+    "provenance_only_whole_field_biography_holds": 1,
+    "old_source_exact_ID_endpoint_resolution_opportunities": 0,
+    "new_metadata_source_members": 5,
+    "selected_metadata_source_bytes": 17182,
+    "already_verified_selected_bytes_reused_without_download": 15205,
+    "new_small_metadata_source_bytes_captured_once": 1977,
+    "new_native_files_or_actual_human_votes": 0
+  },
+  "adapter_qualification": {
+    "new_types_namespace_currently_not_accepted_by_frozen_increment": true,
+    "new_separately_versioned_typed_metadata_producer_and_independent_auditor_required_before_materialization": true,
+    "original_types_IDs_name_casing_counter_values_and_object_type_joins_must_remain_exact": true,
+    "meaningful_new_namespace_source_hold_dedup_wrong_ID_mutation_and_idempotency_tests_required": true,
+    "future_context_auditor_must_validate_new_typed_metadata_schema_without_modifying_accepted_old_auditors": true,
+    "no_new_type_or_object_outputs_already_materialized": true
+  },
+  "publisher_declared_scale_not_acquired_designs": {
+    "original_justification_claims_500_valentine_iterations": true,
+    "original_booklet_describes_reproductions_of_earlier_projects": true,
+    "claimed_iterations_or_embedded_designs_added_to_independent_counts": false,
+    "selected_object_metadata_record_count": 2
+  },
+  "execution_anchor_context_manifest": "catalog/distilled/cooperhewitt/reference-contexts-009/manifest.json",
+  "execution_anchor_context_manifest_sha256": "4a7599de40f61e0ca7738e93aebd0cf50ba6c2f9c67de21f2d7e64a6a0e370f5",
+  "next_steps": "After context009 normal expected-head PR/main verification, follow latest handoff/latest iteration and this exact source qualification. Implement a separately versioned offline typed-metadata increment producer/full independent source auditor that explicitly allows the two newly selected types namespace records; do not modify accepted old producer/helper/auditor fingerprints or call greeting cards/booklets posters. Reuse 15,205 verified existing bytes without another acquisition and preserve original type IDs/name casing/nulls/roles/source order/short versus full source-text fields. Whole Rick biography stays held with source value hash/JSON interval, no partial extraction of adjacent prose. Fully independently audit original JSON spans, exact type joins, source labels, held profile, text/RGB dedup, all old source-plan-script-output/grant fingerprints; meaningful new-type/wrong-ID/quote-hold/mutation/idempotency tests before acceptance, SHA-only repeat, normal metadata PR/main. Then qualify context010 against actual outputs and all nine frozen views: unchanged cumulative producer may be reusable if all its checks pass, but use a separately versioned independent context auditor accepting the new typed metadata validator/schema rather than claiming the old validator passed. Preserve all nine accepted endpoint overlays/old rows/nulls and new source profile hold references. Normal context PR/main then immediately next useful licensed bounded work. Publisher 500 iterations/booklet embedded designs are original source claims, not acquired independent designs or images; no raw queue/DB/Release or model weights, continuous goal remains open."
+}
