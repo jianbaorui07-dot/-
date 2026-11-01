@@ -1,0 +1,57 @@
+{
+  "state": "complete_cumulative_museum_context_increment_qualified_preserving_all_existing_endpoint_overlay_state",
+  "checked_at": "2026-11-01T20:30:09.219453+00:00",
+  "repo": "cooperhewitt/collection",
+  "revision": "4272b8fa73697845507ff40cafeb19310218c896",
+  "data_license": "CC0-1.0",
+  "maximum_new_download_bytes": 0,
+  "metadata_parent_manifests": {
+    "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+    "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+    "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+    "catalog/distilled/cooperhewitt/poster-metadata-004/manifest.json": "9efb330414556e7e3f7f4f16854fa40459981e170b7b5796410fd7b30b642bea",
+    "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c",
+    "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json": "266aeda66bd769a8a9e10017acbb918e0be975241f5e0c7317d063f777bb6234",
+    "catalog/distilled/cooperhewitt/poster-metadata-007/manifest.json": "1b21f5249950c31e4df1383fbfe540ddcdddf630246cb11418b81e281d1f531f",
+    "catalog/distilled/cooperhewitt/poster-metadata-008/manifest.json": "8046b7ad2c5c3d0d5ea43f6658ea81fd599a8b7dbbcaa7485e0730654e4d5805"
+  },
+  "reference_parent_manifests": {
+    "catalog/distilled/cooperhewitt/reference-contexts-001/manifest.json": "8731f84592fc6a85687f8cb8a4910da4529763df48e89991fcb9440d31e32a49",
+    "catalog/distilled/cooperhewitt/reference-contexts-002/manifest.json": "2637e3eb75bfa92156d0cf1995a691a48194774abaeb0eea3908b7d3ae034e3f",
+    "catalog/distilled/cooperhewitt/reference-contexts-003/manifest.json": "6f1c6fee10648e4ae0346732f050aa824eba737e26d0ecedb8a3025eb2043e93",
+    "catalog/distilled/cooperhewitt/reference-contexts-004/manifest.json": "d9b4afb8b20f1c78fb46fbf2cfb610dcbfa6f9439a37578ee06c865e0c86d40e",
+    "catalog/distilled/cooperhewitt/reference-contexts-005/manifest.json": "ad2a43d0c524ba9183a1e4136c259840fa7dd86d9695b6989c1859a6ad926e84"
+  },
+  "new_metadata_manifest": "catalog/distilled/cooperhewitt/poster-metadata-008/manifest.json",
+  "selected_new_object_ids": [
+    "18673305",
+    "18673311",
+    "18673309"
+  ],
+  "maximum_new_object_contexts": 3,
+  "maximum_new_role_contexts": 8,
+  "maximum_new_payload_bytes": 524288,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "preflight_not_yet_materialized": {
+    "existing_object_contexts_frozen": 42,
+    "existing_role_contexts_frozen": 133,
+    "new_object_contexts": 3,
+    "new_role_contexts": 8,
+    "new_object_knowledge_occurrence_refs": 5,
+    "new_object_field_hold_refs": 1,
+    "new_source_metadata_endpoint_delta_occurrences": 0,
+    "new_prior_context_endpoint_overlay_candidates": 0,
+    "existing_prior_context_endpoint_overlays": 1,
+    "existing_prior_literal_accession_deltas": 0
+  },
+  "exact_original_endpoint_overlay_candidate_evidence_not_materialized": [],
+  "prior_effective_endpoint_state_sha256": "50e70dced7f89eb574fe2a573e4d14bf5f8cde9b4456cfcbc4dc3562396165f5",
+  "preserve_all_frozen_producer_and_output_fingerprints": true,
+  "raw_material_counters_advanced": false,
+  "new_original_images_archived": 0,
+  "new_independent_designs": 0,
+  "new_human_preference_votes": 0,
+  "new_unique_original_knowledge_samples": 0,
+  "next_steps": "After the current metadata normal expected-head PR merge and connected main readback, re-read latest handoff/latest iteration and this exact plan. Reuse qualified scripts/build_cooperhewitt_reference_endpoint_increment.py and complete independent scripts/validate_cooperhewitt_reference_endpoint_increment.py offline. Verify the entire ordered metadata/view prefix and every actual cached source/grant/script/output SHA, including every previous nonempty Vendor role endpoint overlay. Retain original old rows/nulls and consume effective overlays exactly once; do not emit an already represented endpoint resolution. Add only the source-qualified selected new object/participant contexts and original text/hold/index references. Original field categories, source labels and occurrence order stay separate; no copied text/new independent knowledge/designs/votes/native image or font permission. Preserve the whole-program-description hold without partial extraction or instruction execution. Full independent reconstruction of all source/context/knowledge/hold/role/index/endpoint/RR/literal-availability/effective-state facts, SHA-only unchanged repeat and appropriate tests only for actual code changes. Qualified unreviewed person or nonempty accession-overlay grammar boundaries still fail closed. Normal task PR/main and immediately next useful licensed bounded source or annotation work, no raw queue/DB/Release/student weights or overall task completion."
+}
