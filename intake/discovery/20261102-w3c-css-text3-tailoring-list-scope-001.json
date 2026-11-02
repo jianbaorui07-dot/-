@@ -1,0 +1,118 @@
+{
+  "state": "complete_multilingual_typographic_tailoring_unordered_list_all_Thai_paragraphs_and_related_scope_qualified",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-grapheme-context-scope-001.json",
+    "sha256": "7bc8893295499d68dd994acccf84cd476e8efa23bb8608224650409c14589ab6"
+  },
+  "resolved_original_held_case": {
+    "source_start_line": 451,
+    "source_end_line": 490,
+    "reason": "Complete tailoring example uses an unordered HTML list with multi-paragraph Thai examples; keep together held until a structured-list qualification preserves all original members and glyph sequences."
+  },
+  "selected_complete_original_passage": {
+    "unicode_start": 17275,
+    "unicode_end": 18924,
+    "utf8_byte_start": 17301,
+    "utf8_byte_end": 18976,
+    "source_start_line": 451,
+    "source_end_line": 490,
+    "source_raw_passage_sha256": "b2779f35acb7ff6321c79acdaa96d5f4fa582747ead415c56b7b7b28751988b6",
+    "source_blank_line_blocks": 6,
+    "section_id_original": "characters",
+    "section_heading_original": "<h3 id=\"characters\">\nCharacters and Letters</h3>",
+    "section_heading_unicode_start": 13302,
+    "section_heading_unicode_end": 13350,
+    "section_informative_marker_original": null,
+    "source_container_opening_tag_original": "<div class=\"example\">",
+    "source_list_tag_original": "ul",
+    "source_list_is_numbered": false,
+    "explicit_li_end_tags_originally_omitted": true,
+    "original_list_member_count": 3,
+    "original_member_content_selectors": [
+      {
+        "ordinal_in_original_source": 1,
+        "source_unicode_start": 17437,
+        "source_unicode_end": 17681,
+        "source_utf8_byte_start": 17463,
+        "source_utf8_byte_end": 17707,
+        "source_content_fragment_sha256": "66e901f29bbf6d1c88d16da0a9c89a56d4196c6c5c71ba4c89643ad57b40c3c7",
+        "source_blank_line_fragment_count": 1
+      },
+      {
+        "ordinal_in_original_source": 2,
+        "source_unicode_start": 17685,
+        "source_unicode_end": 18601,
+        "source_utf8_byte_start": 17711,
+        "source_utf8_byte_end": 18653,
+        "source_content_fragment_sha256": "8c6cee342c517814d25252649073ec4f671a12f9a7ea4eee3375a52ae844f6c1",
+        "source_blank_line_fragment_count": 3
+      },
+      {
+        "ordinal_in_original_source": 3,
+        "source_unicode_start": 18605,
+        "source_unicode_end": 18911,
+        "source_utf8_byte_start": 18657,
+        "source_utf8_byte_end": 18963,
+        "source_content_fragment_sha256": "d1d1f9a60d5ef7432281eaff4105a65aa11e57c9dde98c7cff043d7217ba3bc2",
+        "source_blank_line_fragment_count": 1
+      }
+    ],
+    "source_literal_Thai_sequences": [
+      {
+        "source_literal_sequence": "คำ",
+        "unicode_codepoints_in_literal_order": [
+          "U+0E04",
+          "U+0E33"
+        ],
+        "normalization_or_shaping_performed": false
+      },
+      {
+        "source_literal_sequence": "คํ า",
+        "unicode_codepoints_in_literal_order": [
+          "U+0E04",
+          "U+0E4D",
+          "U+0020",
+          "U+0E32"
+        ],
+        "normalization_or_shaping_performed": false
+      },
+      {
+        "source_literal_sequence": "น้ำ",
+        "unicode_codepoints_in_literal_order": [
+          "U+0E19",
+          "U+0E49",
+          "U+0E33"
+        ],
+        "normalization_or_shaping_performed": false
+      },
+      {
+        "source_literal_sequence": "นํ้ า",
+        "unicode_codepoints_in_literal_order": [
+          "U+0E19",
+          "U+0E4D",
+          "U+0E49",
+          "U+0020",
+          "U+0E32"
+        ],
+        "normalization_or_shaping_performed": false
+      }
+    ]
+  },
+  "related_original_scope_association": {
+    "manifest": "catalog/distilled/w3c-css-text3/grapheme-context-001/manifest.json",
+    "manifest_sha256": "d76e60db81af9d8ed826e1a598958464e91721a0f24ca4fba2694501df9ce4f4",
+    "original_scope_association_sample_id": "w3c-text3-associated-b37db8c2d2c8cdd095bacc45",
+    "both_definition_and_scope_caveat_mandatory": true,
+    "excluded_WPT_metadata_not_training_prose": true
+  },
+  "remaining_held_source_cases_not_materialized": [],
+  "rule": "One complete six-block source example passage, not three independent samples or a numbered procedure. Preserve original div.example/ul/three implicit-li members in literal source order; the second member includes all three Thai/Lao paragraphs and both decomposition/reordering examples. Keep Myanmar/Devanagari multiple-cluster condition, Thai/Lao letter-spacing smaller-unit caveat, Tibetan upright preceding-cluster behavior, original codepoint and space sequences without normalization, shaping or font rendering. Link the already accepted whole grapheme definition/scope association without copying/recounting it, retaining its CSS out-of-scope limitation and excluded WPT provenance. No following definitions, WPT, executable code, fonts or native images selected."
+}
