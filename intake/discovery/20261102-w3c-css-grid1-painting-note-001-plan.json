@@ -1,0 +1,80 @@
+{
+  "state": "fixed_Grid_whole_painting_order_and_actual_descendant_note_qualified_not_materialized",
+  "schema": "w3c-css-grid-painting-note-1",
+  "painting_note_version": 1,
+  "checked_at": "2026-11-02T03:46:55.183020+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-grid-1/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b"
+  },
+  "data_license": "W3C Software and Document License (2023)",
+  "frozen_token_paragraph_plan": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-content-distribution-token-001-plan.json",
+    "sha256": "4cd3bbe0ffe65940c23e0bcefbdbc495ff1e30dbce7f629f7321bd865b2a2280"
+  },
+  "execution_anchor_manifest": {
+    "path": "catalog/distilled/w3c-css-grid1/content-distribution-token-001/manifest.json",
+    "sha256": "062f45271e9d374cb5a5f12189645b90b62378c8d5e5c73a5a70a6b4fa497f71"
+  },
+  "preceding_iteration": "catalog/iteration-20261102-w3c-css-grid1-content-distribution-token-001.json",
+  "source_scope_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-painting-note-scope-001.json",
+    "sha256": "07de4bf5603534ba41716a3764bc01406a519296528f0457f12be7db4620ff86"
+  },
+  "selected_complete_original_passage": {
+    "unicode_start": 48391,
+    "unicode_end": 49176,
+    "utf8_byte_start": 50525,
+    "utf8_byte_end": 51310,
+    "source_start_line": 1227,
+    "source_end_line": 1236,
+    "source_raw_passage_sha256": "c4b9eb0e5714ea2a1dda415eb618409f41f892c67ddb1c329b991506c6d7d8c2",
+    "source_blank_line_block_count": 2,
+    "section_id_original": "z-order",
+    "section_heading_original": "<h3 id='z-order'>\nZ-axis Ordering: the 'z-index' property</h3>",
+    "section_heading_unicode_start": 48327,
+    "section_heading_unicode_end": 48389,
+    "section_informative_marker_original": null,
+    "original_note_opening_tag": "<p class='note'>",
+    "original_note_explicit_closing_tag_omitted": true,
+    "note_original_block": {
+      "source_start_line": 1235,
+      "unicode_start": 49027,
+      "unicode_end": 49176,
+      "source_raw_block_sha256": "fef968cd6cf31822796f530643c411f1b72972ff4f97dd816accf1f1682ee2e3",
+      "in_original_source_HTML_comment": false,
+      "reason": "Keep painting-order paragraph together with its unclosed block-level descendant-stacking caveat; no partial promotion."
+    },
+    "main_original_block": {
+      "source_start_line": 1227,
+      "unicode_start": 48391,
+      "unicode_end": 49025,
+      "source_raw_block_sha256": "660355ed04859e1114c79148f99aafe035d45b7e1a833e07cb95aae6165c12c3",
+      "in_original_source_HTML_comment": false,
+      "reason": "Keep painting-order paragraph together with its unclosed block-level descendant-stacking caveat; no partial promotion."
+    }
+  },
+  "preflight_not_yet_materialized": {
+    "unique_complete_original_source_passages": 1,
+    "source_blank_line_blocks": 2,
+    "actual_note_membership_relations": 1,
+    "source_raw_passage_bytes": 785,
+    "existing_original_knowledge_files_checked": 99,
+    "existing_original_knowledge_records_checked": 2130,
+    "exact_prior_raw_passage_matches": 0,
+    "remaining_held_source_blocks": 10,
+    "new_source_document_bytes_downloaded": 0,
+    "native_images_fonts_or_preference_votes": 0
+  },
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 65536,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_adapter_not_yet_implemented_or_tested": true,
+  "source_instructions_executed": false,
+  "next_steps": "After content-distribution token001 normal relevant PR/full diff/reviews/expected-head merge and main readback, implement a separately versioned bounded offline whole painting-order paragraph plus actual descendant-stacking note adapter, independent auditor and negative tests. Reuse fixed source/grant/full NOTICE and all99 prior original knowledge files2130 records by SHA. Exactly two source blocks form one complete passage: preserve overlap cases, order-modified document order, non-auto z-index/static-position exception and full outside-descendant stacking caveat together. Keep actual p class=note and omitted explicit p closing tag in primary raw text; labelled inert structure may expose a note relationship, not invent source markup or an independent note sample. End before the immediately following div example, figures, PNG and code. Resolve only these two exact holds; other10 unchanged, including inactive commented proposals. No source/HTML/CSS/code/contact execution or native/source/vote/queue/DB/Release/model count changes. Actual source/semantic rejection tests, independent audit and SHA-only repeat, original repo normal PR/main verification, then immediately next useful authorized work. Continuous goal open."
+}
