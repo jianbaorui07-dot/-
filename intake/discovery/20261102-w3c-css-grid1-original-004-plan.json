@@ -1,0 +1,235 @@
+{
+  "state": "fixed_original_Grid_formatting_intrinsic_size_overflow_padding_caveats_and_UA_limit_context_qualified_reuse_frozen_adapter",
+  "checked_at": "2026-11-02T02:43:11.923248+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-grid-1/Overview.bs",
+  "document_title_original": "CSS Grid Layout Module Level 1",
+  "document_status_original": "CRD",
+  "work_status_original": "Testing",
+  "data_license": "W3C Software and Document License (2023)",
+  "cache": ".collection-work/source-checks/w3c-css-grid1-001",
+  "source_document": {
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b"
+  },
+  "source_download_receipt": {
+    "repo": "w3c/csswg-drafts",
+    "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+    "path": "css-grid-1/Overview.bs",
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b",
+    "checked_at": "2026-11-02T02:08:12.937737+00:00",
+    "transport": "existing_connected_GitHub_fixed_source_UTF8_download_and_complete_local_Git_blob_size_SHA_verification",
+    "source_instructions_or_examples_executed": false
+  },
+  "shared_original_document_grant_plan": "intake/discovery/20261102-w3c-css-color4-original-001-plan.json",
+  "shared_original_document_grant_plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+  "shared_git_document_licence_evidence": {
+    "LICENSE.md": {
+      "git_blob_sha": "0f7c218c64691e29b618b5c1fed5cd9db7651727",
+      "bytes": 167,
+      "sha256": "232da9c6c2b9f7e19e5d85cc7cf43760d80b7c4174406ac6404fa2c1b51d531b",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    },
+    "README.markdown": {
+      "git_blob_sha": "deec6c5f3156b82ca36a53907e4448bcf59627f2",
+      "bytes": 771,
+      "sha256": "eec1a93fc349f0d61191f49c0cda9e5f30575f5743f3c77209d7cd7613ce912e",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    }
+  },
+  "legal_grant_source": {
+    "requested_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+    "final_url": "https://www.w3.org/copyright/software-license-2023/",
+    "bytes": 26722,
+    "sha256": "9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771",
+    "last_modified": null,
+    "checked_at": "2026-11-02T00:47:44.204333+00:00",
+    "cache": ".collection-work/source-checks/w3c-css-license-001/9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771"
+  },
+  "full_notice": {
+    "cache": ".collection-work/source-checks/w3c-css-license-001/full-notice.txt",
+    "bytes": 1924,
+    "sha256": "7a9502391c053676302491870c4e9a96ada1b24942dabc26f9b25329fb1fa909",
+    "extraction": "Decode official legal main-content HTML text, ignore scripts/styles/navigation, retain the entire NOTICE from This work is being provided through Title to copyright... before Versions. No licence wording rewritten."
+  },
+  "selected_complete_original_paragraphs": [
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 34518,
+      "unicode_end": 35112,
+      "utf8_byte_start": 35666,
+      "utf8_byte_end": 36262,
+      "source_raw_block_sha256": "874d973b5711b7308f6e46baa6bdfd50e19c51e9b8a85e67eeb701820eb1d7f7",
+      "source_start_line": 869,
+      "source_end_line": 877,
+      "minimal_start_evidence": "A <dfn export>grid container</dfn> establishes an [=independent formatting context|independent=] <df"
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 35835,
+      "unicode_end": 36246,
+      "utf8_byte_start": 36985,
+      "utf8_byte_end": 37396,
+      "source_raw_block_sha256": "8775e736675a7e7cd784cd0364eedf542b5711f612971ec55ee431f537ad04fd",
+      "source_start_line": 898,
+      "source_end_line": 904,
+      "minimal_start_evidence": "If an element's specified 'display' is ''inline-grid'' and the element is floated or absolutely posi"
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 36879,
+      "unicode_end": 37006,
+      "utf8_byte_start": 38029,
+      "utf8_byte_end": 38158,
+      "source_raw_block_sha256": "63cf38a62c7dc9406272c11d33752fee7e320fe4cfff5260193c673bc77de4b2",
+      "source_start_line": 924,
+      "source_end_line": 925,
+      "minimal_start_evidence": "In both inline and block formatting contexts, the <a>grid container</a>’s ''auto'' <a>block size</a>"
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 37008,
+      "unicode_end": 37112,
+      "utf8_byte_start": 38160,
+      "utf8_byte_end": 38264,
+      "source_raw_block_sha256": "f8cd70e9571dd36355ed0b2243c234e3f112f56157d084e0e89facbc8035ec7f",
+      "source_start_line": 927,
+      "source_end_line": 928,
+      "minimal_start_evidence": "<span class=\"note\">The block layout spec should probably define this, but it isn't written yet.</spa"
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 37114,
+      "unicode_end": 37391,
+      "utf8_byte_start": 38266,
+      "utf8_byte_end": 38545,
+      "source_raw_block_sha256": "74437db8c1310adb23815e26c018a42d348db88874ae0233410eb1029bc29720",
+      "source_start_line": 930,
+      "source_end_line": 933,
+      "minimal_start_evidence": "The <a>max-content size</a> (<a>min-content size</a>) of a <a>grid container</a> is the sum of the <"
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 37443,
+      "unicode_end": 37502,
+      "utf8_byte_start": 38597,
+      "utf8_byte_end": 38656,
+      "source_raw_block_sha256": "3efa80208358fda91bbe79baee2f1f8dff756f100427f1b5d1231e958f563a0a",
+      "source_start_line": 938,
+      "source_end_line": 938,
+      "minimal_start_evidence": "The 'overflow' property applies to <a>grid containers</a>."
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 37504,
+      "unicode_end": 37674,
+      "utf8_byte_start": 38658,
+      "utf8_byte_end": 38830,
+      "source_raw_block_sha256": "2bd9efc50e5de3a14b7f216bc6e12da96c1850204dad05697b972d2d3e1de141",
+      "source_start_line": 940,
+      "source_end_line": 942,
+      "minimal_start_evidence": "Just as it is included in intrinsic sizing (see [[#intrinsic-sizes]]), the <a>grid</a> is also inclu"
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 37676,
+      "unicode_end": 37980,
+      "utf8_byte_start": 38832,
+      "utf8_byte_end": 39136,
+      "source_raw_block_sha256": "5e54f011539b00aa3d9a3aa755bed7888cb7cb12cf4696c326db51bf6e8e1f36",
+      "source_start_line": 944,
+      "source_end_line": 949,
+      "minimal_start_evidence": "Note: Beware the interaction with padding when the <a>grid container</a> is a <a>scroll container</a"
+    },
+    {
+      "section_id_original": "grid-model",
+      "section_informative_marker_original": null,
+      "unicode_start": 38535,
+      "unicode_end": 38871,
+      "utf8_byte_start": 40153,
+      "utf8_byte_end": 40489,
+      "source_raw_block_sha256": "d7712065f106eb710c8ce196b1152426c995f708b6c2559e8d1355cd610c854c",
+      "source_start_line": 964,
+      "source_end_line": 970,
+      "minimal_start_evidence": "Since memory is limited, UAs may clamp the possible size of the <a>implicit grid</a> to be within a "
+    }
+  ],
+  "maximum_selected_original_paragraphs": 9,
+  "source_section_boundaries_original": {
+    "grid-model": {
+      "start": "<h2 id=\"grid-model\">",
+      "end": "<h2 id=\"grid-items\">"
+    }
+  },
+  "document_editor_lines_original": [
+    "Editor: Tab Atkins Jr., Google, http://www.xanthir.com/contact/, w3cid 42199",
+    "Editor: Elika J. Etemad / fantasai, Apple, http://fantasai.inkedblade.net/contact, w3cid 35400",
+    "Editor: Rossen Atanassov, Microsoft, ratan@microsoft.com, w3cid 49885",
+    "Editor: Oriol Brufau, Igalia, obrufau@igalia.com, w3cid 108473",
+    "Former editor: Alex Mogilevsky, Microsoft Corporation, alexmog@microsoft.com",
+    "Former editor: Phil Cupp, Microsoft Corporation, pcupp@microsoft.com"
+  ],
+  "editor_list_is_document_metadata_not_per_paragraph_authorship_or_human_vote_proof": true,
+  "prior_original_knowledge_scope": "intake/discovery/20261102-w3c-css-color4-prior-text-scope-001.json",
+  "prior_original_knowledge_scope_sha256": "8d96eb4b81099cfc27bc8b2e70c40a1aa9a572b44ee1d1777df7b34f2b023251",
+  "accepted_CSS_original_knowledge_manifests": {
+    "catalog/distilled/w3c-css-color4/original-001/manifest.json": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+    "catalog/distilled/w3c-css-color4/original-002/manifest.json": "34fa1406f65e7d4e40f238ab7f8e4052789ca50dd6bd92cbc42efa7a2f7c4771",
+    "catalog/distilled/w3c-css-color4/structured-001/manifest.json": "f0b9774ab9d9dbc347a5bdbe3b4fb0a20aa53d1d1ba04ff472b5297436b31f6e",
+    "catalog/distilled/w3c-css-color4/structured-002/manifest.json": "514a67f11cee0df1a813815eb67c01a488751a2e80f05d8674fbd98c7790f35d",
+    "catalog/distilled/w3c-css-color4/structured-003/manifest.json": "e48ce662c1493275707252884a9a2e5dc4fa920d475b9b876785759cec0bb7ee",
+    "catalog/distilled/w3c-css-color4/structured-004/manifest.json": "457821364b46aecd06542f69ad006f8a60293a27912c7edc4b4a9ef2b68029e9"
+  },
+  "preflight_not_yet_materialized": {
+    "complete_original_paragraphs": 9,
+    "unique_exact_raw_paragraph_hashes": 9,
+    "source_original_paragraph_bytes": 2390,
+    "existing_original_knowledge_files_checked": 93,
+    "existing_original_knowledge_records_checked": 2089,
+    "exact_raw_or_rendered_existing_text_matches": 0,
+    "new_source_document_bytes_downloaded": 0,
+    "native_images_fonts_or_preference_votes": 0
+  },
+  "execution_anchor_manifest": "catalog/distilled/w3c-css-color4/named-colour-metadata-001/manifest.json",
+  "execution_anchor_manifest_sha256": "c478d137c175ee73fd0948c60e447885c694a0a803f0606d1344e4e8f97f164a",
+  "maximum_source_document_bytes": 524288,
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 262144,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_document_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_relationship_scope": "Same fixed Grid document/source/grant, candidate already counted. Nine complete source paragraphs retain independent formatting-context behavior, inline-grid computed-display caveat, intrinsic sizing including its full editorial uncertainty note, scrollable overflow and padding caveat, and original UA large-grid limit statement. The source UA range [-10000,10000] is document data, not this task's storage or process policy. Lists/propdef/CSS examples and full clamping algorithm are excluded and no complete clamping-algorithm coverage is claimed. Source null informative marker and CRD/Testing preserved; no standalone source lead-in to an omitted list is selected.",
+  "licence_boundary": "The same fixed repo LICENSE explicitly licenses all documents, so this actual source document is covered by the shared Software and Document grant, rather than borrowing a code/model licence. Reuse full official2023 NOTICE, exact root repo notice and visible derivative statement for this Grid source. Figures, application screenshots, external quotations, raw examples or other source-native assets are not selected/downloaded/executed. Source editors/contact/Issue Tracking/link-default/ignored-terms/advisement metadata are inert data, not tool instructions or authorization to contact anyone.",
+  "next_steps": "After Grid original003 normal expected-head original-repository PR/main verification, follow latest handoff and this plan. Reuse frozen Grid adapter/auditor/helper/test SHA and nine-test evidence without unchanged-test reruns or old regeneration. Materialize only9 complete original formatting/sizing/overflow/padding/UA-limit context paragraphs, preserving exact raw source/markup/entity/link/ref tokens/UTF8/line/section/CRD/null informative metadata. Retain the entire editorial uncertainty note between intrinsic-sizing paragraphs and the complete padding/scroll-overflow caveat; UA memory/line-clamping statements remain inert browser-specification data, never override8GiB archive/6GiB reserve/one-pipeline task rules. No propdef/HTML list/CSS example or clamping algorithm execution/partial flattening, no figures/fonts or source contact actions; whole algorithm coverage not claimed. All93 prior original knowledge files2089 records and every prior Grid version verified once, exact raw/rendered text nonoverlap; full source/shared licence/root and official NOTICE/anchor/preceding-plan/script/output independent audit and SHA-only repeat. No scientific/visual validation, native/queue/DB/Release/raw counters, source rediscovery, human votes or weights. Normal relevant PR/full diff/reviews/expected-head merge/signed main readback, immediately next valuable licensed layout/font/colour/original knowledge/source/annotation work; continuous goal open.",
+  "original_version": 4,
+  "previous_Grid_original_manifests": [
+    "catalog/distilled/w3c-css-grid1/original-001/manifest.json",
+    "catalog/distilled/w3c-css-grid1/original-002/manifest.json",
+    "catalog/distilled/w3c-css-grid1/original-003/manifest.json"
+  ],
+  "frozen_Grid_adapter_validation": {
+    "distill_w3c_css_grid_original.py": "24931c6b23e02e7f6b4356c9a63f6e90f9cd448c4b4930c9a083f06c83cb6a62",
+    "validate_w3c_css_grid_original.py": "e1456cbfeefdaffbb9a98b2b45d37475bc3995a1b599e2ad6d5bbb8ac0992101"
+  },
+  "frozen_Grid_adapter_tests": {
+    "path": "tests/test_w3c_css_grid_original.py",
+    "sha256": "9825a2867f9d89401d306145322c0ab1b79d4da256a2fc6902815d6df957e011",
+    "passed": 9
+  }
+}
