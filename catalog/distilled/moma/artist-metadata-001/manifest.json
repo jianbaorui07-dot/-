@@ -1,0 +1,80 @@
+{
+  "state": "fixed_CC0_artist_metadata_profiles_with_original_field_and_literal_identifier_provenance_prepared",
+  "source_repo": "MuseumofModernArt/collection",
+  "source_revision": "51a140dae6e6d9bc91f6d711f662df60c80b4f8a",
+  "license": "CC0-1.0",
+  "plan": "intake/discovery/20261102-moma-artist-metadata-001-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "e13dc2a8e88cb170b284b56930e97d438fac226de58987b7d9be661720589384",
+    "source_payload_sha256": "bc6a0f649e9c4befca2d4220d0c63d34f78b027ae931953b4b45374248da4f8d",
+    "git_document_sha256": {
+      "README.md": "97060e9a0362aa913c550e2dba25c4981d18a5b5e4e0a32ebd0e970622b7424d",
+      "LICENSE.md": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      ".gitattributes": "0115a9afccc2e46daa6a0576c8698331b3a1b3c77652eed6dc2c1d01b8d10d31",
+      "Artists.json": "7fa0757a8bdd0dbef4066e508b9d61a5cf831e56be5c1cfa53a39e4f36ad6153",
+      "Artists.csv": "4f7e1c1c6f8c6b257da86795520164c98b8b29cd2db787fd91ba2e23981257f5",
+      "Artworks.json": "a75adb1e652c2d1b4f63bc85d7501a099537db1d5ccb4e5c90c4972ae3142b44",
+      "Artworks.csv": "3edb02e2dda16e182087f59bc2e6b5d84687a4993620ed10e0788dc9ea0cf781"
+    },
+    "execution_anchor_manifest_sha256": "85f4d55ea23498fc25894bd64d0306e1cc392dbf8a03e73b003a84756c027b40",
+    "scripts": {
+      "distill_moma_artist_metadata.py": "95b5e1bd9a7e71813feb38928158919f7fa7564855a99b4461256e96913091b6",
+      "literal_design_tables.py": "b4d0fb6ae571c36427a3b280384a276690dc32a4a17674de292a8c84a0aa3bc2"
+    }
+  },
+  "counts": {
+    "new_source_artist_metadata_profiles": 26,
+    "original_field_occurrences": 234,
+    "exact_typed_json_values": 158,
+    "original_null_field_occurrences": 18,
+    "original_zero_EndDate_values": 8,
+    "original_Wiki_QID_assertions": 18,
+    "original_ULAN_assertions": 17,
+    "full_source_artist_rows_verified_not_all_delivered": 15999,
+    "new_aesthetic_essays_or_human_preference_votes": 0
+  },
+  "publisher_claims_original_separate_from_observation": {
+    "collection_works_approximate_text": "almost 200,000",
+    "website_artwork_records": 108907,
+    "website_artist_records": 28657,
+    "research_artwork_dataset_records": 160928,
+    "artist_dataset_records": 15999,
+    "source": "README.md",
+    "claims_are_not_downloaded_native_objects_or_delivered_profiles": true
+  },
+  "source_instructions_executed": false,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "new_independent_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "new_network_bytes": 0,
+  "outputs": [
+    {
+      "path": "artist-profiles.jsonl",
+      "bytes": 43380,
+      "sha256": "fa36e0b76d4cb04212270fb233e1d9866cc3e1aaac4801b8eedea914fe618e87"
+    },
+    {
+      "path": "field-facts.jsonl",
+      "bytes": 139638,
+      "sha256": "69f676251f389d6891703a075b174a611e019f15dc9956178fbd1731702580cc"
+    },
+    {
+      "path": "typed-value-aliases.jsonl",
+      "bytes": 56052,
+      "sha256": "9032b7e0e16d782fe94d0357f53da5f7bcd8090c0aaaf871fcf304131f0afdf3"
+    },
+    {
+      "path": "identifier-assertions.jsonl",
+      "bytes": 12329,
+      "sha256": "51367c26b9be43d394fd59c22efa9612b56533a00643dee64e9db13a10770b59"
+    },
+    {
+      "path": "license-context.jsonl",
+      "bytes": 2053,
+      "sha256": "a4ff17a2c4b2355b98a81db4270cd5f8012c38bde20d40f28470c4e73465b237"
+    }
+  ]
+}

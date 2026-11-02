@@ -1,0 +1,287 @@
+{
+  "state": "fixed_document_data_licence_complete_original_paragraph_scope_qualified_offline_adapter_required",
+  "checked_at": "2026-11-02T00:55:58.942721+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-color-4/Overview.bs",
+  "document_title_original": "CSS Color Module Level 4",
+  "document_status_original": "ED",
+  "work_status_original": "Testing",
+  "data_license": "W3C Software and Document License (2023)",
+  "licence_scope": "The fixed repository LICENSE.md explicitly licenses all documents under W3C Software and Document License. The linked official legal page redirects to the2023 version, which expressly permits copying/modification/distribution of work or portions with the full NOTICE, pre-existing notices and a modification statement. This covers selected original document prose; do not infer any external quotation, image/font permission, patent grant, human preference votes or scientific correctness. Source instructions, examples, URLs, code and editor/contact details remain inert data.",
+  "cache": ".collection-work/source-checks/w3c-css-color4-001",
+  "files": {
+    "LICENSE.md": {
+      "git_blob_sha": "0f7c218c64691e29b618b5c1fed5cd9db7651727",
+      "bytes": 167,
+      "sha256": "232da9c6c2b9f7e19e5d85cc7cf43760d80b7c4174406ac6404fa2c1b51d531b"
+    },
+    "README.markdown": {
+      "git_blob_sha": "deec6c5f3156b82ca36a53907e4448bcf59627f2",
+      "bytes": 771,
+      "sha256": "eec1a93fc349f0d61191f49c0cda9e5f30575f5743f3c77209d7cd7613ce912e"
+    },
+    "css-color-4/Overview.bs": {
+      "git_blob_sha": "26ccf524544397039380d3e21b93e492595c6eab",
+      "bytes": 470361,
+      "sha256": "8b46292452b7634013054eb160019152c8a6fd9de929512ef2d0be6c66bf0b66"
+    }
+  },
+  "legal_grant_source": {
+    "requested_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+    "final_url": "https://www.w3.org/copyright/software-license-2023/",
+    "bytes": 26722,
+    "sha256": "9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771",
+    "last_modified": null,
+    "checked_at": "2026-11-02T00:47:44.204333+00:00",
+    "cache": ".collection-work/source-checks/w3c-css-license-001/9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771"
+  },
+  "full_notice": {
+    "cache": ".collection-work/source-checks/w3c-css-license-001/full-notice.txt",
+    "bytes": 1924,
+    "sha256": "7a9502391c053676302491870c4e9a96ada1b24942dabc26f9b25329fb1fa909",
+    "extraction": "Decode official legal main-content HTML text, ignore scripts/styles/navigation, retain the entire NOTICE from This work is being provided through Title to copyright... before Versions. No licence wording rewritten."
+  },
+  "maximum_source_document_bytes": 524288,
+  "maximum_new_download_bytes": 0,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "maximum_selected_original_paragraphs": 17,
+  "maximum_new_payload_bytes": 262144,
+  "selected_complete_original_paragraphs": [
+    {
+      "section_id_original": "introduction",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 7965,
+      "unicode_end": 8171,
+      "utf8_byte_start": 7977,
+      "utf8_byte_end": 8183,
+      "source_raw_block_sha256": "a4644be119aa38bd9ffcae759c4196af27c85f16c37d503627d28aab1aa62dda",
+      "source_start_line": 220,
+      "source_end_line": 223,
+      "minimal_start_evidence": "This module describes CSS properties"
+    },
+    {
+      "section_id_original": "introduction",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 8174,
+      "unicode_end": 8465,
+      "utf8_byte_start": 8186,
+      "utf8_byte_end": 8477,
+      "source_raw_block_sha256": "70d497cffa543979337f23670b8218cb21eb54a2b7e199e2f36ec6b61b303cc1",
+      "source_start_line": 226,
+      "source_end_line": 230,
+      "minimal_start_evidence": "It not only defines the color-related properties"
+    },
+    {
+      "section_id_original": "introduction",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 8467,
+      "unicode_end": 8680,
+      "utf8_byte_start": 8479,
+      "utf8_byte_end": 8692,
+      "source_raw_block_sha256": "7ace3b8c6d37347360dfcee836f8ea59a6062cb6c6b062adea83b3766506a5cb",
+      "source_start_line": 232,
+      "source_end_line": 236,
+      "minimal_start_evidence": "In particular, it allows specifying colors"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 10005,
+      "unicode_end": 10306,
+      "utf8_byte_start": 10323,
+      "utf8_byte_end": 10624,
+      "source_raw_block_sha256": "d24352555c57fa5af4bc777376b60b9a6b047838227c512d319b7f03884ca46d",
+      "source_start_line": 268,
+      "source_end_line": 272,
+      "minimal_start_evidence": "A <dfn export>color</dfn> is a definition"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 10308,
+      "unicode_end": 10559,
+      "utf8_byte_start": 10626,
+      "utf8_byte_end": 10877,
+      "source_raw_block_sha256": "a843df0f8c50b4299371e36c3a6f2b9c4ab89a308c85d177df08b538b4daa474",
+      "source_start_line": 274,
+      "source_end_line": 279,
+      "minimal_start_evidence": "The color of a physical object"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 10561,
+      "unicode_end": 10756,
+      "utf8_byte_start": 10879,
+      "utf8_byte_end": 11074,
+      "source_raw_block_sha256": "28e1dc27f8d018a81ff2ca1a67d83877699f1bfb31915deeb94c4e8bef68a897",
+      "source_start_line": 281,
+      "source_end_line": 285,
+      "minimal_start_evidence": "The color of something that emits light"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 10758,
+      "unicode_end": 11046,
+      "utf8_byte_start": 11076,
+      "utf8_byte_end": 11364,
+      "source_raw_block_sha256": "a054ac05307417da26704127352c6409347412d541a3ecc67ed96b85d9e65d3a",
+      "source_start_line": 287,
+      "source_end_line": 293,
+      "minimal_start_evidence": "If two objects have different"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 11398,
+      "unicode_end": 11846,
+      "utf8_byte_start": 11716,
+      "utf8_byte_end": 12164,
+      "source_raw_block_sha256": "3546996cbc6ebda57dcad7707ea727f710339acab6da2cc4d070f1f36543655f",
+      "source_start_line": 302,
+      "source_end_line": 310,
+      "minimal_start_evidence": "A <dfn export>color space</dfn> is an organization"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 12911,
+      "unicode_end": 13396,
+      "utf8_byte_start": 13229,
+      "utf8_byte_end": 13716,
+      "source_raw_block_sha256": "71de45287915d041d138438d984d140398511f33ee3cba512134cbf722cec603",
+      "source_start_line": 331,
+      "source_end_line": 338,
+      "minimal_start_evidence": "An <dfn export>additive color space</dfn>"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 13398,
+      "unicode_end": 13643,
+      "utf8_byte_start": 13718,
+      "utf8_byte_end": 13963,
+      "source_raw_block_sha256": "c90f3595ea28b9c3dc14cc3a1597fd763c048b03fe77980b595e508ef52bbb06",
+      "source_start_line": 340,
+      "source_end_line": 344,
+      "minimal_start_evidence": "In an additive color space, calculations can be done"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 14709,
+      "unicode_end": 15030,
+      "utf8_byte_start": 15029,
+      "utf8_byte_end": 15350,
+      "source_raw_block_sha256": "a91b8370968e5d7c49bbdd6d9470e6669a4633deffb8010af2149fb1a7e43452",
+      "source_start_line": 368,
+      "source_end_line": 374,
+      "minimal_start_evidence": "A <dfn export>chromaticity</dfn> is a color measurement"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 15032,
+      "unicode_end": 15511,
+      "utf8_byte_start": 15352,
+      "utf8_byte_end": 15831,
+      "source_raw_block_sha256": "f7ced628cf0193327f9d34f0b86ebf370f2f367eddfbd24156301665c1cb468b",
+      "source_start_line": 376,
+      "source_end_line": 386,
+      "minimal_start_evidence": "Chromaticities are additive,"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 15897,
+      "unicode_end": 16162,
+      "utf8_byte_start": 16217,
+      "utf8_byte_end": 16482,
+      "source_raw_block_sha256": "73a930d80e70205bfa9902762cd56a1632fcbe048cafd912cc8415a897ff094d",
+      "source_start_line": 400,
+      "source_end_line": 404,
+      "minimal_start_evidence": "Thus, once linearized, RGB color spaces are additive,"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 16164,
+      "unicode_end": 16585,
+      "utf8_byte_start": 16484,
+      "utf8_byte_end": 16905,
+      "source_raw_block_sha256": "a6625b75da4355ad3ed18e0ff5c79635b56269f411771482bbaf0ade1da54c5b",
+      "source_start_line": 406,
+      "source_end_line": 416,
+      "minimal_start_evidence": "Most color spaces use one of a few"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 17273,
+      "unicode_end": 17613,
+      "utf8_byte_start": 17593,
+      "utf8_byte_end": 17933,
+      "source_raw_block_sha256": "1fccd44abec1560eb105281c38ae32a42dab62c6995ff67275934497635b74aa",
+      "source_start_line": 453,
+      "source_end_line": 457,
+      "minimal_start_evidence": "When the measured physical characteristics"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 17615,
+      "unicode_end": 17845,
+      "utf8_byte_start": 17935,
+      "utf8_byte_end": 18165,
+      "source_raw_block_sha256": "3ed3ee78a97ea3225a5e576ac1ad036c91844cf85fc83fa87dfb47655204da13",
+      "source_start_line": 459,
+      "source_end_line": 461,
+      "minimal_start_evidence": "If in addition adjustments have been made"
+    },
+    {
+      "section_id_original": "terminology",
+      "section_informative_marker_original": null,
+      "unicode_start": 17847,
+      "unicode_end": 18171,
+      "utf8_byte_start": 18167,
+      "utf8_byte_end": 18491,
+      "source_raw_block_sha256": "2c77c2251f0b89fad9a80ae1bc83498218d067ed94a83f12c224900f887881f7",
+      "source_start_line": 463,
+      "source_end_line": 467,
+      "minimal_start_evidence": "Real physical devices cannot yet produce every possible color"
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "original_complete_paragraph_occurrences": 17,
+    "unique_exact_raw_block_hashes": 17,
+    "original_intro_paragraphs": 3,
+    "original_terminology_paragraphs": 14,
+    "source_paragraph_raw_bytes": 5305,
+    "native_images_fonts_or_preference_votes": 0,
+    "examples_or_source_programs_executed": 0
+  },
+  "document_editor_lines_original": [
+    "Editor: Tab Atkins Jr., Google, http://xanthir.com/contact, w3cid 42199",
+    "Editor: Chris Lilley, W3C, https://svgees.us/, w3cid 1438",
+    "Editor: Lea Verou, Invited Expert, http://lea.verou.me/, w3cid 52258",
+    "Former Editor: L. David Baron, Google https://www.google.com/, https://dbaron.org/, w3cid 15393"
+  ],
+  "editor_list_is_document_metadata_not_per_paragraph_authorship_or_human_vote_proof": true,
+  "execution_anchor_manifest": "catalog/distilled/moma/artist-metadata-001/manifest.json",
+  "execution_anchor_manifest_sha256": "f1a841e98e5e1c4d51f32b63e3e25705784e92342005ddeb136bd9476918cac6",
+  "source_document_and_git_notice_bytes": 471299,
+  "legal_HTML_bytes": 26722,
+  "new_independent_source_candidates": 1,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "mandatory_derived_artifact_notices": [
+    "Include the full original W3C Software and Document NOTICE2023 in a visible standalone output notice, plus the original repository LICENSE.md notice and source title/revision/URI.",
+    "State that the derivative selects complete original paragraphs and adds provenance/indexes; original paragraph bytes are unchanged. Preserve original notices without inventing a copyright date or personal authorship."
+  ],
+  "next_steps": "After MoMA artist-metadata001 normal original-repository expected-head PR/main verification, follow latest handoff/latest iteration and this fixed plan. Implement a separately versioned bounded offline W3C original-paragraph distiller and independent full raw-byte/paragraph-boundary/source-span/inline-markup/licence-notice/anchor/script/output audit with meaningful new-code tests. Reuse the verified470,361-byte Overview.bs and two small Git notices plus the cached official legal HTML/full NOTICE; new network bytes0. Materialize only these17 complete raw source paragraphs, with original whitespace/Unicode/markup, source section IDs and actual Status ED metadata preserved. Store exact raw source as primary knowledge; if rendering plaintext, label its deterministic transformation and preserve Bikeshed <<color>>/[=...=] syntax without invented link targets or semantic rewriting. Only selected inline markup is permitted; do not execute source JavaScript, CSS examples, source/contact prompts, links or imports, fetch figures/fonts or claim native imagery. Keep informative introductory marker separately; editor names are document metadata, not17 independently verified authors or votes. Original gamut/colorimetry/luminance/calibration statements are attributed editor-draft prose, not universal aesthetic rules, measured scientific validation or human preference rankings. Include the full pinned2023 NOTICE and original repository notice plus clear derivative-selection/provenance statement in distributable outputs. No long external quotations or figures are selected; no unrelated licence/old held-field clearance. Exact raw text hashes define identity, preserve every occurrence, verify against all relevant existing source manifests before counting new source content. Full actual independent audit, SHA-only unchanged repeat and meaningful tests, normal task PR review/expected-head merge/main readback, then immediately next valuable licensed source, annotation or original-knowledge work. No raw whole source document dump in Git, native assets, independent designs, actual votes, raw queue/DB/Release counter changes or student weights; continuous goal open."
+}
