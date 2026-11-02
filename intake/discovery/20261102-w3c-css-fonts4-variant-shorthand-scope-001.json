@@ -1,0 +1,209 @@
+{
+  "state": "complete_original_font_variant_shorthand_all_reset_scope_and_three_exceptions_qualified",
+  "checked_at": "2026-11-02T12:23:59.868808+00:00",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-fonts-4/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "7f79b7085d92d6da0503d36bdfa16d75aff60de1",
+    "bytes": 406288,
+    "sha256": "528a7f78627c1db9bae76ab6413c69f6b8ba2ff765d4a7efe0ebb17ac9979fe4"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-fonts4-east-asian-scope-001.json",
+    "sha256": "3f32499012ba8c144347d5224e29d3f28912e996a9ccc32719d97565130fb962"
+  },
+  "mandatory_original_segments": [
+    {
+      "role_in_association": "mandatory_whole_font_variant_shorthand_seven_subproperties_normal_none_and_unspecified_reset_context",
+      "source_segment_kind": "complete_original_variant_shorthand_reset_context_or_full_all_three_exception_paragraph",
+      "unicode_start": 255107,
+      "unicode_end": 256163,
+      "utf8_byte_start": 268645,
+      "utf8_byte_end": 269701,
+      "source_start_line": 6681,
+      "source_end_line": 6703,
+      "source_raw_segment_sha256": "07ac8ca064f22996772ca98d6ebf9209126ac9696733f735d4ecab2a06b8940f",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-variant-prop\">\nOverall shorthand for font rendering: the 'font-variant!!property' property</h3>",
+          "source_unicode_start": 253823,
+          "source_unicode_end": 253931
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_entire_does_not_reset_language_override_feature_settings_and_variation_settings_exceptions",
+      "source_segment_kind": "complete_original_variant_shorthand_reset_context_or_full_all_three_exception_paragraph",
+      "unicode_start": 256165,
+      "unicode_end": 256415,
+      "utf8_byte_start": 269703,
+      "utf8_byte_end": 269953,
+      "source_start_line": 6705,
+      "source_end_line": 6708,
+      "source_raw_segment_sha256": "c62054c1fcdf769b71c9bc50ca61b6e7293f0fedd0b9081b4d7238ea22525df4",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-variant-prop\">\nOverall shorthand for font rendering: the 'font-variant!!property' property</h3>",
+          "source_unicode_start": 253823,
+          "source_unicode_end": 253931
+        }
+      ],
+      "section_informative_marker_original": null
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 255107,
+    "unicode_end": 256415,
+    "utf8_byte_start": 268645,
+    "utf8_byte_end": 269953,
+    "source_start_line": 6681,
+    "source_end_line": 6708,
+    "source_raw_envelope_sha256": "a13d72a021f2f81763170721fd5f0c3b9090967f5a6e360468af7d96c6fa4fdf"
+  },
+  "excluded_between_segment_source_gaps": [
+    {
+      "gap_kind": "exact_original_whitespace_between_whole_shorthand_reset_and_exception_paragraphs",
+      "unicode_start": 256163,
+      "unicode_end": 256165,
+      "utf8_byte_start": 269701,
+      "utf8_byte_end": 269703,
+      "source_start_line": 6703,
+      "source_end_line": 6705,
+      "source_raw_gap_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+      "training_prose": false
+    }
+  ],
+  "source_subproperty_names_in_original_order": [
+    "font-variant-ligatures",
+    "font-variant-position",
+    "font-variant-caps",
+    "font-variant-numeric",
+    "font-variant-alternates",
+    "font-variant-east-asian",
+    "font-variant-emoji"
+  ],
+  "source_value_dfns": [
+    {
+      "source_value_id_original": "font-variant-normal-value",
+      "source_title_original": "normal!!font-variant",
+      "source_value_name_original": "normal",
+      "unicode_start": 255451,
+      "unicode_end": 255569,
+      "utf8_byte_start": 268989,
+      "utf8_byte_end": 269107,
+      "source_start_line": 6692,
+      "source_end_line": 6693,
+      "source_raw_value_dfn_sha256": "ea9860bfc2d386a8fd0b796f8b439ee9eac847c2a1f0a62d289b919d3b3b0634"
+    },
+    {
+      "source_value_id_original": "font-variant-none-value",
+      "source_title_original": "none!!font-variant",
+      "source_value_name_original": "none",
+      "unicode_start": 255698,
+      "unicode_end": 255810,
+      "utf8_byte_start": 269236,
+      "utf8_byte_end": 269348,
+      "source_start_line": 6696,
+      "source_end_line": 6697,
+      "source_raw_value_dfn_sha256": "f3a4bbcda33c0a39aa9cff05b22a870566ccf7e2acf7bc7b673a736b206a8d79"
+    }
+  ],
+  "source_reset_exception_property_tokens_in_original_order": [
+    "font-language-override",
+    "font-feature-settings!!property",
+    "font-variation-settings!!property"
+  ],
+  "source_property_definition": {
+    "unicode_start": 253933,
+    "unicode_end": 254889,
+    "utf8_byte_start": 267471,
+    "utf8_byte_end": 268427,
+    "source_start_line": 6660,
+    "source_end_line": 6669,
+    "source_raw_property_definition_sha256": "1228c33bd9cf01c54c999d20650cf726d6df0db4f86e00129261a0d1e79de5c0",
+    "source_property_fields_in_original_order": [
+      {
+        "source_field_name_original": "Name",
+        "source_value_after_colon_original": " font-variant",
+        "ordinal_line_in_original_block": 2
+      },
+      {
+        "source_field_name_original": "Value",
+        "source_value_after_colon_original": "\tnormal | none | [ [ <<common-lig-values>> || <<discretionary-lig-values>> || <<historical-lig-values>> || <<contextual-alt-values>> ] || [ small-caps | all-small-caps | petite-caps | all-petite-caps | unicase | titling-caps ] || [ stylistic(<<font-feature-value-name>>) || historical-forms || styleset(<<font-feature-value-name>>#) || character-variant(<<font-feature-value-name>>#) || swash(<<font-feature-value-name>>) || ornaments(<<font-feature-value-name>>) || annotation(<<font-feature-value-name>>) ] || [ <<numeric-figure-values>> || <<numeric-spacing-values>> || <<numeric-fraction-values>> || ordinal || slashed-zero ] || [ <<east-asian-variant-values>> || <<east-asian-width-values>> || ruby ] || [ sub | super ] || [ text | emoji | unicode ] ]",
+        "ordinal_line_in_original_block": 3
+      },
+      {
+        "source_field_name_original": "Initial",
+        "source_value_after_colon_original": " normal",
+        "ordinal_line_in_original_block": 4
+      },
+      {
+        "source_field_name_original": "Applies to",
+        "source_value_after_colon_original": " all elements and text",
+        "ordinal_line_in_original_block": 5
+      },
+      {
+        "source_field_name_original": "Inherited",
+        "source_value_after_colon_original": " yes",
+        "ordinal_line_in_original_block": 6
+      },
+      {
+        "source_field_name_original": "Percentages",
+        "source_value_after_colon_original": " n/a",
+        "ordinal_line_in_original_block": 7
+      },
+      {
+        "source_field_name_original": "Computed value",
+        "source_value_after_colon_original": " as specified",
+        "ordinal_line_in_original_block": 8
+      },
+      {
+        "source_field_name_original": "Animation type",
+        "source_value_after_colon_original": " discrete",
+        "ordinal_line_in_original_block": 9
+      }
+    ]
+  },
+  "source_WPT_metadata": {
+    "unicode_start": 254891,
+    "unicode_end": 255105,
+    "utf8_byte_start": 268429,
+    "utf8_byte_end": 268643,
+    "source_start_line": 6671,
+    "source_end_line": 6679,
+    "source_raw_WPT_sha256": "88cc00dc7bea7a6a42bdd81d6964a984e4c5a2543dd57a9967db3948517f885d",
+    "source_WPT_paths_in_original_order": [
+      "font-variant-01.html",
+      "font-variant-02.html",
+      "font-variant-03.html",
+      "font-variant-04.html",
+      "parsing/font-shorthand-variant.html",
+      "parsing/font-variant-invalid.html",
+      "parsing/font-variant-valid.html"
+    ]
+  },
+  "reviewed_next_cases_held_not_materialized": [
+    {
+      "section_id_original": "font-feature-settings-prop",
+      "reason": "Next full low-level feature settings rationale/advisement/entire replacement table/normative syntax/defaults and complete original examples require separate full source scope qualification; not a new document/font/design."
+    }
+  ],
+  "whole_Fonts_document_or_continuous_task_completed": false,
+  "rule": "One indivisible two-span association with entire seven-item shorthand property list, complete normal/all-initial reset, none/ligatures-none-other-features-initial reset, unspecified-subproperty reset and all three does-not-reset exceptions together. Preserve actual multiline dfn attributes/id/title, span title/property tokens, source punctuation/list order and original raw bytes; source reset rules not executed or inferred from browser rendering. Whole property8fields and WPT7paths outside training, no code/WPT execution. All136 original files2189 records92 Fonts ranges/fixed document/grant/full NOTICE/ED-Revising context required; prior quote hold/unresolved syntax source differences and overall task remain open."
+}
