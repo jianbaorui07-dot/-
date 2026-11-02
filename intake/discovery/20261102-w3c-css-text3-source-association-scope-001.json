@@ -1,0 +1,91 @@
+{
+  "state": "complete_original_word_separator_definition_and_mandatory_exclusion_note_with_exact_WPT_gap_qualified",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-original-increment-scope-004.json",
+    "sha256": "467f509c595497a835729d3cb0ec5e8f4ad8fac9a803434688fbe3e8027445c9"
+  },
+  "selected_original_segments": [
+    {
+      "role_in_association": "complete_original_word_separator_definition",
+      "unicode_start": 229489,
+      "unicode_end": 229994,
+      "utf8_byte_start": 231224,
+      "utf8_byte_end": 231729,
+      "source_start_line": 6137,
+      "source_end_line": 6148,
+      "source_raw_segment_sha256": "0c1ebe0e0a4b1547cb9b85da5a2c92257e7da1faa7cc611180a4e36b693532c1",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "word-spacing-property",
+      "section_heading_original": "<h3 id=\"word-spacing-property\" oldids=\"word-spacing\">\nWord Spacing: the 'word-spacing' property</h3>",
+      "section_heading_unicode_start": 225311,
+      "section_heading_unicode_end": 225411,
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_original_punctuation_and_fixed_width_space_exclusion_note",
+      "unicode_start": 230073,
+      "unicode_end": 230338,
+      "utf8_byte_start": 231808,
+      "utf8_byte_end": 232073,
+      "source_start_line": 6154,
+      "source_end_line": 6158,
+      "source_raw_segment_sha256": "7c8e7cc2f887c72970d13c003457bafc078226bbee1326bf0f33812e49cd897c",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "word-spacing-property",
+      "section_heading_original": "<h3 id=\"word-spacing-property\" oldids=\"word-spacing\">\nWord Spacing: the 'word-spacing' property</h3>",
+      "section_heading_unicode_start": 225311,
+      "section_heading_unicode_end": 225411,
+      "section_informative_marker_original": null
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 229489,
+    "unicode_end": 230338,
+    "utf8_byte_start": 231224,
+    "utf8_byte_end": 232073,
+    "source_start_line": 6137,
+    "source_end_line": 6158,
+    "source_envelope_raw_sha256": "283b95ba82b8fe08f4dadaceb9b7a79574c3e3f2685895e4ee0d9c42e4b4299f"
+  },
+  "excluded_source_gaps": [
+    {
+      "gap_kind": "complete_original_WPT_metadata_excluded_from_training_prose",
+      "unicode_start": 229994,
+      "unicode_end": 230073,
+      "utf8_byte_start": 231729,
+      "utf8_byte_end": 231808,
+      "source_start_line": 6148,
+      "source_end_line": 6154,
+      "source_gap_raw_sha256": "2a0c38764cf9cda4297baae7ee97113fc12601d29f86402a09179e9b62632ab1",
+      "training_prose": false,
+      "WPT_files_downloaded_or_executed": false
+    }
+  ],
+  "resolved_original_held_case": {
+    "case": "word_separator_definition_and_full_exclusion_note",
+    "reason": "Definition and punctuation/fixed-width-space exclusion note are separated by WPT metadata; require complete source association rather than independent rule fragments."
+  },
+  "remaining_reviewed_source_cases_held_not_materialized": [
+    {
+      "case": "optional_ligature_rule_and_complete_OpenType_exception_note",
+      "reason": "Keep low-level font-feature override and whole required/optional/platform-heuristic caveat; do not materialize a universal ligature prohibition."
+    },
+    {
+      "case": "cursive_tracking_entire_rule_and_complete_scope_warning",
+      "reason": "Actual h4 context, two alternatives, full non-interoperability/scope caveat and excluded native-image example must be mapped by a separately qualified association adapter."
+    },
+    {
+      "case": "all_boundary_shaping_cases_and_font_technology_examples",
+      "reason": "Must/must-not/otherwise-should plus all three conditions and full reasonable/possible/impossible cases need original structure and excluded WPT/comment mapping; no isolated unconditional claim."
+    }
+  ],
+  "rule": "One source-grounded original knowledge association, not two independent rules: full non-exhaustive word-separator definition/codepoints plus mandatory punctuation/fixed-width-space exclusion note. Both original segments mandatory and explicitly noncontiguous; the entire intervening WPT container and whitespace gap are hash-mapped excluded provenance, never training prose or downloaded/executed tests. Keep literal non-exhaustive qualification, U+0020/U+00A0/U+1361/U+10100/U+10101/U+1039F/U+1091F and U+3000/U+2000..U+200A limits, null Boolean export attribute and actual word-spacing-property heading. Do not generalize all spaces or punctuation into separators, invent continuous source text, remove the note, or clear the other three reviewed case groups."
+}
