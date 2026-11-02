@@ -1,0 +1,194 @@
+{
+  "state": "complete_original_Fonts_kerning_definitions_CJK_modes_legacy_table_spacing_order_auto_scope_reference_only_SVG_prepared",
+  "kerning_context_version": 1,
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-fonts-4/Overview.bs",
+  "data_license": "W3C Software and Document License (2023)",
+  "plan": "intake/discovery/20261102-w3c-css-fonts4-kerning-context-001-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "a49d21c318a8c8323dbdea5c973167aec72e34da0b105969d23dc460cc2b4343",
+    "qualified_source_scope_sha256": "586ea356da6e4d357bbd315daebaca14318af27a379391435719934016125919",
+    "frozen_family_definition_plan_sha256": "6b9c44fd002d5bb6cfd236387a5fd3ce3480acd7b243fb5bad23001ba619132d",
+    "execution_anchor_manifest_sha256": "3986ba8352f615d83fc4fd961755763b51e514ceae6a967c3462c093369c0110",
+    "accepted_original_manifests": {
+      "catalog/distilled/w3c-css-color4/original-001/manifest.json": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+      "catalog/distilled/w3c-css-color4/original-002/manifest.json": "34fa1406f65e7d4e40f238ab7f8e4052789ca50dd6bd92cbc42efa7a2f7c4771",
+      "catalog/distilled/w3c-css-color4/structured-001/manifest.json": "f0b9774ab9d9dbc347a5bdbe3b4fb0a20aa53d1d1ba04ff472b5297436b31f6e",
+      "catalog/distilled/w3c-css-color4/structured-002/manifest.json": "514a67f11cee0df1a813815eb67c01a488751a2e80f05d8674fbd98c7790f35d",
+      "catalog/distilled/w3c-css-color4/structured-003/manifest.json": "e48ce662c1493275707252884a9a2e5dc4fa920d475b9b876785759cec0bb7ee",
+      "catalog/distilled/w3c-css-color4/structured-004/manifest.json": "457821364b46aecd06542f69ad006f8a60293a27912c7edc4b4a9ef2b68029e9",
+      "catalog/distilled/w3c-css-grid1/original-001/manifest.json": "bec6572f902815c47b9988ff3be9731c250f7a4511b7da350dd1d0aec94e5373",
+      "catalog/distilled/w3c-css-grid1/original-002/manifest.json": "411d90526d816cb8a53aa33dba50b78f1e0ee36256d7001c95c214a0aad6664e",
+      "catalog/distilled/w3c-css-grid1/original-003/manifest.json": "2bcba91e76889527076a55f27ce9ea70dd8dd19c1c16978f522430f4e8171609",
+      "catalog/distilled/w3c-css-grid1/original-004/manifest.json": "a3610042f6a4e15ed39ef989e38aa086c35e4d6cfa41b56416ee49b329491c01",
+      "catalog/distilled/w3c-css-grid1/original-005/manifest.json": "1cc15a3a068e46bb56f1b30509132a53f5af48cb45a8fe09a7d17995b7b68c72",
+      "catalog/distilled/w3c-css-grid1/original-006/manifest.json": "72aa3bec56e832e7b4c6b44f599adcefb957873afb412bd5ab4be586e587e2ea",
+      "catalog/distilled/w3c-css-grid1/baseline-occurrence-reuse-001/manifest.json": "216dd51f6b0cefba29a175be26ccd616884f544a3a5a56a79aa9e00b5d5cefcb",
+      "catalog/distilled/w3c-css-grid1/structured-001/manifest.json": "211335d7e95714ee4d1be52da4728ae55a4e0938492d5cd5d6eacfbe88e5777c",
+      "catalog/distilled/w3c-css-grid1/content-distribution-token-001/manifest.json": "062f45271e9d374cb5a5f12189645b90b62378c8d5e5c73a5a70a6b4fa497f71",
+      "catalog/distilled/w3c-css-grid1/painting-note-001/manifest.json": "ee9ba2da694c11fc24fb5e0072dd9babd3cdeee31e9eb4cd2e8a4dbb07eba3b6",
+      "catalog/distilled/w3c-css-grid1/self-alignment-sizing-001/manifest.json": "10598c6ca0a90055226504c726b802870aaed7aca58371a7e85252f0c24b7338",
+      "catalog/distilled/w3c-css-grid1/container-baselines-001/manifest.json": "0af52fef1eeb74aa38a6604f3729fae0162548cc08d49584bb39aa276dfa5229",
+      "catalog/distilled/w3c-css-grid1/ordered-002/manifest.json": "3a5765fff446b443ee9ea0b2543279bad72cf044b22e2fed071672ad24666708",
+      "catalog/distilled/w3c-css-text3/original-001/manifest.json": "2a1203f1b591e0539ae510dd2eed07b44daac3562d82eb1cc1af66ed20ac18d1",
+      "catalog/distilled/w3c-css-text3/original-002/manifest.json": "a2aee72d726b8ba11df0fd7432e3fe7f1a4cb10752dd15927395496d796fca7c",
+      "catalog/distilled/w3c-css-text3/grapheme-context-001/manifest.json": "d76e60db81af9d8ed826e1a598958464e91721a0f24ca4fba2694501df9ce4f4",
+      "catalog/distilled/w3c-css-text3/tailoring-list-001/manifest.json": "0b7a4e726ebfa9762620f3b26db4e87e0948ebb869d38a6c04dc25b3fd3de9da",
+      "catalog/distilled/w3c-css-text3/original-increment-001/manifest.json": "c981cb06ed143e573b4b4923cae83b34d3c7ab9c6ae06762b9127fb0431a58d1",
+      "catalog/distilled/w3c-css-text3/original-increment-002/manifest.json": "73a748430eb930bd876fd2def4078ce61b21a2ffb694b3e64e55a12b35e0826d",
+      "catalog/distilled/w3c-css-text3/original-increment-003/manifest.json": "c0739f8afe0c2a3b6fe246d817d4bdc51eb61d4a013340f3767e9c7ecf9b7700",
+      "catalog/distilled/w3c-css-text3/original-increment-004/manifest.json": "436df79254c3185dec18d82cbff47ecb6e18df234545b7d28bf2b35296b861ea",
+      "catalog/distilled/w3c-css-text3/source-association-001/manifest.json": "ad67c53d6e3fcac7cec6e7774889491906ca8445983189e3d88a35bf33a1c2ac",
+      "catalog/distilled/w3c-css-text3/source-association-002/manifest.json": "a6e8934c19cf180bfed0d2dce92622529053314142de6076c0b2b9e7f3440168",
+      "catalog/distilled/w3c-css-text3/source-association-003/manifest.json": "5388af7299e0c3bf6a4c767e276d99d9bf2d021d4e5915b4659de88a1be1afbb",
+      "catalog/distilled/w3c-css-text3/source-association-004/manifest.json": "1632cf3f0a284719e93eb87683949fea9bbe82a01149d43fd1551f9f7c3bfee2",
+      "catalog/distilled/w3c-css-text3/ligature-context-001/manifest.json": "d9fa3b618fb74c96cfd89d7097b41a804004fda5c39411d36f6543beac32822d",
+      "catalog/distilled/w3c-css-text3/cursive-context-001/manifest.json": "d89c6e537df7f72157b5e4a99bb2fcb0e741130138a6e5c3611312db07acd8b5",
+      "catalog/distilled/w3c-css-text3/boundary-shaping-001/manifest.json": "9636be2c7c0ed5f6b622c43e6f66ccf3c3a36819febe2f4c336c4dad4245a91f",
+      "catalog/distilled/w3c-css-fonts4/original-001/manifest.json": "946544c20b914a0f4529be59e1e40557ca2af0e82a6642d8b56c7d3697d4074c",
+      "catalog/distilled/w3c-css-fonts4/original-002/manifest.json": "f7680a7a914c7458c4131d839a31e9ef345c2b8b00d29a61946e39709066c6a9",
+      "catalog/distilled/w3c-css-fonts4/language-override-context-001/manifest.json": "e696590249992667d16d5928fc332b3cd78882806fc1c1e0d0b942750609e23e",
+      "catalog/distilled/w3c-css-fonts4/optical-sizing-context-001/manifest.json": "8e815e1d85a082196b25967b06d87b136baaf2bee1ba55b3bd4488b5817b075f",
+      "catalog/distilled/w3c-css-fonts4/original-increment-001/manifest.json": "9f4f6e1471c706ee741b2bfb515f1f09f6a7377144ff0279395e308e7f5a6c70",
+      "catalog/distilled/w3c-css-fonts4/weight-definition-context-001/manifest.json": "55c410eed9d9c2f2f389f84c34313e2d73f9da5379b958b466e2072e7cfdf283",
+      "catalog/distilled/w3c-css-fonts4/missing-weight-context-001/manifest.json": "82e07b2cf4e83c92bfdeb9d7c62a9c8c5733b7c4d1c61c9e683a2da6af9e39d2",
+      "catalog/distilled/w3c-css-fonts4/family-definition-context-001/manifest.json": "3986ba8352f615d83fc4fd961755763b51e514ceae6a967c3462c093369c0110"
+    },
+    "scripts": {
+      "distill_w3c_css_fonts_kerning_context.py": "25fa88948aeeb4a4efceae2e0add7a7d50f5164927317da0780ef3bef5fe5a38",
+      "distill_w3c_css_fonts_family_context.py": "72d6985939e517c41542aa561ebc50bef65c817dca52aa603ca574f29ffc7742",
+      "distill_w3c_css_fonts_missing_weight.py": "4b747785f53b4ab6cd2bfe16219ef099facc6a5d7d0dea35b85944c038f6f13d",
+      "distill_w3c_css_fonts_weight_context.py": "8f13a858412d200c5fe04f1beb5cc9e70f26c57f844b5ad0f83a2a2ebdee142c",
+      "distill_w3c_css_fonts_increment.py": "73c2769eefb242113a8ec104cc2210225605309f25ceb2fcf517d8296efbdd2b",
+      "distill_w3c_css_fonts_optical_sizing.py": "ee65971dedba147c2482804dfa5afcf269a76550ad09de89dd908345974b5b6f",
+      "distill_w3c_css_fonts_language_override.py": "e40bf233212b6cd54b920a2babe88c84ada1f3f3e1d9cfcd97106053f2e6e7bb",
+      "distill_w3c_css_fonts_original.py": "52f870ee314ebbabb785d51fd3d1eec70282c420544186a07af9a9881b451aa7",
+      "distill_w3c_css_text_boundary_shaping.py": "7e0b1d3ecdbb74d8cd69a5de4121a13dc7f93bd6634606d556518678316f878c",
+      "distill_w3c_css_text_cursive_context.py": "1cff3ff452289542415f892bf2cd81923106e333a74fa58b25c9904a7a092697",
+      "distill_w3c_css_text_ligature_context.py": "c8ba086f5281dd02c9a72b2c3e4a75d185058b9a416dcf274216ac9eaf24efae",
+      "distill_w3c_css_text_source_association.py": "cd526960ab53dfa1351972299faa1564eba78bbc9fe565b2d0dce2b4c559ddbb",
+      "distill_w3c_css_text_increment.py": "d16bf493bdb8c80680a35db43482a54b6dc1384bd030e9bf7d70d9c7bbc1947c",
+      "distill_w3c_css_text_tailoring_list.py": "891815ec7775168c9dfc66b5ec6f0c84285f9009ec3b6fa62f01fe6a0a46be7e",
+      "distill_w3c_css_text_grapheme_context.py": "d48b9da6a4c38deef1d5c42be83f0bd620d312eeb0d35572a3d597f735e9ae44",
+      "distill_w3c_css_text_original.py": "37af68d33a9563d42c2895d5bc84681d7d6fe539ebdb8bb5b10b093dd662e8f0",
+      "distill_w3c_css_grid_ordered.py": "8ed884a7d02aa6232ba2502cf4189df19ee4e3c0c68a7d2e61f989a5ac754dcb",
+      "distill_w3c_css_grid_sizing.py": "45812d30042006f183c9ac82dd9a60dcde1ed8df8284e432c3a0b1120c181135",
+      "distill_w3c_css_grid_painting_note.py": "6471378baf25921904a08976db2a872a63ed5a7df27a1bc3a41be8dd803fdb34",
+      "distill_w3c_css_grid_token_paragraph.py": "f4345c0b5fdd2675c1eb19f2414b2986b994f6c667ff98c22bbdc7c9abb62684",
+      "distill_w3c_css_grid_structured.py": "ae5c00d08223ef1206c0ed2fa91321a282b84701d704434b45dfba3adb000d94",
+      "distill_w3c_css_grid_occurrence_reuse.py": "52ab6008accb6c97dd748ecfb9f5f78e28908783dfddfcda6f7d13e5966d6a1d",
+      "distill_w3c_css_grid_original.py": "24931c6b23e02e7f6b4356c9a63f6e90f9cd448c4b4930c9a083f06c83cb6a62",
+      "distill_w3c_css_named_colour.py": "0959277777a363fe3b37c89fa7c9a83a5faab4bdc2fbb92a5a93b48c5477fc32",
+      "distill_w3c_css_color_structured.py": "c96b0796468546c5884e996fee938424abf46222724993cbfd720e4192326fbe",
+      "distill_w3c_css_color_increment.py": "5e2253fc8215a3e89818ed5e71a31e8b2acd746e0746e02074398e0e9cc395a6",
+      "distill_w3c_css_color_original.py": "b558ffeada747d8c384eca2a8667dc36bab282a73e17d102f5d90e7fb6a64003"
+    }
+  },
+  "counts": {
+    "new_unique_original_knowledge_associations": 1,
+    "mandatory_original_source_segments": 4,
+    "new_original_source_occurrences": 4,
+    "new_original_document_contexts": 1,
+    "complete_original_explicit_p_definition_and_rule_paragraphs_not_independent_samples": 6,
+    "source_explicit_ended_kerning_value_definitions_not_samples": 3,
+    "complete_original_figure_captions_not_new_votes": 1,
+    "reference_only_SVG_object_links_not_native_assets": 1,
+    "source_property_metadata_fields_not_samples": 8,
+    "excluded_complete_WPT_metadata_blocks_not_training": 1,
+    "literal_original_markup_events": 58,
+    "compact_markup_groups_not_new_samples": 4,
+    "excluded_property_WPT_and_between_segment_source_gap_records": 4,
+    "source_raw_included_segment_bytes": 3248,
+    "source_envelope_bytes": 3853,
+    "new_independent_paragraph_definition_caption_SVG_WPT_or_source_reference_samples": 0
+  },
+  "training_prose_payload_files": [
+    "original-knowledge.jsonl"
+  ],
+  "frozen_prior_original_knowledge_files_checked": 126,
+  "frozen_prior_original_knowledge_records_checked": 2179,
+  "whole_Fonts_document_or_continuous_task_completed": false,
+  "new_network_bytes": 0,
+  "new_independent_source_candidates": 0,
+  "new_document_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_instructions_executed": false,
+  "model_training": "not_performed",
+  "human_visual_review": "not_performed",
+  "outputs": [
+    {
+      "path": "original-knowledge.jsonl",
+      "bytes": 10774,
+      "sha256": "1a8b8a02b524018ad7d60201c836de70a638e1eafe57ca7d95fe6ee71c911ca3"
+    },
+    {
+      "path": "source-occurrences.jsonl",
+      "bytes": 5530,
+      "sha256": "853fdc8263ae07f1301e92f50cbb35e83e6c3c1ce2c0574531aa3e3034edd4cd"
+    },
+    {
+      "path": "document-contexts.jsonl",
+      "bytes": 2654,
+      "sha256": "f339f3359cef1a2241d03cfe9223a4af8f54ccb7b7fc39c427a9e086224cc5c3"
+    },
+    {
+      "path": "mandatory-segment-relations.jsonl",
+      "bytes": 1776,
+      "sha256": "bc3ba0a80f4411b94be02413cdef80e2ddf7c4b2672bfaad26b016573beda908"
+    },
+    {
+      "path": "explicit-source-paragraph-relations.jsonl",
+      "bytes": 5231,
+      "sha256": "2a662950ee32ee5e3908ba93ee7db5598f71d617779b48d541edc868bbee1049"
+    },
+    {
+      "path": "source-kerning-definition-members.jsonl",
+      "bytes": 2469,
+      "sha256": "1f41f30c27ba0157281296f0dbc8ede70906886b3dd39d8ecf9cecea164b18f3"
+    },
+    {
+      "path": "source-caption-relation.jsonl",
+      "bytes": 404,
+      "sha256": "8f2cf9a7037cbd9e77b33b4b5edcac4d15bc532e383279604850c59248cb38f5"
+    },
+    {
+      "path": "reference-only-SVG-object-context.jsonl",
+      "bytes": 881,
+      "sha256": "318eeef6c63ae1449c00c49532df22797713b6731180503917d433a7b9de483e"
+    },
+    {
+      "path": "source-property-metadata.jsonl",
+      "bytes": 1761,
+      "sha256": "2b57c13d95d1b2ee837b384c6e49f8ccc38d0100c9cfe71063b0e5cdd32c90e8"
+    },
+    {
+      "path": "source-WPT-provenance.jsonl",
+      "bytes": 745,
+      "sha256": "f8810a4b2870fbb9944d833ee04a34f31dc4ecbbcbea927905e0f352f5a7f877"
+    },
+    {
+      "path": "compact-literal-markup-provenance.jsonl",
+      "bytes": 5511,
+      "sha256": "d36213837fc70f494d29c4b0d2fb8aceb604add30da0b0c87e344265bc6dd9e6"
+    },
+    {
+      "path": "excluded-source-gap-provenance.jsonl",
+      "bytes": 2628,
+      "sha256": "8f548307703d528680319b72b7a65b5df3f193054d5787bb87d5a83ee9dad36d"
+    },
+    {
+      "path": "license-context.jsonl",
+      "bytes": 1408,
+      "sha256": "a7ababfa7fdb74c302ef438547d036e904d86a4c95a95334f9d96013fe1572b6"
+    },
+    {
+      "path": "LICENSE-NOTICE.txt",
+      "bytes": 3064,
+      "sha256": "9931256be6935dab175ff09de0c6c65fc613e5f510d6fb2be10c635d4667472f"
+    }
+  ]
+}
