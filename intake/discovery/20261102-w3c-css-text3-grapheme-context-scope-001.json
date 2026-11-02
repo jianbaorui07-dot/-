@@ -1,0 +1,83 @@
+{
+  "state": "exact_original_grapheme_definition_and_mandatory_scope_caveat_association_qualified_across_inert_WPT_gap",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-typography-scope-002.json",
+    "sha256": "0aa6c5a8ef0732d86d3d86814477b40c6ac9ec1867b9cdabdc4cd0a2de10cc31"
+  },
+  "resolved_original_held_case": {
+    "source_start_line": 431,
+    "source_end_line": 449,
+    "reason": "Keep UAX29-based paragraph with its explicit out-of-scope tailoring caveat; intervening WPT metadata requires a separately qualified source association, do not omit the caveat or promote test metadata as knowledge."
+  },
+  "source_envelope": {
+    "unicode_start": 16475,
+    "unicode_end": 17273,
+    "utf8_byte_start": 16501,
+    "utf8_byte_end": 17299,
+    "source_start_line": 431,
+    "source_end_line": 449,
+    "source_envelope_sha256": "07eb7e4bcf9cfc04a0d467310c4e2c90b8920032be5aa0bb03f259ba3d1a8eae",
+    "source_envelope_bytes": 798,
+    "source_envelope_blank_line_blocks": 3,
+    "section_id_original": "characters",
+    "section_heading_original": "<h3 id=\"characters\">\nCharacters and Letters</h3>",
+    "section_heading_unicode_start": 13302,
+    "section_heading_unicode_end": 13350,
+    "section_informative_marker_original": null
+  },
+  "selected_original_segments": [
+    {
+      "role_in_association": "original_definition_and_tailoring_conditions",
+      "unicode_start": 16475,
+      "unicode_end": 17117,
+      "utf8_byte_start": 16501,
+      "utf8_byte_end": 17143,
+      "source_start_line": 431,
+      "source_end_line": 442,
+      "source_raw_segment_sha256": "47e1ec99461afdde2589cf7d066a4a310c22ae88d84ff49da141315c56860a09"
+    },
+    {
+      "role_in_association": "mandatory_original_scope_caveat",
+      "unicode_start": 17211,
+      "unicode_end": 17273,
+      "utf8_byte_start": 17237,
+      "utf8_byte_end": 17299,
+      "source_start_line": 449,
+      "source_end_line": 449,
+      "source_raw_segment_sha256": "e9fc63f5abf5786267afa113def572c5f2433403671dc5b9d3e2f4a802392468"
+    }
+  ],
+  "excluded_original_metadata_gap": {
+    "gap_kind": "excluded_original_WPT_metadata",
+    "unicode_start": 17117,
+    "unicode_end": 17211,
+    "source_gap_sha256": "06c82543469018f21e9469099197191c7b3ea30d812be13665a064afd933e626",
+    "WPT_block_unicode_start": 17119,
+    "WPT_block_unicode_end": 17209,
+    "WPT_block_sha256": "340ff096d56ce838f02ab2f884fa7c136bb030a4e29b8e4aa6811d670e349c4e",
+    "source_start_line": 444,
+    "source_end_line": 447,
+    "WPT_file_references_as_inert_metadata": [
+      "line-breaking/line-breaking-013.html",
+      "line-breaking/line-breaking-014.html"
+    ],
+    "included_in_training_prose": false,
+    "WPT_files_downloaded_or_executed": false
+  },
+  "remaining_held_source_cases_not_materialized": [
+    {
+      "source_start_line": 451,
+      "source_end_line": 490,
+      "reason": "Complete tailoring example uses an unordered HTML list with multi-paragraph Thai examples; keep together held until a structured-list qualification preserves all original members and glyph sequences."
+    }
+  ],
+  "rule": "Exactly one grounded knowledge unit consists of the complete original UAX29-related paragraph plus its mandatory adjacent out-of-scope tailoring caveat. The intervening original WPT block is an explicitly mapped metadata gap, never training prose or executable instructions. Keep two separate source-segment occurrences, one complete context association, raw source bytes and exact gap/envelope hashes; do not pretend the two source segments are contiguous or two independent rules. Do not download Unicode/UAX29, test files, models, images or fonts; cited/source instructions remain inert. Keep the remaining full multilingual tailoring list held."
+}
