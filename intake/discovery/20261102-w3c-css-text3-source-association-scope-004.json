@@ -1,0 +1,89 @@
+{
+  "state": "complete_original_known_language_case_mapping_and_entire_code_free_Turkish_i_example_association_qualified",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-source-association-scope-003.json",
+    "sha256": "8e1dfa2f881c58743d9bb17a25e40097c5fde3e88a7c1a82d48baa8479e6cf0d"
+  },
+  "selected_original_segments": [
+    {
+      "role_in_association": "complete_original_conditional_known_language_case_mapping_rule",
+      "unicode_start": 34118,
+      "unicode_end": 34716,
+      "utf8_byte_start": 34230,
+      "utf8_byte_end": 34830,
+      "source_start_line": 913,
+      "source_end_line": 924,
+      "source_raw_segment_sha256": "0f5b0c6d7985e97cf1cf01e48ac96a2074f55fb7820ef50efd62b92e996daf3e",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null,
+      "source_segment_kind": "complete_original_paragraph"
+    },
+    {
+      "role_in_association": "mandatory_complete_original_Turkish_dotted_dotless_i_prose_example",
+      "unicode_start": 35600,
+      "unicode_end": 36382,
+      "utf8_byte_start": 35714,
+      "utf8_byte_end": 36500,
+      "source_start_line": 946,
+      "source_end_line": 963,
+      "source_raw_segment_sha256": "0d80cad15dbb2e51a9a83e1681338a0ebd341b12e1a898babff21d5de7d54421",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null,
+      "source_segment_kind": "complete_code_free_single_paragraph_original_example_div"
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 34118,
+    "unicode_end": 36382,
+    "utf8_byte_start": 34230,
+    "utf8_byte_end": 36500,
+    "source_start_line": 913,
+    "source_end_line": 963,
+    "source_envelope_raw_sha256": "896262e99e67f00be0f6784ca551d5af1147287e27d7b1f27be9fae4a95132b2"
+  },
+  "excluded_source_gaps": [
+    {
+      "gap_kind": "complete_original_WPT_metadata_excluded_from_training_prose",
+      "unicode_start": 34716,
+      "unicode_end": 35600,
+      "utf8_byte_start": 34830,
+      "utf8_byte_end": 35714,
+      "source_start_line": 924,
+      "source_end_line": 946,
+      "source_gap_raw_sha256": "bb8e2b29f920f1e96a082dea6a196867038c6afadf0ec60b945695c3dd583e48",
+      "training_prose": false,
+      "WPT_files_downloaded_or_executed": false
+    }
+  ],
+  "remaining_reviewed_source_cases_held_not_materialized": [
+    {
+      "case": "optional_ligature_rule_and_complete_OpenType_exception_note",
+      "reason": "Keep low-level font-feature override and whole required/optional/platform-heuristic caveat; do not materialize a universal ligature prohibition."
+    },
+    {
+      "case": "cursive_tracking_entire_rule_and_complete_scope_warning",
+      "reason": "Actual h4 context, two alternatives, full non-interoperability/scope caveat and excluded native-image example must be mapped by a separately qualified association adapter."
+    },
+    {
+      "case": "all_boundary_shaping_cases_and_font_technology_examples",
+      "reason": "Must/must-not/otherwise-should plus all three conditions and full reasonable/possible/impossible cases need original structure and excluded WPT/comment mapping; no isolated unconditional claim."
+    }
+  ],
+  "rule": "One complete original conditional mapping rule plus its whole code-free single-paragraph example div. Preserve full Unicode/conditional mappings, if-and-only-if known content language, appropriate language rules and minimally-including/not-limited qualifier; complete Turkish dotted/dotless I/İ/i/ı description with modern-Latin/other-Turkic condition and ordinary mapping required in other languages. Whole example div is a complete allowed inert paragraph, contains no pre/WPT/figure/xmp/script/style/img or omitted prose, and does not relax the existing rejected native-image/code-example gap boundary. Actual h4 Mapping Rules/h2-h3 ancestors, original quotes/entities/glyphs/null/global UTF8/lines retained. Unicode SpecialCasing.txt and algorithm references remain unresolved source data, no Unicode dataset/code/native download. Exact intervening single WPT gap provenance only; three other reviewed case groups held unchanged."
+}
