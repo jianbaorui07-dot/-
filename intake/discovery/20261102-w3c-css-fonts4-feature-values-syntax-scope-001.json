@@ -1,0 +1,771 @@
+{
+  "state": "complete_original_named_feature_rule_syntax_cascade_multi_value_scope_and_source_differences_qualified",
+  "checked_at": "2026-11-02T11:21:24.423405+00:00",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-fonts-4/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "7f79b7085d92d6da0503d36bdfa16d75aff60de1",
+    "bytes": 406288,
+    "sha256": "528a7f78627c1db9bae76ab6413c69f6b8ba2ff765d4a7efe0ebb17ac9979fe4"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-fonts4-feature-values-intro-scope-001.json",
+    "sha256": "fa6f2ad0a2dfd83924099d7fd03a41a3f4b216b7c8beff6d06e641b86f01ddd3"
+  },
+  "mandatory_original_segments": [
+    {
+      "role_in_association": "mandatory_both_whole_rule_prelude_feature_value_blocks_and_corresponding_property_meaning_paragraphs",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 236349,
+      "unicode_end": 236915,
+      "utf8_byte_start": 248842,
+      "utf8_byte_end": 249408,
+      "source_start_line": 6175,
+      "source_end_line": 6185,
+      "source_raw_segment_sha256": "f42f705631abe94358c68b54697ef4faff33ebb3479324bc9e7ea9094d103d74",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"font-feature-values-syntax\">Basic syntax</h4>",
+          "source_unicode_start": 236294,
+          "source_unicode_end": 236347
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_entire_named_family_only_generic_system_error_exception_invalid_list_and_accepted_contents_list",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 237978,
+      "unicode_end": 238896,
+      "utf8_byte_start": 250471,
+      "utf8_byte_end": 251389,
+      "source_start_line": 6207,
+      "source_end_line": 6225,
+      "source_raw_segment_sha256": "a3584183b4267e8fa51735e36798f4b2704b0d680a187121ad4463ae41df54fe",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"font-feature-values-syntax\">Basic syntax</h4>",
+          "source_unicode_start": 236294,
+          "source_unicode_end": 236347
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_all_repeated_blocks_case_sensitive_names_full_value_grammars_name_scope_tuple_last_defined_rules",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 239004,
+      "unicode_end": 240863,
+      "utf8_byte_start": 251497,
+      "utf8_byte_end": 253362,
+      "source_start_line": 6229,
+      "source_end_line": 6265,
+      "source_raw_segment_sha256": "08049fb9817e68d5c54d7fc811a1ad575531c52f5abc7df22ae32a55201431bd",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"font-feature-values-syntax\">Basic syntax</h4>",
+          "source_unicode_start": 236294,
+          "source_unicode_end": 236347
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_entire_declaration_and_unknown_at_rule_error_isolation_not_parent_invalidation",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 241507,
+      "unicode_end": 241906,
+      "utf8_byte_start": 254006,
+      "utf8_byte_end": 254405,
+      "source_start_line": 6297,
+      "source_end_line": 6303,
+      "source_raw_segment_sha256": "4e2cf4fa2729848a3cc2b0973eb21c65c321c8dae17e5b9fdafbe9313e662ff0",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"font-feature-values-syntax\">Basic syntax</h4>",
+          "source_unicode_start": 236294,
+          "source_unicode_end": 236347
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_whole_multiple_rule_union_site_wide_and_per_page_addition_context",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 242576,
+      "unicode_end": 242881,
+      "utf8_byte_start": 255075,
+      "utf8_byte_end": 255380,
+      "source_start_line": 6330,
+      "source_end_line": 6334,
+      "source_raw_segment_sha256": "747a494e784d3eb2e191c5fbc1ad76f30228e4220b6f764980f9b10d34af6c24",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"font-feature-values-syntax\">Basic syntax</h4>",
+          "source_unicode_start": 236294,
+          "source_unicode_end": 236347
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_entire_most_single_value_functional_feature_context",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 243551,
+      "unicode_end": 243701,
+      "utf8_byte_start": 256050,
+      "utf8_byte_end": 256200,
+      "source_start_line": 6371,
+      "source_end_line": 6372,
+      "source_raw_segment_sha256": "187c70c2f9a646108acfb458b44a55f4d61893a16a7c35932d95f5f1be85fc12",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"multi-value-features\">\nMulti-valued feature value definitions</h4>",
+          "source_unicode_start": 243475,
+          "source_unicode_end": 243549
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_entire_two_value_character_variant_first_feature_second_value_context",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 243902,
+      "unicode_end": 244092,
+      "utf8_byte_start": 256401,
+      "utf8_byte_end": 256591,
+      "source_start_line": 6382,
+      "source_end_line": 6383,
+      "source_raw_segment_sha256": "fa681a8551f9147f72ac893a798bb9787c9eb9c578a887291719e5fc8456b61e",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"multi-value-features\">\nMulti-valued feature value definitions</h4>",
+          "source_unicode_start": 243475,
+          "source_unicode_end": 243549
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_complete_styleset_multiple_values_1to99_official_1to20_and_zero_or_over99_no_feature_no_syntax_error_scope",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 244319,
+      "unicode_end": 244819,
+      "utf8_byte_start": 256818,
+      "utf8_byte_end": 257318,
+      "source_start_line": 6391,
+      "source_end_line": 6398,
+      "source_raw_segment_sha256": "a26b128346c4e66e4bfc879f471415734bbb643f9a4eccabbba7c4202710fafb",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"multi-value-features\">\nMulti-valued feature value definitions</h4>",
+          "source_unicode_start": 243475,
+          "source_unicode_end": 243549
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_complete_character_variant_single_two_over_two_zero_over99_and_invalid_definition_scope",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 245343,
+      "unicode_end": 245923,
+      "utf8_byte_start": 257842,
+      "utf8_byte_end": 258422,
+      "source_start_line": 6422,
+      "source_end_line": 6431,
+      "source_raw_segment_sha256": "b6b32248bb4d3ecf26ecfa801f9fd22737200a829b7ec4fc6bb45fc8dc265b93",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"multi-value-features\">\nMulti-valued feature value definitions</h4>",
+          "source_unicode_start": 243475,
+          "source_unicode_end": 243549
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_whole_original_Byzantine_character_variant_source_figure_caption_reference_only",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 246943,
+      "unicode_end": 247179,
+      "utf8_byte_start": 259442,
+      "utf8_byte_end": 259678,
+      "source_start_line": 6460,
+      "source_end_line": 6463,
+      "source_raw_segment_sha256": "727ef34c79a6c858c82147e8579fc2aefc271fef38d0241a3f99c23e78598fd5",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"multi-value-features\">\nMulti-valued feature value definitions</h4>",
+          "source_unicode_start": 243475,
+          "source_unicode_end": 243549
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_entire_source_Byzantine_red_text_font_without_variants_U_N_and_historical_claim_example_paragraph",
+      "source_segment_kind": "complete_original_feature_value_syntax_scope_or_full_structured_example_context",
+      "unicode_start": 247231,
+      "unicode_end": 247547,
+      "utf8_byte_start": 259730,
+      "utf8_byte_end": 260046,
+      "source_start_line": 6466,
+      "source_end_line": 6470,
+      "source_raw_segment_sha256": "8f8bff8245788e83b72710a438421863b22ec3969aee13b749b9cab34b9765fa",
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+          "source_unicode_start": 189182,
+          "source_unicode_end": 189236
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-feature-values\">\nDefining font specific alternates: the <dfn>@font-feature-values</dfn> rule</h3>",
+          "source_unicode_start": 233494,
+          "source_unicode_end": 233604
+        },
+        {
+          "source_heading_level": 4,
+          "source_heading_original": "<h4 id=\"multi-value-features\">\nMulti-valued feature value definitions</h4>",
+          "source_unicode_start": 243475,
+          "source_unicode_end": 243549
+        }
+      ],
+      "section_informative_marker_original": null
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 236349,
+    "unicode_end": 248271,
+    "utf8_byte_start": 248842,
+    "utf8_byte_end": 260787,
+    "source_start_line": 6175,
+    "source_end_line": 6501,
+    "source_raw_envelope_sha256": "1f8b525e8c5d5cbdfdb4c6499a4148372f3b01309809a804d2435a12c52f470c"
+  },
+  "excluded_between_segment_source_gaps": [
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 236915,
+      "unicode_end": 237978,
+      "utf8_byte_start": 249408,
+      "utf8_byte_end": 250471,
+      "source_start_line": 6185,
+      "source_end_line": 6207,
+      "source_raw_gap_sha256": "828876a9649a177f1b24d7f1d7f6e2f82ba320336458a7c2cd6b47c029b78896",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 238896,
+      "unicode_end": 239004,
+      "utf8_byte_start": 251389,
+      "utf8_byte_end": 251497,
+      "source_start_line": 6225,
+      "source_end_line": 6229,
+      "source_raw_gap_sha256": "bf1d9a001feca28c67437cfe70496649645f9887f016592f96589651c0628098",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 240863,
+      "unicode_end": 241507,
+      "utf8_byte_start": 253362,
+      "utf8_byte_end": 254006,
+      "source_start_line": 6265,
+      "source_end_line": 6297,
+      "source_raw_gap_sha256": "d6c82a7fd5ebac387aaf267830211a56e250596a9d2383785d218f56f48dd262",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 241906,
+      "unicode_end": 242576,
+      "utf8_byte_start": 254405,
+      "utf8_byte_end": 255075,
+      "source_start_line": 6303,
+      "source_end_line": 6330,
+      "source_raw_gap_sha256": "187355a917dcf92c834b551749d719c92718ea777cd96a7d783bdf900d8c18e8",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 242881,
+      "unicode_end": 243551,
+      "utf8_byte_start": 255380,
+      "utf8_byte_end": 256050,
+      "source_start_line": 6334,
+      "source_end_line": 6371,
+      "source_raw_gap_sha256": "13884cdef4afd8f8ab26e6c0d29dfcd3a02e92fcc5e4e228c57479542775607c",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 243701,
+      "unicode_end": 243902,
+      "utf8_byte_start": 256200,
+      "utf8_byte_end": 256401,
+      "source_start_line": 6372,
+      "source_end_line": 6382,
+      "source_raw_gap_sha256": "013e85537a22301dd72abac090f288c342f382320f62cd64580554df8df35233",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 244092,
+      "unicode_end": 244319,
+      "utf8_byte_start": 256591,
+      "utf8_byte_end": 256818,
+      "source_start_line": 6383,
+      "source_end_line": 6391,
+      "source_raw_gap_sha256": "ff1d3dd16ab4859f00526b65f6ce322a49d6b3c752036845dc8a8b5a2f4f82de",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 244819,
+      "unicode_end": 245343,
+      "utf8_byte_start": 257318,
+      "utf8_byte_end": 257842,
+      "source_start_line": 6398,
+      "source_end_line": 6422,
+      "source_raw_gap_sha256": "f80aacff3738f96a593e84755b0ea76cf230ec2cdc32acfba8d7d5ee88404744",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 245923,
+      "unicode_end": 246943,
+      "utf8_byte_start": 258422,
+      "utf8_byte_end": 259442,
+      "source_start_line": 6431,
+      "source_end_line": 6460,
+      "source_raw_gap_sha256": "7e58f94cdc05243bb48d95737fbf6fcbd54a8e15fb3cd74b48a4f770a6666cbf",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    },
+    {
+      "gap_kind": "primary_exact_source_grammar_WPT_inactive_TODO_CSS_example_labels_wrappers_heading_or_whitespace_data",
+      "unicode_start": 247179,
+      "unicode_end": 247231,
+      "utf8_byte_start": 259678,
+      "utf8_byte_end": 259730,
+      "source_start_line": 6463,
+      "source_end_line": 6466,
+      "source_raw_gap_sha256": "59f3127e4276a96f841edaf49cfa20fd74ff6e6d810911932024aa75d4f7a60a",
+      "training_prose": false,
+      "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+    }
+  ],
+  "excluded_original_suffix": {
+    "gap_kind": "primary_exact_final_Byzantine_CSS_HTML_combining_Unicode_example_and_closure",
+    "unicode_start": 247547,
+    "unicode_end": 248271,
+    "utf8_byte_start": 260046,
+    "utf8_byte_end": 260787,
+    "source_start_line": 6470,
+    "source_end_line": 6501,
+    "source_raw_gap_sha256": "5196f704356a19befbd799d07baf7883aea689c1322196431105a4b90beed0c5",
+    "training_prose": false,
+    "source_grammar_WPT_TODO_CSS_HTML_Unicode_example_or_instructions_executed": false
+  },
+  "source_primary_pre_block_selectors": [
+    {
+      "source_original_opening_tag": "<pre class=prod export>",
+      "unicode_start": 236917,
+      "unicode_end": 237896,
+      "utf8_byte_start": 249410,
+      "utf8_byte_end": 250389,
+      "source_start_line": 6187,
+      "source_end_line": 6200,
+      "source_raw_pre_block_sha256": "5dfe56ed2169f4ab86726fb597a8a46d778a08ce8a8935299572836f30ad22c7",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 1
+    },
+    {
+      "source_original_opening_tag": "<pre>",
+      "unicode_start": 241003,
+      "unicode_end": 241497,
+      "utf8_byte_start": 253502,
+      "utf8_byte_end": 253996,
+      "source_start_line": 6270,
+      "source_end_line": 6294,
+      "source_raw_pre_block_sha256": "3bb3e1b428145f7c3bbef26a5ebd1124facc034aba91a705e62859afe4fc60e4",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 3
+    },
+    {
+      "source_original_opening_tag": "<pre>",
+      "unicode_start": 242013,
+      "unicode_end": 242364,
+      "utf8_byte_start": 254512,
+      "utf8_byte_end": 254863,
+      "source_start_line": 6308,
+      "source_end_line": 6317,
+      "source_raw_pre_block_sha256": "efad545d8fd127a5fc9bb5bd22f4b80037ecad366ecc1e35fa0a0479f07c7c85",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 4
+    },
+    {
+      "source_original_opening_tag": "<pre>",
+      "unicode_start": 242405,
+      "unicode_end": 242566,
+      "utf8_byte_start": 254904,
+      "utf8_byte_end": 255065,
+      "source_start_line": 6321,
+      "source_end_line": 6327,
+      "source_raw_pre_block_sha256": "ecb9757a37407b2e087d3325fda47f50bd93a8d09266b74b4633622960dbbac9",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 4
+    },
+    {
+      "source_original_opening_tag": "<pre>",
+      "unicode_start": 242999,
+      "unicode_end": 243150,
+      "utf8_byte_start": 255498,
+      "utf8_byte_end": 255649,
+      "source_start_line": 6341,
+      "source_end_line": 6348,
+      "source_raw_pre_block_sha256": "5f3ed272efd21bd0855ed19a334d678387aeee1271514c9a55f80a3090de2d35",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 5
+    },
+    {
+      "source_original_opening_tag": "<pre>",
+      "unicode_start": 243165,
+      "unicode_end": 243465,
+      "utf8_byte_start": 255664,
+      "utf8_byte_end": 255964,
+      "source_start_line": 6352,
+      "source_end_line": 6365,
+      "source_raw_pre_block_sha256": "2fe22a1f6f6da91a20cef5613af8756fa1d86445b267f2b77cb81de2d8651753",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 5
+    },
+    {
+      "source_original_opening_tag": "<pre class=\"example\" id=\"ex-single-valued-feature\" >",
+      "unicode_start": 243703,
+      "unicode_end": 243900,
+      "utf8_byte_start": 256202,
+      "utf8_byte_end": 256399,
+      "source_start_line": 6374,
+      "source_end_line": 6380,
+      "source_raw_pre_block_sha256": "c902fdf962f2fe3f1d3e484a69078296863c9ed7362cb4946276e5db926b0296",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 6
+    },
+    {
+      "source_original_opening_tag": "<pre class=\"example\" id=\"ex-two-valued-feature\" >",
+      "unicode_start": 244094,
+      "unicode_end": 244317,
+      "utf8_byte_start": 256593,
+      "utf8_byte_end": 256816,
+      "source_start_line": 6385,
+      "source_end_line": 6389,
+      "source_raw_pre_block_sha256": "4c3a0261776b90be79f63a3eb51f0114b639db6a86ed1262aa56db960f4f37e5",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 7
+    },
+    {
+      "source_original_opening_tag": "<pre class=\"example\" id=\"ex-multi-valued-feature\" >",
+      "unicode_start": 244821,
+      "unicode_end": 245341,
+      "utf8_byte_start": 257320,
+      "utf8_byte_end": 257840,
+      "source_start_line": 6400,
+      "source_end_line": 6420,
+      "source_raw_pre_block_sha256": "d4b0c1ea58965be5c5b0a195eaaf1466ded12ef61d05c1cc401f53a2b66c7cb2",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 8
+    },
+    {
+      "source_original_opening_tag": "<pre class=\"example\" id=\"ex-greek-variant-features\" >",
+      "unicode_start": 245925,
+      "unicode_end": 246941,
+      "utf8_byte_start": 258424,
+      "utf8_byte_end": 259440,
+      "source_start_line": 6433,
+      "source_end_line": 6458,
+      "source_raw_pre_block_sha256": "571638989217541517f75da1dd4790a1a27dbb79a4167afcb4eea5c83b12864f",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 9
+    },
+    {
+      "source_original_opening_tag": "<pre>",
+      "unicode_start": 247549,
+      "unicode_end": 248263,
+      "utf8_byte_start": 260048,
+      "utf8_byte_end": 260779,
+      "source_start_line": 6472,
+      "source_end_line": 6500,
+      "source_raw_pre_block_sha256": "4add142fd77a473f2efaf958b2542df378ac3adeb138327d974e6ff43343c080",
+      "source_code_or_grammar_is_inert_primary_gap_data_not_executed_or_training_prose": true,
+      "primary_source_gap_ordinal": 11
+    }
+  ],
+  "source_WPT_metadata_selectors": [
+    {
+      "unicode_start": 237898,
+      "unicode_end": 237976,
+      "utf8_byte_start": 250391,
+      "utf8_byte_end": 250469,
+      "source_start_line": 6202,
+      "source_end_line": 6205,
+      "source_raw_WPT_sha256": "2bfc1230356d7b5355e67aad1498e59151249d6802ee28cde8cb3198383f6ca6",
+      "primary_source_gap_ordinal": 1
+    }
+  ],
+  "source_inactive_comment_selectors": [
+    {
+      "unicode_start": 238899,
+      "unicode_end": 239002,
+      "utf8_byte_start": 251392,
+      "utf8_byte_end": 251495,
+      "source_start_line": 6227,
+      "source_end_line": 6227,
+      "source_raw_comment_sha256": "0370ebcabe71b306687711eedb417dcdac645fdc4fe5b59902cef9e5f6c3535f",
+      "primary_source_gap_ordinal": 2
+    }
+  ],
+  "source_reference_only_image": {
+    "source_alt_original": "Matching text on Byzantine seals using character variants",
+    "source_path_original": "images/byzantineseal.png",
+    "source_width_attribute_original": "543",
+    "source_height_attribute_original": "522",
+    "unicode_start": 246967,
+    "unicode_end": 247092,
+    "utf8_byte_start": 259466,
+    "utf8_byte_end": 259591,
+    "source_start_line": 6461,
+    "source_end_line": 6461,
+    "source_raw_image_tag_sha256": "37ef89926fb6e02eb02cefb4268eb6e2ab1fa3ba8a77ec66f45de8dc4c2edb12",
+    "source_caption_selector": {
+      "unicode_start": 247093,
+      "unicode_end": 247171,
+      "utf8_byte_start": 259592,
+      "utf8_byte_end": 259670,
+      "source_start_line": 6462,
+      "source_end_line": 6462,
+      "source_raw_caption_sha256": "40a792d74543a980f403675502324f8f2e967460b1243750fcd1e5dc8d9e4140"
+    },
+    "native_image_bytes_or_SHA_verified": false,
+    "image_fetched_embedded_rendered_or_executed": false,
+    "native_image_permissions_inferred_from_document_grant": false,
+    "source_figure_historical_color_or_glyph_claims_newly_visually_or_empirically_verified": false
+  },
+  "source_unresolved_scope_differences": [
+    {
+      "topic": "styleset_grammar_vs_later_activation_range_and_error_scope",
+      "source_earlier_scope_paragraph": {
+        "unicode_start": 240061,
+        "unicode_end": 240216,
+        "utf8_byte_start": 252558,
+        "utf8_byte_end": 252715,
+        "source_start_line": 6250,
+        "source_end_line": 6252,
+        "source_raw_scope_paragraph_sha256": "5e3907eefb8e9a35d5d19b250c3af830b625de1fce9f93a6b94cdba2877a5014"
+      },
+      "source_later_scope_paragraph": {
+        "unicode_start": 244319,
+        "unicode_end": 244819,
+        "utf8_byte_start": 256818,
+        "utf8_byte_end": 257318,
+        "source_start_line": 6391,
+        "source_end_line": 6398,
+        "source_raw_scope_paragraph_sha256": "a26b128346c4e66e4bfc879f471415734bbb643f9a4eccabbba7c4202710fafb"
+      },
+      "source_scope_difference_resolved_or_formal_CSS_behavior_verified": false,
+      "rule": "Retain both earlier must-match0..20+ grammar or invalid-ignore declaration and later1..99/official1..20/zero-or-over99-no-syntax-error-no-feature prose. No invented reconciliation or source correction."
+    },
+    {
+      "topic": "character_variant_two_value_grammar_vs_later_single_or_two_value_prose",
+      "source_earlier_scope_paragraph": {
+        "unicode_start": 239867,
+        "unicode_end": 240059,
+        "utf8_byte_start": 252360,
+        "utf8_byte_end": 252556,
+        "source_start_line": 6246,
+        "source_end_line": 6248,
+        "source_raw_scope_paragraph_sha256": "c6bdfb4133ca138403f45300da93c2f5aadfddf12cb6e396d2d5eb05c67325a4"
+      },
+      "source_later_scope_paragraph": {
+        "unicode_start": 245343,
+        "unicode_end": 245923,
+        "utf8_byte_start": 257842,
+        "utf8_byte_end": 258422,
+        "source_start_line": 6422,
+        "source_end_line": 6431,
+        "source_raw_scope_paragraph_sha256": "b6b32248bb4d3ecf26ecfa801f9fd22737200a829b7ec4fc6bb45fc8dc265b93"
+      },
+      "source_scope_difference_resolved_or_formal_CSS_behavior_verified": false,
+      "rule": "Retain exact earlier two-type grammar and later single/second-value/over-two/zero-over99 parsing and feature activation prose without silently changing arity or judging formal implementation."
+    }
+  ],
+  "source_literal_type_tokens": [
+    "<<@character-variant>>",
+    "<<@font-feature-values/font-feature-value-type>>",
+    "<<declaration-rule-list>>",
+    "<<font-family-name>>",
+    "<<font-feature-index [0,20]>>",
+    "<<font-feature-index [0,99]>>",
+    "<<font-feature-index [0,∞]>>",
+    "<<font-feature-index>>",
+    "<<font-feature-value-name>>",
+    "<<integer>>"
+  ],
+  "existing_feature_values_intro_knowledge_reference": {
+    "manifest": "catalog/distilled/w3c-css-fonts4/feature-values-intro-context-001/manifest.json",
+    "manifest_sha256": "ea5033df40b6a77a68f788cffd7110af7ca2da7b15ea79405f51e8a8f5c6c556",
+    "knowledge_sample_id": "w3c-fonts4-feature-rationale-38cea1920d609cf08d149062",
+    "relationship": "Existing whole rationale/two-font example referenced once, not copied; current source adds full syntax/name scoping/cascade/error and multi-value conditions including unresolved original scope differences."
+  },
+  "reviewed_next_cases_held_not_materialized": [
+    {
+      "section_id_original": "font-variant-east-asian-prop",
+      "reason": "Full language-specific variant/width/ruby values, numeric mappings, source-only examples and fallback scope require separate whole context; no native glyphs or cultural preference votes inferred."
+    }
+  ],
+  "whole_Fonts_document_or_continuous_task_completed": false,
+  "rule": "One inseparable full syntax/cascade/multi-value association across11 spans, preserving both rule-prelude paragraphs, entire named-family/generic-system/error exception/accepted-content list, all repeated-block/case-sensitive names/nonnegative values/three grammars/name scope/tuple last-definition rules, declaration-vs-parent error isolation, multi-rule union, all single/two/styleset/character-variant conditions and whole original Byzantine figure/caption/description. Retain both styleset grammar-vs-later range/error scopes and character-variant arity scopes together as unresolved source evidence, no invented correction/formal parser validation. Exact literal type syntax/negative/zero/ranges/curly apostrophes/source typo/Unicode combining text untouched. Eleven whole pre blocks (one grammar/ten CSS-HTML examples), WPT and one inactive TODO retained once as primary raw gaps with exact selector references; avoid duplicate raw code payload without omitting bytes. Source TODO/code/comment/example instructions never executed; original image/historical/color/glyph claims not newly verified or native rights inferred. Prior rationale sample referenced and prior quote hold unchanged; source ED-Revising/grant/full NOTICE retained, no native/source-candidate/vote/model/Release/global completion gains."
+}
