@@ -1,0 +1,137 @@
+{
+  "state": "fixed_document_named_colour_table_and_prior_colour_scope_reconciliation_qualified_offline_adapter_required",
+  "checked_at": "2026-11-02T01:56:10.585698+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-color-4/Overview.bs",
+  "document_title_original": "CSS Color Module Level 4",
+  "document_status_original": "ED",
+  "data_license": "W3C Software and Document License (2023)",
+  "original_document_plan": "intake/discovery/20261102-w3c-css-color4-original-001-plan.json",
+  "original_document_plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+  "cache": ".collection-work/source-checks/w3c-css-color4-001",
+  "files": {
+    "LICENSE.md": {
+      "git_blob_sha": "0f7c218c64691e29b618b5c1fed5cd9db7651727",
+      "bytes": 167,
+      "sha256": "232da9c6c2b9f7e19e5d85cc7cf43760d80b7c4174406ac6404fa2c1b51d531b"
+    },
+    "README.markdown": {
+      "git_blob_sha": "deec6c5f3156b82ca36a53907e4448bcf59627f2",
+      "bytes": 771,
+      "sha256": "eec1a93fc349f0d61191f49c0cda9e5f30575f5743f3c77209d7cd7613ce912e"
+    },
+    "css-color-4/Overview.bs": {
+      "git_blob_sha": "26ccf524544397039380d3e21b93e492595c6eab",
+      "bytes": 470361,
+      "sha256": "8b46292452b7634013054eb160019152c8a6fd9de929512ef2d0be6c66bf0b66"
+    }
+  },
+  "legal_grant_source": {
+    "requested_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+    "final_url": "https://www.w3.org/copyright/software-license-2023/",
+    "bytes": 26722,
+    "sha256": "9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771",
+    "last_modified": null,
+    "checked_at": "2026-11-02T00:47:44.204333+00:00",
+    "cache": ".collection-work/source-checks/w3c-css-license-001/9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771"
+  },
+  "full_notice": {
+    "cache": ".collection-work/source-checks/w3c-css-license-001/full-notice.txt",
+    "bytes": 1924,
+    "sha256": "7a9502391c053676302491870c4e9a96ada1b24942dabc26f9b25329fb1fa909",
+    "extraction": "Decode official legal main-content HTML text, ignore scripts/styles/navigation, retain the entire NOTICE from This work is being provided through Title to copyright... before Versions. No licence wording rewritten."
+  },
+  "source_table_selector": {
+    "unicode_start": 61690,
+    "unicode_end": 83784,
+    "utf8_byte_start": 65549,
+    "utf8_byte_end": 87643,
+    "source_raw_table_sha256": "087046f26c9f422e10c320af22c77ad0480b079570c9249646dad2ffe767b655",
+    "source_start_line": 1633,
+    "source_end_line": 1938,
+    "source_section_id_original": "named-colors",
+    "source_table_opening_original": "<table class=\"named-color-table\" dfn-type=value dfn-for=\"<color>, <named-color>\">",
+    "opaque_table_statement_original": "The following table defines all of the opaque named colors,",
+    "ordered_original_name_hex_decimal_token_triples_sha256": "9507b2fd247259c91a98fc568a4e5383dc3ba1c789cba31aa5daceaef9b08b85"
+  },
+  "prior_colour_scopes": {
+    "auric": {
+      "manifest": "catalog/distilled/auric-contrast/knowledge-001/manifest.json",
+      "manifest_sha256": "a213a85e54aeb22a9edadff18bc9c801495281cc9de8d6bf2d367cb858b458aa",
+      "member": "source-colors.jsonl",
+      "source_rows": 148,
+      "license_original": "CC-BY-4.0",
+      "attribution_original": "Auric Artisan (2026), CSS named color contrast pairs, Version 1.0.0; names/values originate in CSS Color Module Level 4."
+    },
+    "colour-website": {
+      "manifest": "catalog/distilled/colour-website/metadata-001/manifest.json",
+      "manifest_sha256": "845dc5fc2365dffed4d3737ca3c23181b6e39026966564d7bf99860cfcfa4a6a",
+      "member": "colors.jsonl",
+      "source_rows": 210,
+      "license_original": "CC-BY-4.0",
+      "attribution_original": "colorcombinations.org / Caslon Media, data and editorial curation; upstream digitization Matt DesLauriers, Dain M. Blodorn Kim; original colour source Sanzo Wada."
+    },
+    "colour-dictionary": {
+      "manifest": "catalog/distilled/colour-dictionary/metadata-001/manifest.json",
+      "manifest_sha256": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365",
+      "member": "colors.jsonl",
+      "source_rows": 159,
+      "license_original": "MIT",
+      "attribution_original": [
+        "Matt DesLauriers, 2020",
+        "Dain M. Blodorn Kim, original digital compilation",
+        "Sanzo Wada, original colour-combination source"
+      ]
+    }
+  },
+  "preflight_not_yet_materialized": {
+    "official_opaque_named_colour_rows": 148,
+    "unique_exact_RGB_values": 139,
+    "new_exact_RGB_values_relative_to_accepted_Auric": 0,
+    "prior_Auric_names_values_all_match": true,
+    "same_ASCII_folded_name_different_RGB_source_occurrences": 20,
+    "same_name_conflicts_are_source_scope_differences_not_automatically_errors": true,
+    "prior_source_comparisons": {
+      "auric": {
+        "exact_ASCII_folded_name_and_RGB_matches": 148,
+        "same_ASCII_folded_name_different_RGB_source_occurrences": 0,
+        "source_rows_with_any_exact_formal_RGB": 148
+      },
+      "colour-website": {
+        "exact_ASCII_folded_name_and_RGB_matches": 1,
+        "same_ASCII_folded_name_different_RGB_source_occurrences": 10,
+        "source_rows_with_any_exact_formal_RGB": 2
+      },
+      "colour-dictionary": {
+        "exact_ASCII_folded_name_and_RGB_matches": 1,
+        "same_ASCII_folded_name_different_RGB_source_occurrences": 10,
+        "source_rows_with_any_exact_formal_RGB": 1
+      }
+    },
+    "native_files_or_human_preference_votes": 0
+  },
+  "execution_anchor_manifest": "catalog/distilled/w3c-css-color4/structured-004/manifest.json",
+  "execution_anchor_manifest_sha256": "457821364b46aecd06542f69ad006f8a60293a27912c7edc4b4a9ef2b68029e9",
+  "accepted_CSS_source_passage_manifests": [
+    "catalog/distilled/w3c-css-color4/structured-001/manifest.json",
+    "catalog/distilled/w3c-css-color4/structured-002/manifest.json",
+    "catalog/distilled/w3c-css-color4/structured-003/manifest.json",
+    "catalog/distilled/w3c-css-color4/structured-004/manifest.json"
+  ],
+  "maximum_source_document_bytes": 524288,
+  "maximum_new_download_bytes": 0,
+  "maximum_formal_colour_rows": 148,
+  "maximum_new_payload_bytes": 786432,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_independent_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_and_derivative_relationship_scope": "W3C document source already known, not a new independent candidate. Auric explicitly says its names/values originate in CSS Color4; these148 direct formal assertions therefore add no new independent named colours or RGB values relative to Auric. Colour website and dictionary share Wada-related colour provenance; retain each original source record and scoped label/value, do not count their overlapping20 same-name/different-RGB rows as20 independent colours or overwrite either palette with CSS values.",
+  "source_execution_boundary": "HTML table/source README/styles/test links are inert data. Parse literal name/hex/decimal cells and source spans; do not render swatch style attributes, execute CSS/JS/WPT/examples or use the document comparison algorithm as a corpus merge instruction. Only exact opaque sRGB8 equality with original types qualifies a numeric alias; no epsilon, fuzzy identity, Lab/CMYK or preference inference.",
+  "licence_boundary": "The fixed repo licenses all documents; source table metadata is part of the licensed document, not inferred from a model/code grant. Keep full official W3C NOTICE, exact original repo notice and declared derivative statement. Original Auric/colour-website/dictionary grants/attributions stay separate (CC-BY4/CC-BY4/MIT from accepted manifests); W3C licence does not relicense prior Wada or Auric content, clear old held fields, grant artwork/photo rights or contact permission. Preserve upstream original licence/attribution files/references for reused prior record relations.",
+  "next_steps": "After structured004 normal original-repository expected-head PR/main verification, follow latest handoff/iteration and this fixed plan. Implement a separately versioned bounded offline named-colour formal-source reconciliation adapter and full independent cell/row/omitted-HTML-tag/span/hex-vs-decimal/type/order/ID/exact-RGB alias/prior source linkage/licence/anchor/script/output auditor, with meaningful actual-source and rehashed semantic rejection tests. Reuse the verified470361-byte document and prior accepted derived colour artifacts only; no redownload, full raw source table/dataset Git dump, style/JS/test evaluation or images. Materialize148 direct opaque CSS name/hex/decimal assertions/139 exact RGB aliases, each source row/tokens/line/UTF8/hash traced to fixed document. Link all148 exact Auric names+values as source-reuse relationships; new independent RGB values0, not148 new colours or votes. Compare prior colour website/dictionary by exact numeric RGB and separately by explicitly labelled ASCII-folded-name lookup candidates; keep all20 same-name/different-RGB scoped source rows without correction or name-based merge. Preserve all aliases/original case/nulls/zeros and source attributions; do not recompute/overwrite accepted hue/contrast/Lab/CMYK or invoke colour preference claims. Full complete W3C NOTICE plus separate upstream notices/attributions accompany the derived records. Actual independent complete audit, unchanged SHA-only repeat, normal related PR/full differences/reviews/expected-head merge/signed main readback; immediately next valuable licensed original knowledge/annotation/source work. Earlier32 original paragraphs/20 source passages/3 definition relations remain immutable and separately counted. No source rediscovery, native queue/DB/Release/raw-file counts or student weights; continuous goal open."
+}
