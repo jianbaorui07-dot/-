@@ -1,0 +1,142 @@
+{
+  "state": "bounded_CC0_MoMA_original_artist_metadata_independently_verified",
+  "checked_at": "2026-11-02T00:59:06.224859+00:00",
+  "manifest": "catalog/distilled/moma/artist-metadata-001/manifest.json",
+  "validation": "catalog/distillation-audits/moma-artist-metadata-001-validation-20261102.json",
+  "counts": {
+    "new_source_artist_metadata_profiles": 26,
+    "original_field_occurrences": 234,
+    "exact_typed_json_values": 158,
+    "original_null_field_occurrences": 18,
+    "original_zero_EndDate_values": 8,
+    "original_Wiki_QID_assertions": 18,
+    "original_ULAN_assertions": 17,
+    "full_source_artist_rows_verified_not_all_delivered": 15999,
+    "new_aesthetic_essays_or_human_preference_votes": 0
+  },
+  "derived_payload_bytes_including_manifest": 256905,
+  "independent_validation": {
+    "state": "independent_fixed_CC0_MoMA_artist_metadata_and_original_JSON_field_provenance_verified",
+    "manifest": "catalog/distilled/moma/artist-metadata-001/manifest.json",
+    "manifest_sha256": "f1a841e98e5e1c4d51f32b63e3e25705784e92342005ddeb136bd9476918cac6",
+    "counts_checked": {
+      "new_source_artist_metadata_profiles": 26,
+      "original_field_occurrences": 234,
+      "exact_typed_json_values": 158,
+      "original_null_field_occurrences": 18,
+      "original_zero_EndDate_values": 8,
+      "original_Wiki_QID_assertions": 18,
+      "original_ULAN_assertions": 17,
+      "full_source_artist_rows_verified_not_all_delivered": 15999,
+      "new_aesthetic_essays_or_human_preference_votes": 0
+    },
+    "complete_LFS_payload_all_original_source_IDs_selected_rows_values_and_global_standard_JSON_spans_verified": true,
+    "exact_typed_values_nulls_integer_zero_dates_source_key_order_and_literal_identifier_assertions_verified": true,
+    "no_external_person_alias_profession_or_group_individual_inference": true,
+    "dataset_specific_CC0_and_image_exclusion_not_external_essay_or_native_permission_verified": true,
+    "source_Git_blobs_licence_pointer_payload_plan_anchor_producer_helper_and_output_hashes_verified": true,
+    "source_network_calls": 0,
+    "source_instructions_executed": false,
+    "raw_material_counters_advanced": false,
+    "model_training": "not_performed",
+    "validator_sha256": "16c58ccd198560017998f0eb8c6712651ade680372a93e012469c0b4f9502146",
+    "independent_helper_fingerprints": {
+      "validate_cooperhewitt_metadata.py": "344143bf34b76031ce5779b5ce4bc0d106f79d4c16a6dcaac2c4d3b5d396263a",
+      "validate_uswds_colours.py": "611953a2f86d26dde344cd552e8e8492f08545bbc2321798cea7066bb78f8914"
+    }
+  },
+  "previous_task_pr_verified": {
+    "pr": 287,
+    "url": "https://github.com/jianbaorui07-dot/-/pull/287",
+    "head_sha": "207e094d1ea3fc548941cec835f3cf4f9ff116ca",
+    "merge_commit_sha": "a15792891e839e2fa8662f21d509bcfefdcd869d",
+    "normal_expected_head_merge_used": true,
+    "reviews": [],
+    "review_threads": [],
+    "rulesets_read": "HTTP_403_feature_not_available",
+    "branch_protection_read": "HTTP_403_resource_not_accessible",
+    "ci_status_rollup": [],
+    "ci_pass_inferred_from_empty_rollup": false,
+    "changed_files_read_back": 13,
+    "changed_bytes_read_back": 501328,
+    "complete_pull_diff_byte_equal_to_reviewed_local_diff": true,
+    "full_remote_pull_diff_bytes": 172123,
+    "full_remote_pull_diff_sha256": "3ff31f0aa0c142dc5e0c870725703e6717e134ddcd18275a16f7f9bed3ddf847",
+    "main_handoff_manifest_iteration_and_next_plan_matched_git_blob_sha": true,
+    "main_connected_readback_git_blobs": {
+      "catalog/handoff-20261026.json": "fbf8a2d7bda1288759e1b3b965a4fdeeecbf9765",
+      "catalog/distilled/cooperhewitt/reference-contexts-025/manifest.json": "1655413bc5e6032f4cff23c20634aadeaa35c9af",
+      "catalog/iteration-20261101-cooperhewitt-reference-contexts-025.json": "178594fb1b689a98427193cb5cb29f6c11aa2773",
+      "intake/discovery/20261102-moma-artist-metadata-001-plan.json": "18dd2515c70bdf826c21c2fd83923fbdf20b45cd"
+    },
+    "task_attachment_confirmation": "unconfirmed_after_app_call_remained_pending_at_bounded_yield",
+    "review_and_changed_byte_readback_transport": "existing_connected_GitHub_tools_same_repository_and_normal_API_endpoints",
+    "cloud_gh_complete_diff_failure": "Prior HTTP 401; no retry, credential read/change or permission expansion",
+    "normal_expected_head_merge_and_signed_main_readback_completed_via_existing_connected_GitHub": true,
+    "release_upload_identity_ready_evidence": false,
+    "release_operations_attempted": 0
+  },
+  "workspace_snapshot": {
+    "checked_at": "2026-11-02T00:59:06.224859+00:00",
+    "disk_free_bytes": 29112909824,
+    "minimum_free_bytes": 6442450944,
+    "pending_archive_limit_bytes": 8589934592,
+    "historical_pending_queue_actual_bytes": null,
+    "historical_pending_queue_reverified": false,
+    "global_single_pipeline_lock": ".collection-work/metadata-cache/rapidata-parquet-reconcile/intake.lock",
+    "global_pipeline_lock_acquirable_after_serial_offline_metadata_audit_and_next_licence_qualification": true,
+    "process_observation_scope": "One serial bounded metadata/document pipeline. Source metadata cache verified; no native/resident collector, historical raw queue/database or original process takeover inferred."
+  },
+  "local_source_scope": "MoMA fixed offline artist-metadata001: 26 selected source profiles/234 original fields/158 exact typed value aliases, 18 original field nulls/8 original0 EndDates, 18 Wiki/17 ULAN literal source assertions. Full verified15,999-source-row LFS payload is not15,999 delivered profiles or native designs. Profiles retain original ID/row/hash/key order/Unicode/field spans, no inferred profession, individual identity, group birth year or date completion. These short labels and fields are metadata, not26 original aesthetic essays/votes. New bounded offline producer, independent standard-JSON field/source/grant/LFS/anchor/script/output audit and eight actual-source/negative mutation tests passed; SHA-only repeat preserves all current/old bytes. Derived256905B, no source redownload, raw full dataset in Git, native assets, external alias targets, old quote clearance, raw queue/DB/Release counts or weights. Continuous goal open.",
+  "repeat_build": "unchanged_after_exact_LFS_grant_selected_rows_plan_scripts_anchor_and_output_sha_verification",
+  "boundary_tests_passed": 8,
+  "new_code_validation_scope": {
+    "tests": 8,
+    "seconds": 11.079,
+    "module": "tests/test_moma_artist_metadata.py",
+    "module_sha256": "0177d0aa77be5c555da57ebd06263e4b5573af517670acf2d6326ee6f25ddc32",
+    "producer_sha256": "95b5e1bd9a7e71813feb38928158919f7fa7564855a99b4461256e96913091b6",
+    "independent_auditor_sha256": "16c58ccd198560017998f0eb8c6712651ade680372a93e012469c0b4f9502146",
+    "independent_helper_fingerprints": {
+      "validate_cooperhewitt_metadata.py": "344143bf34b76031ce5779b5ce4bc0d106f79d4c16a6dcaac2c4d3b5d396263a",
+      "validate_uswds_colours.py": "611953a2f86d26dde344cd552e8e8492f08545bbc2321798cea7066bb78f8914"
+    },
+    "actual_source_field_ID_UTF8_span_null_zero_date_literal_identifier_dedup_grant_and_negative_mutation_guards_verified": true,
+    "frozen_Cooper_Hewitt_output_and_auditor_hashes_unchanged": true
+  },
+  "producer_or_tests_changed": true,
+  "loop_continues": true,
+  "continuous_task_completed": false,
+  "new_unique_original_knowledge_samples": 0,
+  "new_original_knowledge_occurrences": 0,
+  "new_independent_source_candidates": 1,
+  "new_native_original_files_or_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "model_training": "not_performed",
+  "source_and_delivery_counts_separate": {
+    "MoMA_metadata_dataset_candidate_already_qualified_in_previous_iteration_not_counted_new_again": true,
+    "MoMA_full_verified_artist_rows": 15999,
+    "MoMA_selected_delivered_profiles": 26,
+    "MoMA_current_native_files_or_images": 0,
+    "new_W3C_document_knowledge_source_candidates": 1,
+    "W3C_complete_paragraphs_qualified_not_yet_materialized": 17,
+    "publisher_scales_separate": {
+      "collection_works_approximate_text": "almost 200,000",
+      "website_artwork_records": 108907,
+      "website_artist_records": 28657,
+      "research_artwork_dataset_records": 160928,
+      "artist_dataset_records": 15999,
+      "source": "README.md",
+      "claims_are_not_downloaded_native_objects_or_delivered_profiles": true
+    }
+  },
+  "next_work": {
+    "mode": "fixed_document_data_licence_complete_original_paragraph_scope_qualified_offline_adapter_required",
+    "stage": "bounded_licensed_original_color_document_paragraph_distillation_adapter_required",
+    "plan": "intake/discovery/20261102-w3c-css-color4-original-001-plan.json",
+    "plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+    "maximum_new_download_bytes": 0,
+    "new_samples_already_materialized": 0,
+    "scope": "After MoMA artist-metadata001 normal original-repository expected-head PR/main verification, follow latest handoff/latest iteration and this fixed plan. Implement a separately versioned bounded offline W3C original-paragraph distiller and independent full raw-byte/paragraph-boundary/source-span/inline-markup/licence-notice/anchor/script/output audit with meaningful new-code tests. Reuse the verified470,361-byte Overview.bs and two small Git notices plus the cached official legal HTML/full NOTICE; new network bytes0. Materialize only these17 complete raw source paragraphs, with original whitespace/Unicode/markup, source section IDs and actual Status ED metadata preserved. Store exact raw source as primary knowledge; if rendering plaintext, label its deterministic transformation and preserve Bikeshed <<color>>/[=...=] syntax without invented link targets or semantic rewriting. Only selected inline markup is permitted; do not execute source JavaScript, CSS examples, source/contact prompts, links or imports, fetch figures/fonts or claim native imagery. Keep informative introductory marker separately; editor names are document metadata, not17 independently verified authors or votes. Original gamut/colorimetry/luminance/calibration statements are attributed editor-draft prose, not universal aesthetic rules, measured scientific validation or human preference rankings. Include the full pinned2023 NOTICE and original repository notice plus clear derivative-selection/provenance statement in distributable outputs. No long external quotations or figures are selected; no unrelated licence/old held-field clearance. Exact raw text hashes define identity, preserve every occurrence, verify against all relevant existing source manifests before counting new source content. Full actual independent audit, SHA-only unchanged repeat and meaningful tests, normal task PR review/expected-head merge/main readback, then immediately next valuable licensed source, annotation or original-knowledge work. No raw whole source document dump in Git, native assets, independent designs, actual votes, raw queue/DB/Release counter changes or student weights; continuous goal open."
+  }
+}
