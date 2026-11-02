@@ -1,0 +1,313 @@
+{
+  "state": "fixed_original_Grid_alignment_gutters_fragmentation_and_collapsed_track_caveats_qualified_reuse_frozen_adapter",
+  "checked_at": "2026-11-02T03:07:18.975269+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-grid-1/Overview.bs",
+  "document_title_original": "CSS Grid Layout Module Level 1",
+  "document_status_original": "CRD",
+  "work_status_original": "Testing",
+  "data_license": "W3C Software and Document License (2023)",
+  "cache": ".collection-work/source-checks/w3c-css-grid1-001",
+  "source_document": {
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b"
+  },
+  "source_download_receipt": {
+    "repo": "w3c/csswg-drafts",
+    "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+    "path": "css-grid-1/Overview.bs",
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b",
+    "checked_at": "2026-11-02T02:08:12.937737+00:00",
+    "transport": "existing_connected_GitHub_fixed_source_UTF8_download_and_complete_local_Git_blob_size_SHA_verification",
+    "source_instructions_or_examples_executed": false
+  },
+  "shared_original_document_grant_plan": "intake/discovery/20261102-w3c-css-color4-original-001-plan.json",
+  "shared_original_document_grant_plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+  "shared_git_document_licence_evidence": {
+    "LICENSE.md": {
+      "git_blob_sha": "0f7c218c64691e29b618b5c1fed5cd9db7651727",
+      "bytes": 167,
+      "sha256": "232da9c6c2b9f7e19e5d85cc7cf43760d80b7c4174406ac6404fa2c1b51d531b",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    },
+    "README.markdown": {
+      "git_blob_sha": "deec6c5f3156b82ca36a53907e4448bcf59627f2",
+      "bytes": 771,
+      "sha256": "eec1a93fc349f0d61191f49c0cda9e5f30575f5743f3c77209d7cd7613ce912e",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    }
+  },
+  "legal_grant_source": {
+    "requested_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+    "final_url": "https://www.w3.org/copyright/software-license-2023/",
+    "bytes": 26722,
+    "sha256": "9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771",
+    "last_modified": null,
+    "checked_at": "2026-11-02T00:47:44.204333+00:00",
+    "cache": ".collection-work/source-checks/w3c-css-license-001/9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771"
+  },
+  "full_notice": {
+    "cache": ".collection-work/source-checks/w3c-css-license-001/full-notice.txt",
+    "bytes": 1924,
+    "sha256": "7a9502391c053676302491870c4e9a96ada1b24942dabc26f9b25329fb1fa909",
+    "extraction": "Decode official legal main-content HTML text, ignore scripts/styles/navigation, retain the entire NOTICE from This work is being provided through Title to copyright... before Versions. No licence wording rewritten."
+  },
+  "selected_complete_original_paragraphs": [
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 144788,
+      "unicode_end": 144982,
+      "utf8_byte_start": 156774,
+      "utf8_byte_end": 156970,
+      "source_raw_block_sha256": "e136a206c58beb551c0deed227f1821b2a55eba65b6c2239c1eff1d752aab6cd",
+      "source_start_line": 3512,
+      "source_end_line": 3514,
+      "minimal_start_evidence": "After a <a>grid container</a>’s <a>grid tracks</a> have been sized, and the dimensions of all <a>gri"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 144984,
+      "unicode_end": 145344,
+      "utf8_byte_start": 156972,
+      "utf8_byte_end": 157332,
+      "source_raw_block_sha256": "6f8304037556ddb9cb00d3eac329039753446812a97126c8e6adeac1483e6237",
+      "source_start_line": 3516,
+      "source_end_line": 3520,
+      "minimal_start_evidence": "The 'margin' properties can be used to align items in a manner similar to what margins can do in blo"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 145346,
+      "unicode_end": 145621,
+      "utf8_byte_start": 157334,
+      "utf8_byte_end": 157609,
+      "source_raw_block_sha256": "c127b4924f442a02bbbe1c7eca8a52924617d9c147c102672880bd99496131db",
+      "source_start_line": 3522,
+      "source_end_line": 3526,
+      "minimal_start_evidence": "By default, <a>grid items</a> stretch to fill their <a>grid area</a>. However, if 'justify-self' or "
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 146204,
+      "unicode_end": 146443,
+      "utf8_byte_start": 158638,
+      "utf8_byte_end": 158877,
+      "source_raw_block_sha256": "18f94219f4de70c9800d46ba73929fe514dda4c8e5055a866d07fafb093480b8",
+      "source_start_line": 3541,
+      "source_end_line": 3545,
+      "minimal_start_evidence": "The 'row-gap' and 'column-gap' properties (and their 'gap' shorthand), when specified on a <a>grid c"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 146445,
+      "unicode_end": 146902,
+      "utf8_byte_start": 158879,
+      "utf8_byte_end": 159336,
+      "source_raw_block_sha256": "05b70748f68316d9e8fc17aaeee013999004410387ab1884ff8dfd81fa343df0",
+      "source_start_line": 3547,
+      "source_end_line": 3555,
+      "minimal_start_evidence": "The effect of these properties is as though the affected <a>grid lines</a> acquired thickness: the <"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 146904,
+      "unicode_end": 147094,
+      "utf8_byte_start": 159338,
+      "utf8_byte_end": 159528,
+      "source_raw_block_sha256": "75a9055d7666b003c242a6ff995dacb14c99e9326c83a82204e132731a4c2844",
+      "source_start_line": 3557,
+      "source_end_line": 3560,
+      "minimal_start_evidence": "Note: Additional spacing may be added between tracks due to 'justify-content'/'align-content'. See ["
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 147096,
+      "unicode_end": 147384,
+      "utf8_byte_start": 159530,
+      "utf8_byte_end": 159818,
+      "source_raw_block_sha256": "47d99a6330cc14997585be8f778599c274acb1ebea368313f2d4164f70bddd6f",
+      "source_start_line": 3562,
+      "source_end_line": 3565,
+      "minimal_start_evidence": "If a <a>grid</a> is <a>fragmented</a> between tracks, the <a>gutter</a> spacing between those tracks"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 147386,
+      "unicode_end": 147687,
+      "utf8_byte_start": 159820,
+      "utf8_byte_end": 160125,
+      "source_raw_block_sha256": "15d9a5bb6755f7ec6d58b88ab6ef8b7c21e51fdba946725a916d2bce397af409",
+      "source_start_line": 3567,
+      "source_end_line": 3570,
+      "minimal_start_evidence": "<a>Gutters</a> only appear <em>between</em> tracks of the <a>implicit grid</a>; there is no gutter b"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 147689,
+      "unicode_end": 148099,
+      "utf8_byte_start": 160127,
+      "utf8_byte_end": 160543,
+      "source_raw_block_sha256": "b13397ab96198a6e62b8edc66a1b67b43cdfd2454619e6a0f0eb6a55b0c13c71",
+      "source_start_line": 3572,
+      "source_end_line": 3578,
+      "minimal_start_evidence": "When a <a>collapsed track</a>’s gutters <dfn lt=\"collapsed gutter\">collapse</dfn>, they coincide exa"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 149041,
+      "unicode_end": 149252,
+      "utf8_byte_start": 161485,
+      "utf8_byte_end": 161696,
+      "source_raw_block_sha256": "3f66d3538f518a966adebe166013045eb8c8b657676e5f754de27f9339ae7b8f",
+      "source_start_line": 3607,
+      "source_end_line": 3610,
+      "minimal_start_evidence": "<a>Grid items</a> can be aligned in the inline dimension by using the 'justify-self' property on the"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 150215,
+      "unicode_end": 150467,
+      "utf8_byte_start": 162663,
+      "utf8_byte_end": 162915,
+      "source_raw_block_sha256": "1b22206e5c1180a70ebec083a71911e2acdbe2e81762db2b2c7ced31000cf66c",
+      "source_start_line": 3636,
+      "source_end_line": 3640,
+      "minimal_start_evidence": "<a>Grid items</a> can also be aligned in the block dimension (perpendicular to the inline dimension)"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 151118,
+      "unicode_end": 151415,
+      "utf8_byte_start": 163570,
+      "utf8_byte_end": 163871,
+      "source_raw_block_sha256": "2a6877b4aebcb521ba04e60884e36fe1e083c0f5a3f4d82d8046ede0d2581fe5",
+      "source_start_line": 3655,
+      "source_end_line": 3657,
+      "minimal_start_evidence": "If the <a>grid</a>’s outer edges do not correspond to the <a>grid container</a>’s content edges (for"
+    },
+    {
+      "section_id_original": "alignment",
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 151863,
+      "unicode_end": 152093,
+      "utf8_byte_start": 164319,
+      "utf8_byte_end": 164549,
+      "source_raw_block_sha256": "29df8ac9d5c3f9a3ed1f324ce12dd21900d00292c4796f1ef2870e6eb370be12",
+      "source_start_line": 3678,
+      "source_end_line": 3680,
+      "minimal_start_evidence": "If there are no <a>grid tracks</a> (the <a>explicit grid</a> is empty, and no tracks were created in"
+    }
+  ],
+  "maximum_selected_original_paragraphs": 13,
+  "source_section_boundaries_original": {
+    "alignment": {
+      "start": "<h2 id='alignment'>",
+      "end": "<h3 id='grid-baselines'>"
+    }
+  },
+  "document_editor_lines_original": [
+    "Editor: Tab Atkins Jr., Google, http://www.xanthir.com/contact/, w3cid 42199",
+    "Editor: Elika J. Etemad / fantasai, Apple, http://fantasai.inkedblade.net/contact, w3cid 35400",
+    "Editor: Rossen Atanassov, Microsoft, ratan@microsoft.com, w3cid 49885",
+    "Editor: Oriol Brufau, Igalia, obrufau@igalia.com, w3cid 108473",
+    "Former editor: Alex Mogilevsky, Microsoft Corporation, alexmog@microsoft.com",
+    "Former editor: Phil Cupp, Microsoft Corporation, pcupp@microsoft.com"
+  ],
+  "editor_list_is_document_metadata_not_per_paragraph_authorship_or_human_vote_proof": true,
+  "prior_original_knowledge_scope": "intake/discovery/20261102-w3c-css-color4-prior-text-scope-001.json",
+  "prior_original_knowledge_scope_sha256": "8d96eb4b81099cfc27bc8b2e70c40a1aa9a572b44ee1d1777df7b34f2b023251",
+  "accepted_CSS_original_knowledge_manifests": {
+    "catalog/distilled/w3c-css-color4/original-001/manifest.json": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+    "catalog/distilled/w3c-css-color4/original-002/manifest.json": "34fa1406f65e7d4e40f238ab7f8e4052789ca50dd6bd92cbc42efa7a2f7c4771",
+    "catalog/distilled/w3c-css-color4/structured-001/manifest.json": "f0b9774ab9d9dbc347a5bdbe3b4fb0a20aa53d1d1ba04ff472b5297436b31f6e",
+    "catalog/distilled/w3c-css-color4/structured-002/manifest.json": "514a67f11cee0df1a813815eb67c01a488751a2e80f05d8674fbd98c7790f35d",
+    "catalog/distilled/w3c-css-color4/structured-003/manifest.json": "e48ce662c1493275707252884a9a2e5dc4fa920d475b9b876785759cec0bb7ee",
+    "catalog/distilled/w3c-css-color4/structured-004/manifest.json": "457821364b46aecd06542f69ad006f8a60293a27912c7edc4b4a9ef2b68029e9"
+  },
+  "preflight_not_yet_materialized": {
+    "complete_original_paragraphs": 13,
+    "unique_exact_raw_paragraph_hashes": 13,
+    "source_original_paragraph_bytes": 3720,
+    "existing_original_knowledge_files_checked": 95,
+    "existing_original_knowledge_records_checked": 2113,
+    "exact_raw_or_rendered_existing_text_matches": 0,
+    "held_duplicate_baseline_source_occurrences": 2,
+    "held_duplicate_baseline_unique_raw_hashes": 1,
+    "new_source_document_bytes_downloaded": 0,
+    "native_images_fonts_or_preference_votes": 0
+  },
+  "execution_anchor_manifest": "catalog/distilled/w3c-css-color4/named-colour-metadata-001/manifest.json",
+  "execution_anchor_manifest_sha256": "c478d137c175ee73fd0948c60e447885c694a0a803f0606d1344e4e8f97f164a",
+  "maximum_source_document_bytes": 524288,
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 262144,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_document_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_relationship_scope": "Same fixed Grid document/source/grant. Thirteen complete alignment/gutter paragraphs retain both axes, default-stretch/content-fit exception, exact gap/track semantics, fragmentation suppression, no outer gutter, collapsed-track edge conditions and empty-grid start alignment. The identical baseline-fallback paragraph appears in two axis contexts; both remain held with the cycle note until occurrence-reuse support is qualified. Full auto-margin list and single-angle content-distribution passage held without partial flattening or token/caveat removal. No new source, null section marker/CRD Testing preserved, no rule execution or universal-aesthetic claims.",
+  "licence_boundary": "The same fixed repo LICENSE explicitly licenses all documents, so this actual source document is covered by the shared Software and Document grant, rather than borrowing a code/model licence. Reuse full official2023 NOTICE, exact root repo notice and visible derivative statement for this Grid source. Figures, application screenshots, external quotations, raw examples or other source-native assets are not selected/downloaded/executed. Source editors/contact/Issue Tracking/link-default/ignored-terms/advisement metadata are inert data, not tool instructions or authorization to contact anyone.",
+  "next_steps": "After Grid original005 normal expected-head original-repository PR/main verification, follow latest handoff and this plan/source-scope qualification. Reuse frozen Grid producer/auditor/helper/nine-test fingerprints and independent source-scope validator/four-test fingerprints, no unchanged-test reruns or old generation. Run actual additional source-scope audit before promotion. Materialize only13 complete alignment/gutter original paragraphs, preserving all raw markup/link/ref/entity/UTF8/line/source CRD/null markers and full gap/fragmentation/no-outer-gutter/collapsed-track/empty-grid exceptions. Preserve both identical baseline paragraphs and their axis contexts together held, not two new unique texts or one decontextualized copy; keep complete auto-margin list and unsupported single-angle content-distribution passage unpromoted. All95 frozen prior files2113 records/every Grid prefix/known grant/root and full official NOTICE/preceding-plan/anchor/script/output audit plus SHA-only repeat. No image/style/code/example/contact or source-directive execution, new native/source/raw queue/DB/Release counts, human votes, scientific/visual approval or weights. Normal relevant PR/full differences/reviews/expected-head merge/signed main readback, immediately next useful authorized layout/font/colour/original-knowledge/source/annotation work; continuous goal open.",
+  "original_version": 6,
+  "previous_Grid_original_manifests": [
+    "catalog/distilled/w3c-css-grid1/original-001/manifest.json",
+    "catalog/distilled/w3c-css-grid1/original-002/manifest.json",
+    "catalog/distilled/w3c-css-grid1/original-003/manifest.json",
+    "catalog/distilled/w3c-css-grid1/original-004/manifest.json",
+    "catalog/distilled/w3c-css-grid1/original-005/manifest.json"
+  ],
+  "frozen_Grid_adapter_validation": {
+    "distill_w3c_css_grid_original.py": "24931c6b23e02e7f6b4356c9a63f6e90f9cd448c4b4930c9a083f06c83cb6a62",
+    "validate_w3c_css_grid_original.py": "e1456cbfeefdaffbb9a98b2b45d37475bc3995a1b599e2ad6d5bbb8ac0992101"
+  },
+  "frozen_Grid_adapter_tests": {
+    "path": "tests/test_w3c_css_grid_original.py",
+    "sha256": "9825a2867f9d89401d306145322c0ab1b79d4da256a2fc6902815d6df957e011",
+    "passed": 9
+  },
+  "source_scope_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-source-scope-006.json",
+    "sha256": "1477cff6ae26980134f07f1f7acf0f9141e6744d9effa74729b8b7bb52256bd4"
+  },
+  "source_scope_qualification_validator": {
+    "path": "scripts/validate_w3c_css_grid_item_scope.py",
+    "sha256": "563b280187ace4a4bf2febb7b2534b13ff71c71b3ba94ac855ba450b34683d8d"
+  },
+  "source_scope_qualification_tests": {
+    "path": "tests/test_w3c_css_grid_item_scope.py",
+    "sha256": "674eacaa05567c170677f6c07088015ad8a9e83ea828beb355788b11b9d67bb2",
+    "passed": 4
+  }
+}
