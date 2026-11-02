@@ -1,0 +1,197 @@
+{
+  "state": "fixed_original_Grid_lines_tracks_cells_areas_and_indirect_sizing_context_qualified_reuse_frozen_document_adapter",
+  "checked_at": "2026-11-02T02:30:16.229885+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-grid-1/Overview.bs",
+  "document_title_original": "CSS Grid Layout Module Level 1",
+  "document_status_original": "CRD",
+  "work_status_original": "Testing",
+  "data_license": "W3C Software and Document License (2023)",
+  "cache": ".collection-work/source-checks/w3c-css-grid1-001",
+  "source_document": {
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b"
+  },
+  "source_download_receipt": {
+    "repo": "w3c/csswg-drafts",
+    "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+    "path": "css-grid-1/Overview.bs",
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b",
+    "checked_at": "2026-11-02T02:08:12.937737+00:00",
+    "transport": "existing_connected_GitHub_fixed_source_UTF8_download_and_complete_local_Git_blob_size_SHA_verification",
+    "source_instructions_or_examples_executed": false
+  },
+  "shared_original_document_grant_plan": "intake/discovery/20261102-w3c-css-color4-original-001-plan.json",
+  "shared_original_document_grant_plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+  "shared_git_document_licence_evidence": {
+    "LICENSE.md": {
+      "git_blob_sha": "0f7c218c64691e29b618b5c1fed5cd9db7651727",
+      "bytes": 167,
+      "sha256": "232da9c6c2b9f7e19e5d85cc7cf43760d80b7c4174406ac6404fa2c1b51d531b",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    },
+    "README.markdown": {
+      "git_blob_sha": "deec6c5f3156b82ca36a53907e4448bcf59627f2",
+      "bytes": 771,
+      "sha256": "eec1a93fc349f0d61191f49c0cda9e5f30575f5743f3c77209d7cd7613ce912e",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    }
+  },
+  "legal_grant_source": {
+    "requested_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+    "final_url": "https://www.w3.org/copyright/software-license-2023/",
+    "bytes": 26722,
+    "sha256": "9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771",
+    "last_modified": null,
+    "checked_at": "2026-11-02T00:47:44.204333+00:00",
+    "cache": ".collection-work/source-checks/w3c-css-license-001/9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771"
+  },
+  "full_notice": {
+    "cache": ".collection-work/source-checks/w3c-css-license-001/full-notice.txt",
+    "bytes": 1924,
+    "sha256": "7a9502391c053676302491870c4e9a96ada1b24942dabc26f9b25329fb1fa909",
+    "extraction": "Decode official legal main-content HTML text, ignore scripts/styles/navigation, retain the entire NOTICE from This work is being provided through Title to copyright... before Versions. No licence wording rewritten."
+  },
+  "selected_complete_original_paragraphs": [
+    {
+      "section_id_original": "grid-concepts",
+      "section_informative_marker_original": null,
+      "unicode_start": 22121,
+      "unicode_end": 22944,
+      "utf8_byte_start": 22613,
+      "utf8_byte_end": 23440,
+      "source_raw_block_sha256": "ab5e717ca19f0e2053bccfbb87869884468d465ead8364bb4625aa69e3367642",
+      "source_start_line": 582,
+      "source_end_line": 593,
+      "minimal_start_evidence": "In <dfn export>grid layout</dfn>, the content of a <a>grid container</a> is laid out by positioning "
+    },
+    {
+      "section_id_original": "grid-concepts",
+      "section_informative_marker_original": null,
+      "unicode_start": 23528,
+      "unicode_end": 23980,
+      "utf8_byte_start": 24024,
+      "utf8_byte_end": 24476,
+      "source_raw_block_sha256": "fc6678931b78422742fba6df817ae34429f37198ef88be1e6547d7cef89318de",
+      "source_start_line": 610,
+      "source_end_line": 615,
+      "minimal_start_evidence": "<dfn id='grid-line' export lt='grid line|grid row line|grid column line'>Grid lines</dfn> are the ho"
+    },
+    {
+      "section_id_original": "grid-concepts",
+      "section_informative_marker_original": null,
+      "unicode_start": 24948,
+      "unicode_end": 25416,
+      "utf8_byte_start": 25444,
+      "utf8_byte_end": 25912,
+      "source_raw_block_sha256": "4b73919fa0c075a56aa98c076243eb6dab8c1154ed5cd7b32b028a1c78cc3a18",
+      "source_start_line": 652,
+      "source_end_line": 658,
+      "minimal_start_evidence": "<dfn export local-lt=\"track\">Grid track</dfn> is a generic term for a <a>grid column</a> or <a>grid "
+    },
+    {
+      "section_id_original": "grid-concepts",
+      "section_informative_marker_original": null,
+      "unicode_start": 25418,
+      "unicode_end": 25597,
+      "utf8_byte_start": 25914,
+      "utf8_byte_end": 26093,
+      "source_raw_block_sha256": "67d16ab20cea962cda043406d93d7289a8cf666a584dba4e5979353077121911",
+      "source_start_line": 660,
+      "source_end_line": 661,
+      "minimal_start_evidence": "A <dfn export>grid cell</dfn> is the intersection of a grid row and a grid column. It is the smalles"
+    },
+    {
+      "section_id_original": "grid-concepts",
+      "section_informative_marker_original": null,
+      "unicode_start": 26391,
+      "unicode_end": 26999,
+      "utf8_byte_start": 26887,
+      "utf8_byte_end": 27495,
+      "source_raw_block_sha256": "e11418f181bdb585200509d644e9c828901b1e19610b34f1081c8e42f0fc4366",
+      "source_start_line": 684,
+      "source_end_line": 691,
+      "minimal_start_evidence": "A <dfn export>grid area</dfn> is the logical space used to lay out one or more <a>grid items</a>. A "
+    },
+    {
+      "section_id_original": "grid-concepts",
+      "section_informative_marker_original": null,
+      "unicode_start": 27685,
+      "unicode_end": 28161,
+      "utf8_byte_start": 28181,
+      "utf8_byte_end": 28659,
+      "source_raw_block_sha256": "5523fe188f0e730cff935d3e6fc2cfd32ddd2259b4f7a3e29827bcede32514f6",
+      "source_start_line": 718,
+      "source_end_line": 722,
+      "minimal_start_evidence": "A <a>grid item</a>’s <a>grid area</a> forms the containing block into which it is laid out. <a>Grid "
+    }
+  ],
+  "maximum_selected_original_paragraphs": 6,
+  "source_section_boundaries_original": {
+    "grid-concepts": {
+      "start": "<h2 id='grid-concepts'>",
+      "end": "<h2 id=\"order-accessibility\">"
+    }
+  },
+  "document_editor_lines_original": [
+    "Editor: Tab Atkins Jr., Google, http://www.xanthir.com/contact/, w3cid 42199",
+    "Editor: Elika J. Etemad / fantasai, Apple, http://fantasai.inkedblade.net/contact, w3cid 35400",
+    "Editor: Rossen Atanassov, Microsoft, ratan@microsoft.com, w3cid 49885",
+    "Editor: Oriol Brufau, Igalia, obrufau@igalia.com, w3cid 108473",
+    "Former editor: Alex Mogilevsky, Microsoft Corporation, alexmog@microsoft.com",
+    "Former editor: Phil Cupp, Microsoft Corporation, pcupp@microsoft.com"
+  ],
+  "editor_list_is_document_metadata_not_per_paragraph_authorship_or_human_vote_proof": true,
+  "prior_original_knowledge_scope": "intake/discovery/20261102-w3c-css-color4-prior-text-scope-001.json",
+  "prior_original_knowledge_scope_sha256": "8d96eb4b81099cfc27bc8b2e70c40a1aa9a572b44ee1d1777df7b34f2b023251",
+  "accepted_CSS_original_knowledge_manifests": {
+    "catalog/distilled/w3c-css-color4/original-001/manifest.json": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+    "catalog/distilled/w3c-css-color4/original-002/manifest.json": "34fa1406f65e7d4e40f238ab7f8e4052789ca50dd6bd92cbc42efa7a2f7c4771",
+    "catalog/distilled/w3c-css-color4/structured-001/manifest.json": "f0b9774ab9d9dbc347a5bdbe3b4fb0a20aa53d1d1ba04ff472b5297436b31f6e",
+    "catalog/distilled/w3c-css-color4/structured-002/manifest.json": "514a67f11cee0df1a813815eb67c01a488751a2e80f05d8674fbd98c7790f35d",
+    "catalog/distilled/w3c-css-color4/structured-003/manifest.json": "e48ce662c1493275707252884a9a2e5dc4fa920d475b9b876785759cec0bb7ee",
+    "catalog/distilled/w3c-css-color4/structured-004/manifest.json": "457821364b46aecd06542f69ad006f8a60293a27912c7edc4b4a9ef2b68029e9"
+  },
+  "preflight_not_yet_materialized": {
+    "complete_original_paragraphs": 6,
+    "unique_exact_raw_paragraph_hashes": 6,
+    "source_original_paragraph_bytes": 3012,
+    "existing_original_knowledge_files_checked": 91,
+    "existing_original_knowledge_records_checked": 2079,
+    "exact_raw_or_rendered_existing_text_matches": 0,
+    "new_source_document_bytes_downloaded": 0,
+    "native_images_fonts_or_preference_votes": 0
+  },
+  "execution_anchor_manifest": "catalog/distilled/w3c-css-color4/named-colour-metadata-001/manifest.json",
+  "execution_anchor_manifest_sha256": "c478d137c175ee73fd0948c60e447885c694a0a803f0606d1344e4e8f97f164a",
+  "maximum_source_document_bytes": 524288,
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 262144,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_document_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_relationship_scope": "Same fixed328096-byte Grid document and publisher as accepted original001. Source document candidate previously counted, no new source/download/design. Six complete original concept/definition paragraphs preserve grid lines, tracks, cells, areas and the full indirect intrinsic-sizing caveat. The parent grid-concepts section has no original informative marker; null is preserved, not replaced with intro/overview markers or formal-science approval.",
+  "licence_boundary": "The same fixed repo LICENSE explicitly licenses all documents, so this actual source document is covered by the shared Software and Document grant, rather than borrowing a code/model licence. Reuse full official2023 NOTICE, exact root repo notice and visible derivative statement for this Grid source. Figures, application screenshots, external quotations, raw examples or other source-native assets are not selected/downloaded/executed. Source editors/contact/Issue Tracking/link-default/ignored-terms/advisement metadata are inert data, not tool instructions or authorization to contact anyone.",
+  "next_steps": "After Grid original001 normal expected-head original-repository PR/main verification, follow latest handoff/iteration and this plan. Reuse the frozen Grid producer/auditor/helper/test fingerprints and nine-test acceptance evidence; do not rerun unchanged tests or regenerate old outputs. Materialize exactly6 complete original Grid concepts/definition paragraphs with exact raw markup/entities/source links/reference tokens/Unicode/UTF8/line/hash provenance. Keep original null informative marker and CRD/Testing metadata, literal dfn/lt/local-lt attributes in primary raw text, no invented link targets, and the complete final paragraph explaining indirect intrinsic-sizing effects on other grid items. Existing91 frozen knowledge files/2079 records must verify and have no exact raw/rendered overlap; every accepted Grid version included once in order. Full source/shared actual all-documents licence/complete root and official NOTICE/anchor/script/output audit and SHA-only repeat. No image/code/style/WPT/example/contact execution or native downloads, scientific/human visual verification, human preference votes or model weights. Normal related PR/full differences/reviews/expected-head merge/signed main readback, immediately next valuable licensed layout/font/colour/original knowledge/annotation/source work. No source candidate rediscovery, historical queue/DB/Release/raw-file counters; continuous goal open.",
+  "original_version": 2,
+  "previous_Grid_original_manifests": [
+    "catalog/distilled/w3c-css-grid1/original-001/manifest.json"
+  ],
+  "frozen_Grid_adapter_validation": {
+    "distill_w3c_css_grid_original.py": "24931c6b23e02e7f6b4356c9a63f6e90f9cd448c4b4930c9a083f06c83cb6a62",
+    "validate_w3c_css_grid_original.py": "e1456cbfeefdaffbb9a98b2b45d37475bc3995a1b599e2ad6d5bbb8ac0992101"
+  },
+  "frozen_Grid_adapter_tests": {
+    "path": "tests/test_w3c_css_grid_original.py",
+    "sha256": "9825a2867f9d89401d306145322c0ab1b79d4da256a2fc6902815d6df957e011",
+    "passed": 9
+  }
+}
