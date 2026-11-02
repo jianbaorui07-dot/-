@@ -1,0 +1,109 @@
+{
+  "state": "complete_original_Text_capitalize_rule_titlecasing_limit_and_h4_source_association_qualified_not_materialized",
+  "schema": "w3c-css-text3-source-association-1",
+  "source_association_version": 2,
+  "checked_at": "2026-11-02T05:44:22.347157+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "data_license": "W3C Software and Document License (2023)",
+  "frozen_original_increment_plan": {
+    "path": "intake/discovery/20261102-w3c-css-text3-original-increment-004-plan.json",
+    "sha256": "d54bc2ac53cec67775144a55ff95201bcc1b3868289b2fb728695f5d1ff7c17b"
+  },
+  "execution_anchor_manifest": {
+    "path": "catalog/distilled/w3c-css-text3/source-association-001/manifest.json",
+    "sha256": "ad67c53d6e3fcac7cec6e7774889491906ca8445983189e3d88a35bf33a1c2ac"
+  },
+  "preceding_iteration": "catalog/iteration-20261102-w3c-css-text3-source-association-001.json",
+  "source_scope_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-source-association-scope-002.json",
+    "sha256": "196ac0498b8727fcd83b871ee854d0611f1bc24f7b16eb0b53228b68a2bda06c"
+  },
+  "selected_original_segments": [
+    {
+      "role_in_association": "complete_original_capitalize_word_boundary_and_UA_dependence_rule",
+      "unicode_start": 33493,
+      "unicode_end": 33805,
+      "utf8_byte_start": 33601,
+      "utf8_byte_end": 33917,
+      "source_start_line": 896,
+      "source_end_line": 901,
+      "source_raw_segment_sha256": "e102182c0e8810515af7235e54063f5fc3a93a7e5502433cb367ec848bdb4ca7",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_original_language_specific_titlecasing_limit_note",
+      "unicode_start": 33976,
+      "unicode_end": 34116,
+      "utf8_byte_start": 34088,
+      "utf8_byte_end": 34228,
+      "source_start_line": 909,
+      "source_end_line": 911,
+      "source_raw_segment_sha256": "4b92a434cbb032e6ccbeca70847689213bf162b5221a38485150de81150cc703",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 33493,
+    "unicode_end": 34116,
+    "utf8_byte_start": 33601,
+    "utf8_byte_end": 34228,
+    "source_start_line": 896,
+    "source_end_line": 911,
+    "source_envelope_raw_sha256": "a9dc0f4d97537dff351b537f641e8d124c1409a788a60d375271d160f0b3522a"
+  },
+  "excluded_source_gaps": [
+    {
+      "gap_kind": "complete_original_WPT_metadata_excluded_from_training_prose",
+      "unicode_start": 33805,
+      "unicode_end": 33976,
+      "utf8_byte_start": 33917,
+      "utf8_byte_end": 34088,
+      "source_start_line": 901,
+      "source_end_line": 909,
+      "source_gap_raw_sha256": "4924fe2710921be31213326eb8f85ee0b394115ec8513f00d181e427a80a3da8",
+      "training_prose": false,
+      "WPT_files_downloaded_or_executed": false
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "unique_original_knowledge_associations": 1,
+    "mandatory_original_segments": 2,
+    "original_source_occurrences": 2,
+    "original_document_contexts": 1,
+    "excluded_WPT_metadata_gaps_not_training_samples": 1,
+    "included_original_segment_bytes": 456,
+    "source_envelope_bytes": 627,
+    "existing_original_knowledge_files_checked": 112,
+    "existing_original_knowledge_records_checked": 2160,
+    "exact_prior_raw_or_rendered_segment_or_association_matches": 0,
+    "remaining_reviewed_held_case_groups": 3,
+    "new_native_assets_or_human_votes": 0
+  },
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 65536,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "source_instructions_executed": false,
+  "next_steps": "After association001 original-repo normal relevant PR/full diff/reviews/expected-head merge and signed main readback, reuse unchanged bounded Text source-association producer/auditor and actual tests by SHA. Include closing Text increments/all original corpus and previous association exactly once. Materialize one complete capitalize/word-boundary rule plus mandatory language-titlecasing-limit association, keeping both original source segments/two occurrences/one context and excluded WPT gap, actual h4 Mapping Rules and h2/h3 ancestor context, literal source quotation/UTF8/lines/null metadata. Preserve UA dependence, UAX29 suggested-not-required and ignored boundaries, plus full titlecase limitation and English example. No isolated universal rule, source/WPT/Unicode/native downloads or code execution. Full independent source/context/corpus/range/grant/NOTICE/plan/anchor/scripts/output audit and read-only SHA repeat, original-repo PR/main, immediately next useful authorized work; three reviewed case groups held, continuous task open, native/vote/model/queue/DB/Release counts unchanged.",
+  "previous_source_association_manifests": [
+    "catalog/distilled/w3c-css-text3/source-association-001/manifest.json"
+  ],
+  "reuses_bounded_source_association_adapter_after_current_version_validation": true
+}

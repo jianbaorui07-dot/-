@@ -1,0 +1,87 @@
+{
+  "state": "complete_original_capitalize_word_boundary_rule_and_language_titlecase_limit_with_actual_h4_context_qualified",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-source-association-scope-001.json",
+    "sha256": "ae04c3c68045cd120b49e572eb9b46ee9a73d5098026ddb993f99dfbb34c1fc0"
+  },
+  "selected_original_segments": [
+    {
+      "role_in_association": "complete_original_capitalize_word_boundary_and_UA_dependence_rule",
+      "unicode_start": 33493,
+      "unicode_end": 33805,
+      "utf8_byte_start": 33601,
+      "utf8_byte_end": 33917,
+      "source_start_line": 896,
+      "source_end_line": 901,
+      "source_raw_segment_sha256": "e102182c0e8810515af7235e54063f5fc3a93a7e5502433cb367ec848bdb4ca7",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_original_language_specific_titlecasing_limit_note",
+      "unicode_start": 33976,
+      "unicode_end": 34116,
+      "utf8_byte_start": 34088,
+      "utf8_byte_end": 34228,
+      "source_start_line": 909,
+      "source_end_line": 911,
+      "source_raw_segment_sha256": "4b92a434cbb032e6ccbeca70847689213bf162b5221a38485150de81150cc703",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 33493,
+    "unicode_end": 34116,
+    "utf8_byte_start": 33601,
+    "utf8_byte_end": 34228,
+    "source_start_line": 896,
+    "source_end_line": 911,
+    "source_envelope_raw_sha256": "a9dc0f4d97537dff351b537f641e8d124c1409a788a60d375271d160f0b3522a"
+  },
+  "excluded_source_gaps": [
+    {
+      "gap_kind": "complete_original_WPT_metadata_excluded_from_training_prose",
+      "unicode_start": 33805,
+      "unicode_end": 33976,
+      "utf8_byte_start": 33917,
+      "utf8_byte_end": 34088,
+      "source_start_line": 901,
+      "source_end_line": 909,
+      "source_gap_raw_sha256": "4924fe2710921be31213326eb8f85ee0b394115ec8513f00d181e427a80a3da8",
+      "training_prose": false,
+      "WPT_files_downloaded_or_executed": false
+    }
+  ],
+  "remaining_reviewed_source_cases_held_not_materialized": [
+    {
+      "case": "optional_ligature_rule_and_complete_OpenType_exception_note",
+      "reason": "Keep low-level font-feature override and whole required/optional/platform-heuristic caveat; do not materialize a universal ligature prohibition."
+    },
+    {
+      "case": "cursive_tracking_entire_rule_and_complete_scope_warning",
+      "reason": "Actual h4 context, two alternatives, full non-interoperability/scope caveat and excluded native-image example must be mapped by a separately qualified association adapter."
+    },
+    {
+      "case": "all_boundary_shaping_cases_and_font_technology_examples",
+      "reason": "Must/must-not/otherwise-should plus all three conditions and full reasonable/possible/impossible cases need original structure and excluded WPT/comment mapping; no isolated unconditional claim."
+    }
+  ],
+  "rule": "One original association: full UA-dependent word/capitalize boundary rule, UAX29 suggested but not required, out-of-flow/inline boundaries ignored, and mandatory inability to rely on language-specific titlecasing conventions, including the English article example. Preserve exact original curly word quotation, actual h4 Mapping Rules under text-transform-property hierarchy, original noncontiguity and whole WPT gap as non-training provenance. No Unicode/UAX29 data or tests downloaded/executed; no standalone universal titlecasing claim. Three other reviewed case groups remain held unchanged."
+}
