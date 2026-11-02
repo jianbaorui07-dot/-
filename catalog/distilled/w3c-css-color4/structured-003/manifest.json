@@ -1,0 +1,78 @@
+{
+  "state": "complete_original_CSS_Color_structured_passages_and_ordered_definition_relations_prepared",
+  "structured_version": 3,
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "data_license": "W3C Software and Document License (2023)",
+  "plan": "intake/discovery/20261102-w3c-css-color4-structured-003-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "7506878797c2d1a19cea8da1acf18655d6f80b49b508881be942235a058fa3e2",
+    "fixed_original_source_plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+    "accepted_source_manifests": {
+      "catalog/distilled/w3c-css-color4/original-001/manifest.json": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+      "catalog/distilled/w3c-css-color4/original-002/manifest.json": "34fa1406f65e7d4e40f238ab7f8e4052789ca50dd6bd92cbc42efa7a2f7c4771",
+      "catalog/distilled/w3c-css-color4/structured-001/manifest.json": "f0b9774ab9d9dbc347a5bdbe3b4fb0a20aa53d1d1ba04ff472b5297436b31f6e",
+      "catalog/distilled/w3c-css-color4/structured-002/manifest.json": "514a67f11cee0df1a813815eb67c01a488751a2e80f05d8674fbd98c7790f35d"
+    },
+    "scripts": {
+      "distill_w3c_css_color_structured.py": "c96b0796468546c5884e996fee938424abf46222724993cbfd720e4192326fbe",
+      "distill_w3c_css_color_increment.py": "5e2253fc8215a3e89818ed5e71a31e8b2acd746e0746e02074398e0e9cc395a6",
+      "distill_w3c_css_color_original.py": "b558ffeada747d8c384eca2a8667dc36bab282a73e17d102f5d90e7fb6a64003"
+    }
+  },
+  "counts": {
+    "new_unique_original_structured_knowledge_samples": 6,
+    "new_original_passage_occurrences": 6,
+    "complete_blank_line_source_members": 9,
+    "original_ordered_definition_relations": 0,
+    "original_raw_passage_bytes": 1904,
+    "new_complete_simple_paragraphs_claimed": 0,
+    "new_human_preference_votes_or_native_assets": 0
+  },
+  "previous_complete_original_paragraphs_separate": 32,
+  "new_network_bytes": 0,
+  "new_independent_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_instructions_executed": false,
+  "model_training": "not_performed",
+  "outputs": [
+    {
+      "path": "original-knowledge.jsonl",
+      "bytes": 8388,
+      "sha256": "b686d7ee8e5d2148d00e18f5bb741f736b77ee7b78e06b22d171a636578cc9e4"
+    },
+    {
+      "path": "source-occurrences.jsonl",
+      "bytes": 7539,
+      "sha256": "32f86787f5bef356eee8aa50d7096d090758a9ba0a9fa71e746c8e499fdd4fde"
+    },
+    {
+      "path": "document-contexts.jsonl",
+      "bytes": 5256,
+      "sha256": "6f8243fff46a6237c36c1674e585b83f330c1ed73f27895d7e5a4062f4a729cf"
+    },
+    {
+      "path": "definition-relations.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "block-member-index.jsonl",
+      "bytes": 3897,
+      "sha256": "4cf3afdc3e80a79bbffc2613c0fbdce456fc442f6f168a52366aee1e28e26ce8"
+    },
+    {
+      "path": "license-context.jsonl",
+      "bytes": 1449,
+      "sha256": "9ceceb5f2eefa473fdaa32a8ad29be98255ddb8ce5ad4bc0c22841f0ea86b7c7"
+    },
+    {
+      "path": "LICENSE-NOTICE.txt",
+      "bytes": 2761,
+      "sha256": "e4306b4e63ea535330b3351d3581bac7ac79b84603a728ef65e5bc42f8ab7868"
+    }
+  ]
+}
