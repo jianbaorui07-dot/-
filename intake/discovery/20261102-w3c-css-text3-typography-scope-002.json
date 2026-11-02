@@ -1,0 +1,78 @@
+{
+  "state": "complete_original_character_ambiguity_and_operation_units_letter_definition_and_boundary_warning_qualified",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-typography-scope-001.json",
+    "sha256": "8bc87c757b56fdd6218c51307dd0f23faf9b4fe5ce61ad8f37c838aed0555bd9"
+  },
+  "selected_complete_original_units": [
+    {
+      "unit_kind": "complete_original_typography_language_passage",
+      "unicode_start": 13699,
+      "unicode_end": 16373,
+      "utf8_byte_start": 13709,
+      "utf8_byte_end": 16399,
+      "source_start_line": 382,
+      "source_end_line": 424,
+      "source_raw_unit_sha256": "32f114ffa0e534e35172a47b0eb08072a3dae470a44bf6442d0d4f31f219b716",
+      "source_blank_line_blocks": 5,
+      "section_id_original": "characters",
+      "section_heading_original": "<h3 id=\"characters\">\nCharacters and Letters</h3>",
+      "section_heading_unicode_start": 13302,
+      "section_heading_unicode_end": 13350,
+      "section_informative_marker_original": null
+    },
+    {
+      "unit_kind": "complete_original_paragraph",
+      "unicode_start": 18926,
+      "unicode_end": 19257,
+      "utf8_byte_start": 18978,
+      "utf8_byte_end": 19309,
+      "source_start_line": 492,
+      "source_end_line": 497,
+      "source_raw_unit_sha256": "fcee17ca14425455157fc58e28c791489b3cff151059992e3c971cf3c555e8d8",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "characters",
+      "section_heading_original": "<h3 id=\"characters\">\nCharacters and Letters</h3>",
+      "section_heading_unicode_start": 13302,
+      "section_heading_unicode_end": 13350,
+      "section_informative_marker_original": null
+    },
+    {
+      "unit_kind": "complete_original_paragraph",
+      "unicode_start": 19259,
+      "unicode_end": 20062,
+      "utf8_byte_start": 19311,
+      "utf8_byte_end": 20116,
+      "source_start_line": 499,
+      "source_end_line": 513,
+      "source_raw_unit_sha256": "2facfa098b17e02c6d5e1d96dc4926536fc3f613854d9bf8e36eaa72bfe0795a",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "characters",
+      "section_heading_original": "<h3 id=\"characters\">\nCharacters and Letters</h3>",
+      "section_heading_unicode_start": 13302,
+      "section_heading_unicode_end": 13350,
+      "section_informative_marker_original": null
+    }
+  ],
+  "held_source_cases_not_materialized": [
+    {
+      "source_start_line": 431,
+      "source_end_line": 449,
+      "reason": "Keep UAX29-based paragraph with its explicit out-of-scope tailoring caveat; intervening WPT metadata requires a separately qualified source association, do not omit the caveat or promote test metadata as knowledge."
+    },
+    {
+      "source_start_line": 451,
+      "source_end_line": 490,
+      "reason": "Complete tailoring example uses an unordered HTML list with multi-paragraph Thai examples; keep together held until a structured-list qualification preserves all original members and glyph sequences."
+    }
+  ],
+  "scope": "Select exactly one full five-block character ambiguity/encoding/byte/operation-dependent unit discussion, one complete typographic-letter-unit definition and one complete undefined-rendering/element-boundary warning. Preserve Hangul glyph sequences, lang case, all four original repeated Hangul letter HIEUH titles without correcting the vowel/consonant title metadata, raw nbsp and Thai combining marks, Devanagari font dependency, undefined/ideal/technology-limit/may-render-either-side conditions and final warning. Whole discussion is one sample, source glyph examples not separate votes/assets. All selected units outside source WPT/styles/pre/scripts/figures; original ED Testing/null marker and source raw/global spans retained."
+}
