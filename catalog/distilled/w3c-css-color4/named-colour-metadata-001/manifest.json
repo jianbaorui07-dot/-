@@ -1,0 +1,107 @@
+{
+  "state": "formal_CSS_named_colour_cells_and_scoped_prior_colour_reconciliation_prepared",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "data_license": "W3C Software and Document License (2023)",
+  "plan": "intake/discovery/20261102-w3c-css-named-colour-metadata-001-plan.json",
+  "input_fingerprint": {
+    "plan_sha256": "c7a0f26f0634c6215680903eaea735b4870f0c049c2e03ae5fb892dabe80a81d",
+    "accepted_W3C_source_manifests": {
+      "catalog/distilled/w3c-css-color4/original-001/manifest.json": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+      "catalog/distilled/w3c-css-color4/original-002/manifest.json": "34fa1406f65e7d4e40f238ab7f8e4052789ca50dd6bd92cbc42efa7a2f7c4771",
+      "catalog/distilled/w3c-css-color4/structured-001/manifest.json": "f0b9774ab9d9dbc347a5bdbe3b4fb0a20aa53d1d1ba04ff472b5297436b31f6e",
+      "catalog/distilled/w3c-css-color4/structured-002/manifest.json": "514a67f11cee0df1a813815eb67c01a488751a2e80f05d8674fbd98c7790f35d",
+      "catalog/distilled/w3c-css-color4/structured-003/manifest.json": "e48ce662c1493275707252884a9a2e5dc4fa920d475b9b876785759cec0bb7ee",
+      "catalog/distilled/w3c-css-color4/structured-004/manifest.json": "457821364b46aecd06542f69ad006f8a60293a27912c7edc4b4a9ef2b68029e9"
+    },
+    "prior_colour_manifests": {
+      "catalog/distilled/auric-contrast/knowledge-001/manifest.json": "a213a85e54aeb22a9edadff18bc9c801495281cc9de8d6bf2d367cb858b458aa",
+      "catalog/distilled/colour-website/metadata-001/manifest.json": "845dc5fc2365dffed4d3737ca3c23181b6e39026966564d7bf99860cfcfa4a6a",
+      "catalog/distilled/colour-dictionary/metadata-001/manifest.json": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365"
+    },
+    "scripts": {
+      "distill_w3c_css_named_colour.py": "0959277777a363fe3b37c89fa7c9a83a5faab4bdc2fbb92a5a93b48c5477fc32",
+      "distill_w3c_css_color_structured.py": "c96b0796468546c5884e996fee938424abf46222724993cbfd720e4192326fbe",
+      "distill_w3c_css_color_increment.py": "5e2253fc8215a3e89818ed5e71a31e8b2acd746e0746e02074398e0e9cc395a6",
+      "distill_w3c_css_color_original.py": "b558ffeada747d8c384eca2a8667dc36bab282a73e17d102f5d90e7fb6a64003"
+    }
+  },
+  "counts": {
+    "formal_opaque_named_colour_assertions": 148,
+    "unique_exact_formal_sRGB8_values": 139,
+    "formal_RGB_alias_groups_with_multiple_names": 9,
+    "formal_Auric_exact_name_RGB_reuse_relations": 148,
+    "prior_RGB_source_occurrences_linked": 151,
+    "ASCII_folded_name_source_comparisons": 170,
+    "same_folded_name_different_RGB_source_occurrences": 20,
+    "new_exact_RGB_values_relative_Auric": 0,
+    "new_original_aesthetic_knowledge_or_human_preference_samples": 0
+  },
+  "prior_source_comparison_counts": {
+    "auric": {
+      "exact_ASCII_folded_name_and_RGB_matches": 148,
+      "same_ASCII_folded_name_different_RGB_source_occurrences": 0,
+      "source_rows_with_any_exact_formal_RGB": 148
+    },
+    "colour-website": {
+      "exact_ASCII_folded_name_and_RGB_matches": 1,
+      "same_ASCII_folded_name_different_RGB_source_occurrences": 10,
+      "source_rows_with_any_exact_formal_RGB": 2
+    },
+    "colour-dictionary": {
+      "exact_ASCII_folded_name_and_RGB_matches": 1,
+      "same_ASCII_folded_name_different_RGB_source_occurrences": 10,
+      "source_rows_with_any_exact_formal_RGB": 1
+    }
+  },
+  "new_network_bytes": 0,
+  "new_independent_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_instructions_executed": false,
+  "model_training": "not_performed",
+  "outputs": [
+    {
+      "path": "formal-colour-facts.jsonl",
+      "bytes": 292772,
+      "sha256": "a4e13ce6b0b31b3b9f76d1bd46567bd4396e764d4abe486dd952c682e0072ea7"
+    },
+    {
+      "path": "rgb-aliases.jsonl",
+      "bytes": 39412,
+      "sha256": "84540feafa703a0a2972014842f3b737195f20403b315ff42a8e7cd6cc1ce3c2"
+    },
+    {
+      "path": "prior-rgb-links.jsonl",
+      "bytes": 56914,
+      "sha256": "af5e78406310117f85f82b17866b68c3fee1c631bbf2bdbc795fd2f001b91257"
+    },
+    {
+      "path": "scoped-name-comparisons.jsonl",
+      "bytes": 103981,
+      "sha256": "ea26e4d1d77177ffe488a95a876e4aeb391c879907b2536913ef44006602b91a"
+    },
+    {
+      "path": "scoped-name-conflicts.jsonl",
+      "bytes": 9496,
+      "sha256": "376409acaa64c003ae158b929ec6be02d6b21d74a946bf55d4c096fae3372474"
+    },
+    {
+      "path": "license-context.jsonl",
+      "bytes": 3199,
+      "sha256": "dd3c765fd40369292d794ab0628f0af2016127e5916c22c2e916a1d58688e117"
+    },
+    {
+      "path": "LICENSE-NOTICE.txt",
+      "bytes": 2719,
+      "sha256": "33df332ec8941aba620a125872b2069fe10c738b94483e1f42473b37d5216d11"
+    },
+    {
+      "path": "UPSTREAM-ATTRIBUTIONS.txt",
+      "bytes": 2299,
+      "sha256": "0e3ad0b1ffc614592458292a5179220b166239aad70de9dfe89265c2431f1da4"
+    }
+  ]
+}

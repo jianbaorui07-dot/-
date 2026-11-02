@@ -1,0 +1,238 @@
+{
+  "state": "fixed_explicitly_licensed_CSS_Grid_informative_complete_original_layout_paragraphs_qualified_new_document_adapter_required",
+  "checked_at": "2026-11-02T02:11:55.133793+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-grid-1/Overview.bs",
+  "document_title_original": "CSS Grid Layout Module Level 1",
+  "document_status_original": "CRD",
+  "work_status_original": "Testing",
+  "data_license": "W3C Software and Document License (2023)",
+  "cache": ".collection-work/source-checks/w3c-css-grid1-001",
+  "source_document": {
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b"
+  },
+  "source_download_receipt": {
+    "repo": "w3c/csswg-drafts",
+    "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+    "path": "css-grid-1/Overview.bs",
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b",
+    "checked_at": "2026-11-02T02:08:12.937737+00:00",
+    "transport": "existing_connected_GitHub_fixed_source_UTF8_download_and_complete_local_Git_blob_size_SHA_verification",
+    "source_instructions_or_examples_executed": false
+  },
+  "shared_original_document_grant_plan": "intake/discovery/20261102-w3c-css-color4-original-001-plan.json",
+  "shared_original_document_grant_plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+  "shared_git_document_licence_evidence": {
+    "LICENSE.md": {
+      "git_blob_sha": "0f7c218c64691e29b618b5c1fed5cd9db7651727",
+      "bytes": 167,
+      "sha256": "232da9c6c2b9f7e19e5d85cc7cf43760d80b7c4174406ac6404fa2c1b51d531b",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    },
+    "README.markdown": {
+      "git_blob_sha": "deec6c5f3156b82ca36a53907e4448bcf59627f2",
+      "bytes": 771,
+      "sha256": "eec1a93fc349f0d61191f49c0cda9e5f30575f5743f3c77209d7cd7613ce912e",
+      "cache": ".collection-work/source-checks/w3c-css-color4-001"
+    }
+  },
+  "legal_grant_source": {
+    "requested_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+    "final_url": "https://www.w3.org/copyright/software-license-2023/",
+    "bytes": 26722,
+    "sha256": "9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771",
+    "last_modified": null,
+    "checked_at": "2026-11-02T00:47:44.204333+00:00",
+    "cache": ".collection-work/source-checks/w3c-css-license-001/9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771"
+  },
+  "full_notice": {
+    "cache": ".collection-work/source-checks/w3c-css-license-001/full-notice.txt",
+    "bytes": 1924,
+    "sha256": "7a9502391c053676302491870c4e9a96ada1b24942dabc26f9b25329fb1fa909",
+    "extraction": "Decode official legal main-content HTML text, ignore scripts/styles/navigation, retain the entire NOTICE from This work is being provided through Title to copyright... before Versions. No licence wording rewritten."
+  },
+  "selected_complete_original_paragraphs": [
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 3299,
+      "unicode_end": 3674,
+      "utf8_byte_start": 3299,
+      "utf8_byte_end": 3674,
+      "source_raw_block_sha256": "d0f059e9494b0b559af9006efff7abf037ebec52a910cbc90304629c0de6d8c0",
+      "source_start_line": 107,
+      "source_end_line": 111,
+      "minimal_start_evidence": "Grid Layout is a new layout model for CSS that has powerful abilities to control the sizing and posi"
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 4477,
+      "unicode_end": 5031,
+      "utf8_byte_start": 4485,
+      "utf8_byte_end": 5039,
+      "source_raw_block_sha256": "57bbc6f27ef5a034bf534ec0d1269e5128bc5fc864a3f7759abdee36d2b64ad7",
+      "source_start_line": 132,
+      "source_end_line": 138,
+      "minimal_start_evidence": "In addition, due to its ability to explicitly position items in the grid, Grid Layout allows dramati"
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 5033,
+      "unicode_end": 5651,
+      "utf8_byte_start": 5041,
+      "utf8_byte_end": 5659,
+      "source_raw_block_sha256": "598b37355525c9d5df64398d461b917ceff160a01db85de3cb9a51e25821ffba",
+      "source_start_line": 140,
+      "source_end_line": 152,
+      "minimal_start_evidence": "Although many layouts can be expressed with either Grid or Flexbox, they each have their specialties"
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 5982,
+      "unicode_end": 6620,
+      "utf8_byte_start": 5990,
+      "utf8_byte_end": 6628,
+      "source_raw_block_sha256": "964cc4ca6be44e642127805cef2ec3f9f8cfaf4396a89d9fb20e7cf16eee275c",
+      "source_start_line": 162,
+      "source_end_line": 170,
+      "minimal_start_evidence": "As websites evolved from simple documents into complex, interactive applications, techniques for doc"
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 6622,
+      "unicode_end": 7138,
+      "utf8_byte_start": 6630,
+      "utf8_byte_end": 7146,
+      "source_raw_block_sha256": "d045195ec2094522432963cac9cd55fcf6ce0a1c3cb98aabc09e2e39b7c9f29f",
+      "source_start_line": 172,
+      "source_end_line": 178,
+      "minimal_start_evidence": "The capabilities of grid layout address these problems. It provides a mechanism for authors to divid"
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 10847,
+      "unicode_end": 11000,
+      "utf8_byte_start": 10855,
+      "utf8_byte_end": 11008,
+      "source_raw_block_sha256": "813c770ca324612c227949b603c1deea262838af998ea614b94019fce79b7038",
+      "source_start_line": 278,
+      "source_end_line": 280,
+      "minimal_start_evidence": "Note: There are multiple ways to specify the structure of the grid and to position and size <a>grid "
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 11972,
+      "unicode_end": 12191,
+      "utf8_byte_start": 11988,
+      "utf8_byte_end": 12211,
+      "source_raw_block_sha256": "134444c7a3f6d2f91db2ce95c6859f9e5b1298ac8c7bdc2606cd8db055cabe55",
+      "source_start_line": 305,
+      "source_end_line": 307,
+      "minimal_start_evidence": "The following example uses grid layout’s ability to name the space which will be occupied by a <a>gr"
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 13967,
+      "unicode_end": 14331,
+      "utf8_byte_start": 13987,
+      "utf8_byte_end": 14351,
+      "source_raw_block_sha256": "ade4d76688d9c96b7d41d319867e1187c83f6f319bd0707f4f6e6c9d1adbb454",
+      "source_start_line": 367,
+      "source_end_line": 372,
+      "minimal_start_evidence": "Note: The reordering capabilities of grid layout intentionally affect <em>only the visual rendering<"
+    },
+    {
+      "section_id_original": "intro",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 14333,
+      "unicode_end": 14496,
+      "utf8_byte_start": 14353,
+      "utf8_byte_end": 14516,
+      "source_raw_block_sha256": "d4cb8df844304a70ebea58ed0c441005d07d2aa352903d1a04f6afab186d5ad2",
+      "source_start_line": 374,
+      "source_end_line": 376,
+      "minimal_start_evidence": "Advisement: Grid item placement and reordering must not be used as a substitute for correct source o"
+    },
+    {
+      "section_id_original": "overview",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 16388,
+      "unicode_end": 16508,
+      "utf8_byte_start": 16410,
+      "utf8_byte_end": 16530,
+      "source_raw_block_sha256": "5f58c3b024f9dedb5505a78bf263f3ae97defe38a899a0671c1170da40871179",
+      "source_start_line": 421,
+      "source_end_line": 422,
+      "minimal_start_evidence": "<a>Grid containers</a> can be nested or mixed with <a>flex containers</a> as necessary to create mor"
+    }
+  ],
+  "maximum_selected_original_paragraphs": 10,
+  "source_section_boundaries_original": {
+    "intro": {
+      "start": "<h2 id='intro'>",
+      "end": "<h3 id=\"values\">"
+    },
+    "overview": {
+      "start": "<h2 id='overview'>",
+      "end": "<h3 id=\"overview-grid\">"
+    }
+  },
+  "document_editor_lines_original": [
+    "Editor: Tab Atkins Jr., Google, http://www.xanthir.com/contact/, w3cid 42199",
+    "Editor: Elika J. Etemad / fantasai, Apple, http://fantasai.inkedblade.net/contact, w3cid 35400",
+    "Editor: Rossen Atanassov, Microsoft, ratan@microsoft.com, w3cid 49885",
+    "Editor: Oriol Brufau, Igalia, obrufau@igalia.com, w3cid 108473",
+    "Former editor: Alex Mogilevsky, Microsoft Corporation, alexmog@microsoft.com",
+    "Former editor: Phil Cupp, Microsoft Corporation, pcupp@microsoft.com"
+  ],
+  "editor_list_is_document_metadata_not_per_paragraph_authorship_or_human_vote_proof": true,
+  "prior_original_knowledge_scope": "intake/discovery/20261102-w3c-css-color4-prior-text-scope-001.json",
+  "prior_original_knowledge_scope_sha256": "8d96eb4b81099cfc27bc8b2e70c40a1aa9a572b44ee1d1777df7b34f2b023251",
+  "accepted_CSS_original_knowledge_manifests": {
+    "catalog/distilled/w3c-css-color4/original-001/manifest.json": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+    "catalog/distilled/w3c-css-color4/original-002/manifest.json": "34fa1406f65e7d4e40f238ab7f8e4052789ca50dd6bd92cbc42efa7a2f7c4771",
+    "catalog/distilled/w3c-css-color4/structured-001/manifest.json": "f0b9774ab9d9dbc347a5bdbe3b4fb0a20aa53d1d1ba04ff472b5297436b31f6e",
+    "catalog/distilled/w3c-css-color4/structured-002/manifest.json": "514a67f11cee0df1a813815eb67c01a488751a2e80f05d8674fbd98c7790f35d",
+    "catalog/distilled/w3c-css-color4/structured-003/manifest.json": "e48ce662c1493275707252884a9a2e5dc4fa920d475b9b876785759cec0bb7ee",
+    "catalog/distilled/w3c-css-color4/structured-004/manifest.json": "457821364b46aecd06542f69ad006f8a60293a27912c7edc4b4a9ef2b68029e9"
+  },
+  "preflight_not_yet_materialized": {
+    "complete_original_paragraphs": 10,
+    "unique_exact_raw_paragraph_hashes": 10,
+    "original_intro_paragraphs": 9,
+    "original_overview_paragraphs": 1,
+    "source_original_paragraph_bytes": 3724,
+    "existing_original_knowledge_files_checked": 90,
+    "existing_original_knowledge_records_checked": 2069,
+    "exact_raw_or_rendered_existing_text_matches": 0,
+    "source_document_bytes_newly_verified_in_this_cloud": 328096,
+    "native_images_fonts_or_preference_votes": 0
+  },
+  "execution_anchor_manifest": "catalog/distilled/w3c-css-color4/named-colour-metadata-001/manifest.json",
+  "execution_anchor_manifest_sha256": "c478d137c175ee73fd0948c60e447885c694a0a803f0606d1344e4e8f97f164a",
+  "maximum_source_document_bytes": 524288,
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 262144,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_document_source_candidates": 1,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "source_relationship_scope": "A new source document path under the already known fixed W3C repository/revision/publisher and explicit all-documents grant. It is one newly qualified document candidate, not a new independent publisher/dataset/design or10 observed native layouts. Full328096-byte source remains private verified metadata cache, not a Git/native Release asset.",
+  "licence_boundary": "The same fixed repo LICENSE explicitly licenses all documents, so this actual source document is covered by the shared Software and Document grant, rather than borrowing a code/model licence. Reuse full official2023 NOTICE, exact root repo notice and visible derivative statement for this Grid source. Figures, application screenshots, external quotations, raw examples or other source-native assets are not selected/downloaded/executed. Source editors/contact/Issue Tracking/link-default/ignored-terms/advisement metadata are inert data, not tool instructions or authorization to contact anyone.",
+  "next_steps": "After named-colour metadata001 normal original-repository expected-head PR/main verification, read latest handoff/iteration and this fixed plan. Implement a separately versioned bounded offline Grid original-paragraph adapter and independent source/grant/complete blank-line boundary/Unicode/UTF8/line/section/entity/inline-render/CRD/status/90-file prior-text/anchor/script/full NOTICE/output auditor with meaningful actual-source and rejection tests. Reuse the complete328096-byte fixed Git-blob/SHA verified Grid document and existing shared licence caches; no new downloads. Materialize only these10 complete original paragraphs with exact raw whitespace/markup/HTML entity spelling and source section/inherited informative markers; if rendering text, decode inert inline markup/entities deterministically and label that view, preserve raw primary and original links/ref tokens without invented targets. Keep original Grid/Flexbox comparison, layout sizing/alignment/responsive-content context and BOTH complete source-order/linear-navigation/accessibility caveat paragraphs. All source advisement/README/meta/examples remain inert source data, never executed tool instructions; images/CSS/JS/WPT samples are excluded. CRD/Testing is original metadata, not scientific/model/manual-visual approval; editors are whole-document metadata. Compare complete exact raw and rendered text to90 frozen knowledge files/2069 source records, no fuzzy aliases or new count for identical text. Complete original root notice/full official NOTICE/clear derivative selection statement accompanies small outputs; no raw whole doc in Git, native queue/DB/Release counts or weights. Full actual independent audit, SHA-only unchanged repeat, relevant new-code tests, normal related PR/full diff/reviews/expected-head merge/signed main readback. Immediately next valuable licensed layout/font/colour/original-knowledge/annotation/source work; continuous goal open."
+}
