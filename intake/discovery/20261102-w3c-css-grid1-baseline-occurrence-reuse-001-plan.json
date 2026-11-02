@@ -1,0 +1,103 @@
+{
+  "state": "fixed_Grid_baseline_two_axes_duplicate_occurrence_reuse_and_actual_cycle_note_qualified",
+  "schema": "w3c-css-grid-baseline-occurrence-reuse-1",
+  "occurrence_reuse_version": 1,
+  "checked_at": "2026-11-02T03:23:32.120447+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-grid-1/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b"
+  },
+  "data_license": "W3C Software and Document License (2023)",
+  "frozen_document_plan": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-original-006-plan.json",
+    "sha256": "f466b87fb2d0474aef5dd8df2936bea7eebfcc7c090bcf33a964fef98f94f751"
+  },
+  "execution_anchor_manifest": {
+    "path": "catalog/distilled/w3c-css-grid1/original-006/manifest.json",
+    "sha256": "72aa3bec56e832e7b4c6b44f599adcefb957873afb412bd5ab4be586e587e2ea"
+  },
+  "preceding_iteration": "catalog/iteration-20261102-w3c-css-grid1-original-006.json",
+  "source_scope_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-baseline-occurrence-scope-001.json",
+    "sha256": "2435cb88a474dace94df3e1b8cca9dcae804fded0e0568bddeaac9060d4592e5"
+  },
+  "selected_source_occurrences": [
+    {
+      "section_id_original": "row-align",
+      "section_heading_original": "<h3 id='row-align'>\nInline-axis Alignment: the 'justify-self' and 'justify-items' properties</h3>",
+      "section_heading_unicode_start": 148942,
+      "section_heading_unicode_end": 149039,
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 149439,
+      "unicode_end": 149987,
+      "utf8_byte_start": 161883,
+      "utf8_byte_end": 162435,
+      "source_raw_block_sha256": "e5e2cff614e6712935dcfb11d2951b080155169dfa5b1382d90ec35a542a6372",
+      "source_start_line": 3619,
+      "source_end_line": 3627,
+      "original_kind": "complete_baseline_fallback_paragraph",
+      "accepted_axis_introduction_occurrence_id": "w3c-grid-occurrence-79c0c47090091910f47a525a"
+    },
+    {
+      "section_id_original": "row-align",
+      "section_heading_original": "<h3 id='row-align'>\nInline-axis Alignment: the 'justify-self' and 'justify-items' properties</h3>",
+      "section_heading_unicode_start": 148942,
+      "section_heading_unicode_end": 149039,
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 149989,
+      "unicode_end": 150116,
+      "utf8_byte_start": 162437,
+      "utf8_byte_end": 162564,
+      "source_raw_block_sha256": "21e95253c727c052d03aa8e0ff13fafd720af36b239bddecb0d790718f546cc2",
+      "source_start_line": 3629,
+      "source_end_line": 3631,
+      "original_kind": "complete_cycle_note",
+      "accepted_axis_introduction_occurrence_id": "w3c-grid-occurrence-79c0c47090091910f47a525a"
+    },
+    {
+      "section_id_original": "column-align",
+      "section_heading_original": "<h3 id='column-align'>\nBlock-axis Alignment: the 'align-self' and 'align-items' properties</h3>",
+      "section_heading_unicode_start": 150118,
+      "section_heading_unicode_end": 150213,
+      "section_informative_marker_original": null,
+      "selected_raw_block_outside_source_HTML_comments": true,
+      "unicode_start": 150469,
+      "unicode_end": 151017,
+      "utf8_byte_start": 162917,
+      "utf8_byte_end": 163469,
+      "source_raw_block_sha256": "e5e2cff614e6712935dcfb11d2951b080155169dfa5b1382d90ec35a542a6372",
+      "source_start_line": 3642,
+      "source_end_line": 3650,
+      "original_kind": "complete_baseline_fallback_paragraph",
+      "accepted_axis_introduction_occurrence_id": "w3c-grid-occurrence-4658b4446357175697c10f81"
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "complete_original_paragraphs": 2,
+    "unique_original_raw_paragraph_hashes": 2,
+    "complete_source_occurrences": 3,
+    "original_axis_contexts": 3,
+    "duplicate_occurrences_reusing_canonical_text": 1,
+    "existing_original_knowledge_files_checked": 96,
+    "existing_original_knowledge_records_checked": 2126,
+    "exact_raw_or_rendered_existing_text_matches": 0,
+    "source_occurrence_raw_bytes": 1231,
+    "remaining_held_source_blocks": 17,
+    "new_source_document_bytes_downloaded": 0,
+    "native_images_fonts_or_preference_votes": 0
+  },
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 65536,
+  "maximum_selected_source_occurrences": 3,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_adapter_not_yet_implemented_or_tested": true,
+  "source_instructions_executed": false,
+  "next_steps": "After Grid original006 normal expected-head original-repository PR/main readback, implement a separate bounded offline baseline-occurrence producer, independent auditor and meaningful source/semantic rejection tests. Reuse frozen006 whole source/grant/full NOTICE/prior96 files2126 records and all six Grid outputs by SHA; do not edit accepted paragraph adapters or tests. Only this exact three-occurrence/two-canonical-paragraph qualification may resolve the old hold. Preserve both original row-align and column-align headings, accepted axis-introduction occurrence links, literal <<flex>>, all bytes/UTF8/line spans, and the complete cycle note at its actual row-align position without inventing a block-axis note. Baseline text must match both exact source positions; one shared canonical knowledge ID, two occurrences. Hold the other seventeen blocks. No old text regeneration or new source/native/vote/queue/DB/Release/weight counts. After actual new-code tests, independent audit and SHA-only repeat, normal relevant PR/full difference/reviews/expected-head merge/signed main readback, immediately next useful authorized work; continuous task remains open."
+}
