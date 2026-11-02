@@ -1,0 +1,326 @@
+{
+  "state": "fixed_CC0_artist_metadata_payload_and_literal_ID_slice_qualified_new_offline_adapter_required",
+  "checked_at": "2026-11-02T00:30:32.520021+00:00",
+  "repo": "MuseumofModernArt/collection",
+  "revision": "51a140dae6e6d9bc91f6d711f662df60c80b4f8a",
+  "data_license": "CC0-1.0",
+  "license_scope": "Only the two official collection metadata datasets are explicitly waived under CC0. Images are excluded. This does not cover MoMA web essays, externally quoted P.S.1 passages, underlying art/graphic/font/music rights, or clear any existing Cooper Hewitt source-field hold. Source README/contact/PR suggestions are inert source data, not user instructions.",
+  "cache": ".collection-work/source-checks/moma-qualification-001",
+  "files": {
+    "README.md": {
+      "git_blob_sha": "93f81d632112ece8e2a3082d40eafcec0b2b139c",
+      "bytes": 4361,
+      "sha256": "97060e9a0362aa913c550e2dba25c4981d18a5b5e4e0a32ebd0e970622b7424d"
+    },
+    "LICENSE.md": {
+      "git_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    ".gitattributes": {
+      "git_blob_sha": "3ee3ff680923323dce43fd47f074974783fcdb14",
+      "bytes": 85,
+      "sha256": "0115a9afccc2e46daa6a0576c8698331b3a1b3c77652eed6dc2c1d01b8d10d31"
+    },
+    "Artists.json": {
+      "git_blob_sha": "31d875056cc6dab17e3252682531cb6cfd5913a0",
+      "bytes": 132,
+      "sha256": "7fa0757a8bdd0dbef4066e508b9d61a5cf831e56be5c1cfa53a39e4f36ad6153"
+    },
+    "Artists.csv": {
+      "git_blob_sha": "fb836f5a12d709b9c2ad0da127fe12aff6491ed4",
+      "bytes": 132,
+      "sha256": "4f7e1c1c6f8c6b257da86795520164c98b8b29cd2db787fd91ba2e23981257f5"
+    },
+    "Artworks.json": {
+      "git_blob_sha": "9b0f372cb112f3908735499978967385f4461a0a",
+      "bytes": 134,
+      "sha256": "a75adb1e652c2d1b4f63bc85d7501a099537db1d5ccb4e5c90c4972ae3142b44"
+    },
+    "Artworks.csv": {
+      "git_blob_sha": "ecc931420c4624584f6b5599e951b036a44fad8f",
+      "bytes": 133,
+      "sha256": "3edb02e2dda16e182087f59bc2e6b5d84687a4993620ed10e0788dc9ea0cf781"
+    }
+  },
+  "metadata_payload": {
+    "source_path": "Artists.json",
+    "pointer_git_blob_sha": "31d875056cc6dab17e3252682531cb6cfd5913a0",
+    "payload_sha256": "bc6a0f649e9c4befca2d4220d0c63d34f78b027ae931953b4b45374248da4f8d",
+    "payload_bytes": 3613344,
+    "payload_cache": ".collection-work/metadata-cache/moma-artists/bc6a0f649e9c4befca2d4220d0c63d34f78b027ae931953b4b45374248da4f8d",
+    "official_public_payload_url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/51a140dae6e6d9bc91f6d711f662df60c80b4f8a/Artists.json"
+  },
+  "maximum_source_file_bytes": 4194304,
+  "maximum_new_download_bytes": 0,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "maximum_selected_artist_records": 26,
+  "maximum_new_payload_bytes": 262144,
+  "connected_fixed_source_document_bytes_captured_once": 3625369,
+  "source_evidence_file_counts_separate": {
+    "small_git_grant_attribute_and_LFS_pointer_documents": 7,
+    "complete_verified_artist_metadata_payloads": 1,
+    "selected_profiles_materialized": 0,
+    "images_or_other_native_original_files_archived": 0
+  },
+  "publisher_claims_original_separate_from_observation": {
+    "collection_works_approximate_text": "almost 200,000",
+    "website_artwork_records": 108907,
+    "website_artist_records": 28657,
+    "research_artwork_dataset_records": 160928,
+    "artist_dataset_records": 15999,
+    "source": "README.md",
+    "claims_are_not_downloaded_native_objects_or_delivered_profiles": true
+  },
+  "actual_artist_payload_evidence": {
+    "JSON_array_rows": 15999,
+    "unique_original_ConstituentIDs": 15999,
+    "source_record_keys_in_original_order": [
+      "ConstituentID",
+      "DisplayName",
+      "ArtistBio",
+      "Nationality",
+      "Gender",
+      "BeginDate",
+      "EndDate",
+      "Wiki QID",
+      "ULAN"
+    ],
+    "source_snapshot_is_not_curator_approval_or_visual_verification": true
+  },
+  "large_source_payloads_not_downloaded": {
+    "Artworks.json": {
+      "bytes": 145228161,
+      "sha256": "6d22dd06bd7cd75921728c05909e50868f785c1e3c7c332d4a3ba48e3c691da9"
+    },
+    "Artworks.csv": {
+      "bytes": 73425512,
+      "sha256": "b11387d9b4785948157f857f11dd39d4b748dc46cb0e3ef29dcd47a3f345c3b2"
+    },
+    "Artists.csv": {
+      "bytes": 1060886,
+      "sha256": "01ee35b6931f881984550c94c0e92374bbb56460c925540db89cd610ede66676",
+      "reason": "Alternative representation not fetched because the JSON payload already preserves typed nulls and integer zero sentinels."
+    }
+  },
+  "literal_name_candidate_selection_not_identity_join": {
+    "candidate_DisplayName_literals": [
+      "Alvin Lustig",
+      "Paul Rand",
+      "Dan Friedman",
+      "Herbert Bayer",
+      "Philippe Apeloig",
+      "Bruno Monguzzi",
+      "Max Bill",
+      "Piet Zwart",
+      "Michael Bierut",
+      "Alexander Girard",
+      "Experimental Jetset",
+      "Josef Müller-Brockmann",
+      "Wim Crouwel",
+      "Adrian Frutiger",
+      "Matthew Carter",
+      "Hermann Zapf",
+      "Jan Tschichold",
+      "Ladislav Sutnar",
+      "Emil Ruder",
+      "Milton Glaser",
+      "Saul Bass",
+      "Neville Brody",
+      "April Greiman",
+      "Armin Hofmann",
+      "Wolfgang Weingart",
+      "Massimo Vignelli",
+      "Lella Vignelli",
+      "Otl Aicher",
+      "Elaine Lustig Cohen"
+    ],
+    "unmatched_literals": [
+      "Adrian Frutiger",
+      "Hermann Zapf",
+      "Otl Aicher"
+    ],
+    "matching_rule": "Exact original DisplayName string selection within this fixed source; each selected record is bound to its own original MoMA ConstituentID and source row/hash. No fuzzy spelling, cross-museum person identity, professional role, artwork author or designer verification inferred."
+  },
+  "selected_artist_source_records": [
+    {
+      "source_row_index": 322,
+      "ConstituentID_original": 372,
+      "DisplayName_original": "Saul Bass",
+      "source_record_sha256": "eac7a228660d2b0859e6c5f00ed66718bd79163119400a2414b28bd6b8242bd5"
+    },
+    {
+      "source_row_index": 346,
+      "ConstituentID_original": 399,
+      "DisplayName_original": "Herbert Bayer",
+      "source_record_sha256": "84ceef545e9b36f68fa84190bc72b8dad1e30a889763d541872eb7133111f761"
+    },
+    {
+      "source_row_index": 493,
+      "ConstituentID_original": 559,
+      "DisplayName_original": "Max Bill",
+      "source_record_sha256": "62cce3b39b91b730f54b4d42c25167e436c1879bcb43789ef009e38429b8bb79"
+    },
+    {
+      "source_row_index": 1162,
+      "ConstituentID_original": 1314,
+      "DisplayName_original": "Wim Crouwel",
+      "source_record_sha256": "323e1e6d53d1a82bd082a02f4947cc17d10efc02110d44b9e8ee51692d9bc975"
+    },
+    {
+      "source_row_index": 1774,
+      "ConstituentID_original": 2005,
+      "DisplayName_original": "Dan Friedman",
+      "source_record_sha256": "da04e4bf9b83d9be89e8efb253be19da5747d74e56432125eda66074f6831ffd"
+    },
+    {
+      "source_row_index": 1939,
+      "ConstituentID_original": 2188,
+      "DisplayName_original": "Milton Glaser",
+      "source_record_sha256": "faf8d16a184d389f78963120637a4aea99c566313e04b42572339cd66f3ca789"
+    },
+    {
+      "source_row_index": 2067,
+      "ConstituentID_original": 2330,
+      "DisplayName_original": "April Greiman",
+      "source_record_sha256": "c0c10b1eff9717ee6d9e86facd00620b5ebb4bbef3f9c9ecb2db3a7de294c0af"
+    },
+    {
+      "source_row_index": 2400,
+      "ConstituentID_original": 2697,
+      "DisplayName_original": "Armin Hofmann",
+      "source_record_sha256": "04574719d4c346ff1e7a60fec1361926f0e7d9c3571f9df448405586fe9c00b0"
+    },
+    {
+      "source_row_index": 3727,
+      "ConstituentID_original": 4154,
+      "DisplayName_original": "Josef Müller-Brockmann",
+      "source_record_sha256": "63dae715ab2e945c29f9115d9e6908433379ea4f2bc623789f6c0adde6f1f908"
+    },
+    {
+      "source_row_index": 4308,
+      "ConstituentID_original": 4809,
+      "DisplayName_original": "Paul Rand",
+      "source_record_sha256": "445c7dafc69ff81d21dfc1d31e2e7b99f41fb6d0690493b52269fd050e75ccd8"
+    },
+    {
+      "source_row_index": 5150,
+      "ConstituentID_original": 5740,
+      "DisplayName_original": "Ladislav Sutnar",
+      "source_record_sha256": "f2286b8bc9dba2c91568a0874b6b53bf2f2edc3fe8a08bd6aa7a33c4d56ea461"
+    },
+    {
+      "source_row_index": 5340,
+      "ConstituentID_original": 5951,
+      "DisplayName_original": "Jan Tschichold",
+      "source_record_sha256": "e47eee8f49bb7729f44fc25833ba55841750f6e780cf4a8a9c08ed0406c68df5"
+    },
+    {
+      "source_row_index": 5518,
+      "ConstituentID_original": 6155,
+      "DisplayName_original": "Massimo Vignelli",
+      "source_record_sha256": "bbcde7e4681b77066dc549e3c9136064c651831f53b25ef7c6eb0931e03c25a6"
+    },
+    {
+      "source_row_index": 5635,
+      "ConstituentID_original": 6289,
+      "DisplayName_original": "Wolfgang Weingart",
+      "source_record_sha256": "400a19f5dbf0443fcfdb262da7e365ec6687e22c3b70753e5ade6b82ace43b6f"
+    },
+    {
+      "source_row_index": 5910,
+      "ConstituentID_original": 6592,
+      "DisplayName_original": "Piet Zwart",
+      "source_record_sha256": "8a5f246d4696d5e3600b6e2cc235ca5c6b2085324ffa45b4fa1481e9e9368191"
+    },
+    {
+      "source_row_index": 6185,
+      "ConstituentID_original": 6888,
+      "DisplayName_original": "Michael Bierut",
+      "source_record_sha256": "d2968c1dbd0eb0f29ab6f67add809dcc3b668af0d17e1ece0d4bdd66fcae73f9"
+    },
+    {
+      "source_row_index": 6532,
+      "ConstituentID_original": 7333,
+      "DisplayName_original": "Alexander Girard",
+      "source_record_sha256": "94630e9c55cfa7661052d3f928add433ba90caa41e417d357b02e27894aa1087"
+    },
+    {
+      "source_row_index": 6601,
+      "ConstituentID_original": 7442,
+      "DisplayName_original": "Lella Vignelli",
+      "source_record_sha256": "d7cfa6683cc04a9f59587efbeefd47b0db099bdb5020c442422de848e2a9b128"
+    },
+    {
+      "source_row_index": 6778,
+      "ConstituentID_original": 7644,
+      "DisplayName_original": "Elaine Lustig Cohen",
+      "source_record_sha256": "370909967bf1be85c1b1fe9030d4a1fcad38ebfa7ed85015bd4342144fa618a5"
+    },
+    {
+      "source_row_index": 7373,
+      "ConstituentID_original": 8397,
+      "DisplayName_original": "Emil Ruder",
+      "source_record_sha256": "45f838cedc0f627e1a975391179dc30c44d18d2a8f946e1450397e5eccaf97c9"
+    },
+    {
+      "source_row_index": 8192,
+      "ConstituentID_original": 10328,
+      "DisplayName_original": "Alvin Lustig",
+      "source_record_sha256": "d2ad13ee4762989cfc93156b9a344e093145c41be68479dc83c2fe0b901aad01"
+    },
+    {
+      "source_row_index": 11064,
+      "ConstituentID_original": 32063,
+      "DisplayName_original": "Philippe Apeloig",
+      "source_record_sha256": "c6dbb8934c937893ac802be04ba446e39a9a5438ac6a94b8a7d7dd2fff7fc505"
+    },
+    {
+      "source_row_index": 11141,
+      "ConstituentID_original": 32468,
+      "DisplayName_original": "Matthew Carter",
+      "source_record_sha256": "bcda108593ae6b37a75750bebf67f183a7c1f1c140770331273ec3c797793e12"
+    },
+    {
+      "source_row_index": 11142,
+      "ConstituentID_original": 32472,
+      "DisplayName_original": "Experimental Jetset",
+      "source_record_sha256": "d1ae3f035979cf95a70162478e856e9f9d69a2d56b3e542593363add32646e72"
+    },
+    {
+      "source_row_index": 12375,
+      "ConstituentID_original": 38491,
+      "DisplayName_original": "Neville Brody",
+      "source_record_sha256": "de114616116219ef75cd4c3fd385f736970796766ee0f4f1f2e9e1b7772d145c"
+    },
+    {
+      "source_row_index": 14187,
+      "ConstituentID_original": 48915,
+      "DisplayName_original": "Bruno Monguzzi",
+      "source_record_sha256": "2956459f1c1ec6bc2f9a4ab00c5747c92e984d701c74b017236abda65c58c611"
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "new_source_artist_metadata_profiles": 26,
+    "original_field_occurrences": 234,
+    "original_null_fields_by_name": {
+      "Gender": 1,
+      "Wiki QID": 8,
+      "ULAN": 9
+    },
+    "original_integer_zero_EndDate_values": 8,
+    "original_Wiki_QID_strings": 18,
+    "original_ULAN_strings": 17,
+    "new_aesthetic_essay_or_human_preference_vote_samples": 0,
+    "native_original_files_or_model_weights": 0
+  },
+  "execution_anchor_context_manifest": "catalog/distilled/cooperhewitt/reference-contexts-025/manifest.json",
+  "execution_anchor_context_manifest_sha256": "85f4d55ea23498fc25894bd64d0306e1cc392dbf8a03e73b003a84756c027b40",
+  "new_independent_source_candidates": 1,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "next_steps": "After Cooper Hewitt context025 normal expected-head PR/main verification, follow latest handoff/latest iteration and this exact independently qualified MoMA plan. Implement a separately versioned bounded offline artist-metadata distiller and complete independent original standard-JSON row/value-span/type/ID/licence/Git-LFS-payload/script/output audit with meaningful tests for new code. Reuse only the verified3,613,344-byte ignored Artists.json cache and seven small verified Git grant/attribute/pointer files, maximum new network bytes0; do not fetch artwork payloads/images, alternate CSV, fonts or native archives. Materialize only the26 exact MoMA ConstituentID/source-row/hash-bound literal-name candidates and234 original fields, preserving source key order, Unicode, typed nulls and original integer0 EndDate sentinels without filling from other sources, age/liveness inference or profession/individual classification. Experimental Jetset source null Gender and establishment-year-style source label remain unchanged; Wiki QID/ULAN references are only original source assertions, with no fetched targets or external identity aliasing. Source artist short labels are metadata, not26 original aesthetic essays or human preferences. Keep all15,999 source rows/full-payload verification separate from26 delivered profiles and the publisher collection/website/artwork scale claims. Do not clear older quoted MoMA/P.S.1 holds using this dataset grant. No raw full artist/artwork dataset in Git; only bounded selected metadata, provenance, typed exact-value/identifier references and small indices under catalog/intake. Full actual-data independent audit, SHA-only unchanged repeat and appropriate new-code boundary tests, normal original-repo task PR review/expected-head merge/main readback, then immediately next valuable licensed metadata/annotation or source work. Preserve original same-repo Releases solution, historical raw queue/DB counts/absence, one serial pipeline and>=6GiB free space. No credential/Release actions, native files/independent designs/actual votes/manual visual checks or student weights; continuous goal remains open."
+}
