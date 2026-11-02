@@ -1,0 +1,120 @@
+{
+  "state": "complete_family_face_fallback_character_coverage_and_weight_definition_original_units_qualified_after_closing_context_work",
+  "checked_at": "2026-11-02T08:19:32.402754+00:00",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-fonts-4/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "7f79b7085d92d6da0503d36bdfa16d75aff60de1",
+    "bytes": 406288,
+    "sha256": "528a7f78627c1db9bae76ab6413c69f6b8ba2ff765d4a7efe0ebb17ac9979fe4"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-fonts4-optical-sizing-scope-001.json",
+    "sha256": "4fea5eaa720aaae0a2f6ae227519ac555264d52acc6c414ad70294ecd1abd263"
+  },
+  "selected_complete_original_units": [
+    {
+      "unit_kind": "complete_original_paragraph",
+      "role_in_typography_context": "full_family_and_other_font_properties_independent_settings",
+      "unicode_start": 4491,
+      "unicode_end": 4709,
+      "utf8_byte_start": 4784,
+      "utf8_byte_end": 5002,
+      "source_start_line": 135,
+      "source_end_line": 138,
+      "source_raw_unit_sha256": "239a8ed2bf0b003709cebd0af677b8a6ed75b40e5a5680643c7e3ff60983837d",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "basic-font-props",
+      "section_heading_original": "<h2 id=\"basic-font-props\">\nBasic Font Properties</h2>",
+      "section_heading_unicode_start": 4436,
+      "section_heading_unicode_end": 4489,
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"basic-font-props\">\nBasic Font Properties</h2>",
+          "source_unicode_start": 4436,
+          "source_unicode_end": 4489
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "unit_kind": "complete_original_typography_passage",
+      "role_in_typography_context": "whole_family_face_selection_fallback_and_available_character_coverage_explanation",
+      "unicode_start": 7237,
+      "unicode_end": 8093,
+      "utf8_byte_start": 7998,
+      "utf8_byte_end": 8854,
+      "source_start_line": 221,
+      "source_end_line": 234,
+      "source_raw_unit_sha256": "125a861ff8f31ae0c233477b266162303d452f711743fec75d89ab34206c34fc",
+      "source_blank_line_blocks": 2,
+      "section_id_original": "font-family-prop",
+      "section_heading_original": "<h3 id=\"font-family-prop\">\nFont family: the 'font-family!!property' property</h3>",
+      "section_heading_unicode_start": 5269,
+      "section_heading_unicode_end": 5350,
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"basic-font-props\">\nBasic Font Properties</h2>",
+          "source_unicode_start": 4436,
+          "source_unicode_end": 4489
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-family-prop\">\nFont family: the 'font-family!!property' property</h3>",
+          "source_unicode_start": 5269,
+          "source_unicode_end": 5350
+        }
+      ],
+      "section_informative_marker_original": null
+    },
+    {
+      "unit_kind": "complete_original_paragraph",
+      "role_in_typography_context": "whole_font_weight_blackness_and_stroke_thickness_definition",
+      "unicode_start": 34392,
+      "unicode_end": 34522,
+      "utf8_byte_start": 35703,
+      "utf8_byte_end": 35833,
+      "source_start_line": 893,
+      "source_end_line": 894,
+      "source_raw_unit_sha256": "1490c6f92ed6c69bf7b20bf2353cc91e21bb3ef591ce27709f9fd07122cdb7a1",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "font-weight-prop",
+      "section_heading_original": "<h3 id=\"font-weight-prop\">Font weight: the 'font-weight!!property' property</h3>",
+      "section_heading_unicode_start": 33188,
+      "section_heading_unicode_end": 33268,
+      "section_heading_chain_original": [
+        {
+          "source_heading_level": 2,
+          "source_heading_original": "<h2 id=\"basic-font-props\">\nBasic Font Properties</h2>",
+          "source_unicode_start": 4436,
+          "source_unicode_end": 4489
+        },
+        {
+          "source_heading_level": 3,
+          "source_heading_original": "<h3 id=\"font-weight-prop\">Font weight: the 'font-weight!!property' property</h3>",
+          "source_unicode_start": 33188,
+          "source_unicode_end": 33268
+        }
+      ],
+      "section_informative_marker_original": null
+    }
+  ],
+  "all_prior_original_knowledge_files_checked": 122,
+  "all_prior_original_knowledge_records_checked": 2173,
+  "all_prior_Fonts_occurrence_ranges_to_protect": 10,
+  "reviewed_next_cases_held_not_materialized": [
+    {
+      "section_id_original": "font-family-prop",
+      "reason": "Complete three-type family-name definition list contains nested generic classification/system-font definitions, literal Bikeshed type tokens and WPT. Qualify full nested structure and exclusions without promoting image/code-dependent snippets or treating system names as usable font-family values."
+    },
+    {
+      "section_id_original": "font-weight-prop",
+      "reason": "Complete numeric weight scale plus normal/bold/bolder/lighter list, nested nine weight-name mappings, source font-internal-name caveat and full subsequent relative-scale/locale warning require structured association. Avoid isolating ordered names from their domain and relative-weight conditions."
+    }
+  ],
+  "whole_document_or_continuous_task_completed": false,
+  "rule": "Three complete self-contained original knowledge units: family/other-property face selection, whole two-paragraph family-face and fallback/available-character coverage passage, and whole weight-blackness/stroke-thickness definition. Preserve every fallback/selection-mechanism/platform-and-character-support condition; full two-paragraph passage is one knowledge unit, not two independent facts. Freeze all prior Fonts original/language/optical knowledge plus other sources exactly once and protect all ten same-document source ranges; plain/raw exact hashes also dedup. Existing code ordinary003 cannot be resumed because it would omit the newer context associations from its prefix; implement a separate post-context bounded increment reader rather than altering accepted code or losing corpus coverage."
+}
