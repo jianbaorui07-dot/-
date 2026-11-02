@@ -1,0 +1,106 @@
+{
+  "state": "complete_original_Text_word_separator_definition_exclusion_note_association_and_inert_WPT_gap_qualified_not_materialized",
+  "schema": "w3c-css-text3-source-association-1",
+  "source_association_version": 1,
+  "checked_at": "2026-11-02T05:36:02.416986+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "data_license": "W3C Software and Document License (2023)",
+  "frozen_original_increment_plan": {
+    "path": "intake/discovery/20261102-w3c-css-text3-original-increment-004-plan.json",
+    "sha256": "d54bc2ac53cec67775144a55ff95201bcc1b3868289b2fb728695f5d1ff7c17b"
+  },
+  "execution_anchor_manifest": {
+    "path": "catalog/distilled/w3c-css-text3/original-increment-004/manifest.json",
+    "sha256": "436df79254c3185dec18d82cbff47ecb6e18df234545b7d28bf2b35296b861ea"
+  },
+  "preceding_iteration": "catalog/iteration-20261102-w3c-css-text3-original-increment-004.json",
+  "source_scope_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-source-association-scope-001.json",
+    "sha256": "ae04c3c68045cd120b49e572eb9b46ee9a73d5098026ddb993f99dfbb34c1fc0"
+  },
+  "selected_original_segments": [
+    {
+      "role_in_association": "complete_original_word_separator_definition",
+      "unicode_start": 229489,
+      "unicode_end": 229994,
+      "utf8_byte_start": 231224,
+      "utf8_byte_end": 231729,
+      "source_start_line": 6137,
+      "source_end_line": 6148,
+      "source_raw_segment_sha256": "0c1ebe0e0a4b1547cb9b85da5a2c92257e7da1faa7cc611180a4e36b693532c1",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "word-spacing-property",
+      "section_heading_original": "<h3 id=\"word-spacing-property\" oldids=\"word-spacing\">\nWord Spacing: the 'word-spacing' property</h3>",
+      "section_heading_unicode_start": 225311,
+      "section_heading_unicode_end": 225411,
+      "section_informative_marker_original": null
+    },
+    {
+      "role_in_association": "mandatory_original_punctuation_and_fixed_width_space_exclusion_note",
+      "unicode_start": 230073,
+      "unicode_end": 230338,
+      "utf8_byte_start": 231808,
+      "utf8_byte_end": 232073,
+      "source_start_line": 6154,
+      "source_end_line": 6158,
+      "source_raw_segment_sha256": "7c8e7cc2f887c72970d13c003457bafc078226bbee1326bf0f33812e49cd897c",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "word-spacing-property",
+      "section_heading_original": "<h3 id=\"word-spacing-property\" oldids=\"word-spacing\">\nWord Spacing: the 'word-spacing' property</h3>",
+      "section_heading_unicode_start": 225311,
+      "section_heading_unicode_end": 225411,
+      "section_informative_marker_original": null
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 229489,
+    "unicode_end": 230338,
+    "utf8_byte_start": 231224,
+    "utf8_byte_end": 232073,
+    "source_start_line": 6137,
+    "source_end_line": 6158,
+    "source_envelope_raw_sha256": "283b95ba82b8fe08f4dadaceb9b7a79574c3e3f2685895e4ee0d9c42e4b4299f"
+  },
+  "excluded_source_gaps": [
+    {
+      "gap_kind": "complete_original_WPT_metadata_excluded_from_training_prose",
+      "unicode_start": 229994,
+      "unicode_end": 230073,
+      "utf8_byte_start": 231729,
+      "utf8_byte_end": 231808,
+      "source_start_line": 6148,
+      "source_end_line": 6154,
+      "source_gap_raw_sha256": "2a0c38764cf9cda4297baae7ee97113fc12601d29f86402a09179e9b62632ab1",
+      "training_prose": false,
+      "WPT_files_downloaded_or_executed": false
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "unique_original_knowledge_associations": 1,
+    "mandatory_original_segments": 2,
+    "original_source_occurrences": 2,
+    "original_document_contexts": 1,
+    "excluded_WPT_metadata_gaps_not_training_samples": 1,
+    "included_original_segment_bytes": 770,
+    "source_envelope_bytes": 849,
+    "existing_original_knowledge_files_checked": 111,
+    "existing_original_knowledge_records_checked": 2159,
+    "exact_prior_raw_or_rendered_segment_or_association_matches": 0,
+    "remaining_reviewed_held_case_groups": 3,
+    "new_native_assets_or_human_votes": 0
+  },
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 65536,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_adapter_not_yet_implemented_or_tested": true,
+  "source_instructions_executed": false,
+  "next_steps": "After Text increment004 original-repo normal relevant PR/full diff/reviews/expected-head merge and signed main readback, implement a separate bounded versioned Text source-association producer and independent auditor/tests. Reuse fixed Text cache/explicit document data grant/full NOTICE, frozen current increment reader and all accepted original outputs; full111-file2159-record corpus must include all four Text increments and earlier grapheme/list knowledge exactly once. Materialize one original word-separator definition/exclusion-note association with both complete mandatory source segments/two occurrences/one context and exact excluded WPT gap provenance. Keep noncontiguity, non-exhaustive codepoint examples, all punctuation/fixed-width-space limits and Boolean export/null heading context; do not fabricate a contiguous quotation or two standalone universal rules. Support only separately qualified complete source paragraph associations with exact whitespace or WPT-only gaps and actual h2/h3/h4 context, never unqualified code/figure/native-image examples. Appropriate real negative tests, full independent source/context/corpus/range/grant/NOTICE/plan/anchor/scripts/output audit, read-only SHA repeat, original-repo PR/main, immediately next useful authorized work. Three other reviewed case groups remain held; no source downloads/native assets/votes/model weights or queue/DB/Release promotion, continuous goal open."
+}
