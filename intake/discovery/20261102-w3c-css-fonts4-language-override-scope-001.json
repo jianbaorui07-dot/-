@@ -1,0 +1,95 @@
+{
+  "state": "complete_active_Fonts_language_override_paragraph_exact_migration_comment_quarantine_and_existing_language_context_references_qualified",
+  "checked_at": "2026-11-02T07:22:41.890022+00:00",
+  "source_repo": "w3c/csswg-drafts",
+  "source_revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-fonts-4/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "7f79b7085d92d6da0503d36bdfa16d75aff60de1",
+    "bytes": 406288,
+    "sha256": "528a7f78627c1db9bae76ab6413c69f6b8ba2ff765d4a7efe0ebb17ac9979fe4"
+  },
+  "previous_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-fonts4-typography-scope-002.json",
+    "sha256": "540869382144099fb6e9fa9e5dd13d603e479895f84106be6e7337ff979c0242"
+  },
+  "selected_complete_active_original_paragraph": {
+    "source_segment_kind": "whole_active_original_paragraph_with_exact_inactive_migration_comment_prefix_quarantined",
+    "unicode_start": 194720,
+    "unicode_end": 195151,
+    "utf8_byte_start": 205233,
+    "utf8_byte_end": 205664,
+    "source_start_line": 5064,
+    "source_end_line": 5070,
+    "source_raw_segment_sha256": "cff3ae26fee88e0b040b9f46b57716a73e531613f61815805c3bbaab443f3225",
+    "section_id_original": "language-specific-support",
+    "section_heading_original": "<h3 id=\"language-specific-support\">\nLanguage-specific display</h3>",
+    "section_heading_unicode_start": 192889,
+    "section_heading_unicode_end": 192955,
+    "section_heading_chain_original": [
+      {
+        "source_heading_level": 2,
+        "source_heading_original": "<h2 id=\"font-rend-props\">\nFont Feature Properties</h2>",
+        "source_unicode_start": 189182,
+        "source_unicode_end": 189236
+      },
+      {
+        "source_heading_level": 3,
+        "source_heading_original": "<h3 id=\"language-specific-support\">\nLanguage-specific display</h3>",
+        "source_unicode_start": 192889,
+        "source_unicode_end": 192955
+      }
+    ],
+    "section_informative_marker_original": null
+  },
+  "source_blank_line_envelope": {
+    "unicode_start": 194666,
+    "unicode_end": 195151,
+    "utf8_byte_start": 205179,
+    "utf8_byte_end": 205664,
+    "source_raw_envelope_sha256": "2fb3b5199f69f0a3f4a739e9e1222033f0029792ec45f76189b210637439157b",
+    "source_start_line": 5063,
+    "source_end_line": 5070
+  },
+  "quarantined_inactive_migration_comment_prefix": {
+    "gap_kind": "complete_inactive_original_migration_comment_and_whitespace_prefix_outside_training",
+    "unicode_start": 194666,
+    "unicode_end": 194720,
+    "utf8_byte_start": 205179,
+    "utf8_byte_end": 205233,
+    "source_start_line": 5063,
+    "source_end_line": 5064,
+    "source_raw_prefix_sha256": "843a4b56f48ac491e570c1e000ab0c722987cf68a4687c522a6bb82ec6822ff4",
+    "source_inactive_comment_original": "<!-- previously in level 3, now moved to Level 4 -->",
+    "training_prose": false,
+    "comment_promoted_to_active_original_knowledge": false
+  },
+  "related_existing_original_language_context_references": [
+    {
+      "manifest": "catalog/distilled/w3c-css-fonts4/original-002/manifest.json",
+      "manifest_sha256": "f7680a7a914c7458c4131d839a31e9ef345c2b8b00d29a61946e39709066c6a9",
+      "original_knowledge_sample_id": "w3c-fonts4-original-23fd518ddf8c0b013ff2a21b",
+      "relation": "existing_complete_original_language_examples",
+      "copied_or_recounted_as_new_knowledge": false
+    },
+    {
+      "manifest": "catalog/distilled/w3c-css-fonts4/original-002/manifest.json",
+      "manifest_sha256": "f7680a7a914c7458c4131d839a31e9ef345c2b8b00d29a61946e39709066c6a9",
+      "original_knowledge_sample_id": "w3c-fonts4-original-883303d6c99afa01bb029ac1",
+      "relation": "existing_complete_original_known_language_and_explicit_writing_system_priority",
+      "copied_or_recounted_as_new_knowledge": false
+    }
+  ],
+  "resolved_held_case": {
+    "section_id_original": "language-specific-support",
+    "reason": "The complete source override paragraph shares a blank-line block with an inactive migration comment. A separate qualified source-gap adapter is needed; the three images and preceding image-dependent example introduction remain reference-only, not accepted native or standalone knowledge."
+  },
+  "remaining_reviewed_cases_held_not_materialized": [
+    {
+      "section_id_original": "font-optical-sizing-def",
+      "reason": "The complete auto/none definition list, whole optical-size figure provenance and all following opsz/font-size/layout-causing/not-synthesized/supported-range/adjusted-size conditions require a separate complete-context structured adapter. Only the self-contained visual-size rationale paragraph is selected here; no property algorithm/definition is claimed delivered."
+    }
+  ],
+  "whole_document_or_continuous_task_completed": false,
+  "rule": "Deliver one whole active original paragraph after the exact literal inactive migration-comment prefix, preserving both override cases: another language typographic conventions, or font lacking a language but supporting another with common conventions. Full paragraph and exact local blank-line-block envelope are separately fingerprinted and partitioned; no truncation of active prose, no generic source parser broadening. The migration comment remains provenance only, never active/training knowledge. Two existing original language examples/known-language-explicit-script-priority samples linked by manifest SHA/sample ID, not copied or recounted. Actual At Risk source lines stay attached to this experimental property; no stability/approval/native-font inference. Source scripts/WPT/images/contacts inert, no execution or downloads."
+}
