@@ -1,0 +1,71 @@
+{
+  "state": "fixed_Grid_complete_auto_margin_unordered_list_and_conditions_qualified_not_materialized",
+  "schema": "w3c-css-grid-auto-margin-structured-1",
+  "structured_version": 1,
+  "checked_at": "2026-11-02T03:31:51.126946+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-grid-1/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "51cafd5a459383bb0b9cd4a88dd6016f1317413a",
+    "bytes": 328096,
+    "sha256": "853e873678a599394d6c5b7f68a7bf6735d33c8e6b4d468e48bbe61670a17a3b"
+  },
+  "data_license": "W3C Software and Document License (2023)",
+  "frozen_document_plan": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-original-006-plan.json",
+    "sha256": "f466b87fb2d0474aef5dd8df2936bea7eebfcc7c090bcf33a964fef98f94f751"
+  },
+  "prior_occurrence_reuse_plan": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-baseline-occurrence-reuse-001-plan.json",
+    "sha256": "aa1b366510e6f5dbdf72e7ed11269290de26e250895eaba06f2bb1fae94fa29c"
+  },
+  "execution_anchor_manifest": {
+    "path": "catalog/distilled/w3c-css-grid1/baseline-occurrence-reuse-001/manifest.json",
+    "sha256": "216dd51f6b0cefba29a175be26ccd616884f544a3a5a56a79aa9e00b5d5cefcb"
+  },
+  "preceding_iteration": "catalog/iteration-20261102-w3c-css-grid1-baseline-occurrence-reuse-001.json",
+  "source_scope_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-grid1-auto-margin-list-scope-001.json",
+    "sha256": "88060817609d9638b8676d6757955418aeca82766ce06caa51901e235866442d"
+  },
+  "selected_complete_original_passages": [
+    {
+      "unicode_start": 148183,
+      "unicode_end": 148940,
+      "utf8_byte_start": 160627,
+      "utf8_byte_end": 161384,
+      "source_start_line": 3583,
+      "source_end_line": 3602,
+      "source_raw_passage_sha256": "8c8a51a42130bd85f734df5f0ea0b95dddefb1827d405ebeb08e4a459ecae5c1",
+      "source_blank_line_block_count": 4,
+      "section_id_original": "auto-margins",
+      "section_heading_original": "<h3 id='auto-margins'>\nAligning with <a value for=\"margin\">auto</a> margins</h3>",
+      "section_informative_marker_original": null,
+      "source_list_tag_original": "ul",
+      "source_list_is_numbered": false,
+      "implicit_li_closing_tags_originally_omitted": true,
+      "original_list_member_count": 3
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "unique_complete_original_source_passages": 1,
+    "source_blank_line_blocks": 4,
+    "unordered_source_list_members": 3,
+    "source_raw_passage_bytes": 757,
+    "existing_original_knowledge_files_checked": 97,
+    "existing_original_knowledge_records_checked": 2128,
+    "exact_prior_raw_passage_matches": 0,
+    "remaining_held_source_blocks": 13,
+    "new_source_document_bytes_downloaded": 0,
+    "native_images_fonts_or_preference_votes": 0
+  },
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 65536,
+  "maximum_complete_source_passages": 1,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "new_adapter_not_yet_implemented_or_tested": true,
+  "source_instructions_executed": false,
+  "next_steps": "After the preceding baseline-occurrence PR normal expected-head merge and main readback, implement separately versioned bounded Grid structured-list producer, independent auditor and real-source negative tests. Reuse the fixed source, explicit all-documents data grant, complete NOTICE and 97 prior knowledge files2128 records including all six Grid batches and baseline reuse by SHA. Select only this one complete auto-margin lead/list passage (four source blocks, three list members). Preserve literal <ul> as unordered, omitted </li> endings, source ordering/UTF8/lines/section/null marker, original &sect;, external URL as inert text and all track-sizing/positive-space/self-alignment/overflow conditions. No invented numbered procedure or partial clause extraction. Resolve only these four exact holds, keep other13 held blocks. No new source/native/vote/queue/DB/Release/model counts. Actual tests, independent semantic/source/notice audit, SHA-only repeat, relevant PR complete diff/reviews/expected-head normal merge/signed main readback, then immediate next useful authorized work; continuous objective open."
+}
