@@ -1,0 +1,113 @@
+{
+  "state": "complete_original_Text_conditional_case_mapping_and_entire_Turkish_i_example_qualified_as_one_association_not_materialized",
+  "schema": "w3c-css-text3-source-association-1",
+  "source_association_version": 4,
+  "checked_at": "2026-11-02T05:56:28.395071+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-text-3/Overview.bs",
+  "source_document": {
+    "git_blob_sha": "5c78dc90b390b542be0c3a264540095284bb4ab5",
+    "bytes": 317103,
+    "sha256": "87014a5f761a435f769754e6ab62be43c80628c6fc7cee59671c810122a9de28"
+  },
+  "data_license": "W3C Software and Document License (2023)",
+  "frozen_original_increment_plan": {
+    "path": "intake/discovery/20261102-w3c-css-text3-original-increment-004-plan.json",
+    "sha256": "d54bc2ac53cec67775144a55ff95201bcc1b3868289b2fb728695f5d1ff7c17b"
+  },
+  "execution_anchor_manifest": {
+    "path": "catalog/distilled/w3c-css-text3/source-association-003/manifest.json",
+    "sha256": "5388af7299e0c3bf6a4c767e276d99d9bf2d021d4e5915b4659de88a1be1afbb"
+  },
+  "preceding_iteration": "catalog/iteration-20261102-w3c-css-text3-source-association-003.json",
+  "source_scope_qualification": {
+    "path": "intake/discovery/20261102-w3c-css-text3-source-association-scope-004.json",
+    "sha256": "e38b9a557c9b0c445ec32a85350d2c2a44905aa51adc2c1e82fc69f0703546c3"
+  },
+  "selected_original_segments": [
+    {
+      "role_in_association": "complete_original_conditional_known_language_case_mapping_rule",
+      "unicode_start": 34118,
+      "unicode_end": 34716,
+      "utf8_byte_start": 34230,
+      "utf8_byte_end": 34830,
+      "source_start_line": 913,
+      "source_end_line": 924,
+      "source_raw_segment_sha256": "0f5b0c6d7985e97cf1cf01e48ac96a2074f55fb7820ef50efd62b92e996daf3e",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null,
+      "source_segment_kind": "complete_original_paragraph"
+    },
+    {
+      "role_in_association": "mandatory_complete_original_Turkish_dotted_dotless_i_prose_example",
+      "unicode_start": 35600,
+      "unicode_end": 36382,
+      "utf8_byte_start": 35714,
+      "utf8_byte_end": 36500,
+      "source_start_line": 946,
+      "source_end_line": 963,
+      "source_raw_segment_sha256": "0d80cad15dbb2e51a9a83e1681338a0ebd341b12e1a898babff21d5de7d54421",
+      "source_blank_line_blocks": 1,
+      "section_id_original": "text-transform-mapping",
+      "section_heading_original": "<h4 id=\"text-transform-mapping\">\nMapping Rules</h4>",
+      "section_heading_unicode_start": 33440,
+      "section_heading_unicode_end": 33491,
+      "section_informative_marker_original": null,
+      "source_segment_kind": "complete_code_free_single_paragraph_original_example_div"
+    }
+  ],
+  "source_envelope": {
+    "unicode_start": 34118,
+    "unicode_end": 36382,
+    "utf8_byte_start": 34230,
+    "utf8_byte_end": 36500,
+    "source_start_line": 913,
+    "source_end_line": 963,
+    "source_envelope_raw_sha256": "896262e99e67f00be0f6784ca551d5af1147287e27d7b1f27be9fae4a95132b2"
+  },
+  "excluded_source_gaps": [
+    {
+      "gap_kind": "complete_original_WPT_metadata_excluded_from_training_prose",
+      "unicode_start": 34716,
+      "unicode_end": 35600,
+      "utf8_byte_start": 34830,
+      "utf8_byte_end": 35714,
+      "source_start_line": 924,
+      "source_end_line": 946,
+      "source_gap_raw_sha256": "bb8e2b29f920f1e96a082dea6a196867038c6afadf0ec60b945695c3dd583e48",
+      "training_prose": false,
+      "WPT_files_downloaded_or_executed": false
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "unique_original_knowledge_associations": 1,
+    "mandatory_original_segments": 2,
+    "original_source_occurrences": 2,
+    "original_document_contexts": 1,
+    "excluded_WPT_metadata_gaps_not_training_samples": 1,
+    "included_original_segment_bytes": 1386,
+    "source_envelope_bytes": 2270,
+    "existing_original_knowledge_files_checked": 114,
+    "existing_original_knowledge_records_checked": 2162,
+    "exact_prior_raw_or_rendered_segment_or_association_matches": 0,
+    "remaining_reviewed_held_case_groups": 3,
+    "new_native_assets_or_human_votes": 0
+  },
+  "maximum_new_download_bytes": 0,
+  "maximum_new_payload_bytes": 65536,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "source_instructions_executed": false,
+  "next_steps": "After association003 original-repo normal relevant PR/full diff/reviews/expected-head merge and signed main readback, reuse unchanged bounded source-association producer/auditor and thirteen-test SHA evidence. Keep closing Text increments/all original corpus and all three earlier associations exactly once; reject any old source-range overlap. Materialize one full conditional known-language case-mapping rule plus whole original code-free single-paragraph Turkish dotted/dotless-i example div association, both mandatory/two source occurrences/one actual h4 hierarchy context/one exact WPT gap outside training body. Preserve all if-and-only-if known language/conditional/minimally-not-limited/modern-Latin/other-Turkic/other-language ordinary-mapping conditions, literal entities/quotes/Unicode glyphs/global UTF8/lines/null context. Entire example has no code/native image and no omitted prose, does not allow the currently rejected native-image/figure/code gaps. Source Unicode references remain unresolved/inert. Full independent source/context/corpus/range/grant/full NOTICE/plan/anchor/scripts/output audit and read-only SHA repeat, original-repo PR/main, immediately next useful authorized work; three reviewed case groups held, no source/WPT/Unicode/native download, execution, votes/model/queue/DB/Release promotion, continuous goal open.",
+  "previous_source_association_manifests": [
+    "catalog/distilled/w3c-css-text3/source-association-001/manifest.json",
+    "catalog/distilled/w3c-css-text3/source-association-002/manifest.json",
+    "catalog/distilled/w3c-css-text3/source-association-003/manifest.json"
+  ],
+  "reuses_bounded_source_association_adapter_after_current_version_validation": true
+}
