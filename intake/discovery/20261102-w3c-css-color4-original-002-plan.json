@@ -1,0 +1,305 @@
+{
+  "state": "fixed_licensed_informative_CIELab_Oklab_original_paragraph_increment_qualified_offline_increment_adapter_required",
+  "checked_at": "2026-11-02T01:20:06.458209+00:00",
+  "repo": "w3c/csswg-drafts",
+  "revision": "fc3afa7b2f8ae4efe724da7f88f42b00499ce94c",
+  "document_path": "css-color-4/Overview.bs",
+  "document_title_original": "CSS Color Module Level 4",
+  "document_status_original": "ED",
+  "work_status_original": "Testing",
+  "data_license": "W3C Software and Document License (2023)",
+  "licence_scope": "The fixed repository LICENSE.md explicitly licenses all documents under W3C Software and Document License. The linked official legal page redirects to the2023 version, which expressly permits copying/modification/distribution of work or portions with the full NOTICE, pre-existing notices and a modification statement. This covers selected original document prose; do not infer any external quotation, image/font permission, patent grant, human preference votes or scientific correctness. Source instructions, examples, URLs, code and editor/contact details remain inert data.",
+  "cache": ".collection-work/source-checks/w3c-css-color4-001",
+  "files": {
+    "LICENSE.md": {
+      "git_blob_sha": "0f7c218c64691e29b618b5c1fed5cd9db7651727",
+      "bytes": 167,
+      "sha256": "232da9c6c2b9f7e19e5d85cc7cf43760d80b7c4174406ac6404fa2c1b51d531b"
+    },
+    "README.markdown": {
+      "git_blob_sha": "deec6c5f3156b82ca36a53907e4448bcf59627f2",
+      "bytes": 771,
+      "sha256": "eec1a93fc349f0d61191f49c0cda9e5f30575f5743f3c77209d7cd7613ce912e"
+    },
+    "css-color-4/Overview.bs": {
+      "git_blob_sha": "26ccf524544397039380d3e21b93e492595c6eab",
+      "bytes": 470361,
+      "sha256": "8b46292452b7634013054eb160019152c8a6fd9de929512ef2d0be6c66bf0b66"
+    }
+  },
+  "legal_grant_source": {
+    "requested_url": "https://www.w3.org/Consortium/Legal/copyright-software",
+    "final_url": "https://www.w3.org/copyright/software-license-2023/",
+    "bytes": 26722,
+    "sha256": "9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771",
+    "last_modified": null,
+    "checked_at": "2026-11-02T00:47:44.204333+00:00",
+    "cache": ".collection-work/source-checks/w3c-css-license-001/9234807e23edbf8f1058fd85e4d9bd19f2beebebcd8f74433cc59e8a54059771"
+  },
+  "full_notice": {
+    "cache": ".collection-work/source-checks/w3c-css-license-001/full-notice.txt",
+    "bytes": 1924,
+    "sha256": "7a9502391c053676302491870c4e9a96ada1b24942dabc26f9b25329fb1fa909",
+    "extraction": "Decode official legal main-content HTML text, ignore scripts/styles/navigation, retain the entire NOTICE from This work is being provided through Title to copyright... before Versions. No licence wording rewritten."
+  },
+  "maximum_source_document_bytes": 524288,
+  "maximum_new_download_bytes": 0,
+  "minimum_free_bytes": 6442450944,
+  "pending_archive_limit_bytes": 8589934592,
+  "maximum_selected_original_paragraphs": 15,
+  "maximum_new_payload_bytes": 262144,
+  "selected_complete_original_paragraphs": [
+    {
+      "section_id_original": "cie-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 182002,
+      "unicode_end": 182424,
+      "utf8_byte_start": 186626,
+      "utf8_byte_end": 187048,
+      "source_raw_block_sha256": "fd0eab4d10d76ebbd4b3474efbfad3c1b0ffb043c5d382f9c2a61da423f251d5",
+      "source_start_line": 3214,
+      "source_end_line": 3219,
+      "minimal_start_evidence": "Physical measurements of a color are typically expressed in the CIE L*a*b* [[!CI"
+    },
+    {
+      "section_id_original": "cie-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 182678,
+      "unicode_end": 183011,
+      "utf8_byte_start": 187302,
+      "utf8_byte_end": 187635,
+      "source_raw_block_sha256": "b3bab02272014e67d9324c0f4bff72687e7c009cb7eefa938e13024039301706",
+      "source_start_line": 3226,
+      "source_end_line": 3232,
+      "minimal_start_evidence": "Lab is a rectangular coordinate system with a central Lightness (L) axis. This v"
+    },
+    {
+      "section_id_original": "cie-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 183013,
+      "unicode_end": 183184,
+      "utf8_byte_start": 187637,
+      "utf8_byte_end": 187808,
+      "source_raw_block_sha256": "f452981ed3204cef040f013086d1cb20d68be5d7c9e96427b0655846e4f8593e",
+      "source_start_line": 3234,
+      "source_end_line": 3236,
+      "minimal_start_evidence": "Usefully, L=50% or 50 is mid gray, by design, and equal increments in L are even"
+    },
+    {
+      "section_id_original": "cie-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 183728,
+      "unicode_end": 184098,
+      "utf8_byte_start": 188352,
+      "utf8_byte_end": 188722,
+      "source_raw_block_sha256": "2d3337d36ec510f5b440d98ed7b086ff3b4a6ad4e41e6297460a201e8d4ce889",
+      "source_start_line": 3250,
+      "source_end_line": 3257,
+      "minimal_start_evidence": "The a and b axes convey hue; positive values along the a axis are a purplish red"
+    },
+    {
+      "section_id_original": "cie-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 184125,
+      "unicode_end": 184631,
+      "utf8_byte_start": 188749,
+      "utf8_byte_end": 189255,
+      "source_raw_block_sha256": "6bc9a74f103a98e8d79e05b18ee132581f1a717bdbf3b73b6ddcdd3dc5dc5656",
+      "source_start_line": 3262,
+      "source_end_line": 3268,
+      "minimal_start_evidence": "The illuminant is [=D50=] white, a standardized daylight spectrum with a color t"
+    },
+    {
+      "section_id_original": "cie-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 184633,
+      "unicode_end": 185085,
+      "utf8_byte_start": 189257,
+      "utf8_byte_end": 189709,
+      "source_raw_block_sha256": "8d45ba692e550b5e774295e5ead90f9edb2953352d9f6127caa87828456be214",
+      "source_start_line": 3270,
+      "source_end_line": 3275,
+      "minimal_start_evidence": "Conversion from colors specified using other white points is called a <dfn expor"
+    },
+    {
+      "section_id_original": "cie-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 185087,
+      "unicode_end": 185348,
+      "utf8_byte_start": 189711,
+      "utf8_byte_end": 189972,
+      "source_raw_block_sha256": "161970ec8c0ff756511655cfd844bc57ac88e6f3ce43ce441f74ea8bd578c909",
+      "source_start_line": 3277,
+      "source_end_line": 3282,
+      "minimal_start_evidence": "CIE LCH has the same L axis as Lab, but uses polar coordinates C (chroma) and H "
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 188219,
+      "unicode_end": 188528,
+      "utf8_byte_start": 192845,
+      "utf8_byte_end": 193154,
+      "source_raw_block_sha256": "9a50347adf4a23b07facd26af5b55cc2199ee7774f00c7e52368b1df875464d2",
+      "source_start_line": 3366,
+      "source_end_line": 3374,
+      "minimal_start_evidence": "Recently, Oklab, an improved Lab-like space has been developed [[!Oklab]]. The c"
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 188530,
+      "unicode_end": 188839,
+      "utf8_byte_start": 193156,
+      "utf8_byte_end": 193465,
+      "source_raw_block_sha256": "fe94211ff6755a5d873051e914798ab91f42a35299d5737fe0a6ebecb2c3c8f3",
+      "source_start_line": 3376,
+      "source_end_line": 3380,
+      "minimal_start_evidence": "Like CIE Lab, there is a central lightness L axis which is usually written as a "
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 188841,
+      "unicode_end": 189011,
+      "utf8_byte_start": 193467,
+      "utf8_byte_end": 193637,
+      "source_raw_block_sha256": "d2662297efb49ce8bbba962cd564bd88d476893c6ca121f133d4683a5cd227db",
+      "source_start_line": 3382,
+      "source_end_line": 3384,
+      "minimal_start_evidence": "Note: Unlike CIE Lab, which assumes adaptation to the diffuse white, Oklab assum"
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 189013,
+      "unicode_end": 189278,
+      "utf8_byte_start": 193639,
+      "utf8_byte_end": 193904,
+      "source_raw_block_sha256": "3e4ab8904f9b9927a2a72cd63edfbb5f7e1d99dbe740ac1cbf31d22e7683574f",
+      "source_start_line": 3386,
+      "source_end_line": 3390,
+      "minimal_start_evidence": "As with CIE Lab, the a and b axes convey hue; positive values along the a axis a"
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 189280,
+      "unicode_end": 189355,
+      "utf8_byte_start": 193906,
+      "utf8_byte_end": 193981,
+      "source_raw_block_sha256": "84042baf4a6d7172f1e166ee3baeeb1500d2fb767a6befcd4463a1068e899854",
+      "source_start_line": 3392,
+      "source_end_line": 3393,
+      "minimal_start_evidence": "The illuminant is [=D65=], the same white point as most RGB color spaces."
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 189357,
+      "unicode_end": 189445,
+      "utf8_byte_start": 193983,
+      "utf8_byte_end": 194071,
+      "source_raw_block_sha256": "cde8211c0bdb6a350b7bdd266b7bd27af4198d7cecd9c3215007bfa63a68eefc",
+      "source_start_line": 3395,
+      "source_end_line": 3396,
+      "minimal_start_evidence": "OkLCh has the same L axis as Oklab, but uses polar coordinates C (chroma) and H "
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 189447,
+      "unicode_end": 189633,
+      "utf8_byte_start": 194073,
+      "utf8_byte_end": 194259,
+      "source_raw_block_sha256": "0f4a1b5938a7dcceb2d76d90857bc707b7c89b1c732a073470fd977b15d4da22",
+      "source_start_line": 3398,
+      "source_end_line": 3401,
+      "minimal_start_evidence": "Note: Unlike CIE LCH, where Chroma can reach values of 200 or more, OkLCh Chroma"
+    },
+    {
+      "section_id_original": "ok-lab",
+      "section_informative_marker_original": "This section is not normative.",
+      "unicode_start": 190262,
+      "unicode_end": 190489,
+      "utf8_byte_start": 194888,
+      "utf8_byte_end": 195115,
+      "source_raw_block_sha256": "b8fe6bbeec60980fd018f8b48503f668d9f79de6f2f988cfd31e9e62e11b5c4e",
+      "source_start_line": 3421,
+      "source_end_line": 3426,
+      "minimal_start_evidence": "Because Oklab is more perceptually uniform than CIE Lab, the color difference is"
+    }
+  ],
+  "preflight_not_yet_materialized": {
+    "original_complete_paragraph_occurrences": 15,
+    "unique_exact_raw_block_hashes": 15,
+    "CIE_Lab_LCH_original_paragraphs": 7,
+    "Oklab_OkLCh_original_paragraphs": 8,
+    "source_paragraph_raw_bytes": 4144,
+    "exact_existing_raw_or_rendered_text_matches": 0,
+    "existing_knowledge_files_examined": 85,
+    "native_images_fonts_or_preference_votes": 0,
+    "examples_or_source_programs_executed": 0
+  },
+  "document_editor_lines_original": [
+    "Editor: Tab Atkins Jr., Google, http://xanthir.com/contact, w3cid 42199",
+    "Editor: Chris Lilley, W3C, https://svgees.us/, w3cid 1438",
+    "Editor: Lea Verou, Invited Expert, http://lea.verou.me/, w3cid 52258",
+    "Former Editor: L. David Baron, Google https://www.google.com/, https://dbaron.org/, w3cid 15393"
+  ],
+  "editor_list_is_document_metadata_not_per_paragraph_authorship_or_human_vote_proof": true,
+  "execution_anchor_manifest": "catalog/distilled/w3c-css-color4/original-001/manifest.json",
+  "execution_anchor_manifest_sha256": "5e3669e9d58ab109703ee62ee7ab7b64d647ccea8db26d8570e81dd6dcf807a7",
+  "source_document_and_git_notice_bytes": 471299,
+  "legal_HTML_bytes": 26722,
+  "new_independent_source_candidates": 0,
+  "new_independent_designs": 0,
+  "new_original_images_archived": 0,
+  "new_human_preference_votes": 0,
+  "raw_material_counters_advanced": false,
+  "mandatory_derived_artifact_notices": [
+    "Include the full original W3C Software and Document NOTICE2023 in a visible standalone output notice, plus the original repository LICENSE.md notice and source title/revision/URI.",
+    "State that the derivative selects complete original paragraphs and adds provenance/indexes; original paragraph bytes are unchanged. Preserve original notices without inventing a copyright date or personal authorship."
+  ],
+  "next_steps": "After original001 normal expected-head original-repository PR/main verification, follow latest handoff and this plan. Implement a separately versioned bounded offline incremental paragraph adapter/auditor and meaningful new-code tests; keep accepted001 producer/auditor/output hashes unchanged. Validate the fixed001 source/licence/prior84-file snapshot, every accepted earlier CSS original version and anchor, then materialize only these15 complete original informative CIE Lab/LCH and Oklab/OkLCh paragraphs. Exact raw and deterministic rendered text equality must not overlap any earlier frozen original knowledge. Keep original UTF8/line/section references, grammar/citation/ref tokens, Status ED and every informative marker; full official NOTICE, original repo notice and derivative statement must travel with outputs. No figures/code/fonts/native files, synthetic preferences or scientific validation, historical queue/DB/Release/raw counter changes or weights. Full independent audit and unchanged SHA-only repeat, normal PR/all relevant reviews/expected-head merge/signed main readback; immediately next valuable licensed independent knowledge/source work, continuous goal open.",
+  "increment_ordinal": 2,
+  "previous_original_version_manifests": [
+    "catalog/distilled/w3c-css-color4/original-001/manifest.json"
+  ],
+  "original_scope_plan": "intake/discovery/20261102-w3c-css-color4-original-001-plan.json",
+  "original_scope_plan_sha256": "1140979090dc70fe496d5b3025f0f44e071e76f05933603d2df0e19124fdd741",
+  "prior_original_knowledge_scope": "intake/discovery/20261102-w3c-css-color4-prior-text-scope-001.json",
+  "prior_original_knowledge_scope_sha256": "8d96eb4b81099cfc27bc8b2e70c40a1aa9a572b44ee1d1777df7b34f2b023251",
+  "source_scope_boundaries": {
+    "section_starts_original": {
+      "cie-lab": "<h3 id=\"cie-lab\" class=\"informative\">",
+      "ok-lab": "<h3 id=\"ok-lab\" class=\"informative\">"
+    },
+    "section_ends_original": {
+      "cie-lab": "<h3 id=\"ok-lab\" class=\"informative\">",
+      "ok-lab": "<h3 id=\"specifying-lab-lch\">"
+    },
+    "excluded_source_blocks": [
+      "Figures/captions/images are not selected or downloaded.",
+      "Comments and code/examples are not executed or materialized.",
+      "Nested list of CIE Lab limitations and block-level note are not silently flattened into paragraphs; need a separately qualified structured-block scope.",
+      "Source assertions about measurements, D50/D65, perceptual uniformity and improvements remain attributed editor-draft statements, not independent scientific checks or human ranking votes."
+    ],
+    "all_selected_sections_informative": true
+  },
+  "prior_adapter_validation": {
+    "producer": {
+      "path": "scripts/distill_w3c_css_color_original.py",
+      "sha256": "b558ffeada747d8c384eca2a8667dc36bab282a73e17d102f5d90e7fb6a64003"
+    },
+    "independent_auditor": {
+      "path": "scripts/validate_w3c_css_color_original.py",
+      "sha256": "6c3667132ab2fbcc0835fe55acd80ddf3bd70c58c7b71f5e38fa40a36d9e6d28"
+    },
+    "tests": {
+      "path": "tests/test_w3c_css_color_original.py",
+      "sha256": "87206efcbf5192a67418463a388ca94ff61a85709ab646249783c49710704f84",
+      "passed": 7
+    }
+  }
+}
