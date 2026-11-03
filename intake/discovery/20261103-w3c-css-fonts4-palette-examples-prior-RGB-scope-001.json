@@ -1,0 +1,452 @@
+{
+  "state": "fixed_existing_own_RGB_value_only_scope_for_source_swatch_reuse",
+  "checked_at": "2026-11-03T00:15:35.380210+00:00",
+  "inputs": [
+    {
+      "manifest": "catalog/distilled/auric-contrast/knowledge-001/manifest.json",
+      "manifest_sha256": "a213a85e54aeb22a9edadff18bc9c801495281cc9de8d6bf2d367cb858b458aa",
+      "member": "source-colors.jsonl",
+      "bytes": 95581,
+      "sha256": "06bbbfe8a04d188dea120ef9c326475af443bc84d38e58897b5ac8484b34f649",
+      "source_rows": 148,
+      "eligible_value_field_rule": "rgb8_from_source_literal"
+    },
+    {
+      "manifest": "catalog/distilled/colour-dictionary/metadata-001/manifest.json",
+      "manifest_sha256": "71d5bfff43fcaea7bbb97c47870700d00dfcefb79c92a5110398a1e912c96365",
+      "member": "colors.jsonl",
+      "bytes": 114795,
+      "sha256": "532b234c396720030590a84e9d09db24f26b9c53e2ef7ba071f955e93f021c90",
+      "source_rows": 159,
+      "eligible_value_field_rule": "source_color_original.rgb"
+    },
+    {
+      "manifest": "catalog/distilled/colour-website/metadata-001/manifest.json",
+      "manifest_sha256": "845dc5fc2365dffed4d3737ca3c23181b6e39026966564d7bf99860cfcfa4a6a",
+      "member": "colors.jsonl",
+      "bytes": 194890,
+      "sha256": "0444db0f82fbacaa7de1a1d8b70f0c94a661622b81504dce48866ade81eb539f",
+      "source_rows": 210,
+      "eligible_value_field_rule": "rgb8_from_source_hex"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-001/manifest.json",
+      "manifest_sha256": "508bb34ab868c7ce0c3a641e6a2ba875ecd0f73feba7be6f8ab7c81f8c06effc",
+      "member": "source-colours.jsonl",
+      "bytes": 15203,
+      "sha256": "21629f0c9cdf0e9f39d908396dae8987c4816d91b4ed09509994811475369046",
+      "source_rows": 6,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-002/manifest.json",
+      "manifest_sha256": "cbc5df6a197e1240ee3a3c99e35d5c17ec4759947c1ab0f997077c81aba7bcaa",
+      "member": "source-colours.jsonl",
+      "bytes": 22805,
+      "sha256": "463f88c8651b81dd6ca777a0d7e231dc3a2e1ede51b1baeb399a870b0ddb93cc",
+      "source_rows": 9,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-003/manifest.json",
+      "manifest_sha256": "92b1a96a63fc982ad35c175730bef0f60ac6cc3f41c81cba29fdf83cd6529d81",
+      "member": "source-colours.jsonl",
+      "bytes": 116545,
+      "sha256": "302eed53299d40195e5e3a7be5665697883a0c9b6146b35b174a7e5fb7dbd6d0",
+      "source_rows": 46,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-004/manifest.json",
+      "manifest_sha256": "9efb330414556e7e3f7f4f16854fa40459981e170b7b5796410fd7b30b642bea",
+      "member": "source-colours.jsonl",
+      "bytes": 78552,
+      "sha256": "1640eec4d67a02e477c58bfa34cd4565e1dd5b47a4247e29809477565aea900c",
+      "source_rows": 31,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-005/manifest.json",
+      "manifest_sha256": "5b40418891bb790aca5f068dcc8e422d57ab47c93e1d54ea200b6e73536b934c",
+      "member": "source-colours.jsonl",
+      "bytes": 81084,
+      "sha256": "704666b077a3548883be4c73abad4d5f20816f85b8a32168560ec954d5485b7f",
+      "source_rows": 32,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-006/manifest.json",
+      "manifest_sha256": "266aeda66bd769a8a9e10017acbb918e0be975241f5e0c7317d063f777bb6234",
+      "member": "source-colours.jsonl",
+      "bytes": 20271,
+      "sha256": "f9af83aaee4ba319f556dcc963d86c75d2cb8016be42bb221c9c41dc4e563869",
+      "source_rows": 8,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-007/manifest.json",
+      "manifest_sha256": "1b21f5249950c31e4df1383fbfe540ddcdddf630246cb11418b81e281d1f531f",
+      "member": "source-colours.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_rows": 0,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-008/manifest.json",
+      "manifest_sha256": "8046b7ad2c5c3d0d5ea43f6658ea81fd599a8b7dbbcaa7485e0730654e4d5805",
+      "member": "source-colours.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_rows": 0,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-009/manifest.json",
+      "manifest_sha256": "6664f99169c413b40c5a8194a1867ffe2d9138b06c38e8621a473aae0f7a1a16",
+      "member": "source-colours.jsonl",
+      "bytes": 30399,
+      "sha256": "0513b94eb048d02400a0a1de096a5112b41fb507c50bf55bf08dfb1c9e7722bf",
+      "source_rows": 12,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-010/manifest.json",
+      "manifest_sha256": "0db5523f9b9cabc370e38885d7608ea813790e175ad95b5c2e96f8f845d8ef1a",
+      "member": "source-colours.jsonl",
+      "bytes": 15202,
+      "sha256": "d2ba1b3ad1a3f13b035a8dcf319dd168bc9abee4c83a09887410221993a59816",
+      "source_rows": 6,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-011/manifest.json",
+      "manifest_sha256": "c65384a5b5190d2973349c09afc568f0dff44b1bb6e46450ca8a3ae472942998",
+      "member": "source-colours.jsonl",
+      "bytes": 5064,
+      "sha256": "134d2d6e00c5b97eda728b5c87abac93ff3e67571e24c22d9627cb3bb68a0d60",
+      "source_rows": 2,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-012/manifest.json",
+      "manifest_sha256": "e05ba58d1e5006e4ee6495d85ddb4fe0ab6927f290e8a606107323f756df1003",
+      "member": "source-colours.jsonl",
+      "bytes": 25344,
+      "sha256": "446283f1a07c833a637c62fe70f1691a35e783f14f8e74dea989421eae0fac3c",
+      "source_rows": 10,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-013/manifest.json",
+      "manifest_sha256": "15458efd5fb3ab5182d364ca8609ecf3f4a04ad6ef56b1c444828cbb88976d60",
+      "member": "source-colours.jsonl",
+      "bytes": 35476,
+      "sha256": "f41d0c9c59e176924fcab958f6a9da53dff9c10456d81a1e7726c6f8c6e313c2",
+      "source_rows": 14,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-014/manifest.json",
+      "manifest_sha256": "69ed5abc12cd5c05e49fe5824cdf5bc450353960b67b194bfe68187530b93dbb",
+      "member": "source-colours.jsonl",
+      "bytes": 38010,
+      "sha256": "1837ce4a2ed663c13821120900eee8fcd431adc497bb6b9ac76c4ce5b1240786",
+      "source_rows": 15,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-015/manifest.json",
+      "manifest_sha256": "9e701a76327a5991623a867ff5fbf9b637201865052fbf7241286a2ed322988c",
+      "member": "source-colours.jsonl",
+      "bytes": 27880,
+      "sha256": "f7fddc4a5c55f3092229fa1b488f0befa080d7758afbc6f9fe54d18a0c3c7bd4",
+      "source_rows": 11,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-016/manifest.json",
+      "manifest_sha256": "917a7bc0c6139c84efb64e28ef5672890a2b2f0054c7bf104eeaea11af64efa0",
+      "member": "source-colours.jsonl",
+      "bytes": 76021,
+      "sha256": "a59936131ae9d6e7e3569833d0644e403e84dd2c4f481862853ed3641814565c",
+      "source_rows": 30,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-017/manifest.json",
+      "manifest_sha256": "5be073362f24f16d4ccc42459fc8f1c10a126ed39e15e3bcd4304594f421deae",
+      "member": "source-colours.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_rows": 0,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-018/manifest.json",
+      "manifest_sha256": "1c4689cd7cfd5a04878f62a6d684b838f2ef0b0c7b604900ec521872ffee6ec9",
+      "member": "source-colours.jsonl",
+      "bytes": 27874,
+      "sha256": "810697e0e0f2d25ecd52a54ceb56e03f9bc53acf1e6916a017ce3a2cda53bbb0",
+      "source_rows": 11,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-019/manifest.json",
+      "manifest_sha256": "66b0cc0f97590267b5db02735b482ec4047d11c49aefcc5334d48384fb8dbeb3",
+      "member": "source-colours.jsonl",
+      "bytes": 48212,
+      "sha256": "a2a10f46acb47b722718dd51fbfb6661e504b2191ed409d35a2360691c792b00",
+      "source_rows": 19,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-020/manifest.json",
+      "manifest_sha256": "3f6c74aa691e34b0bbc3971ae1df0a2905ff1b42d1e2a7c01bccfb77f66dd58b",
+      "member": "source-colours.jsonl",
+      "bytes": 40533,
+      "sha256": "08cb19fc537ce471ecf4c6eba5d095882b53b0e07e2b260a6cf288adfa00e85f",
+      "source_rows": 16,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-021/manifest.json",
+      "manifest_sha256": "16d3706aa48de100b12d35da64dbe677db8527f98bf05509bd506ff2e2c65271",
+      "member": "source-colours.jsonl",
+      "bytes": 50805,
+      "sha256": "222acea623baa1bef57209d14b23adf04d6f5d41ec3eb31b7bb2f4fe5a305031",
+      "source_rows": 20,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-022/manifest.json",
+      "manifest_sha256": "6efb2f868b44f98775127f1de5eef052805c3b25e67374ed00aa6c85e770ec94",
+      "member": "source-colours.jsonl",
+      "bytes": 50788,
+      "sha256": "f57b425d20f1ea67e56cb3d382d26b38b47245200a9e792f31114b6472a1fccd",
+      "source_rows": 20,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-023/manifest.json",
+      "manifest_sha256": "de054640e00f1366dbceeb80c6621da0b87b6ef860d29bc38da97b111b2c7838",
+      "member": "source-colours.jsonl",
+      "bytes": 38138,
+      "sha256": "9de5ad62cf70b19d4722bf4ce82f0d48eec589664f1a92efd981629c6a0e87a3",
+      "source_rows": 15,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-024/manifest.json",
+      "manifest_sha256": "c27ae0810fd777ca276db48523ba11b593631c3257444c755db94ee2b987d0ff",
+      "member": "source-colours.jsonl",
+      "bytes": 35582,
+      "sha256": "40f7525e4a5f281ae358f8e3a0a0ccfe51be66af455cda3ba76b0cdbaf795b72",
+      "source_rows": 14,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-025/manifest.json",
+      "manifest_sha256": "c61195d7ac753f5a37d3e21cb8fbbe37508e3ddd2870e6964a57d6eee343b4ce",
+      "member": "source-colours.jsonl",
+      "bytes": 10140,
+      "sha256": "ed51bc9e36b596c902be7bd4e21f02ff73be561bbb04260b6837add40e7d5dce",
+      "source_rows": 4,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-026/manifest.json",
+      "manifest_sha256": "af7efc38b154a9804da263154ad017a9666ad3a9babb2159edf268e6d3afd766",
+      "member": "source-colours.jsonl",
+      "bytes": 65869,
+      "sha256": "9c436a6718309005a2a776bcfc3e163bcd34a24059147b8be55dfdd06825d4b3",
+      "source_rows": 26,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/cooperhewitt/poster-metadata-027/manifest.json",
+      "manifest_sha256": "2fccecf0a6b5fa710addc07a3acf0e163120ceb3f5b2ef6b96a6696a27b8ff45",
+      "member": "source-colours.jsonl",
+      "bytes": 45606,
+      "sha256": "0f62291332044175fcad2d26160cca0adfb44528d322ca2286daf4df46b5bcc1",
+      "source_rows": 18,
+      "eligible_value_field_rule": "own_observed_rgb8"
+    },
+    {
+      "manifest": "catalog/distilled/govuk-guidance/colours-001/manifest.json",
+      "manifest_sha256": "efd0024a1545e69dc6ec57e1193da6f043698a0cc396fcb36ca7e1e6a82bec3c",
+      "member": "source-colours.jsonl",
+      "bytes": 81440,
+      "sha256": "c8422714f9eb4e3b29c31de9bdb95ad9c6cc5378be521a84c735477255a66abd",
+      "source_rows": 89,
+      "eligible_value_field_rule": "rgb8_from_source_hex"
+    },
+    {
+      "manifest": "catalog/distilled/radix-colors/manifest.json",
+      "manifest_sha256": "b218a9c7bfca1898efd095f2f354afa32e14d5a59bf4515be4a56e298edd20bb",
+      "member": "color-scales.jsonl",
+      "bytes": 927103,
+      "sha256": "597bed1701913876799f3f5acd71ee53b0e5db909b064172b65039fda1755a47",
+      "source_rows": 252,
+      "eligible_value_field_rule": "steps.original_value_opaque_six_digit_hex_only"
+    },
+    {
+      "manifest": "catalog/distilled/uswds/colour-metadata-001/manifest.json",
+      "manifest_sha256": "f54d4b60dea93bb3d3f7d620c7d857047ae8c2d7764298bea5822f0177755354",
+      "member": "source-colours.jsonl",
+      "bytes": 808221,
+      "sha256": "3d2fcadca35091c7e572b518a1162f0b3eecd9c58b5bd6e6094402ac453ae9f0",
+      "source_rows": 561,
+      "eligible_value_field_rule": "rgb8_from_source_hex"
+    },
+    {
+      "manifest": "catalog/distilled/w3c-css-color4/named-colour-metadata-001/manifest.json",
+      "manifest_sha256": "c478d137c175ee73fd0948c60e447885c694a0a803f0606d1344e4e8f97f164a",
+      "member": "formal-colour-facts.jsonl",
+      "bytes": 292772,
+      "sha256": "a4e13ce6b0b31b3b9f76d1bd46567bd4396e764d4abe486dd952c682e0072ea7",
+      "source_rows": 148,
+      "eligible_value_field_rule": "rgb8_from_original_decimal_cells"
+    }
+  ],
+  "source_rows_checked": 1962,
+  "null_original_RGB_rows_preserved_not_resolved": 90,
+  "exact_swatch_numeric_reuse": [
+    {
+      "source_swatch_ordinal": 1,
+      "source_swatch_rgb8_from_literal_hex": [
+        238,
+        232,
+        170
+      ],
+      "exact_prior_own_numeric_value_refs": [
+        {
+          "manifest": "catalog/distilled/auric-contrast/knowledge-001/manifest.json",
+          "member": "source-colors.jsonl",
+          "source_row_zero_based": 108,
+          "record_id": "auric-color-64a9e73c1c72311918bd9427"
+        },
+        {
+          "manifest": "catalog/distilled/w3c-css-color4/named-colour-metadata-001/manifest.json",
+          "member": "formal-colour-facts.jsonl",
+          "source_row_zero_based": 108,
+          "record_id": "css-named-colour-8df7dcaf811f18ab7c88d269"
+        }
+      ],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 2,
+      "source_swatch_rgb8_from_literal_hex": [
+        221,
+        69,
+        65
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 3,
+      "source_swatch_rgb8_from_literal_hex": [
+        114,
+        52,
+        46
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 4,
+      "source_swatch_rgb8_from_literal_hex": [
+        244,
+        200,
+        85
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 5,
+      "source_swatch_rgb8_from_literal_hex": [
+        200,
+        100,
+        89
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 6,
+      "source_swatch_rgb8_from_literal_hex": [
+        73,
+        41,
+        36
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 7,
+      "source_swatch_rgb8_from_literal_hex": [
+        227,
+        227,
+        190
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 8,
+      "source_swatch_rgb8_from_literal_hex": [
+        201,
+        138,
+        139
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 9,
+      "source_swatch_rgb8_from_literal_hex": [
+        133,
+        110,
+        107
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 10,
+      "source_swatch_rgb8_from_literal_hex": [
+        237,
+        216,
+        143
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 11,
+      "source_swatch_rgb8_from_literal_hex": [
+        206,
+        109,
+        102
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    },
+    {
+      "source_swatch_ordinal": 12,
+      "source_swatch_rgb8_from_literal_hex": [
+        102,
+        67,
+        62
+      ],
+      "exact_prior_own_numeric_value_refs": [],
+      "numeric_value_only_not_palette_font_artwork_or_designer_identity": true
+    }
+  ],
+  "swatches_with_prior_exact_own_value_match": 1,
+  "swatches_without_prior_match_in_this_fixed_scope_not_new_native_RGB_samples": 11,
+  "rule": "Check exactly34 existing manifest/member byte-SHA scopes:27 Cooper Hewitt own_observed_rgb8 records only, Auric, ColourWebsite, MITColourDictionary, USWDS, GOVUK, formalCSSnamedcolors and Radix. Preserve nulls and all original source metadata. Radix only exact opaque sRGB six-digit hex source steps, no DisplayP3/alpha/floating conversion. Never match Cooper nearest-color metadata, names, arbitrary hash substrings, source-role labels, different color spaces or perceptual proximity. Exact RGB equality is numeric-value provenance only, not common palette/design/font/designer identity or a new native RGB sample; no new images/votes/permission or universal aesthetic inference."
+}
