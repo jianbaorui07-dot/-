@@ -17,6 +17,9 @@
 - **Qwen3-TTS VoiceDesign**。可以在官方 Demo 输入同一段普通话，按描述生成一条对照。选定的 VoiceDesign 权重卡标为 Apache 2.0。 [GitHub](https://github.com/QwenLM/Qwen3-TTS) · [官方 Demo](https://huggingface.co/spaces/Qwen/Qwen3-TTS) · [模型卡](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign)
 - **MOSS-TTS / MOSS-TTSD**。官方仓库有可播放的成品演示。TTSD 适合看双人的接话、抢话和语气衔接。官方 `moss-tts-voice` 是合成调用入口。 [GitHub 演示](https://github.com/OpenMOSS/MOSS-TTS#demo)
 
+- **WeSCon 中文同声线情绪转折**。在页面的同一说话人对照中找中文句子，先看标出的情绪转点，再试听同一句在各合成方法里的衔接。重点听新信息出现时口气怎么变、声线怎么接着说。 [WeSCon 作者试听](https://wangtianrui.github.io/wescon/)
+- **TED-TTS 中文连贯演绎试听**。作者把自然度和情绪表达交给听者分别评估。在论文的同一句多情绪任务中，这两项分数的排序有差别。用同样的听审办法分别记录「像在继续跟人说话」和「听到在哪句话转过来了」。 [TED-TTS 中文试听与作者听审结果](https://simon-leong.github.io/TED-TTS-DemoPage/)
+
 ## 参考音入选与清洗
 
 企业介绍优先选一个人向观众解释事情的连续语段。对话选带铺垫和回应的相邻几轮。每条记录来源、许可用途、时间段、实际转写、说话人以及真人录音或合成。检查条目和源音是否重复。相同台词由不同人或不同情绪演绎时，保留各自的表演标签。
