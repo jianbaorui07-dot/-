@@ -1,0 +1,120 @@
+"""Locate potential timing and pitch issues in an existing voice recording."""
+import argparse
+import json
+from pathlib import Path
+import subprocess
+
+import numpy as np
+
+
+SAMPLE_RATE = 16000
+
+
+def decode(source, start, duration):
+    command = ["ffmpeg", "-v", "error", "-nostdin", "-ss", str(start), "-i", str(source)]
+    if duration is not None:
+        command.extend(["-t", str(duration)])
+    command.extend([
+        "-map", "0:a:0", "-ac", "1", "-ar", str(SAMPLE_RATE),
+        "-c:a", "pcm_s16le", "-f", "s16le", "pipe:1",
+    ])
+    result = subprocess.run(command, capture_output=True, check=False)
+    if result.returncode:
+        raise ValueError(result.stderr.decode("utf-8", errors="replace").strip())
+    return np.frombuffer(result.stdout, dtype="<i2").astype(np.float32) / 32768.0
+
+
+def windows(signal, width_ms, hop_ms):
+    width = round(SAMPLE_RATE * width_ms / 1000)
+    hop = round(SAMPLE_RATE * hop_ms / 1000)
+    return np.lib.stride_tricks.sliding_window_view(signal, width)[::hop]
+
+
+def pause_profile(signal, start, min_gap):
+    step = 0.010
+    energy = np.sqrt(np.mean(windows(signal, 25, 10) ** 2, axis=1))
+    levels = 20 * np.log10(np.maximum(energy, 1e-5))
+    gate = max(-46.0, float(np.percentile(levels, 85)) - 19.0)
+    active = np.flatnonzero(levels >= gate)
+    if len(active) < 2:
+        return {"energy_gate_dbfs": round(gate, 1), "internal_gaps": []}
+
+    # Count internal energy gaps with voiced/active frames on both sides.
+    jumps = np.flatnonzero(np.diff(active) > 1)
+    gaps = []
+    for index in jumps:
+        left, right = active[index:index + 2]
+        quiet = (right - left - 1) * step
+        if quiet >= min_gap:
+            gaps.append({
+                "start_s": round(start + (left + 1) * step, 3),
+                "end_s": round(start + right * step, 3),
+                "duration_s": round(quiet, 3),
+            })
+    return {"energy_gate_dbfs": round(gate, 1), "internal_gaps": gaps}
+
+
+def pitch_profile(signal):
+    frames = windows(signal, 40, 18)
+    energy = np.sqrt(np.mean(frames ** 2, axis=1))
+    gate = max(0.014, float(np.percentile(energy, 90)) * 0.23)
+    first_lag = int(SAMPLE_RATE / 440)
+    last_lag = int(SAMPLE_RATE / 75)
+    pitches = []
+
+    for frame in frames[energy >= gate]:
+        centered = frame - np.mean(frame)
+        correlation = np.fft.irfft(
+            np.abs(np.fft.rfft(centered, 2 * len(centered))) ** 2
+        )
+        if correlation[0] == 0:
+            continue
+        peaks = first_lag + np.flatnonzero(
+            (correlation[first_lag:last_lag] >= correlation[first_lag - 1:last_lag - 1])
+            & (correlation[first_lag:last_lag] >= correlation[first_lag + 1:last_lag + 1])
+        )
+        if not len(peaks):
+            continue
+        best = max(correlation[peaks])
+        if best / correlation[0] >= 0.44:
+            lag = peaks[np.flatnonzero(correlation[peaks] >= best * 0.92)[0]]
+            pitches.append(SAMPLE_RATE / lag)
+
+    if len(pitches) < 12:
+        return {"pitch_frames": len(pitches), "pitch_span_semitones": None}
+    low, high = np.percentile(pitches, [10, 90])
+    return {
+        "pitch_frames": len(pitches),
+        "pitch_span_semitones": round(float(12 * np.log2(high / low)), 2),
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path)
+    parser.add_argument("--start", type=float, default=0.0)
+    parser.add_argument("--duration", type=float)
+    parser.add_argument("--min-gap", type=float, default=0.14)
+    args = parser.parse_args()
+    if args.start < 0 or args.min_gap <= 0 or (args.duration is not None and args.duration <= 0):
+        parser.error("start must be nonnegative and duration/min-gap must be positive")
+
+    try:
+        signal = decode(args.source, args.start, args.duration)
+    except (OSError, ValueError) as error:
+        parser.error(str(error))
+    if len(signal) < SAMPLE_RATE // 4:
+        parser.error("At least 0.25 seconds of readable audio is required")
+
+    print(json.dumps({
+        "file": args.source.name,
+        "start_s": args.start,
+        "duration_s": round(len(signal) / SAMPLE_RATE, 3),
+        **pause_profile(signal, args.start, args.min_gap),
+        **pitch_profile(signal),
+        "note": "Energy gaps and pitch estimates are diagnostic. Music and multiple speakers can affect them.",
+    }, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
