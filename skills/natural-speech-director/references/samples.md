@@ -6,7 +6,8 @@
 | --- | --- | --- |
 | **EmotionTalk** | 23.6 小时中文即兴对话，约 19,250 句，有七种情绪标注和说话风格描述。按连续轮次找情绪的原因、转折和回应。 | 项目说明为学术用途。 [作者 GitHub](https://github.com/NKU-HLT/EmotionTalk) · [数据页](https://huggingface.co/datasets/BAAI/Emotiontalk) |
 | MagicData-RAMC | 180 小时普通话自由对话。有转写，适合找接话、弱读、追问和停顿，用连续轮次看上下文。 | CC BY-NC-ND 4.0。按非商业研究用途处理。 [GitHub 发布者目录](https://github.com/magichub-opensource/Magichub-Awesome-Datasets-and-Competitions) · [录音与条款](https://www.openslr.org/123/) |
-| ESD | 选其中普通话真人用同一套句子表演的五种情绪。适合比较同一内容的情绪与轻重，录音是有台词的表演。 | GitHub 仓库为 MIT，音频需按作者要求申请研究许可。 [ESD 官方仓库](https://github.com/HLTSingapore/Emotional-Speech-Data) |
+| ESD | 普通话演员用同一套句子呈现五种情绪。发布页并排放了同一位演员的不同版本，适合先听同稿的变化。 | 完整录音需按作者流程申请，限研究用途。 [ESD 官方仓库](https://github.com/HLTSingapore/Emotional-Speech-Data) · [公开样音](https://hltsingapore.github.io/ESD/download.html) |
+| MCAE-SPPS | 普通话演员的平行录音。每条含原词、情绪类别、听者选择比例、情绪强度和时长，可按同人同句做对照。 | OSF 标注 CC BY-NC 4.0，供研究参照。 [数据项目](https://doi.org/10.17605/OSF.IO/9JYZC) · [作者条款](https://creativecommons.org/licenses/by-nc/4.0/) |
 | WenetSpeech4TTS | 约 12,800 小时中文音频与文本，按音质分级。适合找解说、讲述等不同领域的参考。 | 资料卡有 CC BY 4.0 标签，作者访问条款把数据库限于非商业研究和教育，并注明原音频的版权仍归原所有者。 [GitHub 数据集目录](https://github.com/wenet-e2e/WenetSpeech-Family) · [作者访问条款](https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS#terms-of-access) |
 
 ## 可以直接试听的成品
@@ -31,6 +32,10 @@
 ## 拿样本做试听
 
 把听到的现象转成一条能试的改法。例如「第二句是在回答上一句」，就用同文同声线比较自然连读和有一条转折提示的版本。跨模型试听沿用同一文案并匹配响度，音色或参考样本差异单独标记。同一项目里只把实际听过的候选偏好写入用稿，供下一轮复用。
+
+### 实测过的真人对照
+
+用 ESD 发布页的四组普通话样音逐组检查。20 条均可解码。每组各比较五种标示情绪，悲伤版比同组平静版长、短的各有两组。可从第一组和第三组听两种节奏，保留话意和收句作为复听重点。带原文、明确同稿关系和听者标注的记录见 [同稿真人录音里的语速变化](mandarin-emotion.md#同稿真人录音里的语速变化)。 [ESD 公开普通话样音](https://hltsingapore.github.io/ESD/download.html)
 
 ### 实测过的成品对照
 
