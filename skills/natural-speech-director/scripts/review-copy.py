@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare approved copy with an ASR transcript and locate spots to listen to."""
+"""Review approved copy against a transcript or a prepared Breeze input."""
 
 import argparse
 import difflib
@@ -10,6 +10,7 @@ import unicodedata
 
 
 PAUSE_MARKS = re.compile(r"[\s,、。.!?;:…“”‘’「」『』《》()]+")
+BREEZE_EVENT_TAGS = re.compile(r"\[(?:笑|咳嗽|清嗓子|叹气)\]")
 
 
 def strip_pause(match):
@@ -66,18 +67,29 @@ def compare_copy(approved, transcript, focus_terms):
     }
 
 
+def compare_breeze_input(approved, synthesis_text, focus_terms):
+    events = [
+        {"tag": match.group(), "input_position": match.start() + 1}
+        for match in BREEZE_EVENT_TAGS.finditer(synthesis_text)
+    ]
+    spoken_text = BREEZE_EVENT_TAGS.sub("", synthesis_text)
+    result = compare_copy(approved, spoken_text, focus_terms)
+    result["breeze_events"] = events
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("approved", type=Path, help="核准台词 UTF-8 文本")
-    parser.add_argument("transcript", type=Path, help="自动转写 UTF-8 文本")
+    parser.add_argument("transcript", type=Path, help="转写或合成用稿 UTF-8 文本")
+    parser.add_argument("--breeze-input", action="store_true", help="检查合成用稿并列出 Breeze 发声标记")
     parser.add_argument("--focus", action="append", default=[], help="优先复听的词，可重复")
     args = parser.parse_args()
     try:
-        result = compare_copy(
-            args.approved.read_text(encoding="utf-8-sig"),
-            args.transcript.read_text(encoding="utf-8-sig"),
-            args.focus,
-        )
+        approved = args.approved.read_text(encoding="utf-8-sig")
+        candidate = args.transcript.read_text(encoding="utf-8-sig")
+        compare = compare_breeze_input if args.breeze_input else compare_copy
+        result = compare(approved, candidate, args.focus)
     except (OSError, ValueError) as error:
         parser.error(str(error))
     print(json.dumps(result, ensure_ascii=False, indent=2))
