@@ -1,4 +1,4 @@
-"""Locate potential timing and pitch issues in an existing voice recording."""
+"""Locate timing, pitch, and level review points in an existing voice recording."""
 import argparse
 import json
 from pathlib import Path
@@ -30,18 +30,38 @@ def windows(signal, width_ms, hop_ms):
     return np.lib.stride_tricks.sliding_window_view(signal, width)[::hop]
 
 
+def level_profile(signal):
+    magnitude = np.abs(signal)
+    peak = float(np.max(magnitude))
+    return {
+        "analysis_peak_dbfs": round(float(20 * np.log10(peak)), 2) if peak else None,
+        "near_full_scale_samples": int(np.count_nonzero(magnitude >= 0.999)),
+    }
+
+
 def pause_profile(signal, start, min_gap):
     step = 0.010
+    frame_duration = 0.025
     energy = np.sqrt(np.mean(windows(signal, 25, 10) ** 2, axis=1))
     levels = 20 * np.log10(np.maximum(energy, 1e-5))
     gate = max(-46.0, float(np.percentile(levels, 85)) - 19.0)
     active = np.flatnonzero(levels >= gate)
-    if len(active) < 2:
-        return {"energy_gate_dbfs": round(gate, 1), "internal_gaps": []}
+    profile = {
+        "energy_gate_dbfs": round(gate, 1),
+        "leading_low_energy_s": None,
+        "trailing_low_energy_s": None,
+        "internal_gaps": [],
+    }
+    if not len(active):
+        return profile
 
-    # Count internal energy gaps with voiced/active frames on both sides.
+    last_frame_end = active[-1] * step + frame_duration
+    profile["leading_low_energy_s"] = round(active[0] * step, 3)
+    profile["trailing_low_energy_s"] = round(max(0, len(signal) / SAMPLE_RATE - last_frame_end), 3)
+
+    # Count internal energy gaps with active frames on both sides.
     jumps = np.flatnonzero(np.diff(active) > 1)
-    gaps = []
+    gaps = profile["internal_gaps"]
     for index in jumps:
         left, right = active[index:index + 2]
         quiet = (right - left - 1) * step
@@ -51,7 +71,7 @@ def pause_profile(signal, start, min_gap):
                 "end_s": round(start + right * step, 3),
                 "duration_s": round(quiet, 3),
             })
-    return {"energy_gate_dbfs": round(gate, 1), "internal_gaps": gaps}
+    return profile
 
 
 def pitch_profile(signal):
@@ -110,9 +130,10 @@ def main():
         "file": args.source.name,
         "start_s": args.start,
         "duration_s": round(len(signal) / SAMPLE_RATE, 3),
+        **level_profile(signal),
         **pause_profile(signal, args.start, args.min_gap),
         **pitch_profile(signal),
-        "note": "Energy gaps and pitch estimates are diagnostic. Music and multiple speakers can affect them.",
+        "note": "These are review points from decoded mono audio. Check the original track for clipping, music, and overlapping speakers.",
     }, ensure_ascii=False, indent=2))
 
 
