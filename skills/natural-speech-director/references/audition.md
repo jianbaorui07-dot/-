@@ -66,6 +66,54 @@ python <Skill目录>/scripts/delivery-profile.py <音视频> --start 0.5 --durat
 
 第一轮用原有音频，只比较当前接入点和画面允许的较早接入点。听问句末尾能否收完整、介绍听起来是否像回答。两版采用同一画面、同一背景音和相同音量设置。若调整接入后仍像两段独立朗读，第二轮用同文、同声线、同提示与采样设置，比较分开合成和相邻句连读，分别回放干声与对应片段。这里的实测用于定位返工位置，改动是否更自然由试听确认。
 
+## 把试音放回整段
+
+先选定完整语组的演绎，检查开口、收句和下一句是否接得上，再做拼接。语组里自然的轻读、连读和换气保留在选定音频中。用 `scripts/place-narration.py` 把选定的独立音频接成一条单声道 24 kHz PCM 旁白轨。音频路径相对于时间表文件。环境使用 Python 3 和 FFmpeg。
+
+### 只有台词
+
+一段连续的自然试音可直接交付。用了两段或更多已听审的录音时，`cues` 按说话顺序列出。需要在两段之间多留一拍时才填 `gap_before_ms`，数字是要补进去的额外留白。素材自带的头尾气口仍在音轨里。先连着试听前一句收尾和后一句起头。
+
+```json
+{
+  "cues": [
+    {"id": "问句", "wav": "问句.wav"},
+    {"id": "答句", "wav": "答句.wav", "gap_before_ms": 120}
+  ]
+}
+```
+
+### 给定原片和台词
+
+已有台词的事件或镜头决定入点和可以说完的时间窗。`duration_ms` 取原片时长，给每条填写 `start_ms` 与 `end_ms`。先检查所有片段是否放得下。发现超出或重叠时，回听完整语组，按镜头情况调整接入点或对这句话做一次同稿回录。听到尾字、意思和情绪都完整再选用。单独这条轨按原片长度补齐。
+
+```json
+{
+  "duration_ms": 42000,
+  "cues": [
+    {"id": "问句", "start_ms": 440, "end_ms": 7200, "wav": "问句.wav"},
+    {"id": "答句", "start_ms": 7560, "end_ms": 16200, "wav": "答句.wav"}
+  ]
+}
+```
+
+```text
+python -X utf8 <Skill目录>/scripts/place-narration.py <时间表.json> --check
+python -X utf8 <Skill目录>/scripts/place-narration.py <时间表.json> --out <旁白轨.wav>
+```
+
+报告的片段入点、结束和两段文件之间的间距用于安排回听。气口、尾字和停连用 [检查停顿出在哪一步](#检查停顿出在哪一步) 对回实际语句。按用户指定的存放位置导出。
+
+用构技耀旧片的两句开场实测。原片时间轴上的问答间隔约 2.25 秒。沿用同两条旁白音频按顺序拼接，间隔约 0.65 秒，两句里的采样逐一对应。判断接话时，先听顺序版里的话尾和起头，再比原片上该留多少时间给画面。另用同片一条 9.28 秒的旧试音检查 7.99 秒的时间窗，得到 1.29 秒的超出提醒。
+
+如果用户希望保留音乐或同期声，用可单独使用的背景轨和旁白混合成新音轨，再将新音轨封装回原片。下面为 MP4 的常规封装方式，视频和嵌入式字幕轨直接复制。外置字幕沿用锁定版本。导出后回读画面、字幕、视频帧和起止时间。 [FFmpeg 视频流复制](https://ffmpeg.org/ffmpeg.html#Streamcopy)
+
+```bash
+ffmpeg -n -i "原片.mp4" -i "新音轨.wav" \
+  -map 0:v -map 1:a:0 -map "0:s?" -map_metadata 0 -map_chapters 0 \
+  -c copy -c:a aac -ar 48000 -movflags +faststart "重配版.mp4"
+```
+
 ## 参考来源
 
 - 现成的视频工具包文档包含平、赶等克隆演绎问题的诊断和试音筛选流程。 [Claude Code Video Toolkit 的 Voiceover 指南](https://github.com/digitalsamba/claude-code-video-toolkit/blob/main/docs/voiceover.md#clone-prosody-when-a-cloned-voice-sounds-flat-or-rushed)
