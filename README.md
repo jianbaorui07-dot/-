@@ -1,6 +1,6 @@
 # 审美与设计资料库
 
-**配音 Skill** · [中文真人感配音导演](skills/natural-speech-director/SKILL.md)，包含中文情绪演绎、同稿盲听和语料索引。
+**配音 Skill** · [中文真人感配音导演](skills/natural-speech-director/SKILL.md)，包含中文情绪演绎、同稿盲听和语料索引。 [云端交接与试音入口](skills/natural-speech-director/references/cloud-handoff.md)。
 
 **PAMELA 蒸馏：已整理 [69,904 条个人评分样本](catalog/distilled/pamela/README.md)，覆盖 199 位评分者、5,077 张图；50,222 条官方训练目标与 19,682 条验证／测试目标分开保留。** 原始连续分数、空值和来源引用保持可追溯，没有新增原始图片计数或训练模型。
 

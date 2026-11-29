@@ -25,3 +25,5 @@ description: 导演有情绪、像真人在交流的中文口播、旁白和对�
 已有 `breeze-tts-dubbing` 时复用其合成和视频对齐入口。使用参考声线做中文演绎时，按 [Breeze 中文同稿试音](references/mandarin-delivery.md#breeze-中文同稿试音) 把要念的台词、参考录音转写和导演提示送入各自的字段。比较中文演绎时固定 Voice Direction 模式、声线和采样设置。供应方手段和授权边界以已核对的引擎说明为准。
 
 按 [诊断与试听](references/audition.md) 记录要改的时间点、症状和复听结果，把用户确认的改法留在制作用稿里。只有用户要求作为通用工作方式时，再修改这个 Skill 的规则。
+
+继续到云端制作时，从 [云端交接](references/cloud-handoff.md) 读取当前成果、试音入口和待验收项目。
