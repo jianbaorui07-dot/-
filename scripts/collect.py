@@ -594,6 +594,64 @@ class Collector:
         self.export(source, state)
         print(json.dumps({k: state.get(k) for k in ("id", "status", "records", "images", "vectors", "native_files", "unique_files", "duplicate_references", "bytes")}), flush=True)
 
+def render_collection_status(sources, manifest):
+    totals = manifest["totals"]
+    states = manifest["sources"]
+    shanghai = dt.timezone(dt.timedelta(hours=8))
+    updated = dt.datetime.fromisoformat(manifest["updated_at"]).astimezone(shanghai)
+    rows = [
+        "# 正式入库统计",
+        "",
+        f"采集发布时自动生成。统计时间为北京时间 {updated:%Y-%m-%d %H:%M:%S}。",
+        "",
+        "[设计资料目录](README.md) · [校验报告](verification.json) · [待归档资料](pending/README.md)",
+        "",
+        "## 实际入库",
+        "",
+        "| 指标 | 数量 |",
+        "| --- | ---: |",
+        f"| 来源记录 | {totals['records']:,} |",
+        f"| 去重后的文件 | {totals['unique_files']:,} |",
+        f"| 去重后的位图文件 | {totals['images']:,} |",
+        f"| 矢量文件 | {totals['vectors']:,} |",
+        f"| 视频文件 | {totals['videos']:,} |",
+        f"| 三维／字体等原生文件 | {totals['native_files']:,} |",
+        f"| 已合并的重复引用 | {totals['duplicate_references']:,} |",
+        f"| 实际资料体积 | {totals['bytes'] / 1024 ** 2:.2f} MiB |",
+        "",
+        "成图、布局、标注和变体可以引用同一个设计。找逐设计关联时，从资料目录进入对应数据集。",
+        "",
+        "[资料包清单](packages/) · [机器可读统计](summary.json)",
+        "",
+        "## 分类与进度",
+        "",
+        "| 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |",
+        "| --- | --- | --- | ---: | ---: | ---: |",
+    ]
+    for source in sources:
+        state = states.get(source["id"], {})
+        path = Path(source["category"]) / f"{source['id']}.jsonl"
+        index = path.with_suffix(".index.json")
+        if (CAT / index).is_file():
+            path = index
+        label = source["name"]
+        if state.get("records"):
+            label = f"[{label}]({path.as_posix()})"
+        status = state.get("status", source.get("status", "queued"))
+        other_files = state.get("vectors", 0) + state.get("native_files", 0)
+        rows.append(
+            f"| {source['category']} | {label} | {status} | "
+            f"{state.get('images', 0):,} | {other_files:,} | {state.get('records', 0):,} |"
+        )
+    rows.extend([
+        "",
+        "`complete` 表示该来源选定范围已收齐。`in_progress` 表示已收录一部分并保留采集游标。",
+        "",
+        "[来源及访问条件](../intake/sources.json) · [资料还原与采集接续](../docs/collection.md)",
+    ])
+    return "\n".join(rows) + "\n"
+
+
 def publish():
     sources = json.loads((ROOT / "intake/sources.json").read_text())
     collector = Collector()
@@ -615,75 +673,12 @@ def publish():
                 "totals": totals, "sources": states, "release_url": "https://github.com/" + REPO + "/releases/tag/" + TAG,
                 "data_branch_url": "https://github.com/" + REPO + "/tree/corpus-data"}
     jwrite(CAT / "summary.json", manifest)
-    rows = ["# 审美与设计资料库", "",
-            "实际资料在独立 Codex 云环境采集、分类和去重后导入本仓库。存量原始文件分包位于同库 corpus-data 资料分支及 Releases；各包位置以分类索引和 catalog/packages 为准。后续原文件已选择同库 Releases，上传认证状态见修复计划。分类目录保留来源与许可，previews 提供实际图片预览。", "",
-            "**范围：平面、字体、配色、品牌、插画、界面、摄影、三维、建筑、动效、艺术史及人的审美偏好。来源清单或论文规模不作为已入库数量；来源状态不作为后台进程正在执行的证据。**", "",
-            "## 实际入库", "",
-            "| 指标 | 数量 |", "|---|---:|",
-            "| 去重后的文件 | %s |" % format(totals["unique_files"], ","),
-            "| 去重后的位图文件 | %s |" % format(totals["images"], ","),
-            "| 矢量文件 | %s |" % format(totals["vectors"], ","),
-            "| 视频文件 | %s |" % format(totals["videos"], ","),
-            "| 三维／字体等原生文件 | %s |" % format(totals["native_files"], ","),
-            "| 已合并的重复引用 | %s |" % format(totals["duplicate_references"], ","),
-            "| 实际资料体积 | %.2f MiB |" % (totals["bytes"] / 1024 ** 2), "",
-            "[实际资料包](https://github.com/" + REPO + "/tree/corpus-data) · [图片预览](previews/) · [原有 Release](https://github.com/" + REPO + "/releases/tag/" + TAG + ") · [机器可读统计](catalog/summary.json) · [完整来源与待取得资料](intake/sources.json)", "",
-            "文件数不等于独立设计项目数；不同来源的图像、布局、标注与变体保持关联。模板样本、生产素材、技术质量数据和精选审美案例分别标明用途。", "",
-            "## 分类与进度", "", "| 分类 | 来源 | 状态 | 位图 | 矢量／原生 | 记录 |", "|---|---|---|---:|---:|---:|"]
-    for source in sources:
-        state = states.get(source["id"], {})
-        path = "catalog/" + source["category"] + "/" + source["id"] + ".jsonl"
-        if (ROOT / path).with_suffix(".index.json").exists():
-            path = path.removesuffix(".jsonl") + ".index.json"
-        label = "[" + source["name"] + "](" + path + ")" if state.get("records") else source["name"]
-        rows.append("| %s | %s | %s | %s | %s | %s |" % (source["category"], label, state.get("status", source.get("status", "queued")), state.get("images", 0), state.get("vectors", 0)+state.get("native_files", 0), state.get("records", 0)))
-    rows += ["", "## 使用与还原", "",
-             "1. 从分类 JSONL 找到目标记录及 assets。", "2. 用 `.venv/bin/python scripts/restore_archive.py ARCHIVE.tar` 还原对应 archive，再按 member 路径取出实际文件；source_path 保留原来源的文件关系。还原脚本会核对每个分块和整包的 SHA-256。",
-             "3. metadata 和原始标注保留设计意图、字体、坐标、作者或评分信息，实际包含字段以各来源为准。",
-             "4. 查看来源自己的许可。仓库内容保留上游不同许可，未用一个统一许可证覆盖所有作品。", "",
-             "## 去重方式", "", "按文件内容与解码后的规范化像素合并完全重复，所有引用指向同一份实际文件。保留感知哈希供相似设计聚类；不同题材、配色、语义或设计语言不会仅因缩略图相似而被删除。", "",
-             "## 远端接续", "", "当前采集在本任务的独立 Codex 云环境 `/workspace/-` 运行，不关联其他服务器，不占用用户本机。state 中的游标和 SQLite 保存已上传资料的进度。", "",
-             "先完成云环境上传身份配置审阅和真实小包的上传／读回 SHA-256 验证，再启用接续。release_upload_enabled=false 时，采集命令会在读取新资料前停止。", "",
-             "```sh", "python -m venv .venv", ".venv/bin/pip install -r requirements.txt", "COLLECTION_STORAGE=releases COLLECTION_SOURCES=all .venv/bin/python scripts/collect.py --minutes 30 --source-minutes 3", "```", "",
-             "GitHub 普通 API 与资料分支写入已验证可用，Releases 上传主机曾返回 HTTP 401 Bad credentials；不能据此认定仓库权限不足。现有 Git 分块包保留，不迁移或重复上传。", "",
-             "图片与原文件经 SHA-256 校验、上传成功后，索引和游标一并提交；中断后可接续。", "",
-             "恢复数据库以压缩快照分块保存，state/checkpoint.json 指向可校验的远端副本；新云环境会自动恢复。分类索引达到 16 MiB 后拆成 JSONL 分片，index.json 保存每片记录数、字节数和校验值。", "",
-             "原 GitHub Actions 工作流仍保留，但上次因账户账单／额度限制未能启动；当前云端采集不依赖 Actions。", ""]
-    derived = CAT / "derived/lica-summary.json"
-    if derived.exists():
-        detail = json.loads(derived.read_text())
-        rows += ["## 设计结构整理", "",
-                 "已按同一设计关联 %s 套 LICA 的成图／视频、布局和注释，覆盖 %s 个用途分类。" % (format(detail["linked_designs"], ","), len(detail["categories"])), "",
-                 "[逐设计结构化记录](catalog/derived/lica-designs.jsonl) · [实际关联统计](catalog/derived/lica-summary.json)", "",
-                 "保留设计意图、审美说明、字体、颜色、文字位置和元素数量。说明来自上游发布者，布局参数从原文件提取；本轮完成素材和结构整理，尚未训练模型。", ""]
-    crello_derived = CAT / "derived/crello-summary.json"
-    if crello_derived.exists():
-        detail = json.loads(crello_derived.read_text())
-        rows += ["### Crello 与 OpenCOLE 的项目关联", "",
-                 "已关联 %s 套 Crello 的成图、源布局参数和 OpenCOLE 记录，其中 %s 套同时具有意图与描述。" % (format(detail["designs"], ","), format(detail["with_intent_and_description"], ",")), "",
-                 "[逐设计记录](catalog/derived/crello-designs.jsonl) · [关联与缺失统计](catalog/derived/crello-summary.json)", "",
-                 "字体、用途和元素类型采用原 Parquet 的官方标签映射；位置、字号、颜色和画布参数来自原布局。OpenCOLE 提供模型生成的意图和描述，没有独立的人类审美评论字段；缺失内容保留为空。", ""]
-    verification = CAT / "verification.json"
-    if verification.exists():
-        checked = json.loads(verification.read_text())
-        rows += ["## 最近完成的完整校验", "",
-                 "已校验快照：%s 个去重文件，%s 个资料包，%s 个错误。时间：%s。后续新增内容不计入这次校验快照。" % (format(checked["unique_files"], ","), checked["referenced_packages"], len(checked["errors"]), checked["verified_at"]), "",
-                 "[逐文件与分包校验报告](catalog/verification.json)", "",
-                 "来源状态 complete 表示该来源当前选定范围已收完；in_progress 表示保留游标、可继续分批获取，不表示存在常驻采集进程。", ""]
-    continuation = CAT / "continuation.json"
-    if continuation.exists():
-        rows += ["## 全量接续与归档方式", "",
-                 "[当前验收、未收全来源和归档问题](catalog/continuation.json)", "",
-                 "用户已选择修复同库 Releases 上传授权。普通 GitHub API 可用；上传主机的认证与实测进度见修复计划。五个未收全来源的发布文件总量约 58.8 GB，包含已收集部分与打包开销。", "",
-                 "[最小配置审阅与恢复计划](intake/release-upload-review.json) · [历史 Release 资产盘点](catalog/legacy-release-inventory.json)", "",
-                 "历史 Release 有五个 LICA 包，仅一个被当前正式清单引用。另四个只核对了元数据，未纳入已验收包数，保持原样。", "",
-                 "GitHub 官方建议仓库 .git 体积保持在 10 GB 内；这是推荐值。当前 100 MB 单对象限制由分块处理规避。", ""]
-    (ROOT / "README.md").write_text("\n".join(rows), encoding="utf-8")
+    (CAT / "collection-status.md").write_text(render_collection_status(sources, manifest), encoding="utf-8")
     command(["git", "config", "user.name", "Design Archive"])
     command(["git", "config", "user.email", "design-archive@users.noreply.github.com"])
     if durable_checkpoint:
         command(["git", "rm", "--cached", "--ignore-unmatch", "state/dedup.sqlite"])
-    command(["git", "add", "README.md", "catalog", "state"])
+    command(["git", "add", "catalog", "state"])
     if (ROOT / "previews").exists(): command(["git", "add", "previews"])
     if not command(["git", "diff", "--cached", "--quiet"], check=False).returncode: return
     command(["git", "commit", "-m", "Import actual categorized design assets and deduplicated records"])

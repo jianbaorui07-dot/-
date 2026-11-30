@@ -134,6 +134,31 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(index["records"], 2)
         self.assertEqual(len(index["parts"]), 2)
 
+    def test_publish_preserves_homepage_and_updates_collection_status(self):
+        import catalog_io
+
+        homepage = collect.ROOT / "README.md"
+        homepage.write_text("# Repository navigation\n", encoding="utf-8")
+        intake = collect.ROOT / "intake"
+        intake.mkdir()
+        (intake / "sources.json").write_text(json.dumps([{**self.source, "name": "Fixture"}]))
+
+        with (
+            patch.object(catalog_io, "PART_BYTES", 200),
+            patch.object(collect, "source_items", self.items),
+            patch.object(collect.Package, "upload", lambda package: package.seal()),
+            patch.object(collect, "command") as git,
+        ):
+            git.return_value.returncode = 0
+            self.collector.collect(self.source, 30)
+            collect.publish()
+
+        self.assertEqual(homepage.read_text(encoding="utf-8"), "# Repository navigation\n")
+        report = (collect.CAT / "collection-status.md").read_text(encoding="utf-8")
+        self.assertIn("| 去重后的文件 | 1 |", report)
+        self.assertIn("| test | [Fixture](test/fixture.index.json) | complete | 0 | 0 | 2 |", report)
+        git.assert_any_call(["git", "add", "catalog", "state"])
+
     def test_release_retry_reuses_completed_upload_and_retains_pending_bytes(self):
         import release_store
         from types import SimpleNamespace
