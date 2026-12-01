@@ -1285,6 +1285,216 @@
           "measurements_note": "Approximate coordinates from frames and local SenseVoice token timestamps. Original audio includes music and edits."
         }
       ]
+    },
+    {
+      "id": "elephants_dream",
+      "name": "Elephants Dream",
+      "attribution": "(c) copyright 2006, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org",
+      "author_page": "https://orange.blender.org/press/",
+      "license": "CC BY 2.5",
+      "original_release_url": "https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov",
+      "revision": "bf5d196e085a245328c0e272acb936a4aa9dea35",
+      "label_url": "https://raw.githubusercontent.com/lonthq/overtone-captions/b0a79a806a8428da09ebc36f37c71b7e838daa59/examples/output/elephants-dream/elephants-dream.horizontal.srt",
+      "label_sha256": "4938898aa15612202e3056e292979b1e0a4b36ecaae1a5c7df7571fa4d8f68ee",
+      "labels_note": "Overtone English machine captions from a different encoding. Overlapping line onsets checked with local token timestamps and frames. Keep timings approximate.",
+      "samples": [
+        {
+          "id": "elephants_dream_mirror",
+          "language": "English",
+          "source_recording": "Animated film with original human character performances, score and effects",
+          "video": {
+            "url": "https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/bf5d196e085a245328c0e272acb936a4aa9dea35/elephants_dream.mp4",
+            "sha256": "9e815b3c8518bd882011ee47b571d56a106ecdd82bd7145902aefd4129da59b7",
+            "bytes": 92542890,
+            "duration_seconds": 653.827483,
+            "width": 512,
+            "height": 288
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                15.0,
+                30.0
+              ],
+              "subtitle_cue_ids": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 1,
+                  "start_seconds": 15.16,
+                  "end_seconds": 16.16
+                },
+                {
+                  "id": 2,
+                  "start_seconds": 17.28,
+                  "end_seconds": 23.4
+                },
+                {
+                  "id": 3,
+                  "start_seconds": 23.66,
+                  "end_seconds": 25.44
+                },
+                {
+                  "id": 4,
+                  "start_seconds": 26.44,
+                  "end_seconds": 27.44
+                },
+                {
+                  "id": 5,
+                  "start_seconds": 28.76,
+                  "end_seconds": 29.76
+                }
+              ],
+              "checked_frames_seconds": [
+                15.5,
+                23.3,
+                24.8,
+                26.7,
+                29.1
+              ],
+              "measured_low_energy_window_count": 16,
+              "chosen_audio_low_energy_windows_seconds": [
+                [
+                  24.67,
+                  25.07
+                ]
+              ],
+              "observation": "Tour-guide delivery moves into calling a companion and warning. The warning cue is from the captions; mechanical action is visible in its window."
+            },
+            {
+              "review_seconds": [
+                46.5,
+                68.85
+              ],
+              "subtitle_cue_ids": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 6,
+                  "start_seconds": 46.9,
+                  "end_seconds": 47.9
+                },
+                {
+                  "id": 7,
+                  "start_seconds": 52.26,
+                  "end_seconds": 53.94
+                },
+                {
+                  "id": 8,
+                  "start_seconds": 55.82,
+                  "end_seconds": 56.82
+                },
+                {
+                  "id": 9,
+                  "start_seconds": 57.74,
+                  "end_seconds": 61.22
+                },
+                {
+                  "id": 10,
+                  "start_seconds": 62.26,
+                  "end_seconds": 63.26
+                },
+                {
+                  "id": 11,
+                  "start_seconds": 63.64,
+                  "end_seconds": 64.64
+                },
+                {
+                  "id": 12,
+                  "start_seconds": 66.38,
+                  "end_seconds": 67.38
+                },
+                {
+                  "id": 13,
+                  "start_seconds": 68.02,
+                  "end_seconds": 69.02
+                }
+              ],
+              "checked_frames_seconds": [
+                47.4,
+                49.2,
+                52.6,
+                53.9,
+                56.3,
+                60.0,
+                64.0,
+                66.8
+              ],
+              "measured_low_energy_window_count": 0,
+              "chosen_audio_low_energy_windows_seconds": [],
+              "observation": "Check for injury, answer and ask back, then set the next action. Continuous background prevents energy-only detection of turn gaps."
+            },
+            {
+              "review_seconds": [
+                168.25,
+                182.0
+              ],
+              "subtitle_cue_ids": [
+                18,
+                19,
+                20,
+                21
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 18,
+                  "start_seconds": 168.66,
+                  "end_seconds": 170.308
+                },
+                {
+                  "id": 19,
+                  "start_seconds": 171.64,
+                  "end_seconds": 173.9
+                },
+                {
+                  "id": 20,
+                  "start_seconds": 174.86,
+                  "end_seconds": 177.2
+                },
+                {
+                  "id": 21,
+                  "start_seconds": 179.96,
+                  "end_seconds": 181.96
+                }
+              ],
+              "checked_frames_seconds": [
+                168.8,
+                169.5,
+                171.8,
+                173.5,
+                176.3,
+                179.0,
+                181.0
+              ],
+              "measured_low_energy_window_count": 6,
+              "chosen_audio_low_energy_windows_seconds": [
+                [
+                  169.81,
+                  170.51
+                ],
+                [
+                  170.67,
+                  171.02
+                ]
+              ],
+              "observation": "Two different objects of attention prompt a reminder to listen which continues while machinery is visible."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
