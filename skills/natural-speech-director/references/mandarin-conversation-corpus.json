@@ -484,6 +484,99 @@
               29.98
             ]
           ]
+        },
+        {
+          "review_seconds": [
+            4.18,
+            25.4
+          ],
+          "author_intervals": [
+            {
+              "index": 0,
+              "speaker": "spk_01",
+              "start_s": 4.180845,
+              "end_s": 8.667047,
+              "cue": "song"
+            },
+            {
+              "index": 1,
+              "speaker": "spk_01",
+              "start_s": 9.493818,
+              "end_s": 10.209613,
+              "cue": "song"
+            },
+            {
+              "index": 2,
+              "speaker": "spk_01",
+              "start_s": 11.416476,
+              "end_s": 14.887248,
+              "cue": "song"
+            },
+            {
+              "index": 3,
+              "speaker": "spk_01",
+              "start_s": 22.029434,
+              "end_s": 22.602809,
+              "cue": "speech"
+            },
+            {
+              "index": 4,
+              "speaker": "spk_02",
+              "start_s": 23.380375,
+              "end_s": 25.097034,
+              "cue": "speech"
+            }
+          ],
+          "post_song_mix_probe": {
+            "seconds": [
+              14.887248,
+              22.029434
+            ],
+            "rms_dbfs": -40.05,
+            "min_low_energy_interval_s": 0.14,
+            "internal_low_energy_count_by_gate": {
+              "-42": 5,
+              "-46": 0
+            }
+          },
+          "first_spoken_question_estimated_onset_s": [
+            21.96,
+            22.02
+          ],
+          "observation": "Three marked singing intervals and a later spoken question belong to the same annotated speaker. The intervening audio mix still has energy. Two separately scoped recognitions locate the spoken question."
+        },
+        {
+          "review_seconds": [
+            64.45,
+            70.3
+          ],
+          "author_intervals": [
+            {
+              "index": 16,
+              "speaker": "spk_02",
+              "start_s": 64.632693,
+              "end_s": 65.335541,
+              "cue": "speech"
+            },
+            {
+              "index": 17,
+              "speaker": "spk_02",
+              "start_s": 68.163776,
+              "end_s": 69.936617,
+              "cue": "speech"
+            }
+          ],
+          "author_interval_between_questions_s": 2.828235,
+          "intermediate_narrow_probe": {
+            "seconds": [
+              65.35,
+              68.16
+            ],
+            "rms_dbfs": -53.3,
+            "leading_low_energy_s_at_minus_46_dbfs": 2.42,
+            "recognized_output": "句号"
+          },
+          "observation": "Both repeated questions are labeled to spk_02. A wider probe emitted a candidate short answer, while focused recognition returned only punctuation. No speaker attribution was added for the candidate."
         }
       ]
     }
