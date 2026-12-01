@@ -797,6 +797,247 @@
       ],
       "accessibility_caption_url": "https://raw.githubusercontent.com/chrisdavidmills/html5-captions-and-subtitles-content-kit/400f234c4dcafb7505f67ee7262f748662d667bf/demo/step4/vtt/sintel-captions-en.vtt",
       "accessibility_caption_sha256": "34441b619a7ae7285b32b35234485abf5ad933c0defc933d3966cc60585c2992"
+    },
+    {
+      "id": "tmcspeech_actor_demos",
+      "name": "TMCSPEECH 中文影视角色示例",
+      "revision": "44b11c73094136b7d2767cd85fdb1fc01eebd0bc",
+      "author_page": "https://raydonld.github.io/TMCSPEECH/",
+      "usage_notes": "https://raydonld.github.io/TMCSPEECH/#section2",
+      "use": "作者示例用于演绎研究观察；CC BY-NC-SA 4.0 是项目明确给出的标注数据许可",
+      "label_url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/index.html",
+      "label_sha256": "cf20c3b96e8982580730eb4f933fc7fbf820e21af1d67dc47522944c359c1e65",
+      "labels_note": "Title, character, example audio and transcript are linked on the publisher page. Times in this index are relative to each audio file.",
+      "measurements_note": "Local delivery-profile.py compares energy windows and estimated pitch span. Energy windows use --min-gap 0.14.",
+      "samples": [
+        {
+          "id": "light_351",
+          "publisher_clip_id": "被光抓走的人_1_351",
+          "title": "被光抓走的人",
+          "character": "武文学",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E8%A2%AB%E5%85%89%E6%8A%93%E8%B5%B0%E7%9A%84%E4%BA%BA/%E6%AD%A6%E6%96%87%E5%AD%A6/%E8%A2%AB%E5%85%89%E6%8A%93%E8%B5%B0%E7%9A%84%E4%BA%BA_1_351.wav",
+            "sha256": "3f6daf5e25a560381bc8c31f5a3316d09af4521f173ac4f730b720cb36adadb9",
+            "bytes": 370476,
+            "duration_seconds": 2.099955,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0.0,
+            2.099955
+          ],
+          "transcript_sha256": "17e8d0ad2f7827138ec941cf4371dac308c4cbed968bab64259cacc65d0f4d02",
+          "estimated_pitch_span_semitones": 8.46,
+          "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "light_625",
+          "publisher_clip_id": "被光抓走的人_1_625",
+          "title": "被光抓走的人",
+          "character": "武文学",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E8%A2%AB%E5%85%89%E6%8A%93%E8%B5%B0%E7%9A%84%E4%BA%BA/%E6%AD%A6%E6%96%87%E5%AD%A6/%E8%A2%AB%E5%85%89%E6%8A%93%E8%B5%B0%E7%9A%84%E4%BA%BA_1_625.wav",
+            "sha256": "0ed61aa8dcfa0be88578eb87acae96f05aad63f8afc5488ce139096009b1ef72",
+            "bytes": 356430,
+            "duration_seconds": 2.020136,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0.0,
+            2.020136
+          ],
+          "transcript_sha256": "c6bbab3a1127885a8399f5f7e63081607f1005a1b4f9b93a78450585a1bc1b8f",
+          "estimated_pitch_span_semitones": 11.03,
+          "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "light_810",
+          "publisher_clip_id": "被光抓走的人_1_810",
+          "title": "被光抓走的人",
+          "character": "武文学",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E8%A2%AB%E5%85%89%E6%8A%93%E8%B5%B0%E7%9A%84%E4%BA%BA/%E6%AD%A6%E6%96%87%E5%AD%A6/%E8%A2%AB%E5%85%89%E6%8A%93%E8%B5%B0%E7%9A%84%E4%BA%BA_1_810.wav",
+            "sha256": "7bc6b542317c5fb19853c8ee0b97cbe7ddb7f8eba2cc6f14fb0f363b3053e12a",
+            "bytes": 300808,
+            "duration_seconds": 1.705011,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0.0,
+            1.705011
+          ],
+          "transcript_sha256": "3055303088503d41fd1239aaaa5de98ff24e0ba850703588fc5ec670ef67dca4",
+          "estimated_pitch_span_semitones": 2.5,
+          "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "time_200",
+          "publisher_clip_id": "超时空同居_1_200",
+          "title": "超时空同居",
+          "character": "谷小焦",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E8%B6%85%E6%97%B6%E7%A9%BA%E5%90%8C%E5%B1%85/%E8%B0%B7%E5%B0%8F%E7%84%A6/%E8%B6%85%E6%97%B6%E7%A9%BA%E5%90%8C%E5%B1%85_1_200.wav",
+            "sha256": "a1b947d4652838c26b9d5dc8b6aefb8e489442a2f06203fefba7149310fa1330",
+            "bytes": 299924,
+            "duration_seconds": 1.7,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0.0,
+            1.7
+          ],
+          "transcript_sha256": "fff0f96482d12516c02ef7557f736439d8fd28a5098c5e16a14fc3e57a133a04",
+          "estimated_pitch_span_semitones": 8.01,
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              0.6,
+              1.01
+            ]
+          ]
+        },
+        {
+          "id": "time_201",
+          "publisher_clip_id": "超时空同居_1_201",
+          "title": "超时空同居",
+          "character": "谷小焦",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E8%B6%85%E6%97%B6%E7%A9%BA%E5%90%8C%E5%B1%85/%E8%B0%B7%E5%B0%8F%E7%84%A6/%E8%B6%85%E6%97%B6%E7%A9%BA%E5%90%8C%E5%B1%85_1_201.wav",
+            "sha256": "9bcd90096b77122b8a7cfe08b3c5eb70cc2619f35c2936cf9cc5e945d4f437a9",
+            "bytes": 60364,
+            "duration_seconds": 1.885,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0.0,
+            1.885
+          ],
+          "transcript_sha256": "f56320ea19a4ffcf01fe106b4d7fe6de869666e335f8c81f2a037722633e6ddc",
+          "estimated_pitch_span_semitones": 6.23,
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              0.86,
+              1.06
+            ]
+          ]
+        },
+        {
+          "id": "palace_701",
+          "publisher_clip_id": "[DBD-Raws][后宫·甄嬛传][36][1080P][BDRip][HEVC-10bit][AC3]_1_701",
+          "title": "甄嬛传",
+          "character": "甄嬛",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/dataset/%5BDBD-Raws%5D%5B%E5%90%8E%E5%AE%AB%C2%B7%E7%94%84%E5%AC%9B%E4%BC%A0%5D%5B36%5D%5B1080P%5D%5BBDRip%5D%5BHEVC-10bit%5D%5BAC3%5D_1_701.wav",
+            "sha256": "e6190f0972d58a893e16135a17fd6c7d6b355b07585df3124f2309b733a42ae8",
+            "bytes": 61162,
+            "duration_seconds": 1.909938,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0.0,
+            1.909938
+          ],
+          "transcript_sha256": "a8dcb6b5b6356d75777936ebe8b3b3bdc84699817d51a68439d5cd20ac223314",
+          "estimated_pitch_span_semitones": 3.59,
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              1.43,
+              1.58
+            ]
+          ]
+        },
+        {
+          "id": "nirvana_616",
+          "publisher_clip_id": "琅琊榜.第41集.4K简繁英软字幕珍藏版_1_616",
+          "title": "琅琊榜",
+          "character": "梅长苏",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/dataset/%E7%90%85%E7%90%8A%E6%A6%9C.%E7%AC%AC41%E9%9B%86.4K%E7%AE%80%E7%B9%81%E8%8B%B1%E8%BD%AF%E5%AD%97%E5%B9%95%E7%8F%8D%E8%97%8F%E7%89%88_1_616.wav",
+            "sha256": "1023c71802e5367a5b6ba96b99a5542ad33dc1a1778ffd0532f3ff076eb2caaa",
+            "bytes": 85356,
+            "duration_seconds": 2.666,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0.0,
+            2.666
+          ],
+          "transcript_sha256": "eb33c8c489d1597b323ceea7f7b6c1ecf895dc97e521002e02aa234bdf783baa",
+          "estimated_pitch_span_semitones": 14.53,
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              0.95,
+              1.35
+            ]
+          ]
+        },
+        {
+          "id": "lilianying_162",
+          "publisher_clip_id": "大太监李莲英_1_162",
+          "title": "大太监李莲英",
+          "character": "李莲英",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1_1_162.wav",
+            "sha256": "09a2722d9cbf613170ab345c712f2018ec9b331a78ee0dce65e8b9a4e412aefd",
+            "bytes": 746216,
+            "duration_seconds": 4.23,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0.0,
+            4.23
+          ],
+          "transcript_sha256": "e201a31ffd053054e5a8864027282a2a4bbc54bb303e86d3313f5086ee6bbeca",
+          "estimated_pitch_span_semitones": 14.41,
+          "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "time_733",
+          "publisher_clip_id": "超时空同居_1_733",
+          "title": "超时空同居",
+          "character": "陆鸣",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E8%B6%85%E6%97%B6%E7%A9%BA%E5%90%8C%E5%B1%85/%E9%99%86%E9%B8%A3/%E8%B6%85%E6%97%B6%E7%A9%BA%E5%90%8C%E5%B1%85_1_733.wav",
+            "sha256": "0610ad7e916485913581200f44c37812e96c1d367c5687779c21dbad4b0d9fc9",
+            "bytes": 157032,
+            "duration_seconds": 0.889955,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0.0,
+            0.889955
+          ],
+          "transcript_sha256": "12ff8cd511c7aa7e77c6478b856e619686ca9a0a7075f10bd371408cdfe46edb",
+          "estimated_pitch_span_semitones": 10.88,
+          "chosen_audio_low_energy_windows_seconds": []
+        }
+      ]
     }
   ]
 }
