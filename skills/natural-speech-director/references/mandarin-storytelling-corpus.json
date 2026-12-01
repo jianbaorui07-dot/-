@@ -268,5 +268,551 @@
         "observation": "One narrator introduces the quotation. Three second-person clauses then continue without a 0.14 s low-energy window at -46 dBFS."
       }
     ]
+  },
+  "mandarin_oral_narratives": {
+    "source": "Vollmer, Maria. 2022. Multi-CAST Mandarin. Haig & Schnell (eds.), Multi-CAST, version 2211. University of Bamberg.",
+    "publication": "https://doi.org/10.5281/zenodo.14859162",
+    "license": "CC BY 4.0",
+    "repository": "https://github.com/Multi-CAST/mcmandarin/tree/4f9e55bc1d7ac140932807e95bf3f806e7e58020",
+    "revision": "4f9e55bc1d7ac140932807e95bf3f806e7e58020",
+    "index": {
+      "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/README.md",
+      "sha256": "205b9864bf8087e53783b1e13ce32c9b196e02c144f2f712d95de8739afebc54"
+    },
+    "utterances": {
+      "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/utterances.csv",
+      "sha256": "ef851db86bb5ab37b063693af50a09ec462b5dd3968cf6815240097663c77772"
+    },
+    "texts": {
+      "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/texts.csv",
+      "sha256": "18c6d55c17b36d8d1a949dd573d9c8795592a66a7700b7c5a41878d78f7403b1"
+    },
+    "measurement_note": "Cross-check all ELAN utterance_id clock values against CLDF Audio_Start and Audio_End, both millisecond time coordinates. Decode original MP3s to 16 kHz mono for local ASR. Energy estimates use raw mono with a minimum window duration of 0.16 seconds. An adaptive low-energy window is a listening cue, not a word or speaker boundary.",
+    "samples": [
+      {
+        "id": "hml",
+        "principal_speaker": "MD01",
+        "recorded_year": 2015,
+        "mode": "Traditional oral narrative",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/media/mc_mandarin_hml.mp3",
+          "sha256": "649ed615fb2a9c3d06eabc9c98a2a69aba4dbba06c32cfc3031783ad98da2c96",
+          "bytes": 10008449,
+          "native_sample_rate_hz": 44100,
+          "native_channels": 2,
+          "decoded_duration_s": 625.475937
+        },
+        "eaf": {
+          "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/media/mc_mandarin_hml.eaf",
+          "sha256": "86148c52aae38a877ae8ff03f5e5d7d3aaf4fe427b979b51bcf974b17a673972"
+        },
+        "utterance_intervals_matched": 168,
+        "local_transcript_windows": 42,
+        "review_windows": [
+          {
+            "label": "quotes_known_poem_then_interprets",
+            "review_seconds": [
+              163.908,
+              181.654
+            ],
+            "author_intervals": [
+              {
+                "id": "hml_0038",
+                "milliseconds": [
+                  163908,
+                  166013
+                ]
+              },
+              {
+                "id": "hml_0039",
+                "milliseconds": [
+                  166013,
+                  170667
+                ]
+              },
+              {
+                "id": "hml_0040",
+                "milliseconds": [
+                  170667,
+                  173266
+                ]
+              },
+              {
+                "id": "hml_0041",
+                "milliseconds": [
+                  173266,
+                  177135
+                ]
+              },
+              {
+                "id": "hml_0042",
+                "milliseconds": [
+                  177135,
+                  181654
+                ]
+              }
+            ],
+            "raw_gate_dbfs": -46,
+            "raw_gate_low_energy_windows_s": [],
+            "adaptive_gate_dbfs": -34.6,
+            "adaptive_gate_low_energy_windows_s": [
+              [
+                170.378,
+                170.648
+              ],
+              [
+                177.238,
+                178.218
+              ]
+            ]
+          },
+          {
+            "label": "quoted_first_person_then_narrator_and_comment",
+            "review_seconds": [
+              568.07,
+              591.735
+            ],
+            "author_intervals": [
+              {
+                "id": "hml_0154",
+                "milliseconds": [
+                  568070,
+                  571773
+                ]
+              },
+              {
+                "id": "hml_0155",
+                "milliseconds": [
+                  571773,
+                  572905
+                ]
+              },
+              {
+                "id": "hml_0156",
+                "milliseconds": [
+                  572905,
+                  576210
+                ]
+              },
+              {
+                "id": "hml_0157",
+                "milliseconds": [
+                  576210,
+                  577810
+                ]
+              },
+              {
+                "id": "hml_0158",
+                "milliseconds": [
+                  577837,
+                  580191
+                ]
+              },
+              {
+                "id": "hml_0159",
+                "milliseconds": [
+                  580191,
+                  581521
+                ]
+              },
+              {
+                "id": "hml_0160",
+                "milliseconds": [
+                  581521,
+                  583475
+                ]
+              },
+              {
+                "id": "hml_0161",
+                "milliseconds": [
+                  583475,
+                  585226
+                ]
+              },
+              {
+                "id": "hml_0162",
+                "milliseconds": [
+                  585226,
+                  587486
+                ]
+              },
+              {
+                "id": "hml_0163",
+                "milliseconds": [
+                  587486,
+                  591735
+                ]
+              }
+            ],
+            "raw_gate_dbfs": -46,
+            "raw_gate_low_energy_windows_s": [],
+            "adaptive_gate_dbfs": -33.7,
+            "adaptive_gate_low_energy_windows_s": [
+              [
+                569.1,
+                569.58
+              ],
+              [
+                572.98,
+                573.26
+              ],
+              [
+                575.01,
+                575.4
+              ],
+              [
+                577.84,
+                578.08
+              ],
+              [
+                581.22,
+                581.57
+              ],
+              [
+                584.27,
+                584.56
+              ],
+              [
+                585.15,
+                585.49
+              ],
+              [
+                589.36,
+                589.71
+              ],
+              [
+                590.39,
+                590.87
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jgz",
+        "principal_speaker": "MD02",
+        "recorded_year": 2015,
+        "mode": "Traditional oral narrative",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/media/mc_mandarin_jgz.mp3",
+          "sha256": "95223f6a0bcfc177228a4dc1c5bb04733d070b1e65fa468e64d216f6614755b2",
+          "bytes": 20393899,
+          "native_sample_rate_hz": 44100,
+          "native_channels": 2,
+          "decoded_duration_s": 1274.566562
+        },
+        "eaf": {
+          "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/media/mc_mandarin_jgz.eaf",
+          "sha256": "2aadadc219a2e1aa19025a291537739e0e4e5e5d840b730d9cd3fe61c9b956be"
+        },
+        "utterance_intervals_matched": 542,
+        "local_transcript_windows": 85,
+        "review_windows": [
+          {
+            "label": "returns_to_title_after_addressing_audience",
+            "review_seconds": [
+              14.46,
+              33.549
+            ],
+            "author_intervals": [
+              {
+                "id": "jgz_0007",
+                "milliseconds": [
+                  14460,
+                  16671
+                ]
+              },
+              {
+                "id": "jgz_0008",
+                "milliseconds": [
+                  16671,
+                  18395
+                ]
+              },
+              {
+                "id": "jgz_0009",
+                "milliseconds": [
+                  18399,
+                  19368
+                ]
+              },
+              {
+                "id": "jgz_0010",
+                "milliseconds": [
+                  19368,
+                  20715
+                ]
+              },
+              {
+                "id": "jgz_0011",
+                "milliseconds": [
+                  20715,
+                  26664
+                ]
+              },
+              {
+                "id": "jgz_0012",
+                "milliseconds": [
+                  26664,
+                  28246
+                ]
+              },
+              {
+                "id": "jgz_0013",
+                "milliseconds": [
+                  28246,
+                  32661
+                ]
+              },
+              {
+                "id": "jgz_0014",
+                "milliseconds": [
+                  32661,
+                  33549
+                ]
+              }
+            ],
+            "raw_gate_dbfs": -46,
+            "raw_gate_low_energy_windows_s": [],
+            "adaptive_gate_dbfs": -34.0,
+            "adaptive_gate_low_energy_windows_s": []
+          }
+        ]
+      },
+      {
+        "id": "lzh",
+        "principal_speaker": "MD03",
+        "recorded_year": 2015,
+        "mode": "Traditional oral narrative",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/media/mc_mandarin_lzh.mp3",
+          "sha256": "f2c1ac740f301ba19e9acb837529d9aed432568aed956a7edc8ed514e950b11c",
+          "bytes": 7891904,
+          "native_sample_rate_hz": 44100,
+          "native_channels": 2,
+          "decoded_duration_s": 493.191875
+        },
+        "eaf": {
+          "url": "https://raw.githubusercontent.com/Multi-CAST/mcmandarin/4f9e55bc1d7ac140932807e95bf3f806e7e58020/cldf/media/mc_mandarin_lzh.eaf",
+          "sha256": "3dc66a1bd7a061f89af9cc273a347ae14ba69983cd6e04ade83c69fbbcac6db0"
+        },
+        "utterance_intervals_matched": 141,
+        "local_transcript_windows": 33,
+        "review_windows": [
+          {
+            "label": "verse_inside_narrative",
+            "review_seconds": [
+              212.663,
+              230.78
+            ],
+            "author_intervals": [
+              {
+                "id": "lzh_0054",
+                "milliseconds": [
+                  212663,
+                  218150
+                ]
+              },
+              {
+                "id": "lzh_0055",
+                "milliseconds": [
+                  218150,
+                  222081
+                ]
+              },
+              {
+                "id": "lzh_0056",
+                "milliseconds": [
+                  222081,
+                  224845
+                ]
+              },
+              {
+                "id": "lzh_0057",
+                "milliseconds": [
+                  224845,
+                  230780
+                ]
+              }
+            ],
+            "raw_gate_dbfs": -46,
+            "raw_gate_low_energy_windows_s": [],
+            "adaptive_gate_dbfs": -33.9,
+            "adaptive_gate_low_energy_windows_s": [
+              [
+                213.673,
+                213.973
+              ],
+              [
+                217.693,
+                219.293
+              ],
+              [
+                219.383,
+                219.643
+              ],
+              [
+                220.953,
+                221.183
+              ],
+              [
+                221.923,
+                222.313
+              ],
+              [
+                224.753,
+                225.013
+              ],
+              [
+                226.463,
+                226.623
+              ],
+              [
+                227.263,
+                227.493
+              ]
+            ]
+          },
+          {
+            "label": "song_quoted_in_sequence_then_end_of_story",
+            "review_seconds": [
+              460.411,
+              490.84
+            ],
+            "author_intervals": [
+              {
+                "id": "lzh_0129",
+                "milliseconds": [
+                  460411,
+                  465058
+                ]
+              },
+              {
+                "id": "lzh_0130",
+                "milliseconds": [
+                  465058,
+                  467115
+                ]
+              },
+              {
+                "id": "lzh_0131",
+                "milliseconds": [
+                  467115,
+                  469690
+                ]
+              },
+              {
+                "id": "lzh_0132",
+                "milliseconds": [
+                  469690,
+                  471894
+                ]
+              },
+              {
+                "id": "lzh_0133",
+                "milliseconds": [
+                  471894,
+                  474435
+                ]
+              },
+              {
+                "id": "lzh_0134",
+                "milliseconds": [
+                  474435,
+                  476555
+                ]
+              },
+              {
+                "id": "lzh_0135",
+                "milliseconds": [
+                  476555,
+                  478886
+                ]
+              },
+              {
+                "id": "lzh_0136",
+                "milliseconds": [
+                  478886,
+                  483191
+                ]
+              },
+              {
+                "id": "lzh_0137",
+                "milliseconds": [
+                  483191,
+                  485530
+                ]
+              },
+              {
+                "id": "lzh_0138",
+                "milliseconds": [
+                  485530,
+                  487386
+                ]
+              },
+              {
+                "id": "lzh_0139",
+                "milliseconds": [
+                  487386,
+                  489295
+                ]
+              },
+              {
+                "id": "lzh_0140",
+                "milliseconds": [
+                  489295,
+                  490840
+                ]
+              }
+            ],
+            "raw_gate_dbfs": -46,
+            "raw_gate_low_energy_windows_s": [],
+            "adaptive_gate_dbfs": -34.7,
+            "adaptive_gate_low_energy_windows_s": [
+              [
+                461.591,
+                462.451
+              ],
+              [
+                464.961,
+                465.441
+              ],
+              [
+                466.821,
+                467.351
+              ],
+              [
+                469.591,
+                470.001
+              ],
+              [
+                471.821,
+                472.241
+              ],
+              [
+                476.351,
+                476.911
+              ],
+              [
+                478.941,
+                479.201
+              ],
+              [
+                483.061,
+                483.261
+              ],
+              [
+                485.141,
+                485.521
+              ],
+              [
+                487.201,
+                487.481
+              ]
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
