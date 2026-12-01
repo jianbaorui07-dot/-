@@ -1,0 +1,108 @@
+{
+  "source": {
+    "name": "StoryTTS Part I publisher recordings",
+    "revision": "eebb510c70e3ac542cc34d6b97291acf91360d6e",
+    "publisher_page": "https://goarsenal.github.io/StoryTTS/#sec1",
+    "publisher_index_url": "https://raw.githubusercontent.com/X-LANCE/StoryTTS/eebb510c70e3ac542cc34d6b97291acf91360d6e/index.html",
+    "publisher_index_sha256": "cc7ef1570bec4701af4d568a6def4335b248684946ee0d81300997faa037fa3e",
+    "publication": "https://arxiv.org/html/2404.14946",
+    "usage_notes": "https://github.com/X-LANCE/StoryTTS/blob/eebb510c70e3ac542cc34d6b97291acf91360d6e/storytts_license_agreement.pdf",
+    "usage_note": "Original public listening examples for research. Published dataset has research-only terms and restricts redistribution.",
+    "recording": "Mandarin pingshu performance by Lian Liru. The speaker is the same person across narrator and acted character segments.",
+    "publisher_annotations": "Displayed text and LLM-generated sentence, scene, rhetorical device, emotion, and role annotations from Part I.",
+    "measurement": "Decoded sample lengths and delivery-profile.py at -46 dBFS. Local SenseVoice word anchors are approximate. No listener preference test.",
+    "public_originals_decoded": 5
+  },
+  "samples": [
+    {
+      "id": "LianLiru-ZSDFS-episode006-seg121",
+      "audio_url": "https://raw.githubusercontent.com/X-LANCE/StoryTTS/eebb510c70e3ac542cc34d6b97291acf91360d6e/audio/llr/LianLiru-ZSDFS-episode006-seg121.wav",
+      "audio_sha256": "eb199465c3ef52818a6ea04ea6c8c29c68af52b6fec6677de528fa60e257c2fe",
+      "bytes": 330924,
+      "sample_rate_hz": 16000,
+      "duration_seconds": 10.34,
+      "review_seconds": [
+        2.3,
+        6.45
+      ],
+      "publisher_prompt_type": "Inner monologue",
+      "asr_anchors_seconds": {
+        "quotation_cue": 3.18,
+        "quoted_speech_onset": 4.38
+      },
+      "chosen_low_energy_seconds": [
+        [
+          3.79,
+          4.55
+        ]
+      ],
+      "observation": "One live storyteller announces the thought and then voices it."
+    },
+    {
+      "id": "LianLiru-ZSDFS-episode006-seg145",
+      "audio_url": "https://raw.githubusercontent.com/X-LANCE/StoryTTS/eebb510c70e3ac542cc34d6b97291acf91360d6e/audio/llr/LianLiru-ZSDFS-episode006-seg145.wav",
+      "audio_sha256": "7480c4d1d42f0cf62644f17bc910b0a1e03ccf6c36e50797d293605574e53a00",
+      "bytes": 149804,
+      "sample_rate_hz": 16000,
+      "duration_seconds": 4.68,
+      "review_seconds": [
+        2.85,
+        4.65
+      ],
+      "publisher_prompt_type": "Rhetorical question in character",
+      "asr_anchors_seconds": {
+        "question_particle_ma": 3.42,
+        "separate_particle_a": 3.84
+      },
+      "chosen_low_energy_seconds": [
+        [
+          3.48,
+          3.91
+        ]
+      ],
+      "observation": "Both end particles are present in the published text and local transcript."
+    },
+    {
+      "id": "LianLiru-ZSDFS-episode036-seg052",
+      "audio_url": "https://raw.githubusercontent.com/X-LANCE/StoryTTS/eebb510c70e3ac542cc34d6b97291acf91360d6e/audio/llr/LianLiru-ZSDFS-episode036-seg052.wav",
+      "audio_sha256": "3a3d3745bc122eb5085ee7bcd84de2da7cbe671c668f993f2052f8207851df11",
+      "bytes": 89004,
+      "sample_rate_hz": 16000,
+      "duration_seconds": 2.78,
+      "review_seconds": [
+        0,
+        2.78
+      ],
+      "publisher_prompt_type": "Imperative in character",
+      "asr_anchors_seconds": {
+        "second_clause_onset": 0.72
+      },
+      "chosen_low_energy_seconds": [],
+      "observation": "The first action quickly leads to a second instruction from the same character."
+    },
+    {
+      "id": "LianLiru-ZSDFS-episode097-seg001",
+      "audio_url": "https://raw.githubusercontent.com/X-LANCE/StoryTTS/eebb510c70e3ac542cc34d6b97291acf91360d6e/audio/llr/LianLiru-ZSDFS-episode097-seg001.wav",
+      "audio_sha256": "afc5b8b54064680353eaf67bc1f008c9f8588e6858bc19187bd48105e20abbc0",
+      "bytes": 147244,
+      "sample_rate_hz": 16000,
+      "duration_seconds": 4.6,
+      "review_seconds": [
+        0,
+        4.6
+      ],
+      "publisher_prompt_type": "Narrator recap",
+      "asr_anchors_seconds": {
+        "person_name_onset": 1.86,
+        "action_onset": 2.7
+      },
+      "chosen_low_energy_seconds": [
+        [
+          2.27,
+          2.58
+        ]
+      ],
+      "observation": "Narrator takes the audience back to the previous episode before the action. Local ASR gave homophones for the person and place names."
+    }
+  ]
+}
