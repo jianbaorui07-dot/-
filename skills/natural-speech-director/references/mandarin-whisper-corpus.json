@@ -1,0 +1,289 @@
+{
+  "source": {
+    "name": "AISHELL6-Whisper public AV preview",
+    "revision": "f2e06117a9db4b73905ba208342cfdc7daa8ac57",
+    "author_page": "https://zutm.github.io/AISHELL6-Whisper/#section2",
+    "paper": "https://arxiv.org/abs/2509.23833",
+    "labels_url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/index.html",
+    "labels_sha256": "4dc6e976476b5dcf4efcd21246508e30aa9f9c879daac1e187429ad0fd9e20a8",
+    "dataset_licensing": "https://huggingface.co/datasets/SMIIP-lab/AISHELL6-Whisper",
+    "usage_notes": "CC BY-NC-SA 4.0 stated for the dataset. Check the eight publicly playable normal and whisper videos under Demo Samples for non-commercial study.",
+    "recording_condition": "Prompted Mandarin studio reading with two modes, corresponding displayed text and aligned mouth-region video."
+  },
+  "measurement": {
+    "integrated_lufs_target": -24,
+    "normalization_method": "Fixed gain on a decoded mono float copy, computed from FFmpeg loudnorm input integrated loudness. Original levels and files are kept separately.",
+    "low_energy_gate_dbfs": -42,
+    "minimum_gap_seconds": 0.14,
+    "notes": "All times are relative to their own audio tracks. SenseVoice outputs locate words; orthographic homophones are uncertain. Pitch frames are accepted autocorrelation candidates at the selected level. Neither a zero count nor accepted frames determine phonation."
+  },
+  "samples": [
+    {
+      "id": "S0075",
+      "author_text_sha256": "67e0efd2790540d00bfb4231dffece369b466b6dc440b772e1019b452e149f66",
+      "recordings": {
+        "normal": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0075_normal_av.mp4",
+          "sha256": "bdeaa8ed1660015054e5cb156ee67a4329792d331f3301301f661f5e8e768cc1",
+          "bytes": 91350,
+          "duration_seconds": 5.7386875,
+          "decoded_mono_16k_f32le_sha256": "567772fa3b0f15b3eebf714e12e9a8c3c9ff3db3ce3b26ea378ff6f0c5af0733",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -44.96,
+          "fixed_gain_db_for_target": 20.96,
+          "pitch_frames_original_level": 0,
+          "pitch_frames_after_fixed_gain": 128,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.17,
+            "trailing_low_energy_s": 0.234,
+            "internal_gaps": [
+              {
+                "start_s": 0.8,
+                "end_s": 0.98,
+                "duration_s": 0.18
+              },
+              {
+                "start_s": 1.96,
+                "end_s": 2.64,
+                "duration_s": 0.68
+              },
+              {
+                "start_s": 3.9,
+                "end_s": 4.28,
+                "duration_s": 0.38
+              }
+            ]
+          },
+          "automatic_copy_review_matches": true,
+          "automatic_changes": []
+        },
+        "whisper": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0075_whisper_av.mp4",
+          "sha256": "e19597e222ee75d665e78e40cb4ccf5adf5e5b74c3e87834ba56f7d1459cd7cd",
+          "bytes": 98671,
+          "duration_seconds": 6.2506875,
+          "decoded_mono_16k_f32le_sha256": "991af2efbcef22184ec22a2177e601d2a38cadded9a0ee091ecb28eeb7bec32b",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -59.5,
+          "fixed_gain_db_for_target": 35.5,
+          "pitch_frames_original_level": 0,
+          "pitch_frames_after_fixed_gain": 35,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.01,
+            "trailing_low_energy_s": 0.006,
+            "internal_gaps": []
+          },
+          "automatic_copy_review_matches": true,
+          "automatic_changes": []
+        }
+      }
+    },
+    {
+      "id": "S0128",
+      "author_text_sha256": "15a2f97f592b15230ad8042fe6498314915acc2c2979a74c029d864bd8d3ae0c",
+      "recordings": {
+        "normal": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0128_normal_av.mp4",
+          "sha256": "3590ecb7ca6b8f0ee05bc56e7e9a015e2263556122129fedeaef8fdca21cc3ef",
+          "bytes": 77714,
+          "duration_seconds": 5.0986875,
+          "decoded_mono_16k_f32le_sha256": "cc65978998c0fa7e02fa34d9c474bc73535ecea64e7f934fc0fdd9e28064d7f1",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -35.82,
+          "fixed_gain_db_for_target": 11.82,
+          "pitch_frames_original_level": 123,
+          "pitch_frames_after_fixed_gain": 174,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.27,
+            "trailing_low_energy_s": 0.264,
+            "internal_gaps": [
+              {
+                "start_s": 1.4,
+                "end_s": 1.54,
+                "duration_s": 0.14
+              }
+            ]
+          },
+          "automatic_copy_review_matches": true,
+          "automatic_changes": [],
+          "repeat_word_asr_times": {
+            "沙": [
+              2.1,
+              2.34
+            ],
+            "丝": [
+              3.84,
+              4.08
+            ]
+          }
+        },
+        "whisper": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0128_whisper_av.mp4",
+          "sha256": "9b9c55efff6960e825ef9084797ac481396c6afc977a8c4e6830866ed6bb93ba",
+          "bytes": 66566,
+          "duration_seconds": 4.48,
+          "decoded_mono_16k_f32le_sha256": "c03993ee50cb69f3817310bf6c87c7175e60575dfcccd555516c063f6e1bec3a",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -60.82,
+          "fixed_gain_db_for_target": 36.82,
+          "pitch_frames_original_level": 0,
+          "pitch_frames_after_fixed_gain": 38,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.14,
+            "trailing_low_energy_s": 0.095,
+            "internal_gaps": []
+          },
+          "automatic_copy_review_matches": true,
+          "automatic_changes": [],
+          "repeat_word_asr_times": {
+            "沙": [
+              1.68,
+              1.92
+            ],
+            "丝": [
+              3.18,
+              3.48
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S0140",
+      "author_text_sha256": "8fc5a088087d50acc912220eecddd80e17e6b5a3d1e8878705b52e1c11e07b47",
+      "recordings": {
+        "normal": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0140_normal_av.mp4",
+          "sha256": "58250a3bd2965fb2993848467ef6cfa8064355a61c194e692a627c2a07c552b5",
+          "bytes": 64900,
+          "duration_seconds": 4.4586875,
+          "decoded_mono_16k_f32le_sha256": "b568daf33e6c868418ce08264c47c81e87b2ef5b489b94455bded340f32bd9a4",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -42.15,
+          "fixed_gain_db_for_target": 18.15,
+          "pitch_frames_original_level": 11,
+          "pitch_frames_after_fixed_gain": 173,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.13,
+            "trailing_low_energy_s": 0.204,
+            "internal_gaps": [
+              {
+                "start_s": 2.42,
+                "end_s": 2.83,
+                "duration_s": 0.41
+              }
+            ]
+          },
+          "automatic_copy_review_matches": true,
+          "automatic_changes": []
+        },
+        "whisper": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0140_whisper_av.mp4",
+          "sha256": "896991c5850b8c014433fb3843df3dbd1a9f9490bf99e3fd38ce9b943048857b",
+          "bytes": 71428,
+          "duration_seconds": 4.8426875,
+          "decoded_mono_16k_f32le_sha256": "8255085ed6dc7076ac4d82ddbdf592d9c3c4ce70521949e3448de248962d776c",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -60.66,
+          "fixed_gain_db_for_target": 36.66,
+          "pitch_frames_original_level": 0,
+          "pitch_frames_after_fixed_gain": 58,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.0,
+            "trailing_low_energy_s": 0.258,
+            "internal_gaps": [
+              {
+                "start_s": 1.2,
+                "end_s": 1.42,
+                "duration_s": 0.22
+              }
+            ]
+          },
+          "automatic_copy_review_matches": false,
+          "automatic_changes": [
+            {
+              "expected": "悠远",
+              "observed": "幽怨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "S0218",
+      "author_text_sha256": "6361e3e565a6d8431fca70cec46860794aa9047e9aada251450a6d54a1d06759",
+      "recordings": {
+        "normal": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0218_normal_av.mp4",
+          "sha256": "61488be19724bc04e9146d542f32c99fee51bd5ab86edd074cafad4ada96a738",
+          "bytes": 101537,
+          "duration_seconds": 7.0186875,
+          "decoded_mono_16k_f32le_sha256": "9a4607d1daf5883433dda8c83234ba669da34b782a8fada2c3299c8368c5f674",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -42.74,
+          "fixed_gain_db_for_target": 18.740000000000002,
+          "pitch_frames_original_level": 13,
+          "pitch_frames_after_fixed_gain": 217,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.23,
+            "trailing_low_energy_s": 0.374,
+            "internal_gaps": [
+              {
+                "start_s": 0.94,
+                "end_s": 1.36,
+                "duration_s": 0.42
+              },
+              {
+                "start_s": 3.74,
+                "end_s": 4.47,
+                "duration_s": 0.73
+              }
+            ]
+          },
+          "automatic_copy_review_matches": true,
+          "automatic_changes": []
+        },
+        "whisper": {
+          "url": "https://raw.githubusercontent.com/zutm/zutm.github.io/f2e06117a9db4b73905ba208342cfdc7daa8ac57/AISHELL6-Whisper/media/S0218_whisper_av.mp4",
+          "sha256": "6b4db3061c78b6a6e1096ce6bc41ef00d8b0b796dda254392d192b57834404c3",
+          "bytes": 105050,
+          "duration_seconds": 7.488,
+          "decoded_mono_16k_f32le_sha256": "5b8d95ddb54fa79429081e68cea664a5a47a1f2afad061bd7edc95f7ca6464b5",
+          "audio_channels": 1,
+          "audio_sample_rate_hz": 48000,
+          "published_integrated_lufs": -58.57,
+          "fixed_gain_db_for_target": 34.57,
+          "pitch_frames_original_level": 0,
+          "pitch_frames_after_fixed_gain": 41,
+          "energy_after_fixed_gain": {
+            "energy_gate_dbfs": -42,
+            "leading_low_energy_s": 0.1,
+            "trailing_low_energy_s": 0.063,
+            "internal_gaps": []
+          },
+          "automatic_copy_review_matches": false,
+          "automatic_changes": [
+            {
+              "expected": "犹",
+              "observed": "又"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
