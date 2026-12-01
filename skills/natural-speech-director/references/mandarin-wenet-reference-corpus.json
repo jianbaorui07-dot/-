@@ -14,10 +14,45 @@
     "distinct_published_reference_files": 13,
     "distinct_decoded_pcm_streams": 13,
     "alignment_note": "Each row displays target text for synthesis. The human reference WAV has independent speech.",
-    "measurement_note": "FFmpeg mono s16le at 16000 Hz; delivery-profile.py energy gate -46 dBFS. Local SenseVoice observations are approximate.",
+    "measurement_note": "FFmpeg mono s16le at 16000 Hz; timing locations in the source recordings are measured at a shared -46 dBFS with delivery-profile.py. Local SenseVoice observations are approximate.",
     "same_copy_pair": [
       "unseen4",
       "unseen5"
+    ],
+    "same_copy_gate_check": [
+      {
+        "shared_energy_gate_dbfs": -46.0,
+        "unseen4": {
+          "leading_low_energy_seconds": 0.08,
+          "internal_gap_seconds": 0.32
+        },
+        "unseen5": {
+          "leading_low_energy_seconds": 0.95,
+          "internal_gap_seconds": 0.31
+        }
+      },
+      {
+        "shared_energy_gate_dbfs": -42.0,
+        "unseen4": {
+          "leading_low_energy_seconds": 0.08,
+          "internal_gap_seconds": 0.33
+        },
+        "unseen5": {
+          "leading_low_energy_seconds": 0.95,
+          "internal_gap_seconds": 0.33
+        }
+      },
+      {
+        "shared_energy_gate_dbfs": -38.0,
+        "unseen4": {
+          "leading_low_energy_seconds": 0.09,
+          "internal_gap_seconds": 0.35
+        },
+        "unseen5": {
+          "leading_low_energy_seconds": 0.95,
+          "internal_gap_seconds": 0.35
+        }
+      }
     ]
   },
   "samples": [
@@ -44,14 +79,15 @@
         "text20",
         "text22"
       ],
-      "leading_low_energy_seconds": 0.19,
+      "leading_low_energy_seconds": 0.18,
       "internal_low_energy_intervals_seconds": [
         [
-          2.64,
-          3.0
+          2.65,
+          2.99
         ]
       ],
-      "observation": "Reference recording states where a manuscript was left, followed by a detail that was absent; both adjacent texts are for synthesis."
+      "observation": "Reference recording states where a manuscript was left, followed by a detail that was absent; both adjacent texts are for synthesis.",
+      "energy_gate_dbfs": -46.0
     },
     {
       "id": "seen3",
@@ -79,11 +115,12 @@
       "leading_low_energy_seconds": 0.5,
       "internal_low_energy_intervals_seconds": [
         [
-          2.32,
-          2.92
+          2.33,
+          2.91
         ]
       ],
-      "observation": "Reads a time in years before adding the landmark that anchors the date."
+      "observation": "Reads a time in years before adding the landmark that anchors the date.",
+      "energy_gate_dbfs": -46.0
     },
     {
       "id": "unseen1",
@@ -132,14 +169,15 @@
         "text7",
         "text8"
       ],
-      "leading_low_energy_seconds": 0.1,
+      "leading_low_energy_seconds": 0.08,
       "internal_low_energy_intervals_seconds": [
         [
-          1.97,
-          2.32
+          1.99,
+          2.31
         ]
       ],
-      "observation": "The place phrase and main action are spoken as two groups."
+      "observation": "The place phrase and main action are spoken as two groups.",
+      "energy_gate_dbfs": -46.0
     },
     {
       "id": "unseen5",
@@ -155,11 +193,12 @@
       "leading_low_energy_seconds": 0.95,
       "internal_low_energy_intervals_seconds": [
         [
-          3.07,
+          3.09,
           3.4
         ]
       ],
-      "observation": "Same wording as unseen4 in local ASR. The first character arrives later; the group boundary remains close in length."
+      "observation": "Same wording as unseen4 in local ASR. The first character arrives later; the group boundary remains close in length.",
+      "energy_gate_dbfs": -46.0
     },
     {
       "id": "unseen6",

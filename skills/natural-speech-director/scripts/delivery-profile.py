@@ -39,12 +39,13 @@ def level_profile(signal):
     }
 
 
-def pause_profile(signal, start, min_gap):
+def pause_profile(signal, start, min_gap, gate=None):
     step = 0.010
     frame_duration = 0.025
     energy = np.sqrt(np.mean(windows(signal, 25, 10) ** 2, axis=1))
     levels = 20 * np.log10(np.maximum(energy, 1e-5))
-    gate = max(-46.0, float(np.percentile(levels, 85)) - 19.0)
+    if gate is None:
+        gate = max(-46.0, float(np.percentile(levels, 85)) - 19.0)
     active = np.flatnonzero(levels >= gate)
     profile = {
         "energy_gate_dbfs": round(gate, 1),
@@ -115,9 +116,15 @@ def main():
     parser.add_argument("--start", type=float, default=0.0)
     parser.add_argument("--duration", type=float)
     parser.add_argument("--min-gap", type=float, default=0.14)
+    parser.add_argument(
+        "--energy-gate-dbfs", type=float,
+        help="use a fixed low-energy threshold across recordings instead of adapting to each recording",
+    )
     args = parser.parse_args()
     if args.start < 0 or args.min_gap <= 0 or (args.duration is not None and args.duration <= 0):
         parser.error("start must be nonnegative and duration/min-gap must be positive")
+    if args.energy_gate_dbfs is not None and not -100 <= args.energy_gate_dbfs <= 0:
+        parser.error("energy-gate-dbfs must be between -100 and 0")
 
     try:
         signal = decode(args.source, args.start, args.duration)
@@ -131,7 +138,7 @@ def main():
         "start_s": args.start,
         "duration_s": round(len(signal) / SAMPLE_RATE, 3),
         **level_profile(signal),
-        **pause_profile(signal, args.start, args.min_gap),
+        **pause_profile(signal, args.start, args.min_gap, args.energy_gate_dbfs),
         **pitch_profile(signal),
         "note": "These are review points from decoded mono audio. Check the original track for clipping, music, and overlapping speakers.",
     }, ensure_ascii=False, indent=2))

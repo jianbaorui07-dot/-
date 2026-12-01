@@ -10,7 +10,7 @@
     "usage_note": "Original public listening examples for research. Published dataset has research-only terms and restricts redistribution.",
     "recording": "Mandarin pingshu performance by Lian Liru. The speaker is the same person across narrator and acted character segments.",
     "publisher_annotations": "Displayed text and LLM-generated sentence, scene, rhetorical device, emotion, and role annotations from Part I.",
-    "measurement": "Decoded sample lengths and delivery-profile.py at -46 dBFS. Local SenseVoice word anchors are approximate. No listener preference test.",
+    "measurement": "Decoded sample lengths and per-recording adaptive energy gates from delivery-profile.py. Local SenseVoice word anchors are approximate.",
     "public_originals_decoded": 5
   },
   "samples": [
@@ -36,7 +36,8 @@
           4.55
         ]
       ],
-      "observation": "One live storyteller announces the thought and then voices it."
+      "observation": "One live storyteller announces the thought and then voices it.",
+      "energy_gate_dbfs": -45.0
     },
     {
       "id": "LianLiru-ZSDFS-episode006-seg145",
@@ -60,7 +61,8 @@
           3.91
         ]
       ],
-      "observation": "Both end particles are present in the published text and local transcript."
+      "observation": "Both end particles are present in the published text and local transcript.",
+      "energy_gate_dbfs": -43.8
     },
     {
       "id": "LianLiru-ZSDFS-episode036-seg052",
@@ -78,7 +80,8 @@
         "second_clause_onset": 0.72
       },
       "chosen_low_energy_seconds": [],
-      "observation": "The first action quickly leads to a second instruction from the same character."
+      "observation": "The first action quickly leads to a second instruction from the same character.",
+      "energy_gate_dbfs": -33.8
     },
     {
       "id": "LianLiru-ZSDFS-episode097-seg001",
@@ -102,7 +105,8 @@
           2.58
         ]
       ],
-      "observation": "Narrator takes the audience back to the previous episode before the action. Local ASR gave homophones for the person and place names."
+      "observation": "Narrator takes the audience back to the previous episode before the action. Local ASR gave homophones for the person and place names.",
+      "energy_gate_dbfs": -41.9
     }
   ]
 }
