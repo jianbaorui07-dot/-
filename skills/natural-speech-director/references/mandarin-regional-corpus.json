@@ -1126,6 +1126,272 @@
           "energy_gate_dbfs": -32.8,
           "chosen_audio_low_energy_seconds": [],
           "observation": "The tagged question occurs early in one continuous address before the argument continues. Use the surrounding words to judge whether the speaker asks for a response."
+        },
+        {
+          "id": "223327125596_ZWm4I_1_12240",
+          "label_domain": "Music",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Music/223327125596_ZWm4I_1_12240.wav",
+            "sha256": "5b154c947eadd069acd921133ec4c706cf77cf4fff9ab6bceaed26324ec48084",
+            "bytes": 391724,
+            "duration_seconds": 12.24,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "2d6e6e0493ce899c7bfd91d9dec951062b90741f3c711987e07d57ed47386653",
+          "review_seconds": [
+            0,
+            12.24
+          ],
+          "publisher_transcript_keywords": [
+            "侬",
+            "书架",
+            "轻轻",
+            "慢慢"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "你",
+            "书架",
+            "阅读"
+          ],
+          "local_asr_anchor_seconds": {
+            "pronoun": [
+              0.72,
+              0.72
+            ],
+            "first_softly": [
+              7.08,
+              7.08
+            ],
+            "takes_the_book": [
+              9.01,
+              9.06
+            ],
+            "first_slowly": [
+              10.44,
+              10.45
+            ]
+          },
+          "local_decode_windows_seconds": [
+            [
+              0,
+              12.24
+            ],
+            [
+              0,
+              5.4
+            ],
+            [
+              4.2,
+              9.0
+            ],
+            [
+              7.75,
+              12.24
+            ]
+          ],
+          "fixed_gate_profiles": [
+            {
+              "gate_dbfs": -42,
+              "minimum_gap_s": 0.14,
+              "low_energy_s": [
+                [
+                  1.61,
+                  2.95
+                ],
+                [
+                  4.64,
+                  4.96
+                ],
+                [
+                  6.82,
+                  7.02
+                ],
+                [
+                  10.26,
+                  10.44
+                ]
+              ]
+            },
+            {
+              "gate_dbfs": -46,
+              "minimum_gap_s": 0.14,
+              "low_energy_s": [
+                [
+                  1.63,
+                  2.6
+                ],
+                [
+                  2.68,
+                  2.95
+                ],
+                [
+                  4.71,
+                  4.94
+                ],
+                [
+                  6.87,
+                  7.02
+                ],
+                [
+                  10.3,
+                  10.44
+                ]
+              ]
+            }
+          ],
+          "observation": "A visual portrait slowly moves from the addressee to the act of taking out a book. Small decode windows misidentify bookcase, while both retain the action."
+        },
+        {
+          "id": "223327125596_ZWm4I_16_5780",
+          "label_domain": "Music",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Music/223327125596_ZWm4I_16_5780.wav",
+            "sha256": "2502c7b464c086d0004b83f872a51d55c91955e810d6c5e8db7f4d91c2f90bb5",
+            "bytes": 185004,
+            "duration_seconds": 5.78,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "311290b8277eea8b3555bc8eacb9c53ca856da1eb857cdfa1285833793f93aa0",
+          "review_seconds": [
+            0,
+            5.78
+          ],
+          "publisher_transcript_keywords": [
+            "伴着",
+            "夕阳",
+            "侪"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "夕阳",
+            "都"
+          ],
+          "local_asr_anchor_seconds": {
+            "setting_starts": [
+              0.54,
+              0.54
+            ],
+            "conclusion_begins": [
+              2.76,
+              2.76
+            ],
+            "dialect_particle": [
+              3.12,
+              3.12
+            ]
+          },
+          "local_decode_windows_seconds": [
+            [
+              0,
+              5.78
+            ],
+            [
+              0,
+              3.2
+            ],
+            [
+              2.4,
+              5.78
+            ]
+          ],
+          "fixed_gate_profiles": [
+            {
+              "gate_dbfs": -42,
+              "minimum_gap_s": 0.14,
+              "low_energy_s": []
+            },
+            {
+              "gate_dbfs": -46,
+              "minimum_gap_s": 0.14,
+              "low_energy_s": []
+            }
+          ],
+          "observation": "The setting leads into a conclusive observation with no internal low-energy window at either fixed threshold."
+        },
+        {
+          "id": "223327123108_v7RhP_110_8039",
+          "label_domain": "Children",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Children/223327123108_v7RhP_110_8039.wav",
+            "sha256": "31f10e1f17215f3a15daaa146aef1ef56fa00d640c680bd7e3f1f59e9ba08b72",
+            "bytes": 257324,
+            "duration_seconds": 8.04,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "3e3dd6e599f35e806b9886755d08a4f6cd10cd3c3abbbffe86526857d6037831",
+          "review_seconds": [
+            0,
+            8.04
+          ],
+          "publisher_transcript_keywords": [
+            "山羊奶奶",
+            "讲",
+            "侬"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "山羊奶奶",
+            "物件"
+          ],
+          "local_asr_anchor_seconds": {
+            "first_grandma": [
+              2.7,
+              2.7
+            ],
+            "attribution_verb": [
+              2.94,
+              2.94
+            ],
+            "direct_address_grandma": [
+              3.42,
+              3.44
+            ],
+            "second_person_pronoun": [
+              3.98,
+              4.02
+            ]
+          },
+          "local_decode_windows_seconds": [
+            [
+              0,
+              8.04
+            ],
+            [
+              0,
+              3.86
+            ],
+            [
+              2.6,
+              6.0
+            ],
+            [
+              5.1,
+              8.04
+            ]
+          ],
+          "fixed_gate_profiles": [
+            {
+              "gate_dbfs": -42,
+              "minimum_gap_s": 0.14,
+              "low_energy_s": [
+                [
+                  3.92,
+                  4.06
+                ],
+                [
+                  5.05,
+                  5.19
+                ]
+              ]
+            },
+            {
+              "gate_dbfs": -46,
+              "minimum_gap_s": 0.14,
+              "low_energy_s": []
+            }
+          ],
+          "observation": "One passage turns from reporting who spoke to directly calling the same addressee. ASR preserves the two grandma endings while misidentifying the animal name."
         }
       ]
     },
