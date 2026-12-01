@@ -47,5 +47,408 @@
     "script": "../scripts/delivery-profile.py",
     "min_internal_gap_seconds": 0.15,
     "clock": "Seconds from the start of the target-line WAV"
-  }
+  },
+  "related_sources": [
+    {
+      "name": "COT-TTS author evaluation gallery",
+      "demo_page": "https://luckybian.github.io/COT-TTS/",
+      "paper": "https://arxiv.org/abs/2609.22697",
+      "dataset_card": "https://huggingface.co/datasets/HKUSTAudio/cot_tts",
+      "use": "Non-commercial research listening of publisher previews and locally measured replay points. Do not redistribute source recordings.",
+      "revision": "1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e",
+      "labels": {
+        "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/demo-data.js",
+        "sha256": "8b29cfc6c7eceadc6b8d1b351a012d8ee0b3eb2ea75f511c358c9821a2ba17c6"
+      },
+      "evaluation_cases_checked": 10,
+      "distinct_evaluation_audio_files_decoded": 30,
+      "evaluation_audio_duration_seconds": 266.189125,
+      "notes": "The site uses a shared Generated audio row label, including for a model card named Ground Truth. The manifest key and original file path determine the audio type. History and reference are separate input files. Times are within each published WAV. Local SenseVoice locators and delivery-profile.py low-energy windows are used for review. File heads and tails do not establish the actual interval between the historical turn and the target.",
+      "samples": [
+        {
+          "id": "eval-zh-175656",
+          "language": "zh",
+          "audio": {
+            "history": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-175656/final__our-0.6/history.wav",
+              "sha256": "4bfc8d186a0d8325aed7c01b4fa17d87ace5412a19684fd7981937e97f6c566e",
+              "decoded_mono_16k_f32le_sha256": "6f6ce2a31283207e8f28bb820c8a84783b800f31b81c53874d80c149e38cabe6",
+              "bytes": 321344,
+              "duration_seconds": 10.040625,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "reference": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-175656/reference_audio.wav",
+              "sha256": "33bef3b46067fbf5fbc26f24013540e6d76345fa57495e9ca1c5880ea0da81a5",
+              "decoded_mono_16k_f32le_sha256": "5fc1fb2721f554b4f9b41af6d09d0c1ef399bbf3b16fcb598cb2532c0058d1d1",
+              "bytes": 81044,
+              "duration_seconds": 2.53125,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "ground_truth": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-175656/ground_truth/output.wav",
+              "sha256": "2f3f54eceef5f4db45b4add00aea9db863ccbf446eb50cf9501ee20639cbbc3e",
+              "decoded_mono_16k_f32le_sha256": "04c870316e973d9f5106d103b106e1972ca3743b322d1f7f37a713894e846d6c",
+              "bytes": 210104,
+              "duration_seconds": 6.564375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            }
+          },
+          "review_seconds": {
+            "history": [
+              5.5,
+              8.1
+            ],
+            "ground_truth": [
+              0,
+              6.56
+            ]
+          },
+          "target_energy_gate_dbfs": -46.0,
+          "target_internal_low_energy_windows_seconds": [
+            [
+              2.76,
+              3.05
+            ],
+            [
+              4.77,
+              5.32
+            ]
+          ],
+          "observation": "The history raises a locked entrance. The reply recalls how the speakers went over the wall as children, compares then and now, and ends on the surprising practical detail about keys."
+        },
+        {
+          "id": "eval-zh-539281",
+          "language": "zh",
+          "audio": {
+            "history": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-539281/final__our-0.6/history.wav",
+              "sha256": "64f0f6e9428254c46929f9b1728f232ca4761eb0a8ecfbaf720787c97d15f232",
+              "decoded_mono_16k_f32le_sha256": "bf07fb50fea56070f2f284ec8e550713380df55f11d5277266bdb8d303cd8ea6",
+              "bytes": 598364,
+              "duration_seconds": 18.6975,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "reference": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-539281/reference_audio.wav",
+              "sha256": "3114149cc6e8a6a3ddc32f26afc37200025dfdeacf9a7d7e96e89ec3e826f12f",
+              "decoded_mono_16k_f32le_sha256": "2808dd8517837aa12f356878bf54cd7c8a2cf6385e65e9f089026b6f30192477",
+              "bytes": 93464,
+              "duration_seconds": 2.919375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "ground_truth": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-539281/ground_truth/output.wav",
+              "sha256": "650d1e963dc92895603ad408a205c4d6db48ada011e2c7eb511b95b07a9a1a9c",
+              "decoded_mono_16k_f32le_sha256": "3417b4b8f674638194717bf7d5ebfe6ab03a2d8dcab0f40f5e6012fd7a0a8f9f",
+              "bytes": 193904,
+              "duration_seconds": 6.058125,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            }
+          },
+          "review_seconds": {
+            "history": [
+              10.3,
+              18.5
+            ],
+            "ground_truth": [
+              0,
+              6.05
+            ]
+          },
+          "target_energy_gate_dbfs": -46.0,
+          "target_internal_low_energy_windows_seconds": [
+            [
+              1.03,
+              1.19
+            ],
+            [
+              2.98,
+              3.57
+            ],
+            [
+              4.63,
+              5.02
+            ]
+          ],
+          "observation": "A companion reacts to the offer and asks if it was refused. The reply echoes the offered destination, gives the decision that is already approved, and states a different goal."
+        },
+        {
+          "id": "eval-zh-78789",
+          "language": "zh",
+          "audio": {
+            "history": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-78789/final__our-0.6/history.wav",
+              "sha256": "4f7e4e8ba72456c00de8e3883d8541699ca62dc931bd5418c3a4601c2c181f3e",
+              "decoded_mono_16k_f32le_sha256": "eb0f62552e135c22e5c57a5e6693bc87437693deff8d88c74866e1b2ad431c35",
+              "bytes": 570014,
+              "duration_seconds": 17.811563,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "reference": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-78789/reference_audio.wav",
+              "sha256": "cad49fe9a03fc8059122d4b2de9afe3ae2fa5e112fa313eba45a828b489270ee",
+              "decoded_mono_16k_f32le_sha256": "87f234d393f85173573429af80e307ae6dc597a5e6f384b32902196d60ab1721",
+              "bytes": 640484,
+              "duration_seconds": 20.01375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "ground_truth": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-78789/ground_truth/output.wav",
+              "sha256": "e84d5e07f89105b5d5d765990f9f4415d7402a6348c85c45386c066f1e26a261",
+              "decoded_mono_16k_f32le_sha256": "c84f901761bf85acc9816220698050b9bf649a7c519655770471db6fa402154d",
+              "bytes": 182564,
+              "duration_seconds": 5.70375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            }
+          },
+          "review_seconds": {
+            "history": [
+              10.35,
+              16.15
+            ],
+            "ground_truth": [
+              0,
+              5.69
+            ]
+          },
+          "target_energy_gate_dbfs": -46.0,
+          "target_internal_low_energy_windows_seconds": [
+            [
+              1.56,
+              1.97
+            ]
+          ],
+          "observation": "A question about where someone went prompts a reminder, followed by the speaker's distinction between apparent gains and the downside. The only qualifying target low-energy gap is after the opening question."
+        },
+        {
+          "id": "eval-zh-837534",
+          "language": "zh",
+          "audio": {
+            "history": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-837534/final__our-0.6/history.wav",
+              "sha256": "855dd7d3633a59009cfca85f176551597b51c096323ad54743a12c1aaaa5eeef",
+              "decoded_mono_16k_f32le_sha256": "d1c10d46dc2af8736d25c484799737c6a60b9e785b2954d1822f711681fff15d",
+              "bytes": 235922,
+              "duration_seconds": 7.371187,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "reference": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-837534/reference_audio.wav",
+              "sha256": "98f6a5dadd439b3f235cb6999d095f1680248e94127391a7105e06fbfa20cf79",
+              "decoded_mono_16k_f32le_sha256": "7e2ce18766ca93d9442d5bc5d4b05debc11b50ef75195de4638b43d7b60566f0",
+              "bytes": 97784,
+              "duration_seconds": 3.054375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "ground_truth": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-837534/ground_truth/output.wav",
+              "sha256": "f0857b96acfc633ba020fe80f24c3a2a679a7714ac62907f46ef73a030c36bfe",
+              "decoded_mono_16k_f32le_sha256": "9d50edcab016d75795cd888139df99d90f5009979f2ae4334248c3f6c3dcbe37",
+              "bytes": 171224,
+              "duration_seconds": 5.349375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            }
+          },
+          "review_seconds": {
+            "history": [
+              2.98,
+              7.18
+            ],
+            "ground_truth": [
+              0,
+              5.34
+            ]
+          },
+          "target_energy_gate_dbfs": -46.0,
+          "target_internal_low_energy_windows_seconds": [
+            [
+              0.45,
+              1.15
+            ],
+            [
+              2.65,
+              3.12
+            ],
+            [
+              4.26,
+              4.72
+            ]
+          ],
+          "observation": "An unsolicited offer to bring help is answered with a direct refusal, an explanation that enough people are present, a condition for when to ask for help, and a closing direction."
+        },
+        {
+          "id": "eval-zh-888122",
+          "language": "zh",
+          "audio": {
+            "history": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-888122/final__our-0.6/history.wav",
+              "sha256": "2c1e70eb1452888d762550b47721f6d501a885cc05be3f07f2b34292739f6860",
+              "decoded_mono_16k_f32le_sha256": "01b42a2caaf322f055abe32fdc3a5aa572002638b833cb26cac6a9df6e5e4d2b",
+              "bytes": 502244,
+              "duration_seconds": 15.69375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "reference": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-888122/reference_audio.wav",
+              "sha256": "977306b876d1a34b5690b07f47f2199f06c39d629b9f933a27bd1737847b396f",
+              "decoded_mono_16k_f32le_sha256": "b84494d8cc97c854b3737956cfa41c45e66aa117425751f7bc060e63d2b48d20",
+              "bytes": 75104,
+              "duration_seconds": 2.345625,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "ground_truth": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-zh-888122/ground_truth/output.wav",
+              "sha256": "3b99136cd397b73b662f82dc692d3405c080ec6067061c831455e10e0b91e088",
+              "decoded_mono_16k_f32le_sha256": "e21fa542d044dd412903f8d4c9945b15ebc0f329900338021ce998624bf0668b",
+              "bytes": 94004,
+              "duration_seconds": 2.93625,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            }
+          },
+          "review_seconds": {
+            "history": [
+              9,
+              15.35
+            ],
+            "ground_truth": [
+              0,
+              2.93
+            ]
+          },
+          "target_energy_gate_dbfs": -46.0,
+          "target_internal_low_energy_windows_seconds": [
+            [
+              1.06,
+              1.23
+            ]
+          ],
+          "observation": "A confident claim about quickly improving at a game prompts a short challenge, followed by a question about the cost of the speaker's approach. Local ASR adds an uncertain character to the opening phrase."
+        },
+        {
+          "id": "eval-en-1167838",
+          "language": "en",
+          "audio": {
+            "history": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-en-1167838/final__our-0.6/history.wav",
+              "sha256": "dfe42a3171d99afb76bc7a6c85feedd50f333d8eaf9684c818fdf523aaae8d37",
+              "decoded_mono_16k_f32le_sha256": "3a7b553fa33fa1fa15a8ef56ff821c67eae8a8c6a9bda95ca29ebb28ff4031f3",
+              "bytes": 311894,
+              "duration_seconds": 9.745313,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "reference": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-en-1167838/reference_audio.wav",
+              "sha256": "bbfed15cf9b1025ad6caebba9fed8f855e823969354e85a274e7f5ac297cc9ef",
+              "decoded_mono_16k_f32le_sha256": "edde745633a2b0447d016084cf7ea81ba13ac66598ac86abe0be15d6fd2d2375",
+              "bytes": 633524,
+              "duration_seconds": 19.79625,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "ground_truth": {
+              "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/eval-en-1167838/ground_truth/output.wav",
+              "sha256": "598842dacbe15d6579d7ce105d3b99681042c542ec9babec91cf8c271d2a6d2e",
+              "decoded_mono_16k_f32le_sha256": "56d8e089352e633cd2dfde48aa4d5a55502f707f854f427365f855a5244f1d6d",
+              "bytes": 182564,
+              "duration_seconds": 5.70375,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            }
+          },
+          "review_seconds": {
+            "history": [
+              1.6,
+              9.4
+            ],
+            "ground_truth": [
+              0,
+              5.67
+            ]
+          },
+          "target_energy_gate_dbfs": -46.0,
+          "target_internal_low_energy_windows_seconds": [
+            [
+              0.42,
+              0.74
+            ],
+            [
+              1.57,
+              2.03
+            ],
+            [
+              3.03,
+              3.39
+            ],
+            [
+              4.09,
+              4.34
+            ]
+          ],
+          "observation": "The previous speaker describes location sharing. The reply first concedes this, notes that the other person never views their posts, and then adds the wish that they would. The wish changes the listener's interpretation of the complaint."
+        }
+      ],
+      "audiobook_original_sentences": {
+        "labels": {
+          "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/audiobook-demo-data.js",
+          "sha256": "bc2dd26dc4842f74e079a6c52eb6d2f378f66d78b3b81704d72ec73d271964ca"
+        },
+        "clips": [
+          {
+            "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/audiobook/001.wav",
+            "sha256": "9cdd6a26451e5eac8cb370d3b0d5c7916c0277c98ea9fe64ebcac337578a8428",
+            "decoded_mono_16k_f32le_sha256": "a5dab07948e4cf56d772f36afa54307f9e8d1b98564a8ee2a6519d00865e7037",
+            "bytes": 95514,
+            "duration_seconds": 2.983437,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          {
+            "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/audiobook/002.wav",
+            "sha256": "cb0fee79e0121111526e66ea66fcff6f1efd0fafe6870b804c636436e05c7f7b",
+            "decoded_mono_16k_f32le_sha256": "da3a713d400494f0dea3329471e65c9ca7c5fc3cfdcff7c4a0bc59a43ec38105",
+            "bytes": 146494,
+            "duration_seconds": 4.576562,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          {
+            "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/audiobook/003.wav",
+            "sha256": "70ce71171968eb3a48bace2317a35247843428f6f0eeb5ac57bc1e9f9df2373d",
+            "decoded_mono_16k_f32le_sha256": "5a0ed15b56108d36c7cff57aeb7e8563a14681badc3a50fc08f6836cc8411114",
+            "bytes": 31904,
+            "duration_seconds": 0.995625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          {
+            "url": "https://raw.githubusercontent.com/luckybian/COT-TTS/1a108d53e9ff43f7cd387ed4949e7b43c0d5da4e/docs/audiobook/004.wav",
+            "sha256": "be6dfd7becb7bcc424f6fcbcf051d0356f509f988d0721eab14183e71f261e22",
+            "decoded_mono_16k_f32le_sha256": "b694bb0420b47c2f95fc2fb59209277bdb94f78b4099ee2a424f9e202abca8cb",
+            "bytes": 57284,
+            "duration_seconds": 1.78875,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          }
+        ],
+        "observation": "The author labels lines 001–004 as audiobook originals. Source narrator lines alternate with direct speech. Lines 005–010 are generated by the paper authors."
+      }
+    }
+  ]
 }
