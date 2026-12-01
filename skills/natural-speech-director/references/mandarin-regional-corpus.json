@@ -1,0 +1,267 @@
+{
+  "use": "观察作者公开播放的原录音。以索引与原声位置供回听和表演练习。",
+  "analysis": "Domain, speaker labels and transcript from the Data Samples tables. The nine retained samples were cross-checked with local recognition. Dates and spoken forms use author text and dialect review when automatic recognition disagrees. Low-energy minimum length 0.14 s.",
+  "sources": [
+    {
+      "name": "WenetSpeech-Chuan",
+      "language": "Sichuanese Mandarin",
+      "revision": "7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3",
+      "demo": "https://aslp-lab.github.io/WenetSpeech-Chuan/#data_samples",
+      "paper": "https://arxiv.org/abs/2509.18004",
+      "labels_url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/index.html",
+      "labels_sha256": "afedd0ded1ac6f4d4a8349f0b78192454875e155340e6cffa623399f5b954d26",
+      "scanned_recording_count": 16,
+      "samples": [
+        {
+          "id": "003",
+          "label_domain": "Live Stream",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/003.wav",
+            "sha256": "aca1ff8fd48dc5f1d9ad8e37213d00d6cb7d06c0bcf91eb7e8a2ff34dde10d47",
+            "bytes": 217166,
+            "duration_seconds": 6.784,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            6.784
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              1.75,
+              1.97
+            ],
+            [
+              4.09,
+              4.51
+            ]
+          ],
+          "measured_internal_gap_count": 4,
+          "observation": "Live-stream introduction shifts from what the speaker plans to do to greeting and questioning the audience."
+        },
+        {
+          "id": "004",
+          "label_domain": "Live Stream",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/004.wav",
+            "sha256": "8097857d44abb57d0f2e848f1cb450c722676f02c400e90e7e90a490d00098e5",
+            "bytes": 241742,
+            "duration_seconds": 7.552,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            7.552
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              7.25,
+              7.46
+            ]
+          ],
+          "measured_internal_gap_count": 1,
+          "observation": "The author transcript repeats a phrase with a final particle on the second delivery. Approximate token onsets for 根本 are 4.32 and 5.52 s. Local Mandarin ASR misrecognizes the verb."
+        },
+        {
+          "id": "005",
+          "label_domain": "Drama",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/005.wav",
+            "sha256": "928482376b8ffe90404dd28446778a78d5b77355a2494058a775637821c64e8a",
+            "bytes": 290894,
+            "duration_seconds": 9.088,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            9.088
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              2.94,
+              3.57
+            ],
+            [
+              5.97,
+              6.46
+            ]
+          ],
+          "measured_internal_gap_count": 3,
+          "observation": "An expressive story continues through the speaker’s own confirmation question."
+        },
+        {
+          "id": "006",
+          "label_domain": "Drama",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/006.wav",
+            "sha256": "d2dd776f823e4cee5fa69074f614a1795e7f27536c5ef87f68d113c5ce33a0b3",
+            "bytes": 249934,
+            "duration_seconds": 7.808,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            7.808
+          ],
+          "chosen_audio_low_energy_seconds": [],
+          "measured_internal_gap_count": 0,
+          "observation": "One observation covers appearance, speech and eyes. The minimum gap of 0.14 seconds detects no internal low-energy intervals."
+        },
+        {
+          "id": "009",
+          "label_domain": "Audio book",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/009.wav",
+            "sha256": "552ee3496fde42be6ffbbda9ddaa41e9dd6629afc7f6981982e173564ea39463",
+            "bytes": 290894,
+            "duration_seconds": 9.088,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            9.088
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              4.02,
+              4.45
+            ],
+            [
+              7.12,
+              7.4
+            ]
+          ],
+          "measured_internal_gap_count": 3,
+          "observation": "Audiobook narration moves from perceived age to the subject’s account and supporting object."
+        }
+      ]
+    },
+    {
+      "name": "WenetSpeech-Yue",
+      "language": "Cantonese",
+      "revision": "769439b01659e4b7273d957b94842daaf4d43efd",
+      "demo": "https://aslp-lab.github.io/WenetSpeech-Yue/#data_samples",
+      "paper": "https://arxiv.org/abs/2509.03959",
+      "labels_url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/index.html",
+      "labels_sha256": "21b7df6362d62eab1953248d4565873d7ced84b5e97389794b1a0542b3e30126",
+      "scanned_recording_count": 18,
+      "samples": [
+        {
+          "id": "xq0015072_175450_190230",
+          "label_domain": "Entertainment",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/xq0015072_175450_190230.wav",
+            "sha256": "76f98ba70271e6f71a85fd30d2b864d8d30da8345ac789925857b2289b9b5728",
+            "bytes": 483406,
+            "duration_seconds": 15.104,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            15.104
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              0.69,
+              0.84
+            ],
+            [
+              6.09,
+              6.5
+            ]
+          ],
+          "measured_internal_gap_count": 8,
+          "observation": "Entertainment speech recalls an advert with hesitation at the beginning and continues through the example."
+        },
+        {
+          "id": "gd0040831_1004210_1008520",
+          "label_domain": "Drama",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/gd0040831_1004210_1008520.wav",
+            "sha256": "65c415bc8980850c2e0e006dad668f8a31e2390af06864c404630481e4775162",
+            "bytes": 147534,
+            "duration_seconds": 4.608,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            4.608
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              0.78,
+              1.16
+            ],
+            [
+              2.91,
+              3.13
+            ]
+          ],
+          "measured_internal_gap_count": 2,
+          "observation": "Narrated scene sets a place before introducing a new object."
+        },
+        {
+          "id": "xg0054024_52710_82710",
+          "label_domain": "Education",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/xg0054024_52710_82710.wav",
+            "sha256": "92a8c7eb6c9a6230a81e9fc0e6c87cde9a2e2af0d2f14f41b021cba3477fe016",
+            "bytes": 979022,
+            "duration_seconds": 30.592,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            30.592
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              18.53,
+              18.71
+            ]
+          ],
+          "measured_internal_gap_count": 1,
+          "observation": "Speaker describes course structure and several learning objectives.",
+          "author_speaker": "xg0054024_SPEAKER_01"
+        },
+        {
+          "id": "xg0054024_2380_8540",
+          "label_domain": "Education",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/xg0054024_2380_8540.wav",
+            "sha256": "1d79b9e7884eeaaa9ad3ac3f4391f8be521fb255ff0922710b99463e12f8dfba",
+            "bytes": 204878,
+            "duration_seconds": 6.4,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            6.4
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              1.73,
+              2.06
+            ],
+            [
+              4.39,
+              4.79
+            ]
+          ],
+          "measured_internal_gap_count": 3,
+          "observation": "The same speaker identifies who the lesson is meant for.",
+          "author_speaker": "xg0054024_SPEAKER_01"
+        }
+      ]
+    }
+  ]
+}
