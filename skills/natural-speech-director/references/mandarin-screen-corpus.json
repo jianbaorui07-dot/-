@@ -4848,6 +4848,250 @@
                 }
               ],
               "observation": "Proog 先问 Emo 两边看见什么。后段 Emo 沿用左右句式反向描述。字幕 82 把短否定和重说地名排成同一字幕块。窄窗分别识别出否定和随后的话，约 495.875–496.250 秒为 Proog 反应，496.667 秒已切回 Emo。词位和口形是近似换人线索，字幕块不能直接当一轮。窄窗的专名自动识别不稳，地名以字幕供复听。"
+            },
+            {
+              "review_seconds": [
+                498.3,
+                541.0
+              ],
+              "subtitle_cue_ids": [
+                84,
+                85,
+                86
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 84,
+                  "start_seconds": 531.264,
+                  "end_seconds": 532.504
+                },
+                {
+                  "id": 85,
+                  "start_seconds": 533.904,
+                  "end_seconds": 535.744
+                },
+                {
+                  "id": 86,
+                  "start_seconds": 537.384,
+                  "end_seconds": 539.424
+                }
+              ],
+              "local_automatic_checks": [
+                {
+                  "target": "beginning of the first statement",
+                  "seconds": [
+                    530.98,
+                    531.16
+                  ]
+                },
+                {
+                  "target": "beginning of direct address phrase",
+                  "seconds": [
+                    533.58,
+                    533.7
+                  ]
+                },
+                {
+                  "target": "verb telling",
+                  "seconds": [
+                    534.16,
+                    534.18
+                  ]
+                },
+                {
+                  "target": "first closing repetition",
+                  "seconds": [
+                    537.18,
+                    537.24
+                  ]
+                },
+                {
+                  "target": "second closing repetition",
+                  "seconds": [
+                    538.6,
+                    538.62
+                  ]
+                }
+              ],
+              "local_decode_windows_seconds": [
+                [
+                  496.5,
+                  503
+                ],
+                [
+                  526,
+                  542
+                ],
+                [
+                  530.7,
+                  539.7
+                ],
+                [
+                  531.1,
+                  533
+                ],
+                [
+                  533.4,
+                  536.4
+                ],
+                [
+                  537,
+                  540.2
+                ]
+              ],
+              "mix_pause_analysis_seconds": [
+                530.7,
+                540.2
+              ],
+              "mix_low_energy_checks": [
+                {
+                  "energy_gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "low_energy_ranges_s": [
+                    [
+                      532.72,
+                      532.87
+                    ],
+                    [
+                      532.92,
+                      533.64
+                    ],
+                    [
+                      536.24,
+                      536.47
+                    ],
+                    [
+                      536.93,
+                      537.29
+                    ],
+                    [
+                      538.17,
+                      538.74
+                    ]
+                  ]
+                },
+                {
+                  "energy_gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "low_energy_ranges_s": [
+                    [
+                      538.26,
+                      538.44
+                    ],
+                    [
+                      539.25,
+                      539.83
+                    ]
+                  ]
+                }
+              ],
+              "frames": [
+                {
+                  "requested_s": 498.3,
+                  "actual_pts_s": 498.333333,
+                  "frame_checksum": "0EB8D6A0"
+                },
+                {
+                  "requested_s": 500.6,
+                  "actual_pts_s": 500.625,
+                  "frame_checksum": "CEC3B2A9"
+                },
+                {
+                  "requested_s": 501.5,
+                  "actual_pts_s": 501.5,
+                  "frame_checksum": "5F94373A"
+                },
+                {
+                  "requested_s": 510.2,
+                  "actual_pts_s": 510.208333,
+                  "frame_checksum": "FDEBB202"
+                },
+                {
+                  "requested_s": 519.4,
+                  "actual_pts_s": 519.416667,
+                  "frame_checksum": "2C0A68BD"
+                },
+                {
+                  "requested_s": 526.0,
+                  "actual_pts_s": 526.0,
+                  "frame_checksum": "B593EBF3"
+                },
+                {
+                  "requested_s": 530.9,
+                  "actual_pts_s": 530.916667,
+                  "frame_checksum": "06FCE695"
+                },
+                {
+                  "requested_s": 531.6,
+                  "actual_pts_s": 531.625,
+                  "frame_checksum": "2B9E93BC"
+                },
+                {
+                  "requested_s": 532.44,
+                  "actual_pts_s": 532.458333,
+                  "frame_checksum": "5B356637"
+                },
+                {
+                  "requested_s": 533.8,
+                  "actual_pts_s": 533.833333,
+                  "frame_checksum": "74ED22C6"
+                },
+                {
+                  "requested_s": 534.7,
+                  "actual_pts_s": 534.708333,
+                  "frame_checksum": "7A259F08"
+                },
+                {
+                  "requested_s": 535.6,
+                  "actual_pts_s": 535.625,
+                  "frame_checksum": "9CB60ADE"
+                },
+                {
+                  "requested_s": 537.4,
+                  "actual_pts_s": 537.416667,
+                  "frame_checksum": "22E361F6"
+                },
+                {
+                  "requested_s": 538.2,
+                  "actual_pts_s": 538.208333,
+                  "frame_checksum": "48ADD105"
+                },
+                {
+                  "requested_s": 539.45,
+                  "actual_pts_s": 539.458333,
+                  "frame_checksum": "0753F34D"
+                },
+                {
+                  "requested_s": 541.0,
+                  "actual_pts_s": 541.0,
+                  "frame_checksum": "75D3D9FD"
+                }
+              ],
+              "frame_observations": [
+                {
+                  "range_seconds": [
+                    531.625,
+                    532.458
+                  ],
+                  "observation": "Proog in close-up, raising his gaze."
+                },
+                {
+                  "range_seconds": [
+                    533.833,
+                    535.625
+                  ],
+                  "observation": "The wider view includes Emo while Proog addresses him."
+                },
+                {
+                  "range_seconds": [
+                    537.417,
+                    541.0
+                  ],
+                  "observation": "Proog lowers himself beside Emo while repeating the short statement."
+                }
+              ],
+              "observation": "The same actor goes from an assertion with no visible addressee in frame to directly addressing the other character, then repeating without an answering line.",
+              "limits": "The 531.9 s word has inconsistent automatic recognition; the independent caption supplies the wording. The mixed track includes score and effects. No human audience assessment was carried out."
             }
           ]
         }

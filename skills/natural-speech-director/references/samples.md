@@ -217,6 +217,8 @@ MS-Bench 的车内闲聊、电影播客和直播谈话带有逐人标注，可�
 
 《茶馆》的后半段可练同一个词怎样从客气的称呼和请求传到答话里，再把隐含要求问清。 [称呼、停连和客气的追问](mandarin-screen-line-reading.md#用客气的问法把言外之意问出来)
 
+《Elephants Dream》的后段可练先确认看到的景象，再用名字唤同伴，最后等不到回答仍轻声重复。 [同伴没回答时的短重复](mandarin-screen-dialogue.md#等不到同伴回答时再说一遍)
+
 MS-Bench 同一条直播的唱段和后续口头问句，可练背景声持续时怎样找准说话的起点。 [从试唱回到说话](mandarin-turn-taking.md#直播从试唱回到说话)
 
 WenetSpeech-Chuan 和 WenetSpeech-Yue 的作者页共解码核对 34 条四川话和粤语原录音，按场景选带转写的片段供复听。练习包含直播重复、影视评述、有声书转述、同一位讲解者的两段话以及粤语里不同条件的有无。 [方言回听与锁稿](regional-delivery.md)
