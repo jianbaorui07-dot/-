@@ -5814,6 +5814,630 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mccsd_public_cued_speech",
+      "name": "Mandarin Chinese Cued Speech Dataset, four public demonstration recordings",
+      "publisher_page": "https://mccs2023.github.io/",
+      "pinned_publisher_index_url": "https://raw.githubusercontent.com/mccs2023/mccs2023.github.io/72e022dd0b6bad19942a6a4cb89aaff43e42b280/index.html",
+      "pinned_publisher_index_sha256": "ebdd2b6fe58cdb782e73e22f281d577cbfdbce036e755344b001a09e49349d2c",
+      "revision": "72e022dd0b6bad19942a6a4cb89aaff43e42b280",
+      "use": "Review the four publisher-embedded recordings. The full data requires a research agreement.",
+      "recording_condition": "Structured Mandarin cued-speech demonstrations with synchronized original voice and hand motion recorded on mobile cameras.",
+      "measurement_note": "ASR time is measured from the first decoded audio sample. Inspect stream start offsets before comparing to requested frame times. Energy threshold groups are separate from sound onset.",
+      "samples": [
+        {
+          "id": "HS-0001",
+          "audio_video_url": "https://raw.githubusercontent.com/mccs2023/mccs2023.github.io/72e022dd0b6bad19942a6a4cb89aaff43e42b280/HS-0001.mp4",
+          "sha256": "eb6e7bf3da7fb892fca39962c3f3bf5dea9821b0fe34ccaba5284d4f5f354c87",
+          "bytes": 2158720,
+          "native_video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1",
+            "start_time": "0.000000",
+            "duration": "7.366633",
+            "display_rotation_degrees": 0
+          },
+          "native_audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "7.381312"
+          },
+          "decoded_audio_seconds": 7.381312,
+          "publisher_line_matched_by_local_asr": true,
+          "asr_first_word_seconds_from_decoded_audio": 0.78,
+          "asr_first_word_seconds_on_container_clock": 0.78,
+          "frames_checked_seconds_from_container_start": [
+            0.15,
+            0.7,
+            1.3,
+            2.1,
+            3.1,
+            4.0,
+            5.0
+          ],
+          "visual_observation": "0.15 s: hand already raised. The beginning of the greeting corresponds to the first word in the recording.",
+          "minimum_gap_s": 0.14,
+          "measurement_by_gate_dbfs": {
+            "-50": {
+              "leading_low_energy_s": 0.82,
+              "trailing_low_energy_s": 0.256,
+              "internal_gaps": [
+                {
+                  "start_s": 1.24,
+                  "end_s": 1.47,
+                  "duration_s": 0.23
+                },
+                {
+                  "start_s": 1.7,
+                  "end_s": 2.57,
+                  "duration_s": 0.87
+                },
+                {
+                  "start_s": 2.97,
+                  "end_s": 3.39,
+                  "duration_s": 0.42
+                },
+                {
+                  "start_s": 3.75,
+                  "end_s": 4.25,
+                  "duration_s": 0.5
+                },
+                {
+                  "start_s": 4.55,
+                  "end_s": 4.97,
+                  "duration_s": 0.42
+                },
+                {
+                  "start_s": 5.28,
+                  "end_s": 5.76,
+                  "duration_s": 0.48
+                },
+                {
+                  "start_s": 5.96,
+                  "end_s": 6.38,
+                  "duration_s": 0.42
+                },
+                {
+                  "start_s": 6.6,
+                  "end_s": 7.08,
+                  "duration_s": 0.48
+                }
+              ]
+            },
+            "-46": {
+              "leading_low_energy_s": 0.83,
+              "trailing_low_energy_s": 0.796,
+              "internal_gaps": [
+                {
+                  "start_s": 1.21,
+                  "end_s": 1.49,
+                  "duration_s": 0.28
+                },
+                {
+                  "start_s": 1.68,
+                  "end_s": 2.58,
+                  "duration_s": 0.9
+                },
+                {
+                  "start_s": 2.94,
+                  "end_s": 3.39,
+                  "duration_s": 0.45
+                },
+                {
+                  "start_s": 3.69,
+                  "end_s": 4.26,
+                  "duration_s": 0.57
+                },
+                {
+                  "start_s": 4.5,
+                  "end_s": 4.98,
+                  "duration_s": 0.48
+                },
+                {
+                  "start_s": 5.27,
+                  "end_s": 5.77,
+                  "duration_s": 0.5
+                },
+                {
+                  "start_s": 5.94,
+                  "end_s": 6.39,
+                  "duration_s": 0.45
+                }
+              ]
+            },
+            "-42": {
+              "leading_low_energy_s": 0.83,
+              "trailing_low_energy_s": 0.866,
+              "internal_gaps": [
+                {
+                  "start_s": 1.17,
+                  "end_s": 2.63,
+                  "duration_s": 1.46
+                },
+                {
+                  "start_s": 2.93,
+                  "end_s": 3.41,
+                  "duration_s": 0.48
+                },
+                {
+                  "start_s": 3.58,
+                  "end_s": 4.27,
+                  "duration_s": 0.69
+                },
+                {
+                  "start_s": 4.48,
+                  "end_s": 5.0,
+                  "duration_s": 0.52
+                },
+                {
+                  "start_s": 5.23,
+                  "end_s": 5.79,
+                  "duration_s": 0.56
+                },
+                {
+                  "start_s": 5.85,
+                  "end_s": 6.4,
+                  "duration_s": 0.55
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "LF-0029",
+          "audio_video_url": "https://raw.githubusercontent.com/mccs2023/mccs2023.github.io/72e022dd0b6bad19942a6a4cb89aaff43e42b280/LF-0029.mp4",
+          "sha256": "2594354be5cdd99aed16473ca8cfb95afe266808d02a113f87efc48761448218",
+          "bytes": 9163457,
+          "native_video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "30/1",
+            "start_time": "0.003500",
+            "duration": "7.916544",
+            "side_data_list": [
+              {}
+            ],
+            "display_rotation_degrees": -90
+          },
+          "native_audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "7.893333"
+          },
+          "decoded_audio_seconds": 7.893313,
+          "publisher_line_matched_by_local_asr": true,
+          "asr_first_word_seconds_from_decoded_audio": 1.08,
+          "asr_first_word_seconds_on_container_clock": 1.08,
+          "frames_checked_seconds_from_container_start": [
+            0.15,
+            0.7,
+            1.3,
+            2.1,
+            3.1,
+            4.0,
+            5.0
+          ],
+          "visual_observation": "0.15 s: hand down. At 0.70 s a hand is beside the face, before the first word located by local ASR.",
+          "minimum_gap_s": 0.14,
+          "measurement_by_gate_dbfs": {
+            "-50": {
+              "leading_low_energy_s": 1.18,
+              "trailing_low_energy_s": 1.198,
+              "internal_gaps": [
+                {
+                  "start_s": 1.7,
+                  "end_s": 1.97,
+                  "duration_s": 0.27
+                },
+                {
+                  "start_s": 2.63,
+                  "end_s": 2.77,
+                  "duration_s": 0.14
+                },
+                {
+                  "start_s": 3.35,
+                  "end_s": 3.85,
+                  "duration_s": 0.5
+                },
+                {
+                  "start_s": 4.24,
+                  "end_s": 4.62,
+                  "duration_s": 0.38
+                },
+                {
+                  "start_s": 5.1,
+                  "end_s": 5.47,
+                  "duration_s": 0.37
+                },
+                {
+                  "start_s": 5.99,
+                  "end_s": 6.36,
+                  "duration_s": 0.37
+                }
+              ]
+            },
+            "-46": {
+              "leading_low_energy_s": 1.19,
+              "trailing_low_energy_s": 1.418,
+              "internal_gaps": [
+                {
+                  "start_s": 1.59,
+                  "end_s": 1.97,
+                  "duration_s": 0.38
+                },
+                {
+                  "start_s": 2.62,
+                  "end_s": 2.8,
+                  "duration_s": 0.18
+                },
+                {
+                  "start_s": 3.33,
+                  "end_s": 3.85,
+                  "duration_s": 0.52
+                },
+                {
+                  "start_s": 4.23,
+                  "end_s": 4.62,
+                  "duration_s": 0.39
+                },
+                {
+                  "start_s": 5.08,
+                  "end_s": 5.5,
+                  "duration_s": 0.42
+                },
+                {
+                  "start_s": 5.99,
+                  "end_s": 6.37,
+                  "duration_s": 0.38
+                }
+              ]
+            },
+            "-42": {
+              "leading_low_energy_s": 1.19,
+              "trailing_low_energy_s": 1.438,
+              "internal_gaps": [
+                {
+                  "start_s": 1.55,
+                  "end_s": 1.98,
+                  "duration_s": 0.43
+                },
+                {
+                  "start_s": 2.14,
+                  "end_s": 2.37,
+                  "duration_s": 0.23
+                },
+                {
+                  "start_s": 2.52,
+                  "end_s": 2.93,
+                  "duration_s": 0.41
+                },
+                {
+                  "start_s": 3.27,
+                  "end_s": 3.86,
+                  "duration_s": 0.59
+                },
+                {
+                  "start_s": 4.22,
+                  "end_s": 4.63,
+                  "duration_s": 0.41
+                },
+                {
+                  "start_s": 5.07,
+                  "end_s": 5.53,
+                  "duration_s": 0.46
+                },
+                {
+                  "start_s": 5.98,
+                  "end_s": 6.38,
+                  "duration_s": 0.4
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "WT-0401",
+          "audio_video_url": "https://raw.githubusercontent.com/mccs2023/mccs2023.github.io/72e022dd0b6bad19942a6a4cb89aaff43e42b280/WT-0401.mp4",
+          "sha256": "58b5362e4fc1fbc6b3c7b6254e47ce40230eaf4fbb67b9285d3f4d762327f54b",
+          "bytes": 2659399,
+          "native_video": {
+            "codec_name": "hevc",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "30/1",
+            "start_time": "0.000000",
+            "duration": "9.966667",
+            "display_rotation_degrees": 0
+          },
+          "native_audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "9.982993"
+          },
+          "decoded_audio_seconds": 9.984562,
+          "publisher_line_matched_by_local_asr": true,
+          "asr_first_word_seconds_from_decoded_audio": 1.8,
+          "asr_first_word_seconds_on_container_clock": 1.8,
+          "frames_checked_seconds_from_container_start": [
+            0.15,
+            0.7,
+            1.3,
+            2.1,
+            3.1,
+            4.0,
+            5.0
+          ],
+          "visual_observation": "0.15 s: arm already extended. At 1.30 s hand near head. The fixed energy gate does not resolve a leading window.",
+          "minimum_gap_s": 0.14,
+          "measurement_by_gate_dbfs": {
+            "-50": {
+              "leading_low_energy_s": 0.0,
+              "trailing_low_energy_s": 0.01,
+              "internal_gaps": []
+            },
+            "-46": {
+              "leading_low_energy_s": 0.0,
+              "trailing_low_energy_s": 0.02,
+              "internal_gaps": []
+            },
+            "-42": {
+              "leading_low_energy_s": 0.01,
+              "trailing_low_energy_s": 0.02,
+              "internal_gaps": [
+                {
+                  "start_s": 0.13,
+                  "end_s": 0.31,
+                  "duration_s": 0.18
+                },
+                {
+                  "start_s": 0.46,
+                  "end_s": 0.6,
+                  "duration_s": 0.14
+                },
+                {
+                  "start_s": 1.13,
+                  "end_s": 1.31,
+                  "duration_s": 0.18
+                },
+                {
+                  "start_s": 2.6,
+                  "end_s": 2.82,
+                  "duration_s": 0.22
+                },
+                {
+                  "start_s": 3.42,
+                  "end_s": 3.65,
+                  "duration_s": 0.23
+                },
+                {
+                  "start_s": 3.82,
+                  "end_s": 3.98,
+                  "duration_s": 0.16
+                },
+                {
+                  "start_s": 8.17,
+                  "end_s": 8.34,
+                  "duration_s": 0.17
+                },
+                {
+                  "start_s": 9.3,
+                  "end_s": 9.48,
+                  "duration_s": 0.18
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "XP-0150",
+          "audio_video_url": "https://raw.githubusercontent.com/mccs2023/mccs2023.github.io/72e022dd0b6bad19942a6a4cb89aaff43e42b280/XP-0150.mp4",
+          "sha256": "5e7faafcf51e8d6242cfba7077892fa0ef0b4af74dc6931f30f342038153d481",
+          "bytes": 10012101,
+          "native_video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "60/1",
+            "start_time": "0.000000",
+            "duration": "9.489367",
+            "display_rotation_degrees": 0
+          },
+          "native_audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "start_time": "0.092771",
+            "duration": "9.408000"
+          },
+          "decoded_audio_seconds": 9.408,
+          "publisher_line_matched_by_local_asr": true,
+          "asr_first_word_seconds_from_decoded_audio": 1.08,
+          "asr_first_word_seconds_on_container_clock": 1.172771,
+          "frames_checked_seconds_from_container_start": [
+            0.15,
+            0.7,
+            1.3,
+            2.1,
+            3.1,
+            4.0,
+            5.0
+          ],
+          "visual_observation": "0.15 s: hand down, then raised toward the face at 0.70 s. The audio stream starts later than video in this MP4.",
+          "minimum_gap_s": 0.14,
+          "measurement_by_gate_dbfs": {
+            "-50": {
+              "leading_low_energy_s": 0.52,
+              "trailing_low_energy_s": 0.633,
+              "internal_gaps": [
+                {
+                  "start_s": 0.56,
+                  "end_s": 0.81,
+                  "duration_s": 0.25
+                },
+                {
+                  "start_s": 2.34,
+                  "end_s": 2.51,
+                  "duration_s": 0.17
+                },
+                {
+                  "start_s": 3.08,
+                  "end_s": 3.27,
+                  "duration_s": 0.19
+                },
+                {
+                  "start_s": 3.69,
+                  "end_s": 3.83,
+                  "duration_s": 0.14
+                },
+                {
+                  "start_s": 4.52,
+                  "end_s": 5.1,
+                  "duration_s": 0.58
+                },
+                {
+                  "start_s": 6.4,
+                  "end_s": 6.65,
+                  "duration_s": 0.25
+                },
+                {
+                  "start_s": 7.2,
+                  "end_s": 7.51,
+                  "duration_s": 0.31
+                },
+                {
+                  "start_s": 8.02,
+                  "end_s": 8.34,
+                  "duration_s": 0.32
+                }
+              ]
+            },
+            "-46": {
+              "leading_low_energy_s": 0.82,
+              "trailing_low_energy_s": 0.653,
+              "internal_gaps": [
+                {
+                  "start_s": 1.63,
+                  "end_s": 1.8,
+                  "duration_s": 0.17
+                },
+                {
+                  "start_s": 2.32,
+                  "end_s": 2.54,
+                  "duration_s": 0.22
+                },
+                {
+                  "start_s": 3.07,
+                  "end_s": 3.28,
+                  "duration_s": 0.21
+                },
+                {
+                  "start_s": 3.67,
+                  "end_s": 4.03,
+                  "duration_s": 0.36
+                },
+                {
+                  "start_s": 4.47,
+                  "end_s": 5.16,
+                  "duration_s": 0.69
+                },
+                {
+                  "start_s": 5.57,
+                  "end_s": 5.75,
+                  "duration_s": 0.18
+                },
+                {
+                  "start_s": 6.32,
+                  "end_s": 6.68,
+                  "duration_s": 0.36
+                },
+                {
+                  "start_s": 7.2,
+                  "end_s": 7.51,
+                  "duration_s": 0.31
+                },
+                {
+                  "start_s": 8.01,
+                  "end_s": 8.35,
+                  "duration_s": 0.34
+                }
+              ]
+            },
+            "-42": {
+              "leading_low_energy_s": 0.86,
+              "trailing_low_energy_s": 0.713,
+              "internal_gaps": [
+                {
+                  "start_s": 1.58,
+                  "end_s": 1.8,
+                  "duration_s": 0.22
+                },
+                {
+                  "start_s": 2.29,
+                  "end_s": 2.55,
+                  "duration_s": 0.26
+                },
+                {
+                  "start_s": 3.06,
+                  "end_s": 3.29,
+                  "duration_s": 0.23
+                },
+                {
+                  "start_s": 3.65,
+                  "end_s": 4.04,
+                  "duration_s": 0.39
+                },
+                {
+                  "start_s": 4.45,
+                  "end_s": 5.17,
+                  "duration_s": 0.72
+                },
+                {
+                  "start_s": 5.52,
+                  "end_s": 5.76,
+                  "duration_s": 0.24
+                },
+                {
+                  "start_s": 6.32,
+                  "end_s": 6.68,
+                  "duration_s": 0.36
+                },
+                {
+                  "start_s": 7.07,
+                  "end_s": 7.52,
+                  "duration_s": 0.45
+                },
+                {
+                  "start_s": 8.0,
+                  "end_s": 8.36,
+                  "duration_s": 0.36
+                }
+              ]
+            }
+          }
+        }
+      ]
     }
   ]
 }
