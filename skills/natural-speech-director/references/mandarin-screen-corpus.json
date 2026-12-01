@@ -4004,6 +4004,236 @@
               "observation": "The same question ending reappears before the answer is finished. Reference speaker position is in a following turn."
             }
           ]
+        },
+        {
+          "id": "black_mask_1996_part005",
+          "title": "黑侠",
+          "language": "Mandarin in released soundtrack",
+          "source_recording": "Screen performance excerpt in the publisher showcase.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/counting/zh_full.mp3",
+            "sha256": "49bab3685630ca009291745e3a0a93893f2536a785a498e14416d15388f07409",
+            "decoded_16k_pcm_sha256": "7e4dadbe7fec35e8aefa1ed9bfafda2e4bc4a394d0db2d5704305518d55d4387",
+            "bytes": 727327,
+            "duration_seconds": 90.82
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/counting.json",
+          "label_sha256": "ae9eb48f00212574faae8aa94f4873cc4ce9945452200fd1ee994843d5343572",
+          "reference_clips": [
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/counting/zh_ref_a.mp3",
+              "sha256": "6be67e3b1add10f6b71ae06aa201b2d82db37efdd88d60589580085b714dfd7e",
+              "author_speaker": "spk_10",
+              "author_seconds": [
+                0.0,
+                1.84
+              ],
+              "measured_start_seconds": 0.0,
+              "alignment_pearson": 0.999996
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                7.9,
+                21.7
+              ],
+              "local_asr_anchors_seconds": {
+                "first_short_sound": 8.48,
+                "second_short_sound": 9.92,
+                "warning_start": 12.2,
+                "direction_start": 18.02
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  11.76,
+                  12.14
+                ],
+                [
+                  12.8,
+                  13.69
+                ]
+              ],
+              "observation": "Two small acknowledgments precede a caution and an invitation to move this way. Keep cues for the different actions separate while retaining the original mix. The Film Archive describes the original as Cantonese; this publisher sample contains Mandarin."
+            },
+            {
+              "review_seconds": [
+                53.0,
+                64.5
+              ],
+              "local_asr_anchors_seconds": {
+                "first_attempt": 53.04,
+                "restart": 55.56,
+                "request_keyword": 56.16,
+                "echo_with_referent": 61.64
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  57.86,
+                  58.01
+                ],
+                [
+                  64.29,
+                  64.46
+                ]
+              ],
+              "observation": "A hesitant restart precedes the request. The responding utterance echoes the key verb and specifies the person. Do not insert a fixed hold from the mixed-track length."
+            }
+          ],
+          "film_title_source": "https://www.filmarchive.gov.hk/sc/web/hkfa/2024/martial/pe-event-2024-martial-fs-film16.html"
+        },
+        {
+          "id": "cd1_part009",
+          "title": "cd1 (publisher recording label)",
+          "language": "Mandarin in released soundtrack",
+          "source_recording": "Screen performance excerpt in the publisher showcase.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/gender/zh_full.mp3",
+            "sha256": "757aa5fa419e9fd17f063b817ea6600ea60eda0b0b23b204d3e029f81b18fc84",
+            "decoded_16k_pcm_sha256": "27d1c72d1c911431bd4e44bf4ccd59cb890306ffafd730e4b4a50859c38afbfd",
+            "bytes": 650387,
+            "duration_seconds": 81.2100625
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/gender.json",
+          "label_sha256": "e4b6dd341c1890f2f6eeb2f97ed6b9dabad9830394c1ab7602c0ec63d5ac9164",
+          "reference_clips": [
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/gender/zh_ref_a.mp3",
+              "sha256": "4b52749252f399bdda1b68c0f358b0bed27187b644f3f99bb4c8a08beb46aff1",
+              "author_speaker": "spk_02",
+              "author_seconds": [
+                2.08,
+                3.84
+              ],
+              "measured_start_seconds": 2.08,
+              "alignment_pearson": 0.999401
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                15.9,
+                27.4
+              ],
+              "local_asr_anchors_seconds": {
+                "evasion": 16.24,
+                "person_reference": 18.34,
+                "recall_interjection": 23.26,
+                "repeat_show_this": 24.28
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  18.23,
+                  18.37
+                ],
+                [
+                  22.92,
+                  23.41
+                ]
+              ],
+              "observation": "Asking about prior contact leads to recollection. A short interjection brings in something the person had sent. Local ASR roughly locates the repetition. The audio excerpt does not identify the film title in the release."
+            },
+            {
+              "review_seconds": [
+                28.2,
+                36.4
+              ],
+              "local_asr_anchors_seconds": {
+                "invitation_to_look": 28.5,
+                "report_start": 29.16,
+                "follow_up_status": 33.44
+              },
+              "chosen_low_energy_seconds": [],
+              "observation": "The speaker invites the listener to look and then describes what the message said before returning to the lack of later contact. No qualifying 0.14 s low-energy gap measured on the released mix in this window."
+            }
+          ]
+        },
+        {
+          "id": "an_se_tang_part013",
+          "title": "暗色天堂",
+          "language": "Mandarin in released soundtrack",
+          "source_recording": "Screen performance excerpt in the publisher showcase.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/verification/zh_full.mp3",
+            "sha256": "a789850b75151b7b4fc19973a01f242210abe8d225f1d959e89f2318e26fa696",
+            "decoded_16k_pcm_sha256": "859701bc8d9ec08f24a5a3d6b1953e4fe93d8a16f53c6dd5641985a091586826",
+            "bytes": 660418,
+            "duration_seconds": 82.46
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/verification.json",
+          "label_sha256": "815f3a350132f132b522d649a0300cbfc81ae6aede4b5c74375cb7da7af9a633",
+          "reference_clips": [
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/verification/zh_ref_a.mp3",
+              "sha256": "0f8df575d3ece137169581df3896898e280d19c24d4f4cb7bac7d5bd181f5f36",
+              "author_speaker": "spk_08",
+              "author_seconds": [
+                0.0,
+                5.08
+              ],
+              "measured_start_seconds": 0.0,
+              "alignment_pearson": 1.0
+            },
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/verification/zh_ref_b.mp3",
+              "sha256": "b7fa988e3562e2af98b8c4e8d5212416b76b878a3ee4f879dec7804685e4e539",
+              "author_speaker": "spk_07",
+              "author_seconds": [
+                12.58,
+                14.86
+              ],
+              "measured_start_seconds": 12.58,
+              "alignment_pearson": 0.999578
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                12.4,
+                19.4
+              ],
+              "local_asr_anchors_seconds": {
+                "first_speaker_reference_start": 12.58,
+                "next_request_reference_start": 15.06,
+                "listen_instruction": 17.32
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  14.79,
+                  15.06
+                ],
+                [
+                  16.1,
+                  17.46
+                ]
+              ],
+              "observation": "One person begins an explanation, then the other asks to finish speaking and brings the listener's attention back. The first change of speaker is also identified in the author's timed verification prompts."
+            },
+            {
+              "review_seconds": [
+                24.6,
+                39.5
+              ],
+              "local_asr_anchors_seconds": {
+                "ok": 24.9,
+                "confirmation_question": 31.74,
+                "short_reply": 33.06,
+                "deadline_number": 36.44
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  31.9,
+                  33.17
+                ],
+                [
+                  33.22,
+                  36.12
+                ]
+              ],
+              "observation": "An English acknowledgement is followed by a Mandarin confirmation question, a short affirmative response, and a separate instruction with a two-day interval. Preserve who asks and who confirms."
+            }
+          ],
+          "film_title_source": "https://www.emp.hk/ct/production/all/heaven-in-the-dark"
         }
       ],
       "catalogue_check": {
