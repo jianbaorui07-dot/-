@@ -189,6 +189,14 @@ Emilia2 作者公开了一段约 11 分 43 秒的普通话双人节目。作者�
 
 用「这期先聊到这儿。清单放在节目说明里。试过以后，欢迎回来留言。」练。第二条接在另一位主持刚总结以后，先自然收完聊天，再说清听众现在去哪里拿清单、什么时候回来留言。让听者分别复述这两件事，并指出哪里听出了当前谈话已经结束。 [原创同稿计划](../assets/mandarin-host-finish-with-followup-audition.json)
 
+## 答完上一题再把下一问递出去
+
+同一段 Emilia2 双人节目在约 316.12 秒由第一位预告接下来要讲什么，约 321.58 秒第二位用「其实」接进下一节。约 563.54 秒第一位又转进常见问题，问到后半句后，另一位在约 573.22–573.26 秒接答。第二位答完仍继续发言，约 587.54 秒提出下一问，约 593.95 秒第一位才接答。作者的轮次表分别记为 S1、S2、S1。 [作者节目原音](https://charlesnii.github.io/Emilia2-demo/#preview) · [两处换段的词位](mandarin-long-speech-corpus.json)
+
+−46 dBFS 下，同一位主持在 587.10–587.69 秒有约 0.59 秒的低能量窗，两次换人附近各有约 0.53 秒。换到 −42 dBFS，这三个窗口仍接近。复听节目按「上一题已答完」「这题完整问出口」「谁来答」分段，并用原声和轮次表一同确定说话人。测到的窗口只对应作者发布的剪辑版。 [轮次和两套门限](mandarin-long-speech-corpus.json)
+
+同稿先回答一个人能不能做完，再问如果中途离开，回来从哪一步接着做。第一条由主持人自己继续讲，第二条把新问题问给搭档。请听者复述哪一题已经回答、新问题在问哪一步，以及下一位应当由谁开口。 [原创两遍练习](../assets/mandarin-host-answer-then-hand-over-a-question-audition.json)
+
 ## 台上问答如何确认问题再分开回答
 
 Hy-SimulMT 的招聘问答回放有独立英语原声。视频的默认轨从一句英文问候接到中文解说，第三条音轨保留了问答的英语。回看这条轨的语句、前后话轮和台上画面，时间从发布视频的开头计。 [发布方回放](https://github.com/Tencent-Hunyuan/Hy-SimulMT/blob/7efcb18c521a7025b37d4bc2230a1df8ade83950/README.md#beyond-text-preserving-the-speakers-voice) · [音轨与回看窗口](mandarin-screen-corpus.json)

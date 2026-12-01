@@ -362,7 +362,102 @@
           "energy_gate_dbfs": -46,
           "minimum_low_energy_span_s": 0.14,
           "observation": "The publisher attributes six successive closing turns, including a short response at the beginning of a full next turn and two separately attributed farewells. Word and waveform times are local approximations from the mono clip."
-        }
+        },
+          {
+            "seconds": [
+              313.0,
+              328.0
+            ],
+            "author_transcript_turn_indices_zero_based": [
+              8,
+              9
+            ],
+            "author_speaker_order": [
+              "S1",
+              "S2"
+            ],
+            "approximate_word_anchors_seconds": {
+              "S1_Na_jiexialai": [
+                316.12
+              ],
+              "S2_Qishi": [
+                321.58
+              ]
+            },
+            "observation": "第一位说接下来要分享什么，第二位以其实开头进入下一节。"
+          },
+          {
+            "seconds": [
+              561.0,
+              597.8
+            ],
+            "author_transcript_turn_indices_zero_based": [
+              16,
+              17,
+              18
+            ],
+            "author_speaker_order": [
+              "S1",
+              "S2",
+              "S1"
+            ],
+            "approximate_word_anchors_seconds": {
+              "S1_topic": [
+                563.54
+              ],
+              "S1_restated_question": [
+                571.12,
+                571.16
+              ],
+              "S1_question_final_ne": [
+                572.46,
+                572.5
+              ],
+              "S2_Na_dangran": [
+                573.22,
+                573.26
+              ],
+              "S2_second_question_transition": [
+                587.54
+              ],
+              "S1_Na_qishi": [
+                593.95,
+                594.25
+              ]
+            },
+            "measurement": "FFmpeg 解码原音，16 kHz 单声道，不调响度。低能量最短窗 0.14 秒，窗起讫和本地词位均按作者预览音频计。自动词位与低能量窗可重合。",
+            "selected_low_energy_windows_by_gate_dbfs": {
+              "-42": {
+                "first_question_to_S2": [
+                  572.8,
+                  573.33
+                ],
+                "S2_same_speaker_next_question": [
+                  587.07,
+                  587.69
+                ],
+                "second_question_to_S1": [
+                  593.51,
+                  594.05
+                ]
+              },
+              "-46": {
+                "first_question_to_S2": [
+                  572.8,
+                  573.33
+                ],
+                "S2_same_speaker_next_question": [
+                  587.1,
+                  587.69
+                ],
+                "second_question_to_S1": [
+                  593.52,
+                  594.05
+                ]
+              }
+            },
+            "observation": "同一位主持人回答第一题后提出第二题。回听第二题转折处和两次真正换人处，低能量窗口很接近。源为作者整理过的节目预览，停连只适用于这一版。"
+          }
       ]
     },
     {
