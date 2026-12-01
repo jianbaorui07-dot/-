@@ -593,7 +593,194 @@
               "-42": [],
               "-46": []
             }
-          }
+          },
+        {
+          "id": "230636120099_7mx8A_25_13800",
+          "label_domain": "News",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/230636120099_7mx8A_25_13800.wav",
+            "sha256": "63edda62e2ba76f5191fd0b0a37ce4593a02c100a0b89e4bc8f85c5990275036",
+            "bytes": 441644,
+            "duration_seconds": 13.8,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            13.8
+          ],
+          "publisher_transcript_keywords": [
+            "如果",
+            "咁",
+            "就会",
+            "三百五十六公里"
+          ],
+          "local_word_anchors_s": {
+            "condition": [
+              0.54,
+              0.54
+            ],
+            "result_connective": [
+              2.62,
+              2.64
+            ],
+            "number_beginning": [
+              11.94,
+              11.95
+            ]
+          },
+          "local_decode_windows_s": [
+            [
+              0,
+              13.8
+            ],
+            [
+              0,
+              3.2
+            ],
+            [
+              1.78,
+              8.8
+            ],
+            [
+              8.05,
+              13.8
+            ]
+          ],
+          "local_decoder_modes": [
+            "auto",
+            "yue"
+          ],
+          "fixed_gates": [
+            {
+              "gate_dbfs": -42,
+              "minimum_gap_s": 0.14,
+              "internal_low_energy_s": [
+                [
+                  2.07,
+                  2.8
+                ],
+                [
+                  3.6,
+                  4.01
+                ],
+                [
+                  5.67,
+                  6.51
+                ],
+                [
+                  8.56,
+                  9.38
+                ],
+                [
+                  10.12,
+                  10.46
+                ],
+                [
+                  11.61,
+                  11.87
+                ]
+              ]
+            },
+            {
+              "gate_dbfs": -46,
+              "minimum_gap_s": 0.14,
+              "internal_low_energy_s": [
+                [
+                  2.07,
+                  2.8
+                ],
+                [
+                  3.61,
+                  4.01
+                ],
+                [
+                  5.68,
+                  6.51
+                ],
+                [
+                  8.58,
+                  9.36
+                ],
+                [
+                  10.13,
+                  10.44
+                ],
+                [
+                  11.62,
+                  11.84
+                ]
+              ]
+            }
+          ],
+          "observation": "The projected number belongs to a condition. Local clips retain the connective and the number while changing part of the place wording. The reconnective falls close to the low-energy interval, so use the syllables instead of a gate alone."
+        },
+        {
+          "id": "gd0006277_2929310_2932210",
+          "label_domain": "Storytelling",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/gd0006277_2929310_2932210.wav",
+            "sha256": "d029018f0dcaf6bbd66f1f9c1633dc30846e809f4b698a14b70b0849cf77a266",
+            "bytes": 98382,
+            "duration_seconds": 3.072,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            3.072
+          ],
+          "publisher_transcript_keywords": [
+            "两只",
+            "都",
+            "嘢食"
+          ],
+          "local_word_anchors_s": {
+            "quantity": [
+              0.48,
+              0.48
+            ],
+            "both": [
+              1.74,
+              1.8
+            ],
+            "food": [
+              2.22,
+              2.22
+            ]
+          },
+          "local_decode_windows_s": [
+            [
+              0,
+              3.072
+            ],
+            [
+              0,
+              2.13
+            ],
+            [
+              1.38,
+              3.072
+            ]
+          ],
+          "local_decoder_modes": [
+            "auto",
+            "yue"
+          ],
+          "fixed_gates": [
+            {
+              "gate_dbfs": -42,
+              "minimum_gap_s": 0.14,
+              "internal_low_energy_s": []
+            },
+            {
+              "gate_dbfs": -46,
+              "minimum_gap_s": 0.14,
+              "internal_low_energy_s": []
+            }
+          ],
+          "observation": "The short story sentence confirms something about both animals. The full source decodes the referent while the shortened window replaces it with first person."
+        }
       ]
     },
     {
