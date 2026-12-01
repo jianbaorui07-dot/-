@@ -814,5 +814,227 @@
         }
       ]
     }
+  ],
+  "staged_dialogue_examples": [
+    {
+      "id": "EmoDialogCN/data/videos/test.mp4",
+      "revision": "884f4800f99636df94416314c4d378f9696d5aaa",
+      "public_preview_url": "https://raw.githubusercontent.com/EmoDialogCN/EmoDialog/884f4800f99636df94416314c4d378f9696d5aaa/data/videos/test.mp4",
+      "sha256": "d8886304f1e99210e79b31e29aff8324191139abb7873b93de9e655c6a18fc6a",
+      "bytes": 88201541,
+      "author_method_url": "https://raw.githubusercontent.com/EmoDialogCN/EmoDialog/884f4800f99636df94416314c4d378f9696d5aaa/README.md",
+      "author_method_sha256": "329db759e60e41d18af438a45366a4dcdab4298e3116b61eb85d66252c38a135",
+      "dataset_card": "https://huggingface.co/datasets/EmoDialogCN/EmoDialogCN-21.8K",
+      "usage": "Analysis of the public repository test clip. The full corpus card lists CC BY-NC-SA 4.0 and requires access approval. No full-corpus items were retrieved.",
+      "recording": "Mandarin studio dialogue demonstration with both participants visible. The sample script file was not assigned to this public recording. Word positions are locally estimated.",
+      "container_length_s": 60.114333,
+      "audio_decode_length_s": 60.046813,
+      "audio_sample_rate_hz": 44100,
+      "audio_channel_count": 2,
+      "video_start_s": 0.081,
+      "video_fps": 30,
+      "decoded_16k_stereo_float32_sha256": "e263d88ac6dee2a1443305ead49da70ec19683e755e353ca6fc0647a073f9be5",
+      "mono_locator_windows": 8,
+      "paired_channel_locator_windows": 8,
+      "review_window": {
+        "seconds": [
+          32.4,
+          44.1
+        ],
+        "word_anchors_s": {
+          "second_speaker_echoes_explanation": {
+            "left": 37.54,
+            "right": 37.6
+          },
+          "asks_how_many_times": {
+            "left": 38.62,
+            "right": 38.62
+          },
+          "third_rhetorical_question": {
+            "left": 40.18,
+            "right": 40.24
+          }
+        },
+        "frame_note": "Right participant is speaking at 33.481 and 35.181 s. Left participant is speaking at 37.881, 40.814 and 43.448 s.",
+        "matched_content_check": "The two channel recognitions yielded the same 35 characters in the 35.5–44 s probe.",
+        "matched_content_interval_s": [
+          35.5,
+          44
+        ],
+        "left_rms_dbfs": -20.66,
+        "right_rms_dbfs": -32.92,
+        "fixed_gate_profiles": {
+          "measured_seconds": [
+            37.2,
+            44.1
+          ],
+          "gate_dbfs": -46,
+          "min_interval_s": 0.14,
+          "channel_0_internal_gaps_s": [
+            [
+              38.29,
+              38.62
+            ],
+            [
+              39.78,
+              40.16
+            ]
+          ],
+          "channel_1_internal_gaps_s": [
+            [
+              38.27,
+              38.77
+            ],
+            [
+              39.76,
+              40.19
+            ],
+            [
+              40.62,
+              40.92
+            ],
+            [
+              41.91,
+              42.18
+            ],
+            [
+              42.46,
+              42.6
+            ],
+            [
+              42.95,
+              43.09
+            ],
+            [
+              43.84,
+              43.98
+            ]
+          ]
+        }
+      },
+      "stereo_delay_checks": {
+        "method": "44.1 kHz centered cross-correlation normalized by both section energies, maximum absolute peak within ±300 ms. Positive lag means the matching component arrives later on the left.",
+        "whole_clip_zero_lag_correlation": 0.02235,
+        "comparison_windows": [
+          {
+            "seconds": [
+              8.8,
+              12.7
+            ],
+            "best_signed_ncc": 0.615001,
+            "lag_ms": 8.18594
+          },
+          {
+            "seconds": [
+              14.6,
+              17.35
+            ],
+            "best_signed_ncc": 0.614925,
+            "lag_ms": -8.34467
+          },
+          {
+            "seconds": [
+              32.4,
+              36.1
+            ],
+            "best_signed_ncc": -0.514131,
+            "lag_ms": 9.00227
+          },
+          {
+            "seconds": [
+              37.5,
+              39.9
+            ],
+            "best_signed_ncc": -0.50584,
+            "lag_ms": -9.161
+          },
+          {
+            "seconds": [
+              40.2,
+              44.05
+            ],
+            "best_signed_ncc": -0.413224,
+            "lag_ms": -9.161
+          }
+        ]
+      },
+      "checked_video_frames": [
+        {
+          "requested_s": 6.4,
+          "actual_pts_s": 6.414,
+          "frame_checksum": "EE6C664D"
+        },
+        {
+          "requested_s": 9.65,
+          "actual_pts_s": 9.681,
+          "frame_checksum": "F2DD25CC"
+        },
+        {
+          "requested_s": 11.95,
+          "actual_pts_s": 11.981,
+          "frame_checksum": "88E9926B"
+        },
+        {
+          "requested_s": 15.31,
+          "actual_pts_s": 15.314,
+          "frame_checksum": "15576999"
+        },
+        {
+          "requested_s": 16.45,
+          "actual_pts_s": 16.481,
+          "frame_checksum": "824520E5"
+        },
+        {
+          "requested_s": 18.85,
+          "actual_pts_s": 18.881,
+          "frame_checksum": "2443274B"
+        },
+        {
+          "requested_s": 25.55,
+          "actual_pts_s": 25.581,
+          "frame_checksum": "ACE6F2CD"
+        },
+        {
+          "requested_s": 33.45,
+          "actual_pts_s": 33.481,
+          "frame_checksum": "28FC56AE"
+        },
+        {
+          "requested_s": 35.15,
+          "actual_pts_s": 35.181,
+          "frame_checksum": "FCB25132"
+        },
+        {
+          "requested_s": 37.86,
+          "actual_pts_s": 37.881,
+          "frame_checksum": "32837F14"
+        },
+        {
+          "requested_s": 40.8,
+          "actual_pts_s": 40.814,
+          "frame_checksum": "8F128C0D"
+        },
+        {
+          "requested_s": 43.44,
+          "actual_pts_s": 43.448,
+          "frame_checksum": "2A02B167"
+        },
+        {
+          "requested_s": 46.45,
+          "actual_pts_s": 46.481,
+          "frame_checksum": "9E92EBB2"
+        },
+        {
+          "requested_s": 53.35,
+          "actual_pts_s": 53.381,
+          "frame_checksum": "A1B74F8F"
+        },
+        {
+          "requested_s": 59.32,
+          "actual_pts_s": 59.348,
+          "frame_checksum": "DCE744E6"
+        }
+      ]
+    }
   ]
 }

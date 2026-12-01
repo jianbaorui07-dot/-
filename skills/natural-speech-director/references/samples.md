@@ -5,6 +5,7 @@
 | 来源 | 适合观察 | 发布方的使用说明 |
 | --- | --- | --- |
 | **EmotionTalk** | 23.6 小时中文即兴对话，约 19,250 句，有七种情绪标注和说话风格描述。按连续轮次找情绪的原因、转折和回应。 | 项目说明为学术用途。 [作者 GitHub](https://github.com/NKU-HLT/EmotionTalk) · [数据页](https://huggingface.co/datasets/BAAI/Emotiontalk) |
+| EmoDialogCN | 作者公开仓库有约 60 秒双人普通话演示，适合复查连问、换人和声道串入。 | 本次核对作者仓库里的演示。完整数据需申请，数据卡标为 CC BY-NC-SA 4.0。 [演示核对](mandarin-question-intent.md#连问里哪一句在等回答) · [作者数据页](https://huggingface.co/datasets/EmoDialogCN/EmoDialogCN-21.8K) |
 | MagicData-RAMC | 180 小时普通话自由对话。有转写，适合找接话、弱读、追问和停顿，用连续轮次看上下文。 | CC BY-NC-ND 4.0。按非商业研究用途处理。 [GitHub 发布者目录](https://github.com/magichub-opensource/Magichub-Awesome-Datasets-and-Competitions) · [录音与条款](https://www.openslr.org/123/) |
 | ESD | 普通话演员用同一套句子呈现五种情绪。发布页并排放了同一位演员的不同版本，适合先听同稿的变化。 | 完整录音需按作者流程申请，限研究用途。 [ESD 官方仓库](https://github.com/HLTSingapore/Emotional-Speech-Data) · [公开样音](https://hltsingapore.github.io/ESD/download.html) |
 | MCAE-SPPS | 普通话演员的平行录音。每条含原词、情绪类别、听者选择比例、情绪强度和时长，可按同人同句做对照。 | OSF 标注 CC BY-NC 4.0，供研究参照。 [数据项目](https://doi.org/10.17605/OSF.IO/9JYZC) · [作者条款](https://creativecommons.org/licenses/by-nc/4.0/) |
