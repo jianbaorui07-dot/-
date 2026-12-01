@@ -34,6 +34,14 @@ ESD 作者公开的普通话 Database Sample 有每人同稿的平静、生气�
 
 练同一稿时，让说话人本来以为只有一位改时间，到了「每个人都」才发现需要问所有人。「好像」要保留，最后把先问清楚和再回复都说完整。请听者复述谁可能要改、消息是否已经确认、目前该做哪一步。 [原创同稿](../assets/mandarin-surprised-without-losing-uncertainty-audition.json)
 
+## 先只听声音再回到画面
+
+CREMA-D 的两位演员用英文报同一个时间，各录平静和低、中、高三档开心。作者让受试者分别听音频、看无声画面和同时听看。对 `1001`，低档开心在纯音频下有 3/9 人选开心，带画面时有 8/9。中档对应 4/11 和 9/10，高档对应 6/10 和 10/10。对 `1002`，高档纯音频的开心和害怕各得 4/10 票，带画面时开心得 8/9。票数来自作者实验。 [作者原结果](https://github.com/CheyneyComputerScience/CREMA-D/blob/1658cd342dff90010aa843eaeebd53610a08b1dc/processedResults/tabulatedVotes.csv) · [样本和三种评分](mandarin-reading-style-corpus.json)
+
+四份视频与对应 WAV 每份核对三处波形。匹配相关约 0.951–0.998，WAV 对应词位比视频内音轨早约 50–52 毫秒。核对同一位演员 20 帧，三个开心档约 1.16 秒的画面仍可看到嘴角变化。做片中配音时沿所用版本复查表演变化和尾字。只交声音时先用等响的音频验收，记清听者从哪句话听出变化。 [原媒体镜像](https://gitlab.com/cs-cooper-lab/crema-d-mirror) · [音轨对齐与帧时间](mandarin-reading-style-corpus.json)
+
+用「已经十一点了。剩下的也核对完了，我们现在可以走了。」排平常交代和说给等着收工的同事两条。两条先听清时间和可不可以走，再请听者说哪一版在报告好消息、从哪个词开始听出来。 [原创两遍练习](../assets/mandarin-tell-the-good-news-with-the-clock-time-audition.json)
+
 ## 一句话里同时有几种情绪时
 
 CNSCED 从公开播出的中文访谈和民事调解节目中收集人声。作者用多种标签和各自强度描述短段。核对了作者仓库的 40 条可播放摘录，下面按实际说出的词思考说话人的动作。独立摘录之间是否紧接，要有节目的连续原声才能判断。 [论文与录制来源](https://doi.org/10.1007/s10579-025-09845-0) · [录音编号、发布标注与复听窗](mandarin-natural-emotion-corpus.json)

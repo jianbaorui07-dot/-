@@ -1804,5 +1804,692 @@
         "asr_note": "自动识别首词与同稿其他样本不一致，待回听。"
       }
     ]
+  },
+  "crema_movie_and_audio_ratings": {
+    "source": "CREMA-D Crowd-sourced Emotional Multimodal Actors Dataset",
+    "study": "https://doi.org/10.1109/TAFFC.2014.2336244",
+    "label_repository": "https://github.com/CheyneyComputerScience/CREMA-D",
+    "label_revision": "1658cd342dff90010aa843eaeebd53610a08b1dc",
+    "label_paths_sha256": {
+      "processedResults/summaryTable.csv": "fb0e382700d32c0d9adc0c6815292215a36bcf912f2657048862c91e3bd2b317",
+      "processedResults/tabulatedVotes.csv": "774d9d759cb5caf2542758a39eca8c0f1d2777f9987ff5d5adf8066d192f377b"
+    },
+    "author_media_mirror": "https://gitlab.com/cs-cooper-lab/crema-d-mirror",
+    "mirror_revision": "d15eeed6a139e9724483ed9a2fc4643f88708b79",
+    "license": "ODbL 1.0 (database), DbCL 1.0 (individual contents)",
+    "source_condition": "两名真人演员、相同英语台词 IEO，分别按平静及低中高三档开心提示演出。只保留版本、复听窗口与原创试题。",
+    "verified_by": "12 个文件逐个匹配 GitHub 和 GitLab 的 LFS 文件大小与 SHA-256。解码两位演员各四份 WAV，从同一位演员的四份 FLV 共取 20 帧，并核对音轨偏移。",
+    "measurement_note": "FFmpeg 转 16 kHz mono 后，按每段 FLV 音频起点找 WAV 的最大单声道归一化相关。差值定义为 WAV 时间减 FLV 音频时间。locators 是自动识别按数字 ITN 记录的近似位置。LUFS 来自原音。",
+    "ratings_note": "作者表的 queryType 1、2、3 分别为纯声音、纯画面、声画并看。此处存发布方票数，H 开心，N 平静，F 害怕，带冒号为并列。",
+    "recordings": [
+      {
+        "id": "1001_IEO_HAP_HI",
+        "seconds": 1.768438,
+        "source_lufs": -18.87,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 2,
+              "D": 0,
+              "F": 0,
+              "H": 6,
+              "N": 2,
+              "S": 0
+            },
+            "total": 10,
+            "author_vote": "H"
+          },
+          "face": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 8,
+              "N": 2,
+              "S": 0
+            },
+            "total": 10,
+            "author_vote": "H"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 10,
+              "N": 0,
+              "S": 0
+            },
+            "total": 10,
+            "author_vote": "H"
+          }
+        },
+        "local_approximate_eleven_onset_s": 0.3,
+        "wav": {
+          "path": "AudioWAV/1001_IEO_HAP_HI.wav",
+          "file": "1001_IEO_HAP_HI.wav",
+          "sha256": "c7a8de9867f3fe4bfab59aa81a9ac32d058d0ebd814b7fb292913f7c59420690",
+          "bytes": 56634
+        },
+        "video": {
+          "path": "VideoFlash/1001_IEO_HAP_HI.flv",
+          "file": "1001_IEO_HAP_HI.flv",
+          "sha256": "d0bc3b46d70743c1be2ca5f8d7225386b7383c6d16c6b85519cfebc9be1028da",
+          "bytes": 236854
+        },
+        "actual_video_frames": [
+          {
+            "requested_s": 0.26,
+            "actual_pts_s": 0.26,
+            "frame_checksum": "D12E642C"
+          },
+          {
+            "requested_s": 0.54,
+            "actual_pts_s": 0.56,
+            "frame_checksum": "E743EC3E"
+          },
+          {
+            "requested_s": 0.86,
+            "actual_pts_s": 0.861,
+            "frame_checksum": "20CFD319"
+          },
+          {
+            "requested_s": 1.15,
+            "actual_pts_s": 1.161,
+            "frame_checksum": "8FD7213E"
+          },
+          {
+            "requested_s": 1.43,
+            "actual_pts_s": 1.462,
+            "frame_checksum": "9AF21F83"
+          }
+        ],
+        "wav_vs_video_audio": {
+          "id": "1001_IEO_HAP_HI",
+          "wav_decode_s": 1.7684375,
+          "video_audio_decode_s": 1.8024375,
+          "matches": [
+            {
+              "video_window": [
+                0.23,
+                0.66
+              ],
+              "wav_start_s": 0.180125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.985079
+            },
+            {
+              "video_window": [
+                0.7,
+                1.1
+              ],
+              "wav_start_s": 0.650125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.981987
+            },
+            {
+              "video_window": [
+                1.12,
+                1.43
+              ],
+              "wav_start_s": 1.070125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.952743
+            }
+          ]
+        }
+      },
+      {
+        "id": "1001_IEO_HAP_LO",
+        "seconds": 1.701688,
+        "source_lufs": -28.95,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 3,
+              "N": 6,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "N"
+          },
+          "face": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 9,
+              "N": 1,
+              "S": 0
+            },
+            "total": 10,
+            "author_vote": "H"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 8,
+              "N": 1,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "H"
+          }
+        },
+        "local_approximate_eleven_onset_s": 0.42,
+        "wav": {
+          "path": "AudioWAV/1001_IEO_HAP_LO.wav",
+          "file": "1001_IEO_HAP_LO.wav",
+          "sha256": "11ec2c09928c48405b67c73c6e3c3c8f7ceb384e260b22a96aa7a985050d09d7",
+          "bytes": 54498
+        },
+        "video": {
+          "path": "VideoFlash/1001_IEO_HAP_LO.flv",
+          "file": "1001_IEO_HAP_LO.flv",
+          "sha256": "7eac5a4a098a6369a04f11aa00cedae618af3e733f3e75c8df73b4393fb100a5",
+          "bytes": 224879
+        },
+        "actual_video_frames": [
+          {
+            "requested_s": 0.26,
+            "actual_pts_s": 0.26,
+            "frame_checksum": "DB7C7882"
+          },
+          {
+            "requested_s": 0.54,
+            "actual_pts_s": 0.56,
+            "frame_checksum": "B3AE99C9"
+          },
+          {
+            "requested_s": 0.86,
+            "actual_pts_s": 0.861,
+            "frame_checksum": "BC1C5512"
+          },
+          {
+            "requested_s": 1.15,
+            "actual_pts_s": 1.161,
+            "frame_checksum": "4DCEE29F"
+          },
+          {
+            "requested_s": 1.43,
+            "actual_pts_s": 1.462,
+            "frame_checksum": "CF8B7D31"
+          }
+        ],
+        "wav_vs_video_audio": {
+          "id": "1001_IEO_HAP_LO",
+          "wav_decode_s": 1.7016875,
+          "video_audio_decode_s": 1.7501875,
+          "matches": [
+            {
+              "video_window": [
+                0.23,
+                0.66
+              ],
+              "wav_start_s": 0.180125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.972965
+            },
+            {
+              "video_window": [
+                0.7,
+                1.1
+              ],
+              "wav_start_s": 0.650125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.986673
+            },
+            {
+              "video_window": [
+                1.12,
+                1.43
+              ],
+              "wav_start_s": 1.070125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.997354
+            }
+          ]
+        }
+      },
+      {
+        "id": "1001_IEO_HAP_MD",
+        "seconds": 1.668313,
+        "source_lufs": -24.82,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 4,
+              "N": 7,
+              "S": 0
+            },
+            "total": 11,
+            "author_vote": "N"
+          },
+          "face": {
+            "votes": {
+              "A": 1,
+              "D": 0,
+              "F": 0,
+              "H": 8,
+              "N": 0,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "H"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 9,
+              "N": 1,
+              "S": 0
+            },
+            "total": 10,
+            "author_vote": "H"
+          }
+        },
+        "local_approximate_eleven_onset_s": 0.36,
+        "wav": {
+          "path": "AudioWAV/1001_IEO_HAP_MD.wav",
+          "file": "1001_IEO_HAP_MD.wav",
+          "sha256": "a4159fdec90dbfb4019e713ed4d3dfbf49819a7123fd7b3819fad68b0dac39ab",
+          "bytes": 53430
+        },
+        "video": {
+          "path": "VideoFlash/1001_IEO_HAP_MD.flv",
+          "file": "1001_IEO_HAP_MD.flv",
+          "sha256": "b5387e8385cf841a0065fc60523d68e0a285aa04147cb769923e01173684b2d1",
+          "bytes": 217867
+        },
+        "actual_video_frames": [
+          {
+            "requested_s": 0.26,
+            "actual_pts_s": 0.26,
+            "frame_checksum": "992457B8"
+          },
+          {
+            "requested_s": 0.54,
+            "actual_pts_s": 0.56,
+            "frame_checksum": "42EC9838"
+          },
+          {
+            "requested_s": 0.86,
+            "actual_pts_s": 0.861,
+            "frame_checksum": "83937203"
+          },
+          {
+            "requested_s": 1.15,
+            "actual_pts_s": 1.161,
+            "frame_checksum": "6E443022"
+          },
+          {
+            "requested_s": 1.43,
+            "actual_pts_s": 1.462,
+            "frame_checksum": "254D7EC6"
+          }
+        ],
+        "wav_vs_video_audio": {
+          "id": "1001_IEO_HAP_MD",
+          "wav_decode_s": 1.6683125,
+          "video_audio_decode_s": 1.698,
+          "matches": [
+            {
+              "video_window": [
+                0.23,
+                0.66
+              ],
+              "wav_start_s": 0.180125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.978185
+            },
+            {
+              "video_window": [
+                0.7,
+                1.1
+              ],
+              "wav_start_s": 0.650125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.985725
+            },
+            {
+              "video_window": [
+                1.12,
+                1.43
+              ],
+              "wav_start_s": 1.070125,
+              "wav_minus_video_ms": -49.875,
+              "correlation": 0.997301
+            }
+          ]
+        }
+      },
+      {
+        "id": "1001_IEO_NEU_XX",
+        "seconds": 1.601625,
+        "source_lufs": -35.14,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 1,
+              "N": 10,
+              "S": 0
+            },
+            "total": 11,
+            "author_vote": "N"
+          },
+          "face": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 0,
+              "N": 9,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "N"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 0,
+              "N": 9,
+              "S": 1
+            },
+            "total": 10,
+            "author_vote": "N"
+          }
+        },
+        "local_approximate_eleven_onset_s": 0.6,
+        "wav": {
+          "path": "AudioWAV/1001_IEO_NEU_XX.wav",
+          "file": "1001_IEO_NEU_XX.wav",
+          "sha256": "bbad5c4b884e8f677ef8801219b215441cba92da832fb57dfb89494ebdff8e9c",
+          "bytes": 51296
+        },
+        "video": {
+          "path": "VideoFlash/1001_IEO_NEU_XX.flv",
+          "file": "1001_IEO_NEU_XX.flv",
+          "sha256": "88205410d8753bded1885603c1e9c660937818d41be69a222a424fc538c0879b",
+          "bytes": 199310
+        },
+        "actual_video_frames": [
+          {
+            "requested_s": 0.26,
+            "actual_pts_s": 0.26,
+            "frame_checksum": "378C0B08"
+          },
+          {
+            "requested_s": 0.54,
+            "actual_pts_s": 0.56,
+            "frame_checksum": "3FA61C33"
+          },
+          {
+            "requested_s": 0.86,
+            "actual_pts_s": 0.861,
+            "frame_checksum": "F33DE9D4"
+          },
+          {
+            "requested_s": 1.15,
+            "actual_pts_s": 1.161,
+            "frame_checksum": "A23411DD"
+          },
+          {
+            "requested_s": 1.43,
+            "actual_pts_s": 1.462,
+            "frame_checksum": "88F74201"
+          }
+        ],
+        "wav_vs_video_audio": {
+          "id": "1001_IEO_NEU_XX",
+          "wav_decode_s": 1.601625,
+          "video_audio_decode_s": 1.64575,
+          "matches": [
+            {
+              "video_window": [
+                0.23,
+                0.66
+              ],
+              "wav_start_s": 0.178063,
+              "wav_minus_video_ms": -51.938,
+              "correlation": 0.950634
+            },
+            {
+              "video_window": [
+                0.7,
+                1.1
+              ],
+              "wav_start_s": 0.648062,
+              "wav_minus_video_ms": -51.938,
+              "correlation": 0.995948
+            },
+            {
+              "video_window": [
+                1.12,
+                1.43
+              ],
+              "wav_start_s": 1.068062,
+              "wav_minus_video_ms": -51.938,
+              "correlation": 0.998107
+            }
+          ]
+        }
+      },
+      {
+        "id": "1002_IEO_HAP_HI",
+        "seconds": 2.5025,
+        "source_lufs": -22.44,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 0,
+              "D": 2,
+              "F": 4,
+              "H": 4,
+              "N": 0,
+              "S": 0
+            },
+            "total": 10,
+            "author_vote": "F:H"
+          },
+          "face": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 8,
+              "N": 3,
+              "S": 0
+            },
+            "total": 11,
+            "author_vote": "H"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 1,
+              "D": 0,
+              "F": 0,
+              "H": 8,
+              "N": 0,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "H"
+          }
+        },
+        "local_approximate_eleven_onset_s": 0.96,
+        "wav": {
+          "path": "AudioWAV/1002_IEO_HAP_HI.wav",
+          "file": "1002_IEO_HAP_HI.wav",
+          "sha256": "8d8c76573357ec717225c45d0358db1f189033b2a147978d37049230d224dc32",
+          "bytes": 80124
+        }
+      },
+      {
+        "id": "1002_IEO_HAP_LO",
+        "seconds": 2.836187,
+        "source_lufs": -32.92,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 5,
+              "H": 0,
+              "N": 4,
+              "S": 1
+            },
+            "total": 10,
+            "author_vote": "F"
+          },
+          "face": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 9,
+              "N": 0,
+              "S": 1
+            },
+            "total": 10,
+            "author_vote": "H"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 10,
+              "N": 1,
+              "S": 0
+            },
+            "total": 11,
+            "author_vote": "H"
+          }
+        },
+        "local_approximate_eleven_onset_s": 1.02,
+        "wav": {
+          "path": "AudioWAV/1002_IEO_HAP_LO.wav",
+          "file": "1002_IEO_HAP_LO.wav",
+          "sha256": "0342b0aa13f6895329992d8120e99682146a06f00b3be6a39aeca34ada2d3c3e",
+          "bytes": 90802
+        }
+      },
+      {
+        "id": "1002_IEO_HAP_MD",
+        "seconds": 2.268937,
+        "source_lufs": -30.09,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 1,
+              "D": 1,
+              "F": 0,
+              "H": 1,
+              "N": 6,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "N"
+          },
+          "face": {
+            "votes": {
+              "A": 0,
+              "D": 1,
+              "F": 0,
+              "H": 7,
+              "N": 1,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "H"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 6,
+              "N": 3,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "H"
+          }
+        },
+        "local_approximate_eleven_onset_s": 0.84,
+        "wav": {
+          "path": "AudioWAV/1002_IEO_HAP_MD.wav",
+          "file": "1002_IEO_HAP_MD.wav",
+          "sha256": "529ebbe11da94db56d87fc0f584a50ebb6a20ebf39b3dc31985a36d0c54f6cd2",
+          "bytes": 72650
+        }
+      },
+      {
+        "id": "1002_IEO_NEU_XX",
+        "seconds": 2.56925,
+        "source_lufs": -39.21,
+        "ratings": {
+          "audio": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 1,
+              "H": 0,
+              "N": 8,
+              "S": 0
+            },
+            "total": 9,
+            "author_vote": "N"
+          },
+          "face": {
+            "votes": {
+              "A": 0,
+              "D": 1,
+              "F": 0,
+              "H": 0,
+              "N": 9,
+              "S": 0
+            },
+            "total": 10,
+            "author_vote": "N"
+          },
+          "audiovisual": {
+            "votes": {
+              "A": 0,
+              "D": 0,
+              "F": 0,
+              "H": 1,
+              "N": 10,
+              "S": 0
+            },
+            "total": 11,
+            "author_vote": "N"
+          }
+        },
+        "local_approximate_eleven_onset_s": 1.02,
+        "wav": {
+          "path": "AudioWAV/1002_IEO_NEU_XX.wav",
+          "file": "1002_IEO_NEU_XX.wav",
+          "sha256": "2686ee2b1f8ef4111e948f199ca3cde92659725999c4847fb7d6508f1d7390b2",
+          "bytes": 82260
+        }
+      }
+    ]
   }
 }
