@@ -2251,6 +2251,223 @@
                 3600
               ],
               "observation": "A progress message precedes a directly addressed intervention. The word abort was recovered in a narrow mono probe and the band-limited left channel."
+            },
+            {
+              "review_seconds": [
+                115.5,
+                143.8
+              ],
+              "subtitle_cue_ids": [
+                15,
+                16,
+                17
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 15,
+                  "start_s": 117.75999999999999,
+                  "end_s": 119.408
+                },
+                {
+                  "id": 16,
+                  "start_s": 131.4,
+                  "end_s": 133.518
+                },
+                {
+                  "id": 17,
+                  "start_s": 136.5,
+                  "end_s": 138.148
+                }
+              ],
+              "local_decode_windows_s": [
+                [
+                  115.9,
+                  120.3
+                ],
+                [
+                  117.45,
+                  119.65
+                ],
+                [
+                  129.6,
+                  135.4
+                ],
+                [
+                  131.1,
+                  134.2
+                ],
+                [
+                  133.9,
+                  140.4
+                ],
+                [
+                  136.1,
+                  139.2
+                ]
+              ],
+              "decoded_streams": [
+                "mono",
+                "left",
+                "right"
+              ],
+              "approximate_word_anchors_seconds": {
+                "opens the question": [
+                  117.64,
+                  117.69
+                ],
+                "heard": [
+                  131.46,
+                  131.46
+                ],
+                "negative word before the denial": [
+                  136.66,
+                  136.7
+                ]
+              },
+              "mix_checks": [
+                {
+                  "energy_gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "window_s": [
+                    116.2,
+                    142.6
+                  ],
+                  "internal_gap_count": 0
+                },
+                {
+                  "energy_gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "window_s": [
+                    116.2,
+                    142.6
+                  ],
+                  "internal_gap_count": 0
+                }
+              ],
+              "stereo_check": {
+                "duration": 28.3,
+                "same_native_samples": false,
+                "correlation": 0.78353763,
+                "stereo_sum_rms_dbfs": -25.659,
+                "stereo_difference_rms_dbfs": -34.814
+              },
+              "frames": [
+                {
+                  "requested_s": 115.5,
+                  "actual_pts_s": 115.504813,
+                  "frame_checksum": "D777D762"
+                },
+                {
+                  "requested_s": 117.5,
+                  "actual_pts_s": 117.504896,
+                  "frame_checksum": "F97D09A7"
+                },
+                {
+                  "requested_s": 118.1,
+                  "actual_pts_s": 118.129922,
+                  "frame_checksum": "6922A767"
+                },
+                {
+                  "requested_s": 118.9,
+                  "actual_pts_s": 118.921622,
+                  "frame_checksum": "C84E8DA5"
+                },
+                {
+                  "requested_s": 119.65,
+                  "actual_pts_s": 119.671653,
+                  "frame_checksum": "4EEA0258"
+                },
+                {
+                  "requested_s": 122.4,
+                  "actual_pts_s": 122.421768,
+                  "frame_checksum": "32DB8BAA"
+                },
+                {
+                  "requested_s": 126.5,
+                  "actual_pts_s": 126.505271,
+                  "frame_checksum": "471E466C"
+                },
+                {
+                  "requested_s": 129.1,
+                  "actual_pts_s": 129.13038,
+                  "frame_checksum": "941CF53D"
+                },
+                {
+                  "requested_s": 131.1,
+                  "actual_pts_s": 131.130464,
+                  "frame_checksum": "71A8059F"
+                },
+                {
+                  "requested_s": 131.72,
+                  "actual_pts_s": 131.75549,
+                  "frame_checksum": "08781C85"
+                },
+                {
+                  "requested_s": 132.7,
+                  "actual_pts_s": 132.713863,
+                  "frame_checksum": "6E65043D"
+                },
+                {
+                  "requested_s": 134.35,
+                  "actual_pts_s": 134.380599,
+                  "frame_checksum": "F42A8B59"
+                },
+                {
+                  "requested_s": 136.15,
+                  "actual_pts_s": 136.172341,
+                  "frame_checksum": "7DCD86C3"
+                },
+                {
+                  "requested_s": 136.85,
+                  "actual_pts_s": 136.880703,
+                  "frame_checksum": "4661D88E"
+                },
+                {
+                  "requested_s": 137.72,
+                  "actual_pts_s": 137.75574,
+                  "frame_checksum": "0A47F12B"
+                },
+                {
+                  "requested_s": 138.5,
+                  "actual_pts_s": 138.505771,
+                  "frame_checksum": "5FB55369"
+                },
+                {
+                  "requested_s": 140.9,
+                  "actual_pts_s": 140.922538,
+                  "frame_checksum": "3729E6E1"
+                },
+                {
+                  "requested_s": 143.8,
+                  "actual_pts_s": 143.839327,
+                  "frame_checksum": "68CDE37C"
+                }
+              ],
+              "frame_observations": [
+                {
+                  "seconds": [
+                    117.504896,
+                    119.671653
+                  ],
+                  "observation": "The question is positioned during a shot of the younger actor."
+                },
+                {
+                  "seconds": [
+                    131.130464,
+                    134.380599
+                  ],
+                  "observation": "The older actor turns toward the other person and introduces what he heard."
+                },
+                {
+                  "seconds": [
+                    136.172341,
+                    138.505771
+                  ],
+                  "observation": "The view widens while the next line continues, with the older actor further away in frame."
+                }
+              ],
+              "observation": "A question is followed by a long stretch of action, then a statement about what was heard and a separate denial.",
+              "limits": "The pinned captions supply the possessive pronoun in the denial. Each local stream retains the negative but returns by instead of my. Channel checks use the same release."
             }
           ]
         }
