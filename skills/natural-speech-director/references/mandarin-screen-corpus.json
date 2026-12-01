@@ -464,6 +464,118 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ms_bench_mandarin_film",
+      "name": "MS-Bench 中文电影混音示例",
+      "revision": "f1869a5207de857dbe75d681971986d261329065",
+      "author_page": "https://aslp-lab.github.io/MS-Bench/demo.html#cases",
+      "usage_notes": "https://github.com/ASLP-lab/MS-Bench/blob/f1869a5207de857dbe75d681971986d261329065/README.md#benchmark-construction",
+      "label_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/demo-data/representative_examples.json",
+      "label_sha256": "3c0963e3e579fac741f3e7c9dc0cffaf959b5460aea88a3cc4444528c4bddfab",
+      "labels_note": "Timeline entries checked against the matching TextGrid. Indices are zero-based.",
+      "samples": [
+        {
+          "id": "BenchFilms_ZH::000049_part018",
+          "demo_sample_number": 4,
+          "language": "Mandarin",
+          "source_recording": "Publisher preview of a mixed film soundtrack",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/audio/film-benchfilms.mp3",
+            "sha256": "70b2363cd325fd7bd8e02bcba7e5f686213ef0265a2e151f3f0c2040f66b1970",
+            "bytes": 2374029,
+            "duration_seconds": 296.635,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "textgrid_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/textgrids/BenchFilms_ZH__000049_part018.TextGrid",
+          "textgrid_sha256": "08533da883674cc9720fd0f5ad2e33ee883a2593f468c0c1ff87fda7282a3261",
+          "review_windows": [
+            {
+              "review_seconds": [
+                20.9,
+                34.0
+              ],
+              "author_dialogue_segments": [
+                {
+                  "timeline_index": 3,
+                  "speaker": "spk_03",
+                  "start_seconds": 20.965,
+                  "end_seconds": 22.672
+                },
+                {
+                  "timeline_index": 4,
+                  "speaker": "spk_03",
+                  "start_seconds": 26.173,
+                  "end_seconds": 28.222
+                },
+                {
+                  "timeline_index": 5,
+                  "speaker": "spk_01",
+                  "start_seconds": 29.072,
+                  "end_seconds": 30.206
+                },
+                {
+                  "timeline_index": 6,
+                  "speaker": "spk_01",
+                  "start_seconds": 32.192,
+                  "end_seconds": 33.875
+                }
+              ],
+              "analysis_span_seconds": [
+                26.0,
+                34.0
+              ],
+              "measured_low_energy_window_count": 0,
+              "answer_to_supplement_annotation_gap_seconds": 1.986
+            },
+            {
+              "review_seconds": [
+                126.8,
+                145.2
+              ],
+              "author_dialogue_segments": [
+                {
+                  "timeline_index": 13,
+                  "speaker": "spk_05",
+                  "start_seconds": 127.016,
+                  "end_seconds": 131.184
+                },
+                {
+                  "timeline_index": 14,
+                  "speaker": "spk_07",
+                  "start_seconds": 131.202,
+                  "end_seconds": 135.39
+                },
+                {
+                  "timeline_index": 15,
+                  "speaker": "spk_05",
+                  "start_seconds": 135.391,
+                  "end_seconds": 136.85
+                },
+                {
+                  "timeline_index": 16,
+                  "speaker": "spk_05",
+                  "start_seconds": 137.77,
+                  "end_seconds": 139.327
+                },
+                {
+                  "timeline_index": 17,
+                  "speaker": "spk_05",
+                  "start_seconds": 140.744,
+                  "end_seconds": 142.948
+                },
+                {
+                  "timeline_index": 18,
+                  "speaker": "spk_05",
+                  "start_seconds": 143.613,
+                  "end_seconds": 145.105
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
