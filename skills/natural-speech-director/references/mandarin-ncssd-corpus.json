@@ -1,0 +1,472 @@
+{
+  "source": "NCSSD public examples by Liu, Hu, Ren, Yin and Li (ACM Multimedia 2024)",
+  "project": "https://walker-hyf.github.io/GPT-Talker/",
+  "paper": "https://arxiv.org/abs/2407.21491",
+  "publisher_repo": "https://github.com/walker-hyf/walker-hyf.github.io",
+  "demo_revision": "6ac5366fd5e6a1136adeecd28492d3c7ca468cea",
+  "demo_index_path": "GPT-Talker/index.html",
+  "demo_index_sha256": "5a4bb0072793662b5078c161a8de60c12b070d9a21f05ea08703deda92f4f716",
+  "full_dataset_terms": "https://huggingface.co/datasets/walkerhyf/NCSSD",
+  "scope": "仅核对作者公开演示。完整数据集需另行按作者条款申请。电视剧片段用于研究式回听及原创练习，仓库保留出处、时间与校验值。",
+  "decode": {
+    "mono_sample_rate_hz": 16000,
+    "file_count": 47,
+    "duration_s": 232.912376
+  },
+  "clock": "Each segment has its own source clock. The study uses the published order and does not infer inter-turn gaps.",
+  "groups": [
+    {
+      "id": "4958",
+      "source_kind": "CL-ZH",
+      "recording": "电视对白剪录",
+      "segments": [
+        {
+          "round": 1,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/4958/0_0_d4958.wav",
+          "sha256": "be2c602e6a59a9feaffb877331226f85c50278af0414f558c66c0689c5bbb3d0",
+          "duration_s": 0.8
+        },
+        {
+          "round": 2,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/4958/1_1_d4958.wav",
+          "sha256": "8e187f9cb3621834edc832533a8f905877c78c5cd6601da708b5802622398c0e",
+          "duration_s": 2.02
+        },
+        {
+          "round": 3,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/4958/2_0_d4958.wav",
+          "sha256": "7255fd86de81adfc1d35b34286858c439ae2d741e4a79eda1adb9de280626191",
+          "duration_s": 16.775875
+        },
+        {
+          "round": 4,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/4958/3_1_d4958.wav",
+          "sha256": "8c9848a72cd04bf8059408dfb2dda6ba7c8174abb1895dc255a86964ff175ef7",
+          "duration_s": 3.16,
+          "review": {
+            "review_window_s": [
+              0,
+              3.16
+            ],
+            "repeat_start_s": [
+              0.06,
+              0.3
+            ],
+            "observation": "重复反对，接着说明担心。"
+          }
+        },
+        {
+          "round": 5,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/4958/4_0_d4958.wav",
+          "sha256": "3722836a5900ac44f3757a155a9db2215289e630c5aed19fabde0b5741514b8f",
+          "duration_s": 0.72,
+          "review": {
+            "review_window_s": [
+              0,
+              0.72
+            ],
+            "negation_start_s": 0.3,
+            "observation": "回答里只留下短拒。"
+          }
+        },
+        {
+          "round": 6,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/4958/5_1_d4958.wav",
+          "sha256": "85992e69569b26f87fad21f2267823d997911f5e757b782f49c6341e3ed65b24",
+          "duration_s": 15.94
+        }
+      ]
+    },
+    {
+      "id": "6165",
+      "source_kind": "CL-ZH",
+      "recording": "电视对白剪录",
+      "segments": [
+        {
+          "round": 1,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/6165/0_0_d6165.wav",
+          "sha256": "3d78774ae9c348a5cdc1417b734cc0600141e8fb10824bd0eaf1f87076f70e92",
+          "duration_s": 0.86
+        },
+        {
+          "round": 2,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/6165/1_1_d6165.wav",
+          "sha256": "3e6e313bd5a4d828d965e6c462db2a0d8d91e00274cef28e9da6799e7e1e418f",
+          "duration_s": 1.84
+        },
+        {
+          "round": 3,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/6165/2_0_d6165.wav",
+          "sha256": "48ab5a3d67441f9725d0092fa1dd9e6edb6260a1bf6bbfcced452c05360f3c7c",
+          "duration_s": 4.2
+        },
+        {
+          "round": 4,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/6165/3_1_d6165.wav",
+          "sha256": "e609f7411c0bcea1c99bd72be7b73b8f3d15627cb0666673ac5836b686898f79",
+          "duration_s": 2.46,
+          "review": {
+            "review_window_s": [
+              0,
+              2.46
+            ],
+            "ask_start_s": 1.2,
+            "observation": "夸一句以后问来意，等对方给答案。"
+          }
+        },
+        {
+          "round": 5,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/6165/4_0_d6165.wav",
+          "sha256": "f2adce60458b1c9f458a0c69a2c53d483099343d995e405a8d2886092ae51c2c",
+          "duration_s": 2.02
+        },
+        {
+          "round": 6,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/6165/5_1_d6165.wav",
+          "sha256": "c06281a0bca57a45f0b637f394c12f34c002984a0cbfe84566158881b140af24",
+          "duration_s": 4.98,
+          "review": {
+            "review_window_s": [
+              3.15,
+              4.98
+            ],
+            "refusal_start_s": 4.26,
+            "observation": "猜出对方要做的事以后明确拒绝。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7565",
+      "source_kind": "CL-ZH",
+      "recording": "电视对白剪录",
+      "segments": [
+        {
+          "round": 1,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/7565/0_0_d7565.wav",
+          "sha256": "31a507a809022fe3bf62b887ffffda89adf3538d422ff6560c44167e8b955b3d",
+          "duration_s": 2.36
+        },
+        {
+          "round": 2,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/7565/1_1_d7565.wav",
+          "sha256": "e8da9a546acef68e76bf7a4520a4c5c01596fb0d2d73d17abdb93bcf447dadc8",
+          "duration_s": 11.3
+        },
+        {
+          "round": 3,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/7565/2_0_d7565.wav",
+          "sha256": "6e771fe95fcfa784dd5d7debc46ec2bd8db5b10bc8a2c69e1fce907eb4ab0eb5",
+          "duration_s": 1.5
+        },
+        {
+          "round": 4,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/7565/3_1_d7565.wav",
+          "sha256": "4b5442a827ee46058a2d2b82a1fb1cbe4383cfaac164bbb50a55599e50025776",
+          "duration_s": 2.02
+        },
+        {
+          "round": 5,
+          "published_speaker": "A",
+          "published_path": "audio/0-CL-ZH/7565/4_1_d7565.wav",
+          "sha256": "4d8a88573b4a1c9ed0bee3d08befffa44239b67b9cbc3174be6e79a21670c885",
+          "duration_s": 5.32,
+          "review": {
+            "observation": "第 5 轮转写标 A。路径中间位为 1，与第 4 轮标 B 的文件相同；数字的两份转写也不一致。暂不用于说话人和金额的锁稿示范。"
+          }
+        },
+        {
+          "round": 6,
+          "published_speaker": "B",
+          "published_path": "audio/0-CL-ZH/7565/5_0_d7565.wav",
+          "sha256": "55344a2a607d25c8ce16fa822815a08c3cadac01f8b5dd9319cdedec47213a3b",
+          "duration_s": 0.8,
+          "review": {
+            "review_window_s": [
+              0,
+              0.8
+            ],
+            "observation": "第 6 轮上标 B 和完整中文短句，本地英语识别只给短声。角色和逐字结果待复核。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "113",
+      "source_kind": "RC-ZH",
+      "recording": "情景引导即兴录音",
+      "segments": [
+        {
+          "round": 1,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/113/0_0_d113.wav",
+          "sha256": "7b4feba857ec9dfacb2b20b75d3e0686cc19a92814178bdc0f28d29ebe00d7f5",
+          "duration_s": 4.61425
+        },
+        {
+          "round": 2,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/113/1_1_d113.wav",
+          "sha256": "5bae86757a2fac444d04c90adea22deb87168311a8984003b497434046e883c8",
+          "duration_s": 5.0
+        },
+        {
+          "round": 3,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/113/2_0_d113.wav",
+          "sha256": "33c4c36fe4612ef4f334487b286e1debb731101d878284a417c8df67d36df57f",
+          "duration_s": 4.726875
+        },
+        {
+          "round": 4,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/113/3_1_d113.wav",
+          "sha256": "4bb0e634639d12e4983acde88b2c3d974358437086e6854383d7f9c784001c97",
+          "duration_s": 3.347688
+        },
+        {
+          "round": 5,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/113/4_0_d113.wav",
+          "sha256": "96c044371a314c79e3facbca641b1e481a02917b1ad699e16bb012cef8e7f5fc",
+          "duration_s": 6.154687
+        },
+        {
+          "round": 6,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/113/5_1_d113.wav",
+          "sha256": "f42319fde781f51f585c6f7046083d1a102f3e7bc617c46ceed5764ce5abd703",
+          "duration_s": 5.423188
+        },
+        {
+          "round": 7,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/113/6_0_d113.wav",
+          "sha256": "9cf097830ff2d293d7ee2e02c30303a9a0a143534b30ec6d7c7b7d2b82c62a20",
+          "duration_s": 6.44825
+        },
+        {
+          "round": 8,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/113/7_1_d113.wav",
+          "sha256": "ec7be08af776d8d90ce17d91b10387d166f4490d61dcd450ef4803db2ab5bea5",
+          "duration_s": 4.9735
+        },
+        {
+          "round": 9,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/113/8_0_d113.wav",
+          "sha256": "44814713063ddee01beda44e8904431851ff533e14aae8451fb06ecf3f072c60",
+          "duration_s": 3.838188
+        },
+        {
+          "round": 10,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/113/9_1_d113.wav",
+          "sha256": "abd6ff1303bf848db7b76ec3fc4639c2fd1f885d3877062c24b8222b621c308c",
+          "duration_s": 4.311687
+        },
+        {
+          "round": 11,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/113/10_0_d113.wav",
+          "sha256": "9761e66e968e62e6ff548c1c8827f4778873724c876fc6dae1c11b317036e3aa",
+          "duration_s": 3.44
+        }
+      ]
+    },
+    {
+      "id": "120",
+      "source_kind": "RC-ZH",
+      "recording": "情景引导即兴录音",
+      "segments": [
+        {
+          "round": 1,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/120/0_0_d120.wav",
+          "sha256": "1c42e57101426ba19798e1ccdfc5fcab7f80bc5aeb3be56461365bddf23a37de",
+          "duration_s": 4.792875
+        },
+        {
+          "round": 2,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/120/1_1_d120.wav",
+          "sha256": "17cf0e48698411fae9d1fc1c196f9b93410c2ae991b40d12220d5266777f4f98",
+          "duration_s": 2.566875,
+          "review": {
+            "review_window_s": [
+              0.9,
+              2.56
+            ],
+            "published_text": "系列",
+            "auto_text": "企业",
+            "observation": "上文讲企业。只标为需要回听的词位。"
+          }
+        },
+        {
+          "round": 3,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/120/2_0_d120.wav",
+          "sha256": "ac6a12a25d96a4f1f28751d93d95ec84bd932ac68658e49fac73a5ea05e14558",
+          "duration_s": 7.96
+        },
+        {
+          "round": 4,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/120/3_1_d120.wav",
+          "sha256": "4d60d1170b72522003fddbc5f326c6977b21884e770661281956284640e425f2",
+          "duration_s": 5.238313
+        },
+        {
+          "round": 5,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/120/4_0_d120.wav",
+          "sha256": "bda0f089852aef5b782c7812b71902decb497492c83a8a4ea13cb644afafc2c1",
+          "duration_s": 7.200062
+        },
+        {
+          "round": 6,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/120/5_1_d120.wav",
+          "sha256": "67d06cae38ab1eb8faa936d620bb030b4b3d32c0d68f16373c7e288e5e5e2419",
+          "duration_s": 6.289187
+        },
+        {
+          "round": 7,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/120/6_0_d120.wav",
+          "sha256": "1c3e8ea0dcecf58606000037227514dfd65120d1d651744df8b9c68500e0e46a",
+          "duration_s": 6.96
+        },
+        {
+          "round": 8,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/120/7_1_d120.wav",
+          "sha256": "f78370644d41e954ae66f4cb02d2baf4effa6861c9ceea0919211daeaa72b701",
+          "duration_s": 7.88
+        }
+      ]
+    },
+    {
+      "id": "1409",
+      "source_kind": "RC-ZH",
+      "recording": "情景引导即兴录音",
+      "segments": [
+        {
+          "round": 1,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/1409/0_0_d1409.wav",
+          "sha256": "6381af89cdc1e690b6942d46ed4c6b1b0856ece6c25549fc1831ed20417f63c6",
+          "duration_s": 2.23675
+        },
+        {
+          "round": 2,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/1409/1_6_d1409.wav",
+          "sha256": "210dae0810839718065d018978cd2415b97648169a67075228b6f75a896bb152",
+          "duration_s": 3.215688
+        },
+        {
+          "round": 3,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/1409/2_0_d1409.wav",
+          "sha256": "da889b1630f3dcfa081633bd18e800aefc50eb5779702091836fc3dbda2caea6",
+          "duration_s": 3.997063,
+          "review": {
+            "review_window_s": [
+              0,
+              3.997063
+            ],
+            "question_start_s": 0.36,
+            "same_turn_explanation_s": 1.32,
+            "observation": "同一人问完继续说明。"
+          }
+        },
+        {
+          "round": 4,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/1409/3_6_d1409.wav",
+          "sha256": "03bd0caa2983db393a6291bc65ba52501e48c8d8a02f3de56c0323062ee72576",
+          "duration_s": 7.2
+        },
+        {
+          "round": 5,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/1409/4_0_d1409.wav",
+          "sha256": "10c6d1974d952cd92d45e1ee81770ad9e08348dd2a4a3452150f186f78ad51aa",
+          "duration_s": 5.451812
+        },
+        {
+          "round": 6,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/1409/5_6_d1409.wav",
+          "sha256": "5f8d6d8bb775aff9f5f6428986e852c2cf6b1d3b0be7498fd3f2f86aa71d332c",
+          "duration_s": 6.687375
+        },
+        {
+          "round": 7,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/1409/6_0_d1409.wav",
+          "sha256": "a59621aaedeb46c58096c7b0b2d74c454ca186dd6623d7bfed2602c95c1990e2",
+          "duration_s": 6.127375,
+          "review": {
+            "review_window_s": [
+              0,
+              6.127375
+            ],
+            "new_conditions_s": [
+              1.74,
+              2.4
+            ],
+            "observation": "换到在家或室外，回应对环境的顾虑。"
+          }
+        },
+        {
+          "round": 8,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/1409/7_6_d1409.wav",
+          "sha256": "26fc88613e7e9ac47c9c8e82750ff7234838896d68fce9a1716b3ad8321ef3ba",
+          "duration_s": 6.148625,
+          "review": {
+            "review_window_s": [
+              0,
+              6.148625
+            ],
+            "remaining_objection_s": 1.5,
+            "observation": "先留一点可能，后半接自己的顾虑。"
+          }
+        },
+        {
+          "round": 9,
+          "published_speaker": "A",
+          "published_path": "audio/0-RC-ZH/1409/8_0_d1409.wav",
+          "sha256": "814e2c3354e79347e3b54c270d7f01b4a6a5d95440d36e719163376f0c321e4d",
+          "duration_s": 6.006188
+        },
+        {
+          "round": 10,
+          "published_speaker": "B",
+          "published_path": "audio/0-RC-ZH/1409/9_6_d1409.wav",
+          "sha256": "a863123e7fe9e2630d063f73d70052e0a764f15a92c2b17f8ce3a334364fffd8",
+          "duration_s": 5.6
+        }
+      ]
+    }
+  ]
+}
