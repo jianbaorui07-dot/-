@@ -1,0 +1,334 @@
+{
+  "collected_on": "2026-12-01",
+  "source": {
+    "paper_url": "https://doi.org/10.21437/Interspeech.2022-10005",
+    "demo_page": "https://daisyqk.github.io/Automatic-Prosody-Annotation_w/",
+    "source_html": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/index.html",
+    "source_sha256": "8c3a60e84b117cff6e2cb9510110730edda15a25cbc539b8417245694fd7fb80",
+    "revision": "db4a3d025a37be6edaf83fdefd391e776375bc6f"
+  },
+  "analysis": {
+    "script": "../scripts/delivery-profile.py",
+    "min_internal_gap_seconds": 0.14
+  },
+  "cases": [
+    {
+      "demo_row": 1,
+      "id": "01001010012",
+      "text_cells": 22,
+      "manual_boundaries": [
+        {
+          "after_cell": 10,
+          "label": "PW"
+        },
+        {
+          "after_cell": 21,
+          "label": "IPH"
+        }
+      ],
+      "audio": [
+        {
+          "condition": "human_recorded",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/ref/01001010012%25ref.wav",
+          "sha256": "7f9a2b709489042162dce6f4d5f59af307f7694148e95f45cf08f46d8e48e8d3",
+          "bytes": 157740,
+          "decoded_duration_seconds": 4.928,
+          "internal_low_energy_intervals": []
+        },
+        {
+          "condition": "automatic_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001010012autoAutoKing.wav",
+          "sha256": "4635f35064c42e726e0dd3d4ed964c080579acab4f49bf085fddb3021c998036",
+          "bytes": 206444,
+          "decoded_duration_seconds": 4.3,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 1.98,
+              "end_s": 2.27,
+              "duration_s": 0.29
+            }
+          ]
+        },
+        {
+          "condition": "manual_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001010012manuAutoKing.wav",
+          "sha256": "2051a73099987f87798e6bd0e7a8ba8cb6f0968aacde52001759d51154ac85f3",
+          "bytes": 195884,
+          "decoded_duration_seconds": 4.08,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 1.86,
+              "end_s": 2.14,
+              "duration_s": 0.28
+            }
+          ]
+        },
+        {
+          "condition": "no_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001010012manuNPros.wav",
+          "sha256": "bb354ec4dd73722872e2c516f58b5545aa8a0012215e5c24f6d76bb50f7d27b2",
+          "bytes": 186284,
+          "decoded_duration_seconds": 3.88,
+          "internal_low_energy_intervals": []
+        }
+      ]
+    },
+    {
+      "demo_row": 3,
+      "id": "01001010281",
+      "text_cells": 26,
+      "manual_boundaries": [
+        {
+          "after_cell": 5,
+          "label": "PW"
+        },
+        {
+          "after_cell": 10,
+          "label": "PPH"
+        },
+        {
+          "after_cell": 16,
+          "label": "PPH"
+        },
+        {
+          "after_cell": 21,
+          "label": "PW"
+        },
+        {
+          "after_cell": 25,
+          "label": "IPH"
+        }
+      ],
+      "audio": [
+        {
+          "condition": "human_recorded",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/ref/01001010281%25ref.wav",
+          "sha256": "57ecd6b5fb1fb56c9b4ef9f41944feffc26fadcd243b4e5379a62e706a5d53e7",
+          "bytes": 195020,
+          "decoded_duration_seconds": 6.093,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 2.55,
+              "end_s": 2.9,
+              "duration_s": 0.35
+            },
+            {
+              "start_s": 3.69,
+              "end_s": 3.83,
+              "duration_s": 0.14
+            },
+            {
+              "start_s": 5.25,
+              "end_s": 5.44,
+              "duration_s": 0.19
+            }
+          ]
+        },
+        {
+          "condition": "automatic_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001010281autoAutoKing.wav",
+          "sha256": "1d3dcd51332ce044a9abf06c1f8066f94f0e121fb7c89c05ae3343f1e2196bfa",
+          "bytes": 234284,
+          "decoded_duration_seconds": 4.88,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 2.04,
+              "end_s": 2.26,
+              "duration_s": 0.22
+            },
+            {
+              "start_s": 2.98,
+              "end_s": 3.23,
+              "duration_s": 0.25
+            },
+            {
+              "start_s": 4.43,
+              "end_s": 4.61,
+              "duration_s": 0.18
+            }
+          ]
+        },
+        {
+          "condition": "manual_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001010281manuAutoKing.wav",
+          "sha256": "2e352dd19fd314c1bfefc85c5fc7300118355251ed275888c4e82040f99a95fb",
+          "bytes": 238124,
+          "decoded_duration_seconds": 4.96,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 2.09,
+              "end_s": 2.35,
+              "duration_s": 0.26
+            },
+            {
+              "start_s": 3.07,
+              "end_s": 3.27,
+              "duration_s": 0.2
+            }
+          ]
+        },
+        {
+          "condition": "no_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001010281manuNPros.wav",
+          "sha256": "d9bf74404bb9d4c07976477b5de28cd873e22baa51ccfae34c9ecf1ec7ec8081",
+          "bytes": 218924,
+          "decoded_duration_seconds": 4.56,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 2.0,
+              "end_s": 2.24,
+              "duration_s": 0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "demo_row": 8,
+      "id": "01001020033",
+      "text_cells": 13,
+      "manual_boundaries": [
+        {
+          "after_cell": 5,
+          "label": "PPH"
+        },
+        {
+          "after_cell": 12,
+          "label": "IPH"
+        }
+      ],
+      "audio": [
+        {
+          "condition": "human_recorded",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/ref/01001020033%25ref.wav",
+          "sha256": "e2aed843d93e7f145f0e44210b2400e5f6211f3fc2ad754710946a40c04c6061",
+          "bytes": 102284,
+          "decoded_duration_seconds": 3.195,
+          "internal_low_energy_intervals": []
+        },
+        {
+          "condition": "automatic_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001020033autoAutoKing.wav",
+          "sha256": "517b2c7f4380f21b6d1b723a028da3569e519c686af24120657828cb9ed7a8e3",
+          "bytes": 126764,
+          "decoded_duration_seconds": 2.64,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 1.08,
+              "end_s": 1.28,
+              "duration_s": 0.2
+            }
+          ]
+        },
+        {
+          "condition": "manual_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001020033manuAutoKing.wav",
+          "sha256": "4eccf69f2dbe4018a4c594a4d767f0355be47b2f039c93b55b0b56b67ed335eb",
+          "bytes": 123884,
+          "decoded_duration_seconds": 2.58,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 1.07,
+              "end_s": 1.25,
+              "duration_s": 0.18
+            }
+          ]
+        },
+        {
+          "condition": "no_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001020033manuNPros.wav",
+          "sha256": "0020441794f3ba381076337b96e7c383288be539b05934d08310e75392ca98c8",
+          "bytes": 108524,
+          "decoded_duration_seconds": 2.26,
+          "internal_low_energy_intervals": []
+        }
+      ]
+    },
+    {
+      "demo_row": 9,
+      "id": "01001020067",
+      "text_cells": 22,
+      "manual_boundaries": [
+        {
+          "after_cell": 5,
+          "label": "PPH"
+        },
+        {
+          "after_cell": 13,
+          "label": "PPH"
+        },
+        {
+          "after_cell": 21,
+          "label": "IPH"
+        }
+      ],
+      "audio": [
+        {
+          "condition": "human_recorded",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/ref/01001020067%25ref.wav",
+          "sha256": "311b13adb0bbc982c972ad541b62794e758b6878267cc78f3f64136dd3e98b0a",
+          "bytes": 161932,
+          "decoded_duration_seconds": 5.059,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 1.36,
+              "end_s": 1.51,
+              "duration_s": 0.15
+            },
+            {
+              "start_s": 2.78,
+              "end_s": 3.05,
+              "duration_s": 0.27
+            }
+          ]
+        },
+        {
+          "condition": "automatic_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001020067autoAutoKing.wav",
+          "sha256": "b773e71ba5875330afb2f8b5d54d34e180cff3abd3188f193fcc6e98adb459ae",
+          "bytes": 212204,
+          "decoded_duration_seconds": 4.42,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 0.98,
+              "end_s": 1.17,
+              "duration_s": 0.19
+            },
+            {
+              "start_s": 2.53,
+              "end_s": 2.73,
+              "duration_s": 0.2
+            }
+          ]
+        },
+        {
+          "condition": "manual_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001020067manuAutoKing.wav",
+          "sha256": "fd024d0b8e759161d1b320aa46da3eef48fdb1d22af1e177c7f6f1970b8794de",
+          "bytes": 207404,
+          "decoded_duration_seconds": 4.32,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 0.97,
+              "end_s": 1.14,
+              "duration_s": 0.17
+            },
+            {
+              "start_s": 2.42,
+              "end_s": 2.66,
+              "duration_s": 0.24
+            }
+          ]
+        },
+        {
+          "condition": "no_prosody",
+          "audio_url": "https://raw.githubusercontent.com/daisyqk/Automatic-Prosody-Annotation_w/db4a3d025a37be6edaf83fdefd391e776375bc6f/prediction/01001020067manuNPros.wav",
+          "sha256": "bd6b280f4452060ece1171bf5119383691ec9db7940c9650216a8ce7823b3bc6",
+          "bytes": 189164,
+          "decoded_duration_seconds": 3.94,
+          "internal_low_energy_intervals": []
+        }
+      ]
+    }
+  ]
+}
