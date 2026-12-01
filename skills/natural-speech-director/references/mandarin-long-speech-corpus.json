@@ -275,6 +275,93 @@
             ]
           ],
           "observation": "A named handoff asks about a standard, and the answer repeats the question keyword."
+        },
+        {
+          "seconds": [
+            653,
+            702.7055
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "author_speaker_order": [
+            "S2",
+            "S1",
+            "S2",
+            "S1",
+            "S2",
+            "S1",
+            "S2"
+          ],
+          "local_probe_windows_s": [
+            [
+              653,
+              671
+            ],
+            [
+              663,
+              679
+            ],
+            [
+              675,
+              685
+            ],
+            [
+              681,
+              697
+            ],
+            [
+              697,
+              702.7055
+            ]
+          ],
+          "local_approximate_word_anchors_s": {
+            "S1_topics_summary_prefix": 657.86,
+            "S2_reception_then_complete_turn": [
+              667.74,
+              667.76
+            ],
+            "S1_subscription": 679.98,
+            "S2_additional_invitation": 684.12,
+            "S1_listener_questions": 692.1,
+            "S1_farewell": 700.84,
+            "S2_farewell": 701.68
+          },
+          "low_energy_review_points_s": [
+            [
+              657.26,
+              657.93
+            ],
+            [
+              667.31,
+              667.82
+            ],
+            [
+              679.52,
+              680.08
+            ],
+            [
+              683.74,
+              684.19
+            ],
+            [
+              691.53,
+              692.13
+            ],
+            [
+              701.52,
+              701.71
+            ]
+          ],
+          "energy_gate_dbfs": -46,
+          "minimum_low_energy_span_s": 0.14,
+          "observation": "The publisher attributes six successive closing turns, including a short response at the beginning of a full next turn and two separately attributed farewells. Word and waveform times are local approximations from the mono clip."
         }
       ]
     },
