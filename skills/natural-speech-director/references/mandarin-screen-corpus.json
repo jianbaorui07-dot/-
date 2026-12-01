@@ -6074,6 +6074,78 @@
               ],
               "measured_low_energy_interval_count": 9,
               "observation": "A question checks an earlier apparent decision. The answer discloses what the speaker is really waiting for."
+            },
+            {
+              "review_seconds": [
+                38.5,
+                66.0
+              ],
+              "locators_s": {
+                "speaker reasserts certainty": [
+                  45.74,
+                  45.78
+                ],
+                "the plan is described as an ideal": [
+                  60.42,
+                  60.5
+                ]
+              },
+              "mix_checks": [
+                {
+                  "gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 18,
+                  "chosen_intervals_s": [
+                    [
+                      45.01,
+                      45.62
+                    ],
+                    [
+                      46.2,
+                      46.65
+                    ]
+                  ]
+                },
+                {
+                  "gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 13,
+                  "chosen_intervals_s": [
+                    [
+                      45.16,
+                      45.5
+                    ],
+                    [
+                      46.21,
+                      46.55
+                    ]
+                  ]
+                }
+              ],
+              "observation": "One person has the conviction to describe what they expect will happen, then calls it an ideal after another short response.",
+              "local_decode_windows_s": [
+                [
+                  39.5,
+                  63.8
+                ],
+                [
+                  41,
+                  49.8
+                ],
+                [
+                  45.6,
+                  52.1
+                ],
+                [
+                  56.1,
+                  63.15
+                ],
+                [
+                  59,
+                  66.76
+                ]
+              ],
+              "attribution_note": "The publisher reference clip is earlier. These local word positions refer to the published mix and carry no new speaker annotation."
             }
           ],
           "reference_clips": [
@@ -6112,6 +6184,92 @@
               "chosen_low_energy_seconds": [],
               "measured_low_energy_interval_count": 0,
               "observation": "The speaker lists multiple hopes, then returns to the main goal. No low-energy intervals of 0.14 s or longer in this window."
+            },
+            {
+              "review_seconds": [
+                47.5,
+                108.03
+              ],
+              "profiled_ranges_s": [
+                [
+                  47.5,
+                  71
+                ],
+                [
+                  99.3,
+                  108.03
+                ]
+              ],
+              "locators_s": {
+                "shared aspiration": [
+                  60.21,
+                  60.22
+                ],
+                "states their lack of decision authority": [
+                  63.04,
+                  63.09
+                ],
+                "starts the actual request": [
+                  102.48,
+                  102.5
+                ],
+                "states information will follow": [
+                  107.22,
+                  107.24
+                ]
+              },
+              "mix_checks_before_request": [
+                {
+                  "gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 0,
+                  "chosen_intervals_s": []
+                },
+                {
+                  "gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 0,
+                  "chosen_intervals_s": []
+                }
+              ],
+              "mix_checks_at_request": [
+                {
+                  "gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 0,
+                  "chosen_intervals_s": []
+                },
+                {
+                  "gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 0,
+                  "chosen_intervals_s": []
+                }
+              ],
+              "observation": "The stated wish is followed by a separate line about who has authority. Much later the first person makes a direct request as a condition of explaining something.",
+              "local_decode_windows_s": [
+                [
+                  47.5,
+                  67.4
+                ],
+                [
+                  57.15,
+                  66.6
+                ],
+                [
+                  60.7,
+                  71
+                ],
+                [
+                  99.3,
+                  108.03
+                ],
+                [
+                  102.2,
+                  108.03
+                ]
+              ],
+              "attribution_note": "The publisher reference clip is earlier. These local word positions refer to the published mix and carry no new speaker annotation."
             }
           ],
           "reference_clips": [
