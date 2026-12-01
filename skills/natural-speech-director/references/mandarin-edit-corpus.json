@@ -1,0 +1,217 @@
+{
+  "source": "CosyEdit2 official preview",
+  "project_page": "https://cjy1018.github.io/CosyEdit2/",
+  "repository": "https://github.com/cjy1018/CosyEdit2",
+  "revision": "e8c03a8cdde737339de4475ec6a996792816abf4",
+  "manifest": "data/cosyedit2_demo_manifest.js",
+  "manifest_sha256": "cc463dbfc2f11d7b78cedea72851191244d46613e2959d8a5a4f2afa1fdaa66f",
+  "scope": "作者公开的学术演示。定位片段与改词前后复听练习使用，仓库仅收录出处、定位与原创练习。",
+  "verification": {
+    "original_label_count": 8,
+    "original_label_duration_s": 32.498438,
+    "published_comparison_count": 14,
+    "decode": "first stream mono 16 kHz float32",
+    "timestamps": "local SenseVoice token locators, approximate",
+    "match": "locally computed 0.36 s normalized waveform correlation across output, spot-located around matching words"
+  },
+  "examples": [
+    {
+      "label": "中文增词",
+      "original": {
+        "path": "wavs/speech_edit/GroundTruth/zh/insertion/00004931-00000024.wav",
+        "sha256": "4e1a9853b33c46bfe7b90472a1e93cf05841598889e0d347ef105959af8dec60",
+        "duration_s": 4.138625
+      },
+      "published_speech_edit": {
+        "path": "wavs/speech_edit/CosyEdit2/zh/insertion/00004931-00000024.wav",
+        "sha256": "69c5ea970ee95be2f6fe7c3992955cc61d4762e2ad092f2c859e58f8248ca9f5",
+        "duration_s": 4.757313
+      },
+      "original_asr_locators_s": {
+        "因": 0.66,
+        "激": 2.1,
+        "险": 3.84
+      },
+      "speech_edit_asr_locators_s": {
+        "操": 1.02,
+        "作": 1.14,
+        "激": 2.64,
+        "险": 4.38
+      },
+      "matched_windows": [
+        {
+          "original_window_s": [
+            0.08,
+            0.44
+          ],
+          "target_start_s": 0.1265,
+          "correlation": 0.845508
+        },
+        {
+          "original_window_s": [
+            3.68,
+            4.04
+          ],
+          "target_start_s": 4.2326,
+          "correlation": 0.698202
+        }
+      ],
+      "review": "原稿为急。两条本地转写都给了激。作者指出该字原有发音特殊，保留实际读音待回听。"
+    },
+    {
+      "label": "中文删句首",
+      "original": {
+        "path": "wavs/speech_edit/GroundTruth/zh/deletion/00004648-00000033.wav",
+        "sha256": "d0f1b3462803ae9b4bd4d05cd87322fdbe91b25e8413c937e33316d552516d4a",
+        "duration_s": 4.074625
+      },
+      "published_speech_edit": {
+        "path": "wavs/speech_edit/CosyEdit2/zh/deletion/00004648-00000033.wav",
+        "sha256": "34af3ce3b3c68007b1419329e7035ef2530cf3ac0973e61ce1ffc1d6176578eb",
+        "duration_s": 3.84
+      },
+      "original_asr_locators_s": {
+        "根": 0.6,
+        "未": 2.16,
+        "7": 2.64,
+        "降": 3.18
+      },
+      "speech_edit_asr_locators_s": {
+        "根": 0.18,
+        "未": 1.86,
+        "7": 2.34,
+        "降": 2.94
+      },
+      "matched_windows": [
+        {
+          "original_window_s": [
+            0.98,
+            1.34
+          ],
+          "target_start_s": 0.6419,
+          "correlation": 0.951157
+        },
+        {
+          "original_window_s": [
+            2.48,
+            2.84
+          ],
+          "target_start_s": 2.1979,
+          "correlation": 0.73136
+        },
+        {
+          "original_window_s": [
+            2.78,
+            3.14
+          ],
+          "target_start_s": 2.4956,
+          "correlation": 0.729303
+        },
+        {
+          "original_window_s": [
+            3.38,
+            3.74
+          ],
+          "target_start_s": 3.0895,
+          "correlation": 0.685799
+        }
+      ],
+      "review": "作者标未和七附近有短响。定位时更新了时间轴，响声来源按原音复听。"
+    },
+    {
+      "label": "中文换词",
+      "original": {
+        "path": "wavs/speech_edit/GroundTruth/zh/substitution/00005112-00000034.wav",
+        "sha256": "32511955f93336f49e1b84ce82040e880026c9ed475f28fac04515adaadf2264",
+        "duration_s": 4.522625
+      },
+      "published_speech_edit": {
+        "path": "wavs/speech_edit/CosyEdit2/zh/substitution/00005112-00000034.wav",
+        "sha256": "825ddab12b58d1fee9d708f85bd63f651fb76d9f015685cadd59296f5bacf51e",
+        "duration_s": 4.757313
+      },
+      "original_asr_locators_s": {
+        "用": 1.68,
+        "衣": 1.86,
+        "服": 2.04,
+        "彰": 2.34
+      },
+      "speech_edit_asr_locators_s": {
+        "用": 1.68,
+        "配": 1.92,
+        "饰": 2.1,
+        "彰": 2.46
+      },
+      "matched_windows": [
+        {
+          "original_window_s": [
+            1.28,
+            1.64
+          ],
+          "target_start_s": 1.3073,
+          "correlation": 0.72726
+        },
+        {
+          "original_window_s": [
+            1.58,
+            1.94
+          ],
+          "target_start_s": 1.6222,
+          "correlation": 0.638855
+        },
+        {
+          "original_window_s": [
+            2.48,
+            2.84
+          ],
+          "target_start_s": 2.5982,
+          "correlation": 0.758598
+        },
+        {
+          "original_window_s": [
+            2.78,
+            3.14
+          ],
+          "target_start_s": 2.9019,
+          "correlation": 0.748092
+        },
+        {
+          "original_window_s": [
+            3.08,
+            3.44
+          ],
+          "target_start_s": 3.2009,
+          "correlation": 0.724879
+        }
+      ],
+      "review": "从用和彰显核对新词上下文和过门。音形匹配用于定位。"
+    }
+  ],
+  "other_original_labelled_inputs": [
+    {
+      "path": "wavs/speech_edit/GroundTruth/en/insertion/common_voice_en_21184954.wav",
+      "sha256": "557f1e7bc7d0214a75f5da689bfe2c776a31fb14938a006c4994e7633ef5179e",
+      "duration_s": 4.266625
+    },
+    {
+      "path": "wavs/speech_edit/GroundTruth/en/deletion/common_voice_en_17851231.wav",
+      "sha256": "c0b9e7e5f3bfdc0197a3154a85ac3dafd80dac1df7a6ff375520608eb86231e9",
+      "duration_s": 3.178625
+    },
+    {
+      "path": "wavs/speech_edit/GroundTruth/en/substitution/common_voice_en_591530.wav",
+      "sha256": "9cd5835b16049574831474670dc862beea500bef63c9fd82cc7fca2a971175de",
+      "duration_s": 3.84
+    },
+    {
+      "path": "wavs/paralinguistic_event_editing/Prompt_Wav/laughter/paralinguistic_prompt1.wav",
+      "sha256": "0470702a44cad1fe1d5c04fb3ea49f2c22f55c17ddda29d49aee0d3350291d8e",
+      "duration_s": 3.477313
+    },
+    {
+      "path": "wavs/paralinguistic_event_editing/Prompt_Wav/cough/paralinguistic_prompt2.wav",
+      "sha256": "4d5b8afd37124b6d09fbd872dea6f4c253cb669101b6425f20ebe51d9cb5ba23",
+      "duration_s": 5.0
+    }
+  ]
+}
