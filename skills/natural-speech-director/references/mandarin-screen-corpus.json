@@ -6692,6 +6692,173 @@
               "observation": "The response repeats emphasis inside a specific limit and then checks that the other person heard."
             }
           ]
+        },
+        {
+          "id": "tt1731141_clip_198",
+          "title": "Ender's Game",
+          "source_condition": "Original English screen performance embedded in the public MM-Dia author demo.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/mmdiaiclr26/mmdiaiclr26/80abcb51534c64295c79374c47ad2392c8d53dde/static/images/tt1731141_clip_198.mp4",
+            "sha256": "b91357b49bf0a3a13e2891997e8e4c269e7644cedc7c55905cf828f0fdbfc44a",
+            "bytes": 530504,
+            "duration_seconds": 9.56,
+            "width": 860,
+            "height": 360
+          },
+          "audio_decode": {
+            "native_sample_rate_hz": 48000,
+            "channels": 2,
+            "mono_16000_f32le_sha256": "27730023bbd55d24346b0b5e683ea386b86c8c644a726ef54286c04362f8f2c4",
+            "decoded_seconds": 9.536
+          },
+          "review_seconds": [
+            4.35,
+            9.536
+          ],
+          "checked_frames": [
+            {
+              "requested_s": 0.57,
+              "actual_pts_s": 0.6,
+              "frame_checksum": "DE53D56E"
+            },
+            {
+              "requested_s": 2.4,
+              "actual_pts_s": 2.4,
+              "frame_checksum": "9E901620"
+            },
+            {
+              "requested_s": 3.94,
+              "actual_pts_s": 3.96,
+              "frame_checksum": "6BE8197C"
+            },
+            {
+              "requested_s": 4.45,
+              "actual_pts_s": 4.48,
+              "frame_checksum": "5BF3C79C"
+            },
+            {
+              "requested_s": 4.65,
+              "actual_pts_s": 4.68,
+              "frame_checksum": "A05A066D"
+            },
+            {
+              "requested_s": 5.55,
+              "actual_pts_s": 5.56,
+              "frame_checksum": "5DBC2872"
+            },
+            {
+              "requested_s": 6.52,
+              "actual_pts_s": 6.52,
+              "frame_checksum": "005DD2E9"
+            },
+            {
+              "requested_s": 7.06,
+              "actual_pts_s": 7.08,
+              "frame_checksum": "FAC60F92"
+            },
+            {
+              "requested_s": 7.68,
+              "actual_pts_s": 7.68,
+              "frame_checksum": "452E338A"
+            },
+            {
+              "requested_s": 8.28,
+              "actual_pts_s": 8.28,
+              "frame_checksum": "29990025"
+            },
+            {
+              "requested_s": 9.24,
+              "actual_pts_s": 9.24,
+              "frame_checksum": "CB9C96F2"
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "correction_No": [
+              4.53,
+              4.56
+            ],
+            "asks_what": [
+              6.42,
+              6.45,
+              6.52
+            ],
+            "asks_for": [
+              7.23,
+              7.26,
+              7.29
+            ],
+            "rhetorical_who": [
+              7.62,
+              7.63,
+              7.68
+            ],
+            "rhetorical_cares": [
+              8.04,
+              8.05
+            ]
+          },
+          "recognition_windows_s": [
+            [
+              4.35,
+              7.54
+            ],
+            [
+              6.15,
+              7.5
+            ],
+            [
+              6.4,
+              7.55
+            ],
+            [
+              7.38,
+              9.536
+            ],
+            [
+              7.57,
+              9.536
+            ],
+            [
+              8,
+              9.536
+            ]
+          ],
+          "low_energy_gate_dbfs": {
+            "-42": [
+              [
+                4.82,
+                5.12
+              ],
+              [
+                5.75,
+                6.54
+              ],
+              [
+                7.83,
+                8.05
+              ]
+            ],
+            "-46": [
+              [
+                4.84,
+                5.12
+              ],
+              [
+                5.77,
+                6.54
+              ],
+              [
+                7.85,
+                8.03
+              ],
+              [
+                8.49,
+                8.75
+              ]
+            ]
+          },
+          "minimum_gap_s": 0.14,
+          "observation": "The first question asks why others waited. The second person responds with a dismissive question. A crop at 8.0 seconds drops its question word from local transcription. Frames at 4.48 and 4.68 show the listener, then 6.52 and 7.08 show the first person during the main question."
         }
       ]
     },

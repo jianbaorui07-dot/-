@@ -49,3 +49,9 @@ MagicHub 一通真实普通话聊天谈到哪些地方值得去。约 709.56–7
 普通话同稿朗读实验还发现，极性问句说反问时，部分对比的重心落到动词或能愿动词。另一项含疑问词的实验分别考察索取未知信息、答案指向一个共同知道的人，以及预设没有符合的人。可以沿一个具体上文试三种语用，听重心和回应空间是否帮人听懂问意。 [同文极性问句研究](https://www.isca-archive.org/interspeech_2025/chen25g_interspeech.html) · [含疑问词的三种情境](https://www.isca-archive.org/speechprosody_2020/lo20_speechprosody.html)
 
 用「都走到这儿了，为什么不进去看看呢？」排问同伴停下的缘由和提议顺路进去。两条照原稿。请听者说哪一条需要解释原因、哪一条是在请他决定去不去，再复听「为什么」「进去看看」和句尾分别起什么作用。 [原创同稿](../assets/mandarin-ask-why-or-suggest-a-visit-audition.json)
+
+## 谁的问题想听到什么回答
+
+MM-Dia 公布的《安德的游戏》原片短段中，一人约 6.42–6.52 秒进入对动机的提问，另一人约 7.62–7.68 秒接一句带「谁」的反问，听起来是在结束对原因的讨论。约 7.08 秒还在前一位，7.68 秒的画面已经给到后一位。如果只回听 8.00 秒以后的尾段，局部转写只给出一个动词，容易丢掉这个句子的问法。 [原片发布页](https://mmdiaiclr26.github.io/mmdiaiclr26/) · [电影词位和 11 帧](mandarin-screen-corpus.json)
+
+用「还有谁愿意再等一会儿呢？」排三次。第一次在真的等人自愿，第二次让对方想起两人都知道的一位，第三次表示大家已经给过答复，可以收束。独立听每次的重心和句尾，放回上文再请听者说要开口报名、确认一个人，还是一起结束。锁住「愿意」「再等一会儿」和「呢」。 [普通话含疑问词的研究](https://www.isca-archive.org/speechprosody_2020/lo20_speechprosody.html) · [原创三遍练习](../assets/mandarin-who-is-ready-to-wait-audition.json)
