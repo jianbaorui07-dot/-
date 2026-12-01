@@ -796,7 +796,7 @@
       "scanned_recording_count": 46,
       "total_decoded_duration_seconds": 221.419375,
       "publisher_same_text_pairs": 7,
-      "measurement_notes": "Use original GT and Source audio rows. For the six compared clips, FFmpeg integrated loudness measured around -24 LUFS after fixed gain. Recheck output level and use a shared -42 dBFS energy gate. Local SenseVoice transcription locates the wording.",
+      "measurement_notes": "Use original GT and Source audio rows. Twelve compared clips were checked around -24 LUFS after fixed gain. Use a shared -42 dBFS energy gate and refer to the -46 dBFS comparison where recorded. Local SenseVoice transcription locates the wording.",
       "samples": [
         {
           "id": "1017637_p2_46ec078e",
@@ -981,6 +981,288 @@
             "chosen_audio_low_energy_seconds": []
           },
           "observation": "Both readings were locally transcribed with a homophone for the county-district term."
+        },
+        {
+          "id": "1017637_p2_21646b82",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Standard Mandarin",
+          "same_copy_pair_id": "relay_request",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/mandarin/eval/1017637_p2_21646b82.wav",
+            "sha256": "a7b9377885ef15f86209cfb2eb4fa2b95588e00c2a76cbbd451a2066c22eaeca",
+            "bytes": 147044,
+            "duration_seconds": 4.538625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "3b7618ad84f09bbd0660370cdd458dd146d4b106ec16c57e3d213c9078108d5c",
+          "review_seconds": [
+            0,
+            4.538625
+          ],
+          "local_word_anchors_s": {
+            "说": 1.08,
+            "打": 1.62,
+            "让": 2.4,
+            "拿": 3.12,
+            "去": 3.6
+          },
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.0,
+            "fixed_gain_db": -1.69,
+            "observations": [
+              {
+                "energy_gate_dbfs": -42.0,
+                "leading_low_energy_s": 0.11,
+                "trailing_low_energy_s": 0.574,
+                "chosen_audio_low_energy_seconds": []
+              },
+              {
+                "energy_gate_dbfs": -46.0,
+                "leading_low_energy_s": 0.11,
+                "trailing_low_energy_s": 0.124,
+                "chosen_audio_low_energy_seconds": [
+                  [
+                    3.97,
+                    4.33
+                  ]
+                ]
+              }
+            ]
+          },
+          "observation": "The report, the call, and its recipient are intact in both readings. The dialect variant has a longer quiet lead in this release file."
+        },
+        {
+          "id": "1017637_ac7effb1",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Dialect",
+          "same_copy_pair_id": "relay_request",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/dialect/eval/1017637_ac7effb1.wav",
+            "sha256": "dc87e187b59d7ec632d8b16ec36ac164f6d28fc2906245658543cbca36bab798",
+            "bytes": 180044,
+            "duration_seconds": 5.598625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "be31f27ae24f13c2f72299bcca28260a4eb7010da8b4a41daa384f5247a83f57",
+          "review_seconds": [
+            0,
+            5.598625
+          ],
+          "local_word_anchors_s": {
+            "说": 1.98,
+            "打": 2.58,
+            "让": 3.42,
+            "拿": 4.32,
+            "去": 4.8
+          },
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.0,
+            "fixed_gain_db": -1.28,
+            "observations": [
+              {
+                "energy_gate_dbfs": -42.0,
+                "leading_low_energy_s": 0.89,
+                "trailing_low_energy_s": 0.474,
+                "chosen_audio_low_energy_seconds": []
+              },
+              {
+                "energy_gate_dbfs": -46.0,
+                "leading_low_energy_s": 0.88,
+                "trailing_low_energy_s": 0.474,
+                "chosen_audio_low_energy_seconds": []
+              }
+            ]
+          },
+          "observation": "The report, the call, and its recipient are intact in both readings. The dialect variant has a longer quiet lead in this release file."
+        },
+        {
+          "id": "1017637_p2_3b475086",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Standard Mandarin",
+          "same_copy_pair_id": "ends_on_unfinished_limit",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/mandarin/eval/1017637_p2_3b475086.wav",
+            "sha256": "e79f1e861bb8c5a0cb2df984a198ef57aef9127289e67f77d8d535a5cb48342b",
+            "bytes": 153044,
+            "duration_seconds": 4.778625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "6d083035dd877590aec8560612945d3f793df79747f3cee1f0b756a7076d57d4",
+          "review_seconds": [
+            0,
+            4.778625
+          ],
+          "local_word_anchors_s": {
+            "蹦": 2.58,
+            "就": 3.78,
+            "只": 4.02,
+            "能": 4.2
+          },
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -23.99,
+            "fixed_gain_db": -1.26,
+            "observations": [
+              {
+                "energy_gate_dbfs": -42.0,
+                "leading_low_energy_s": 0.45,
+                "trailing_low_energy_s": 0.214,
+                "chosen_audio_low_energy_seconds": []
+              },
+              {
+                "energy_gate_dbfs": -46.0,
+                "leading_low_energy_s": 0.45,
+                "trailing_low_energy_s": 0.204,
+                "chosen_audio_low_energy_seconds": []
+              }
+            ]
+          },
+          "observation": "Publisher copy ends at the limiting phrase. Both local transcriptions add a final period without adding spoken words."
+        },
+        {
+          "id": "1017637_9e23719e",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Dialect",
+          "same_copy_pair_id": "ends_on_unfinished_limit",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/dialect/eval/1017637_9e23719e.wav",
+            "sha256": "caf85a9715359361fe2c793302b4a2fd0d03150cf655c0325a78b56bf3fd8b4a",
+            "bytes": 177044,
+            "duration_seconds": 5.498625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "493e7645d0e8c9bf3e146d7f810d588ff9f6d5e863dde0f64b723dd45086ca54",
+          "review_seconds": [
+            0,
+            5.498625
+          ],
+          "local_word_anchors_s": {
+            "蹦": 3.0,
+            "就": 4.38,
+            "只": 4.68,
+            "能": 4.98
+          },
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.0,
+            "fixed_gain_db": -0.9,
+            "observations": [
+              {
+                "energy_gate_dbfs": -42.0,
+                "leading_low_energy_s": 0.49,
+                "trailing_low_energy_s": 0.164,
+                "chosen_audio_low_energy_seconds": []
+              },
+              {
+                "energy_gate_dbfs": -46.0,
+                "leading_low_energy_s": 0.49,
+                "trailing_low_energy_s": 0.154,
+                "chosen_audio_low_energy_seconds": []
+              }
+            ]
+          },
+          "observation": "Publisher copy ends at the limiting phrase. Both local transcriptions add a final period without adding spoken words."
+        },
+        {
+          "id": "1017637_p2_4371fd01",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Standard Mandarin",
+          "same_copy_pair_id": "ingredients",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/mandarin/eval/1017637_p2_4371fd01.wav",
+            "sha256": "2d8b0921474def9200f5698701c07b9cb2d31932106a6dcc5bc873aeab6087a8",
+            "bytes": 159044,
+            "duration_seconds": 4.918625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "e5c865bf479dbc43a9f2106d1c53b1efb12570d41a435af61f36f767a763318d",
+          "review_seconds": [
+            0,
+            4.918625
+          ],
+          "local_word_anchors_s": {
+            "椒": 0.84,
+            "姜": 1.62,
+            "加": 2.1,
+            "肉": 4.44
+          },
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.01,
+            "fixed_gain_db": -4.56,
+            "observations": [
+              {
+                "energy_gate_dbfs": -42.0,
+                "leading_low_energy_s": 0.55,
+                "trailing_low_energy_s": 0.284,
+                "chosen_audio_low_energy_seconds": []
+              },
+              {
+                "energy_gate_dbfs": -46.0,
+                "leading_low_energy_s": 0.55,
+                "trailing_low_energy_s": 0.274,
+                "chosen_audio_low_energy_seconds": []
+              }
+            ]
+          },
+          "observation": "The ASR disagreements include an adjective and the animal noun. Use the publisher transcript and original speech to review both named ingredients and the ending noun."
+        },
+        {
+          "id": "1017637_b5af3e41",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Dialect",
+          "same_copy_pair_id": "ingredients",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/dialect/eval/1017637_b5af3e41.wav",
+            "sha256": "4c2adcd50b10a9b0f009a804f2f5a41156c309996ca589a7550d3cd73ed55472",
+            "bytes": 195044,
+            "duration_seconds": 6.058625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "3cece77e5970c601517e93c3312d74c2235e2de3cd2606569ff72d708594303f",
+          "review_seconds": [
+            0,
+            6.058625
+          ],
+          "local_word_anchors_s": {
+            "椒": 1.14,
+            "姜": 2.16,
+            "加": 2.82,
+            "肉": 5.58
+          },
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -23.99,
+            "fixed_gain_db": 0.47,
+            "observations": [
+              {
+                "energy_gate_dbfs": -42.0,
+                "leading_low_energy_s": 0.75,
+                "trailing_low_energy_s": 0.324,
+                "chosen_audio_low_energy_seconds": [
+                  [
+                    4.08,
+                    4.22
+                  ]
+                ]
+              },
+              {
+                "energy_gate_dbfs": -46.0,
+                "leading_low_energy_s": 0.75,
+                "trailing_low_energy_s": 0.214,
+                "chosen_audio_low_energy_seconds": []
+              }
+            ]
+          },
+          "observation": "The ASR disagreements include an adjective and the animal noun. Use the publisher transcript and original speech to review both named ingredients and the ending noun."
         }
       ]
     },
