@@ -2346,7 +2346,7 @@
               ],
               "stereo_check": {
                 "duration": 28.3,
-                "same_native_samples": false,
+                "same_16k_decoded_samples": false,
                 "correlation": 0.78353763,
                 "stereo_sum_rms_dbfs": -25.659,
                 "stereo_difference_rms_dbfs": -34.814
@@ -9366,6 +9366,281 @@
                 "energy_gate_dbfs": -30.7,
                 "low_energy_group_count": 10
               }
+            },
+            {
+              "review_seconds": [
+                59.4,
+                125.5
+              ],
+              "frames": [
+                {
+                  "requested_s": 59.4,
+                  "actual_pts_s": 59.416667,
+                  "frame_checksum": "982AD29F"
+                },
+                {
+                  "requested_s": 62.8,
+                  "actual_pts_s": 62.833333,
+                  "frame_checksum": "AE5996B8"
+                },
+                {
+                  "requested_s": 66.2,
+                  "actual_pts_s": 66.208333,
+                  "frame_checksum": "65F05DAA"
+                },
+                {
+                  "requested_s": 70.3,
+                  "actual_pts_s": 70.333333,
+                  "frame_checksum": "4FB23549"
+                },
+                {
+                  "requested_s": 73.8,
+                  "actual_pts_s": 73.833333,
+                  "frame_checksum": "DD9B9E94"
+                },
+                {
+                  "requested_s": 77.4,
+                  "actual_pts_s": 77.416667,
+                  "frame_checksum": "282BEB47"
+                },
+                {
+                  "requested_s": 80.5,
+                  "actual_pts_s": 80.5,
+                  "frame_checksum": "DAAB0BC6"
+                },
+                {
+                  "requested_s": 84.0,
+                  "actual_pts_s": 84.0,
+                  "frame_checksum": "75BD22FE"
+                },
+                {
+                  "requested_s": 89.5,
+                  "actual_pts_s": 89.5,
+                  "frame_checksum": "12F38CDE"
+                },
+                {
+                  "requested_s": 93.0,
+                  "actual_pts_s": 93.0,
+                  "frame_checksum": "74E188FD"
+                },
+                {
+                  "requested_s": 96.2,
+                  "actual_pts_s": 96.208333,
+                  "frame_checksum": "221308FC"
+                },
+                {
+                  "requested_s": 99.8,
+                  "actual_pts_s": 99.833333,
+                  "frame_checksum": "59D3E6BE"
+                },
+                {
+                  "requested_s": 102.8,
+                  "actual_pts_s": 102.833333,
+                  "frame_checksum": "72E1CB0B"
+                },
+                {
+                  "requested_s": 105.9,
+                  "actual_pts_s": 105.916667,
+                  "frame_checksum": "30BFBE95"
+                },
+                {
+                  "requested_s": 109.1,
+                  "actual_pts_s": 109.125,
+                  "frame_checksum": "5F96E4AD"
+                },
+                {
+                  "requested_s": 112.5,
+                  "actual_pts_s": 112.5,
+                  "frame_checksum": "CA728AEC"
+                },
+                {
+                  "requested_s": 115.9,
+                  "actual_pts_s": 115.916667,
+                  "frame_checksum": "E8526F07"
+                },
+                {
+                  "requested_s": 119.6,
+                  "actual_pts_s": 119.625,
+                  "frame_checksum": "96542B82"
+                },
+                {
+                  "requested_s": 122.7,
+                  "actual_pts_s": 122.708333,
+                  "frame_checksum": "A405CD11"
+                },
+                {
+                  "requested_s": 125.5,
+                  "actual_pts_s": 125.5,
+                  "frame_checksum": "5D8B6954"
+                }
+              ],
+              "visual_turn_cues": [
+                {
+                  "frames_s": [
+                    66.208,
+                    84.0
+                  ],
+                  "observation": "The left and right panels separate how Max and Min direct attention. Background artwork changes behind each face."
+                },
+                {
+                  "frames_s": [
+                    89.5,
+                    99.833
+                  ],
+                  "observation": "A third person appears in a separate central panel. At 99.833 the left panel is empty and the man in black is visible in the central frame."
+                },
+                {
+                  "frames_s": [
+                    102.833,
+                    122.708
+                  ],
+                  "observation": "Follow who is speaking across the changing panel layout by checking gestures, eyeline and the voice in context."
+                }
+              ],
+              "decoder_checks": [
+                {
+                  "seconds": [
+                    63.5,
+                    72.5
+                  ],
+                  "result": "unstable lexical fragment"
+                },
+                {
+                  "seconds": [
+                    69.2,
+                    78
+                  ],
+                  "result": "no lexical output"
+                },
+                {
+                  "seconds": [
+                    77,
+                    85.5
+                  ],
+                  "result": "no lexical output"
+                },
+                {
+                  "seconds": [
+                    85.0,
+                    94
+                  ],
+                  "result": "unstable lexical fragment"
+                },
+                {
+                  "seconds": [
+                    91.0,
+                    101.2
+                  ],
+                  "result": "unstable lexical fragment"
+                },
+                {
+                  "seconds": [
+                    96.0,
+                    104.5
+                  ],
+                  "result": "no lexical output"
+                },
+                {
+                  "seconds": [
+                    105.8,
+                    114
+                  ],
+                  "result": "no lexical output"
+                },
+                {
+                  "seconds": [
+                    114,
+                    122.7
+                  ],
+                  "result": "no lexical output"
+                }
+              ],
+              "mixed_audio_profiles": [
+                {
+                  "seconds": [
+                    64,
+                    85
+                  ],
+                  "measurements": [
+                    {
+                      "gate_dbfs": -42,
+                      "min_gap_s": 0.14,
+                      "count": 5,
+                      "selected_ranges_s": [
+                        [
+                          72.14,
+                          72.56
+                        ]
+                      ]
+                    },
+                    {
+                      "gate_dbfs": -46,
+                      "min_gap_s": 0.14,
+                      "count": 1,
+                      "selected_ranges_s": []
+                    }
+                  ]
+                },
+                {
+                  "seconds": [
+                    87,
+                    101
+                  ],
+                  "measurements": [
+                    {
+                      "gate_dbfs": -42,
+                      "min_gap_s": 0.14,
+                      "count": 8,
+                      "selected_ranges_s": [
+                        [
+                          88.82,
+                          89.23
+                        ],
+                        [
+                          89.24,
+                          89.7
+                        ],
+                        [
+                          92.74,
+                          93.47
+                        ]
+                      ]
+                    },
+                    {
+                      "gate_dbfs": -46,
+                      "min_gap_s": 0.14,
+                      "count": 5,
+                      "selected_ranges_s": []
+                    }
+                  ]
+                },
+                {
+                  "seconds": [
+                    102,
+                    123
+                  ],
+                  "measurements": [
+                    {
+                      "gate_dbfs": -42,
+                      "min_gap_s": 0.14,
+                      "count": 4,
+                      "selected_ranges_s": [
+                        [
+                          120.79,
+                          121.31
+                        ]
+                      ]
+                    },
+                    {
+                      "gate_dbfs": -46,
+                      "min_gap_s": 0.14,
+                      "count": 1,
+                      "selected_ranges_s": []
+                    }
+                  ]
+                }
+              ],
+              "observation": "The layout shifts from a two-person disagreement to attention directed at a newcomer and then a collage. Record the intended addressee around the change of panel. None of the fragments are a literal transcript."
             }
           ]
         }

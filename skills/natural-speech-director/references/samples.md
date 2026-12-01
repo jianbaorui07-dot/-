@@ -237,6 +237,8 @@ MS-Bench 的车内闲聊后段有两次听者反应与同一句长叙述重叠�
 
 WenetSpeech-Wu 的三条原音可复听怎样描述眼前的环境，以及怎样从提起某个人变成直接对她说话。 [场景叙述和人物称呼](regional-delivery.md#眼里先有环境再把称呼说给人物)
 
+《Glass Half》中段的画框变化可练两人话题怎样转向刚到的第三人，然后等他回答。 [第三个听者的画面线索](mandarin-screen-line-reading.md#两个人争论时把新来的人请进话里)
+
 MS-Bench 同一条直播的唱段和后续口头问句，可练背景声持续时怎样找准说话的起点。 [从试唱回到说话](mandarin-turn-taking.md#直播从试唱回到说话)
 
 WenetSpeech-Chuan 和 WenetSpeech-Yue 的作者页共解码核对 34 条四川话和粤语原录音，按场景选带转写的片段供复听。练习包含直播重复、影视评述、有声书转述、同一位讲解者的两段话以及粤语里不同条件的有无。 [方言回听与锁稿](regional-delivery.md)
