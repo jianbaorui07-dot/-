@@ -231,7 +231,55 @@
       "author_event_tags": [
         "[Laughter]",
         "[Question-ah]"
-      ]
+      ],
+      "review": {
+        "approximate_words_s": {
+          "laugh_rendered_he": [
+            0.06,
+            0.3
+          ],
+          "first_correction": [
+            0.6,
+            0.66
+          ],
+          "second_correction": [
+            1.56
+          ],
+          "question_verb": [
+            6.22
+          ],
+          "ah": [
+            7.0
+          ]
+        },
+        "observation": "原标注在起首给笑声，在最后问完之后给疑问短声。局部识别把笑声写成呵哈或呵呵。",
+        "local_review_windows_s": [
+          [
+            0,
+            2.8
+          ],
+          [
+            0,
+            1.03
+          ],
+          [
+            5.5,
+            7.64
+          ]
+        ],
+        "chosen_low_energy_windows_s": [
+          [
+            0.32,
+            0.64
+          ],
+          [
+            1.26,
+            1.5
+          ]
+        ],
+        "source_gate_dbfs": -46,
+        "minimum_gap_s": 0.14
+      }
     },
     {
       "source_path": "asraudio/203928.wav",
@@ -259,7 +307,52 @@
       "author_event_tags": [
         "[Question-ei]",
         "[Laughter]"
-      ]
+      ],
+      "review": {
+        "approximate_words_s": {
+          "opening_interjection": [
+            0.06
+          ],
+          "next_words": [
+            0.84
+          ],
+          "final_content_word": [
+            11.22,
+            11.4
+          ],
+          "laugh_rendered_as_lexical": [
+            11.82,
+            12.18
+          ]
+        },
+        "observation": "作者将笑声标在句末，宽窗转写补呵呵，窄窗输出两种语言的短词。",
+        "local_review_windows_s": [
+          [
+            0,
+            2.8
+          ],
+          [
+            9,
+            12.41
+          ],
+          [
+            11.42,
+            12.41
+          ]
+        ],
+        "chosen_low_energy_windows_s": [
+          [
+            0.38,
+            0.74
+          ],
+          [
+            11.64,
+            11.86
+          ]
+        ],
+        "source_gate_dbfs": -46,
+        "minimum_gap_s": 0.14
+      }
     },
     {
       "source_path": "asraudio/260004.wav",
@@ -307,7 +400,38 @@
       "duration_s": 3.968,
       "author_event_tags": [
         "[Laughter]"
-      ]
+      ],
+      "review": {
+        "approximate_words_s": {
+          "first_lexical_word": [
+            1.08,
+            1.11
+          ]
+        },
+        "observation": "作者标开头笑声。整体转写从第一句词开始，窄窗仅在约 1.02 秒尝试认一个音。",
+        "local_review_windows_s": [
+          [
+            0,
+            3.968
+          ],
+          [
+            0,
+            1.4
+          ],
+          [
+            0.75,
+            2.8
+          ]
+        ],
+        "chosen_low_energy_windows_s": [
+          [
+            0.43,
+            1.0
+          ]
+        ],
+        "source_gate_dbfs": -46,
+        "minimum_gap_s": 0.14
+      }
     },
     {
       "source_path": "asr_en/02.wav",
