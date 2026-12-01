@@ -1,0 +1,307 @@
+{
+  "source": {
+    "name": "MS-Bench published excerpts of Mandarin conversation",
+    "revision": "f1869a5207de857dbe75d681971986d261329065",
+    "demo": "https://aslp-lab.github.io/MS-Bench/demo.html#cases",
+    "labels_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/demo-data/representative_examples.json",
+    "labels_sha256": "3c0963e3e579fac741f3e7c9dc0cffaf959b5460aea88a3cc4444528c4bddfab",
+    "use": "观察公开的研究展示，保留出处、轮次与听审坐标。",
+    "timing_note": "Check publisher timeline against TextGrid. Check nearby words with local ASR and use energy profiling to locate possible review points. The overlap of a few milliseconds in labels is not a measured onset difference."
+  },
+  "samples": [
+    {
+      "id": "BenchFilms_ZH::part004_e12074b4",
+      "preview_number": 3,
+      "recording_condition": "Podcasts",
+      "recording_device": "media source soundtrack",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/audio/podcast-benchzh.mp3",
+        "sha256": "477e7e3c34dc8080eb4f7250ff9dd7eb1834ce1e0ec1d792ce4366c567394259",
+        "bytes": 2985165,
+        "duration_seconds": 373.03,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "textgrid": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/textgrids/BenchFilms_ZH__part004_e12074b4.TextGrid",
+        "sha256": "62df9d1bad6cc089d4dbc12ffd7cf615e9ac1a1a2be214ce72e37db0fa70e012"
+      },
+      "review_windows": [
+        {
+          "review_seconds": [
+            93,
+            112.1
+          ],
+          "observations": "One affirmative opens a substantive turn, another acknowledges the speaker before the same speaker continues.",
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 16,
+              "speaker": "spk_01",
+              "seconds": [
+                93.021,
+                96.53
+              ]
+            },
+            {
+              "timeline_index_zero_based": 17,
+              "speaker": "spk_02",
+              "seconds": [
+                96.52,
+                101.525
+              ]
+            },
+            {
+              "timeline_index_zero_based": 18,
+              "speaker": "spk_02",
+              "seconds": [
+                101.745,
+                104.593
+              ]
+            },
+            {
+              "timeline_index_zero_based": 19,
+              "speaker": "spk_01",
+              "seconds": [
+                104.582,
+                104.956
+              ]
+            },
+            {
+              "timeline_index_zero_based": 20,
+              "speaker": "spk_02",
+              "seconds": [
+                104.952,
+                112.036
+              ]
+            }
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              96.65,
+              96.88
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aishell5_DX01C01::eval1-013-DX01C01",
+      "preview_number": 6,
+      "recording_condition": "In-vehicle interactions",
+      "recording_device": "in-car far-field microphone (DX01, channel 1)",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/audio/in-vehicle.mp3",
+        "sha256": "b9238949a54bb0ad2d3d6787d82243d36a862d9ca0d610120b1c03e5d1c45ff5",
+        "bytes": 2400237,
+        "duration_seconds": 299.9,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "textgrid": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/textgrids/aishell5_DX01C01__eval1-013-DX01C01.TextGrid",
+        "sha256": "f7984d193dc992c13e117efe501e52c56b75b57396b21ac92f5720b28c233ba8"
+      },
+      "review_windows": [
+        {
+          "review_seconds": [
+            2,
+            11.55
+          ],
+          "observations": "First claim, immediate self-correction, then the exact order.",
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 0,
+              "speaker": "spk_01",
+              "seconds": [
+                2.156,
+                2.986
+              ]
+            },
+            {
+              "timeline_index_zero_based": 1,
+              "speaker": "spk_01",
+              "seconds": [
+                3.676,
+                7.996
+              ]
+            },
+            {
+              "timeline_index_zero_based": 2,
+              "speaker": "spk_01",
+              "seconds": [
+                9.37,
+                11.31
+              ]
+            }
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              6.16,
+              6.39
+            ],
+            [
+              8.38,
+              8.79
+            ],
+            [
+              9.02,
+              9.28
+            ]
+          ]
+        },
+        {
+          "review_seconds": [
+            18.4,
+            38.25
+          ],
+          "observations": "A response overlaps the question, and the other speaker makes several brief interjections during the continuing turn.",
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 5,
+              "speaker": "spk_01",
+              "seconds": [
+                18.666,
+                19.496
+              ]
+            },
+            {
+              "timeline_index_zero_based": 6,
+              "speaker": "spk_02",
+              "seconds": [
+                19.34,
+                34.07
+              ]
+            },
+            {
+              "timeline_index_zero_based": 7,
+              "speaker": "spk_01",
+              "seconds": [
+                21.486,
+                24.156
+              ]
+            },
+            {
+              "timeline_index_zero_based": 8,
+              "speaker": "spk_01",
+              "seconds": [
+                30.3,
+                30.86
+              ]
+            },
+            {
+              "timeline_index_zero_based": 9,
+              "speaker": "spk_01",
+              "seconds": [
+                32.78,
+                33.35
+              ]
+            },
+            {
+              "timeline_index_zero_based": 10,
+              "speaker": "spk_01",
+              "seconds": [
+                33.96,
+                38.11
+              ]
+            }
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              19.27,
+              19.51
+            ],
+            [
+              30.07,
+              30.29
+            ]
+          ]
+        }
+      ],
+      "upstream_use": {
+        "publisher_license": "CC BY-NC-SA 4.0 from AISHELL publisher page",
+        "publisher_terms": "https://www.aishelltech.com/aishell_5",
+        "mirror_note": "OpenSLR lists CC BY-SA 4.0. This index uses the more restrictive publisher terms.",
+        "mirror_terms": "https://openslr.org/159/"
+      }
+    },
+    {
+      "id": "SmoothConv_DuplexConv::1767604747_yZ95W3sEa9_seg91_92_93_active",
+      "preview_number": 9,
+      "recording_condition": "Live-streaming content",
+      "recording_device": "multi-channel digital audio capture",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/audio/livestream-discussion.mp3",
+        "sha256": "ee51bb59de281c3070430a445bbdfaf53368f8385699826801f2284e8da62475",
+        "bytes": 868077,
+        "duration_seconds": 108.368,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "textgrid": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/textgrids/SmoothConv_DuplexConv__1767604747_yZ95W3sEa9_seg91_92_93_active.TextGrid",
+        "sha256": "1a6f378741ac91be547c8fdfd6492eff06aacf812eedf97be7e1bd6150779f7d"
+      },
+      "review_windows": [
+        {
+          "review_seconds": [
+            21.8,
+            34
+          ],
+          "observations": "The reply shifts from sound to a border, and the questioner asks which border.",
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 3,
+              "speaker": "spk_01",
+              "seconds": [
+                22.029434,
+                22.602809
+              ]
+            },
+            {
+              "timeline_index_zero_based": 4,
+              "speaker": "spk_02",
+              "seconds": [
+                23.380375,
+                25.097034
+              ]
+            },
+            {
+              "timeline_index_zero_based": 5,
+              "speaker": "spk_01",
+              "seconds": [
+                26.641871,
+                27.089243
+              ]
+            },
+            {
+              "timeline_index_zero_based": 6,
+              "speaker": "spk_02",
+              "seconds": [
+                27.846892,
+                29.141612
+              ]
+            },
+            {
+              "timeline_index_zero_based": 7,
+              "speaker": "spk_01",
+              "seconds": [
+                29.984599,
+                33.212149
+              ]
+            }
+          ],
+          "chosen_audio_low_energy_seconds": [
+            [
+              25.05,
+              25.78
+            ],
+            [
+              29.1,
+              29.98
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
