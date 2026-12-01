@@ -5126,6 +5126,81 @@
               ],
               "energy_gate_dbfs": -42.2,
               "observation": "The speaker changes how-it-works into what-I-should-do. The reply first answers that it has already been activated and later shifts from reassuring the listener to specifying where to stay. Around 330–334 s, the directive follows a visible hand gesture."
+            },
+            {
+              "review_seconds": [
+                230.0,
+                252.0
+              ],
+              "cue_ids_in_separate_caption_encode": [
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53
+              ],
+              "speaker_attribution": "The redistribution's rehearsal transcript assigns the request and follow-up to Victor, and the repeated final phrase to Franck.",
+              "speaker_attribution_source": "https://choicervoiceronline.com/play/cosmos-precious-time",
+              "local_asr_anchors_seconds": {
+                "initial_warning": 230.12,
+                "request": 234.86,
+                "one_minute": 235.46,
+                "listener_echo": 239.04,
+                "resumes": 242.34,
+                "asks_again": 244.5,
+                "accepts_half": 248.54,
+                "half_minute": 250.4
+              },
+              "picture_checked_s": [
+                231,
+                234,
+                237,
+                239.5,
+                241,
+                242.5,
+                244,
+                245.5,
+                247,
+                248.5,
+                250,
+                252
+              ],
+              "energy_gate_dbfs": -46.0,
+              "selected_low_energy_windows_s": [
+                [
+                  237.63,
+                  238.89
+                ],
+                [
+                  241.34,
+                  242.49
+                ],
+                [
+                  246.38,
+                  248.73
+                ],
+                [
+                  249.23,
+                  250.45
+                ]
+              ],
+              "stereo_diagnostic": {
+                "window_s": [
+                  237,
+                  250
+                ],
+                "signal_definition": "common=(L+R)/2, difference=(L-R)/2",
+                "difference_relative_to_common_db": [
+                  -23.3161,
+                  -23.1762,
+                  -23.1627
+                ],
+                "local_recognition": "Time request words found in common component of all three versions. Difference component did not locate the target words in the three probes."
+              },
+              "observation": "An echoed phrase and its reaction separate the first request from the speaker's later request for less time. The shot often stays on the listener while the first speaker continues."
             }
           ]
         }

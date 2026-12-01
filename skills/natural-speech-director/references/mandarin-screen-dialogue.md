@@ -235,6 +235,14 @@ SuSuInterActs 公开的四条视频采用演员的录音和动作捕捉，画面
 
 用「这个怎么用？我是说，我现在该按哪个？」练现场求助。对方刚把遥控器交过来。第一条把两个问题说清。第二条让说话人问完泛泛的用法，发现自己现在只需要知道按哪个键，于是顺着「我是说」调整问题。两条照同稿说。让听者复述对方眼下要回答的具体问题，再听是哪个词让提问改变。 [同稿练习](../assets/mandarin-screen-narrow-a-question-audition.json)
 
+## 对方反问以后把请求说得小一点
+
+《Cosmos Laundromat: First Cycle》230.00–252.00 秒里，同一个人多次争取对方听他讲话。第一轮约 234.86 秒开口，约 239.04 秒对方用原句末尾的词反问，字幕在该处另标了笑。约 242.34 秒提出请求的人继续说，246 秒附近问对方愿不愿意再给一点时间。约 248.54 秒重新起句，最后把请求改为半分钟。 [原片与许可](https://gooseberry.blender.org/license/) · [角色和台词顺序](https://choicervoiceronline.com/play/cosmos-precious-time) · [本地片源和词位](mandarin-screen-corpus.json)
+
+约 239.50–245.50 秒画面主要在听者身上，248.50 秒附近转到他身体的镜头。原音里仍可以根据反问的词及请求人继续说的内容确认话轮。本次核对的三条立体声在 237.00–250.00 秒都能从左右声道的均值定位相同的请求。左右之差在这段低约 23 dB，独立转写没定位到这些词。看片时先按混音核对话轮，再用人物、口型和上下句找具体的说话者。 [原片字幕中的笑与叹气](https://commons.wikimedia.org/wiki/TimedText:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm.en.srt)
+
+排「你先借我一分钟。要是赶时间，半分钟也行。」。一条把它当作普通请求说完。另一条让对方听见「一分钟」之后有机会反问或迟疑，第二句再说出调整过的时长。请听者复述请求最初多长、现在哪个长度也可以。 [原创同稿计划](../assets/mandarin-screen-shorten-a-request-audition.json)
+
 ## 一句问完以后轮到谁说
 
 NCSSD 作者公开演示有三组普通话电视剧原声和三组按情景即兴的录音，共解码 47 条。每个文件按发布版的单句时钟计，原场景的轮次间隔要有连贯的原轨才能核对。以下只用单句和作者排列看两人先后说了什么。 [作者试听页](https://walker-hyf.github.io/GPT-Talker/) · [原音、说话人和时间窗](mandarin-ncssd-corpus.json)
