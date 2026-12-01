@@ -1,0 +1,209 @@
+{
+  "dataset": "CNSCED authors' public Mandarin broadcast examples",
+  "source_repo": "https://github.com/wuxlxju/CNSCED",
+  "source_revision": "51d9c1a0e1844efb71db0e110a0ac4d6058a0989",
+  "readme_sha256": "6befa790857d7f3948b3d1aa43b02366760852108f5f25552b3193fef860b7c9",
+  "paper": "https://doi.org/10.1007/s10579-025-09845-0",
+  "scope": "作者公开示例，只做节目原声的表达观察及原创复听练习。引用作者的标注与序号。",
+  "recording": "Natural Mandarin speech excerpted from publicly broadcast civil dispute and interview programmes. Original consecutive timing is not provided in these files.",
+  "author_labels": {
+    "A": "Angry",
+    "S": "Sad",
+    "W": "Aroused",
+    "H": "Happy",
+    "F": "Fear",
+    "B": "Surprised",
+    "0": "Neutral",
+    "levels": {
+      "1": "weak",
+      "2": "medium",
+      "3": "strong"
+    }
+  },
+  "decode": {
+    "count": 40,
+    "duration_s": 127.540065,
+    "sample_rate": 16000
+  },
+  "review_method": {
+    "locators": "SenseVoice approximate token times within each released extract",
+    "loudness_target_lufs": -24,
+    "gate_dbfs": -42,
+    "minimum_gap_s": 0.14
+  },
+  "examples": [
+    {
+      "published_file": "F/F0183-0097-H1.wav",
+      "speaker_code": "F0183",
+      "author_observation_codes": [
+        "H1"
+      ],
+      "sha256": "2b1f6d27c8fa76072c0f9fa71c0deda9a632b772e383e8f0630d4d8df45b51f0",
+      "duration_s": 2.41875,
+      "input_integrated_lufs": -28.69,
+      "comparison_fixed_gain_db": 4.69,
+      "low_energy_windows_after_gain": [
+        {
+          "start_s": 1.08,
+          "end_s": 1.24,
+          "duration_s": 0.16
+        }
+      ],
+      "locators": {
+        "window_s": [
+          0,
+          2.41
+        ],
+        "importance_s": 1.68
+      }
+    },
+    {
+      "published_file": "F/F0183-0098-H1.wav",
+      "speaker_code": "F0183",
+      "author_observation_codes": [
+        "H1"
+      ],
+      "sha256": "b1964ec10e4660ca4c489f4ea9056a850730c4f7cf994f2dd8e43378671c982a",
+      "duration_s": 4.376313,
+      "input_integrated_lufs": -25.99,
+      "comparison_fixed_gain_db": 1.99,
+      "low_energy_windows_after_gain": [
+        {
+          "start_s": 3.47,
+          "end_s": 3.71,
+          "duration_s": 0.24
+        }
+      ],
+      "locators": {
+        "window_s": [
+          0,
+          4.37
+        ],
+        "repeated_marker_s": [
+          0.6,
+          0.84
+        ],
+        "final_emphasis_s": 3.78
+      }
+    },
+    {
+      "published_file": "M/M0008-0089-A2_W2.wav",
+      "speaker_code": "M0008",
+      "author_observation_codes": [
+        "A2",
+        "W2"
+      ],
+      "sha256": "2e07fa1479f6e2cf4055f125d7d5237692a7115fe038b8f66f5bbd8b8e6ab4c9",
+      "duration_s": 1.615625,
+      "input_integrated_lufs": -19.21,
+      "comparison_fixed_gain_db": -4.79,
+      "low_energy_windows_after_gain": [],
+      "locators": {
+        "window_s": [
+          0,
+          1.61
+        ],
+        "wh_word_s": 1.14
+      }
+    },
+    {
+      "published_file": "M/M0008-0090-A2_W2.wav",
+      "speaker_code": "M0008",
+      "author_observation_codes": [
+        "A2",
+        "W2"
+      ],
+      "sha256": "890ca33bd6f1875972c62fff640307be59048364b4b2547f32a5d3e1fc7c10d9",
+      "duration_s": 1.469437,
+      "input_integrated_lufs": -18.52,
+      "comparison_fixed_gain_db": -5.48,
+      "low_energy_windows_after_gain": [],
+      "locators": {
+        "window_s": [
+          0,
+          1.46
+        ],
+        "yes_no_form_s": 0.54,
+        "focus_person_s": 1.02
+      }
+    },
+    {
+      "published_file": "M/M0113-0010-S1.wav",
+      "speaker_code": "M0113",
+      "author_observation_codes": [
+        "S1"
+      ],
+      "sha256": "670a6062e56203d97cd957fc7ace26d4f7bf07728c2e638da244adf40b72c0b5",
+      "duration_s": 5.383438,
+      "input_integrated_lufs": -22.05,
+      "comparison_fixed_gain_db": -1.95,
+      "low_energy_windows_after_gain": [
+        {
+          "start_s": 0.54,
+          "end_s": 0.76,
+          "duration_s": 0.22
+        },
+        {
+          "start_s": 0.82,
+          "end_s": 1.05,
+          "duration_s": 0.23
+        },
+        {
+          "start_s": 1.76,
+          "end_s": 1.93,
+          "duration_s": 0.17
+        },
+        {
+          "start_s": 3.95,
+          "end_s": 4.14,
+          "duration_s": 0.19
+        }
+      ],
+      "locators": {
+        "window_s": [
+          0,
+          5.38
+        ],
+        "search_for_wording_s": 1.8,
+        "acknowledgment_s": 2.58,
+        "final_particle_s": 5.22
+      }
+    },
+    {
+      "published_file": "M/M0113-0011-S1.wav",
+      "speaker_code": "M0113",
+      "author_observation_codes": [
+        "S1"
+      ],
+      "sha256": "128b1dc175c10922ab409baa6a2da5186abcf11ad4eec5c44801a8a18fafc196",
+      "duration_s": 5.195125,
+      "input_integrated_lufs": -27.93,
+      "comparison_fixed_gain_db": 3.93,
+      "low_energy_windows_after_gain": [
+        {
+          "start_s": 3.23,
+          "end_s": 3.37,
+          "duration_s": 0.14
+        },
+        {
+          "start_s": 3.39,
+          "end_s": 3.53,
+          "duration_s": 0.14
+        },
+        {
+          "start_s": 3.62,
+          "end_s": 3.85,
+          "duration_s": 0.23
+        }
+      ],
+      "locators": {
+        "window_s": [
+          2.1,
+          5.19
+        ],
+        "result_s": 3.78,
+        "separation_s": 4.8
+      }
+    }
+  ]
+}
