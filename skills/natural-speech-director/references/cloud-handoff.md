@@ -40,6 +40,13 @@ python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py 试音.
 python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py 试音.json --out-dir /path/to/cloud/auditions
 ```
 
+交接整批原创计划时，直接把计划目录交给检查入口。它核对以 `-audition.json` 结尾的计划和引用文件，回报计划数、候选数。按 [锁稿校对](audition.md#锁稿校对) 逐条核对实际稿和转写。
+
+```bash
+python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py \
+  skills/natural-speech-director/assets --check
+```
+
 固定同稿、参考和采样参数，先听两处「同行」是否分别读 tóngxíng 和 tóngháng。再用同稿和同声线测试角色接话、意图上的重音、情绪转折和真实气口。试听前 [校准响度](audition.md#盲听前校准响度)，给候选随机编号。记录哪一处听着自然、哪一处听着像念稿。目标接近真人时加入同稿同场景的获准真人干声，并记录听者判断。认可短段演绎后再铺全稿。
 
 有英文品牌和缩写的稿件可以接着试 Figma、Wi-Fi 和 API。两条用同一份台词和读法，比较是否需要给出连读提示。计划已通过入口的 `--check`，新试听在运行 Breeze 的机器上生成。 [中英混读同稿试音](mandarin-mixed-delivery.md#做一轮同稿试音)
@@ -154,5 +161,6 @@ Breeze 试音脚本通过本机回放服务核验了请求字段与 PCM 到 WAV 
 - 2026-12-02 从 FaceStar 发布档案核对六条视频通话环境音频和两条配套画面，取 16 张实际帧复查。新增讲清遇到的限制和最后选择的普通话同稿。 [视频聊天里的决定](mandarin-turn-taking.md#视频聊天里补出当时碰到的限制)
 - 2026-12-02 核对一条普通话直播的 24 个作者时间区间，分开唱段、第一句口头问话和后来两次确认的时间。新增试唱后回到日常说话的同稿。 [直播转回说话](mandarin-turn-taking.md#直播从试唱回到说话)
 - 2026-12-02 解码 DRAMA-Eval 五条英语发布原声，补查同页三条中文原声的分句。十条的 115 段标签按各模型页核对。增加体育解说从己方判断转向对手选择的普通话同稿。 [解说换视角](mandarin-turn-taking.md#赛前解说怎么换到另一边的视角)
+- 2026-12-02 同稿入口增加按目录静态检查。80 份原创计划、164 条候选设置通过，单份计划输出和错误定位也已核对。 [批量检查命令](#云端第一轮)
 
 后续看片时，优先找有原音、逐句时间和前后反应的片段，记录角色因听到什么而改变语气。按来源版本、样本编号和 SHA-256 核对已经收录的素材，再用原创同稿写一条能验收的导演提示。 [从不同的人学说话](mandarin-speaking-styles.md)

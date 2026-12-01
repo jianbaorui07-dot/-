@@ -52,6 +52,20 @@ def read_plan(path):
     return fields, reference, takes
 
 
+def check_plan_directory(directory):
+    plans = sorted(directory.glob("*-audition.json"))
+    if not plans:
+        raise ValueError(f"没有找到同稿计划 {directory}")
+    take_count = 0
+    for plan in plans:
+        try:
+            _, _, takes = read_plan(plan)
+        except (OSError, ValueError) as error:
+            raise ValueError(f"{plan.name} 校验失败。{error}") from error
+        take_count += len(takes)
+    return {"plan_count": len(plans), "take_count": take_count, "sample_rate": SAMPLE_RATE}
+
+
 def request_audio(port, fields, reference):
     boundary = uuid.uuid4().hex
     parts = []
@@ -102,13 +116,16 @@ def write_take(path, pcm):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("plan", type=Path, help="同稿试音计划 JSON")
+    parser.add_argument("plan", type=Path, help="同稿试音计划 JSON，或供 --check 批量核对的计划目录")
     parser.add_argument("--port", type=int, default=7860, help="运行 Breeze 的本机端口")
     action = parser.add_mutually_exclusive_group(required=True)
     action.add_argument("--check", action="store_true", help="检查计划，随后退出")
     action.add_argument("--out-dir", type=Path, help="试音 WAV 的目标目录")
     args = parser.parse_args()
     try:
+        if args.check and args.plan.is_dir():
+            print(json.dumps(check_plan_directory(args.plan), ensure_ascii=False))
+            return
         fields, reference_path, takes = read_plan(args.plan)
         if args.check:
             print(json.dumps({"takes": list(takes), "sample_rate": SAMPLE_RATE}, ensure_ascii=False))
