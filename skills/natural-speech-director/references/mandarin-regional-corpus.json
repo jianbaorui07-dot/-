@@ -710,6 +710,232 @@
           "observation": "An enumeration continues through hesitations and has an open item at the excerpt ending."
         }
       ]
+    },
+    {
+      "name": "Hong Kong Cantonese Corpus (HKCanCor)",
+      "language": "Hong Kong Cantonese",
+      "revision": "39aeadf920e0b5ca93d0ad7792c59e740e7bdd65",
+      "demo": "https://github.com/fcbond/hkcancor/tree/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65#downloads-下載",
+      "paper": "https://www.jstor.org/stable/26455290",
+      "license": {
+        "label": "CC BY 4.0 stated in the repository README",
+        "url": "https://github.com/fcbond/hkcancor/blob/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/data/LICENSE",
+        "use": "Review the five audio previews linked by the release. Preserve credit and keep source audio outside this project."
+      },
+      "attribution": "K. K. Luke and May L.Y. Wong (2015), The Hong Kong Cantonese Corpus: Design and Uses. Journal of Chinese Linguistics Monograph Series 25, pp. 312–333.",
+      "release_notes": "Recorded 1997–1998. The complete release contains transcripts; the five sound previews are separately linked. Publisher transcripts are untimed and identify roles, quotation marks and speech particles. Local SenseVoice Cantonese word locations are approximate and can miss brief turns or misread mixed-language words and final particles.",
+      "scanned_recording_count": 5,
+      "scanned_duration_seconds": 297.456375,
+      "samples": [
+        {
+          "id": "d1",
+          "author_corpus_id": "041",
+          "label_domain": "Spontaneous dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/d1.mp3",
+            "sha256": "e77f8f37141d342eec0316ffa944feb9606e9512c5e68b050e6726f9fa43da81",
+            "bytes": 353977,
+            "duration_seconds": 58.93225,
+            "sample_rate_hz": 44100,
+            "channels": 2,
+            "decoded_mono_16k_f32le_sha256": "c1104c106a0fe56f8e59c19d98f5b160ffbde9beea321369513385f1c23bd4e8"
+          },
+          "transcripts": [
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/d1_h.txt",
+              "sha256": "7db1c35c49bdba7bd72c298e9825f53c485dc40ee493392e7dc8e62aea68c990",
+              "encoding": "Big5-HKSCS"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/d1_v.txt",
+              "sha256": "1054711dcf23597841fe0371a2acb3d9546bbea16b01f04f7383fb6a86b4ed7e",
+              "encoding": "Big5-HKSCS"
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                0,
+                11.8
+              ],
+              "author_roles_in_order_of_first_appearance": [
+                "H",
+                "L"
+              ],
+              "observation": "Two short acknowledgments precede the main question. L introduces the reasons and starts the childhood experience. Approximate Cantonese ASR locates the question at 4.62 s and first response phrase at 5.70 s. The small interjection earlier is clearer in the publisher's role transcript."
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "author_corpus_id": "048",
+          "label_domain": "Spontaneous dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/d2.mp3",
+            "sha256": "517e9e5404c64dc0d015deba9aa44823f318b676c67a38a8c522119ef0713f3f",
+            "bytes": 330154,
+            "duration_seconds": 54.961625,
+            "sample_rate_hz": 44100,
+            "channels": 2,
+            "decoded_mono_16k_f32le_sha256": "a357fb80b6e4a79c8cdf985848fb1c61814e0881905137eae7bcfcd82ff1439a"
+          },
+          "transcripts": [
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/d2_h.txt",
+              "sha256": "13e6d0c06aea363102572598311ae4819091f9095f15abed18e348d5ddc13644",
+              "encoding": "Big5-HKSCS"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/d2_v.txt",
+              "sha256": "1156e075e02805ae3712a8a83dae6878af87cc5d0a4f9ee3305b46dcfdbc3495",
+              "encoding": "Big5-HKSCS"
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                22.9,
+                28.4
+              ],
+              "author_roles_in_order_of_first_appearance": [
+                "C",
+                "B",
+                "A"
+              ],
+              "observation": "A question about the consequence of not drinking tea receives a denial and a reason for drinking. C repeats the consequence and A reframes it as a preference. Approximate ASR has the denial at 25.26 s and the repeated question near 27.1 s. It confuses the short final particle in B's sentence."
+            },
+            {
+              "review_seconds": [
+                33.4,
+                39.3
+              ],
+              "author_roles_in_order_of_first_appearance": [
+                "C",
+                "B",
+                "A"
+              ],
+              "observation": "B first confirms that the question concerns a day, then estimates seven cups. C echoes the amount, A asks seven cups of what, and B gives the unit's referent. Approximate ASR locates the first seven near 35.66 s and the echoes near 37.04 and 37.94 s."
+            }
+          ]
+        },
+        {
+          "id": "m",
+          "author_corpus_id": "035",
+          "label_domain": "Monologue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/m.mp3",
+            "sha256": "dcc6410ca7b26eefd1d828e3dccfa9cc9d00247af3dd44b8143a57c961f4905f",
+            "bytes": 351469,
+            "duration_seconds": 58.514313,
+            "sample_rate_hz": 44100,
+            "channels": 2,
+            "decoded_mono_16k_f32le_sha256": "c4ff3a11ec2fce463dee7e8fa2b4f9678637f30f6e0ccaeedf7c50e137f5d89a"
+          },
+          "transcripts": [
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/m_h.txt",
+              "sha256": "9c5dda13013ec98607637f854e0399dd068e0a2fdf7e57496ba6dac343c3fb23",
+              "encoding": "Big5-HKSCS"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/m_v.txt",
+              "sha256": "2b75843b5061723a85a059a87a602f545d7552333326465cc1b661e8820dc79f",
+              "encoding": "Big5-HKSCS"
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                17.5,
+                35.0
+              ],
+              "author_roles_in_order_of_first_appearance": [
+                "A"
+              ],
+              "observation": "The speaker first names how their companion behaved, then considers their own part and returns to the overall assessment. Approximate ASR locates the concessive conjunction around 28.14 s and the following overall appraisal around 30.36 s."
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "author_corpus_id": "R035",
+          "label_domain": "Radio excerpt",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/r1.mp3",
+            "sha256": "12e3577eee7c083c5335435fc329735e4f2bb35a6dd7a7b14c29be4004ba513e",
+            "bytes": 357982,
+            "duration_seconds": 59.663688,
+            "sample_rate_hz": 44100,
+            "channels": 2,
+            "decoded_mono_16k_f32le_sha256": "8215ab8b62567b0c51fc6503d541af523aba181cdbe7f367edfa758f23d04494"
+          },
+          "transcripts": [
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/r1_h.txt",
+              "sha256": "27f220f97aff201511a26190d297268eac845188bb096a7c1eb13914b4c99319",
+              "encoding": "Big5-HKSCS"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/r1_v.txt",
+              "sha256": "d5a6d57d0a70d4f2e3567a80e6f4adb1600aeb66eb1ba792a2af9586b8b18a4e",
+              "encoding": "Big5-HKSCS"
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                17.7,
+                22.1
+              ],
+              "author_roles_in_order_of_first_appearance": [
+                "A",
+                "C"
+              ],
+              "observation": "C supplies the concrete missing detail as a question in the middle of A's explanation. A confirms that the announcement did not name the band. The author transcript separates the question and answer even where the local ASR renders them as one line."
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "author_corpus_id": "R039",
+          "label_domain": "Radio excerpt",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/r2.mp3",
+            "sha256": "5cb93aeeffde05e99b1b7de9293342a766f980c7e3fad0a243d62fc35cfbeeab",
+            "bytes": 392307,
+            "duration_seconds": 65.3845,
+            "sample_rate_hz": 44100,
+            "channels": 2,
+            "decoded_mono_16k_f32le_sha256": "1ec9cf18b9c7b1de64d16dc1042235d7c71578828317f85ff24a2883c1d2027e"
+          },
+          "transcripts": [
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/r2_h.txt",
+              "sha256": "25798a2d4c500b7708af1cfee75da81877ace33f749cd1523c83b7978467e679",
+              "encoding": "Big5-HKSCS"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/fcbond/hkcancor/39aeadf920e0b5ca93d0ad7792c59e740e7bdd65/sample/r2_v.txt",
+              "sha256": "53e44c375b4cbad403a07003f13d5f0a69468a643374cdb9b0e19a5e6d3969af",
+              "encoding": "Big5-HKSCS"
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                43.5,
+                59.2
+              ],
+              "author_roles_in_order_of_first_appearance": [
+                "A",
+                "B",
+                "C"
+              ],
+              "observation": "A reconstructs both sides of a cinema conversation inside the same radio turn. Approximate ASR locates the repeated reply near 50.28-51.00 s. B and C then extend the comparison as actual radio speakers. The published quotation marks and role tags distinguish reconstructed and live voices."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
