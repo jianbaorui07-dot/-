@@ -210,6 +210,200 @@
       "observation": "Three readings explain a condition involving colors and then the result. The slow mode elongates the paragraph substantially and leaves many more low-energy frames. Compare the location of the result and the next reason, not just total time."
     }
   ],
+  "spontaneous_decision_revisions": {
+    "recording_condition": "Four unprepared English studio monologues from two release participants of EARS.",
+    "use": "Research listening and phrasing notes with no sample redistribution; see source for CC BY-NC 4.0.",
+    "decoded_audio_seconds": 719.127,
+    "processing_note": "Use the original clock. To test the effect of an equivalent fixed gain, offset the measurement thresholds by that gain on the unchanged digital signal. Low-energy intervals include unvoiced speech and room noise.",
+    "speakers": {
+      "p014": {
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p014.zip",
+        "archive_bytes": 697474276,
+        "members": [
+          {
+            "member": "p014/freeform_speech_01.wav",
+            "bytes": 34401394,
+            "zip_crc32": "ca881785",
+            "sha256": "f1e828d19f9eb6f16da1b50e67e6c922c33155d48055862effa130dc1d9bcb7c",
+            "duration_s": 179.173625,
+            "local_transcript_windows": 13,
+            "input_integrated_lufs": -40.36
+          },
+          {
+            "member": "p014/freeform_speech_02.wav",
+            "bytes": 34772426,
+            "zip_crc32": "fa2ea697",
+            "sha256": "1ce2652fdfd856add3e454e48722fc6fa5ef81e7b17547f928d30784bffff6e0",
+            "duration_s": 181.106063,
+            "local_transcript_windows": 13,
+            "input_integrated_lufs": -40.67
+          }
+        ],
+        "review": {
+          "used_member": "p014/freeform_speech_02.wav",
+          "review_seconds": [
+            110,
+            135
+          ],
+          "local_decode_windows_seconds": [
+            [
+              101.3,
+              116.2
+            ],
+            [
+              112.35,
+              129.6
+            ],
+            [
+              119.15,
+              128.6
+            ],
+            [
+              123.25,
+              129.15
+            ],
+            [
+              127.5,
+              136.0
+            ]
+          ],
+          "local_word_anchors_s": {
+            "expresses a wish": [
+              119.07,
+              119.07
+            ],
+            "first apprehensive word": [
+              122.45,
+              122.49
+            ],
+            "repeats it to intensify": [
+              124.11,
+              124.15
+            ],
+            "clearly uncertain about following through": [
+              127.57,
+              127.61
+            ]
+          },
+          "equivalent_gain_for_margin_check_db": 16.67,
+          "low_energy_checks": [
+            {
+              "raw_audio_threshold_dbfs": -42,
+              "internal_gap_count": 26,
+              "minimum_gap_s": 0.14
+            },
+            {
+              "raw_audio_threshold_dbfs": -46,
+              "internal_gap_count": 16,
+              "minimum_gap_s": 0.14
+            },
+            {
+              "raw_audio_threshold_dbfs": -58.67,
+              "internal_gap_count": 0,
+              "minimum_gap_s": 0.14
+            },
+            {
+              "raw_audio_threshold_dbfs": -62.67,
+              "internal_gap_count": 0,
+              "minimum_gap_s": 0.14
+            }
+          ],
+          "observation": "Participant offers a wish, repeats what troubles them and then leaves the decision open."
+        }
+      },
+      "p084": {
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p084.zip",
+        "archive_bytes": 600525664,
+        "members": [
+          {
+            "member": "p084/freeform_speech_01.wav",
+            "bytes": 34680858,
+            "zip_crc32": "02405520",
+            "sha256": "0a54aaa360886a07cb97a6779a7eb21d62474d3c623f986da9396c3dc1038aff",
+            "duration_s": 180.629188,
+            "local_transcript_windows": 13,
+            "input_integrated_lufs": -41.87
+          },
+          {
+            "member": "p084/freeform_speech_02.wav",
+            "bytes": 34217942,
+            "zip_crc32": "2d0d6cf6",
+            "sha256": "54802c369f2c5df80d140bd52600cf402a021d84fe72c14bd0e7579edca9e84e",
+            "duration_s": 178.218125,
+            "local_transcript_windows": 13,
+            "input_integrated_lufs": -42.62
+          }
+        ],
+        "review": {
+          "used_member": "p084/freeform_speech_02.wav",
+          "review_seconds": [
+            67,
+            99
+          ],
+          "local_decode_windows_seconds": [
+            [
+              68.5,
+              88.4
+            ],
+            [
+              80.4,
+              98.1
+            ],
+            [
+              87.25,
+              94.2
+            ],
+            [
+              88.6,
+              96.7
+            ]
+          ],
+          "local_word_anchors_s": {
+            "first mention of asking for ideas": [
+              72.1,
+              72.1
+            ],
+            "first preferred approach": [
+              74.86,
+              74.86
+            ],
+            "reiterates preference": [
+              88.02,
+              88.09
+            ],
+            "first syllables of asks them": [
+              90.88,
+              90.91
+            ]
+          },
+          "equivalent_gain_for_margin_check_db": 18.62,
+          "low_energy_checks": [
+            {
+              "raw_audio_threshold_dbfs": -42,
+              "internal_gap_count": 48,
+              "minimum_gap_s": 0.14
+            },
+            {
+              "raw_audio_threshold_dbfs": -46,
+              "internal_gap_count": 31,
+              "minimum_gap_s": 0.14
+            },
+            {
+              "raw_audio_threshold_dbfs": -60.62,
+              "internal_gap_count": 0,
+              "minimum_gap_s": 0.14
+            },
+            {
+              "raw_audio_threshold_dbfs": -64.62,
+              "internal_gap_count": 0,
+              "minimum_gap_s": 0.14
+            }
+          ],
+          "observation": "Participant explains concern about whether gifts will be worn, then returns to getting ideas from the recipients."
+        }
+      }
+    }
+  },
   "freeform_observation": {
     "speaker": "p020",
     "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p020.zip",
