@@ -1,0 +1,176 @@
+{
+  "source": {
+    "name": "STEB original benchmark source samples",
+    "revision": "9c8560e19de63512e4ae6be1d43d5488bb2c46fc",
+    "author_page": "https://cmots.github.io/steb.github.io/#audio-demos",
+    "paper": "https://arxiv.org/html/2606.25529v1",
+    "use": "观察公开发布的表达与发声示例，保留来源与坐标。",
+    "label_url": "https://raw.githubusercontent.com/cmots/steb.github.io/9c8560e19de63512e4ae6be1d43d5488bb2c46fc/index.html",
+    "label_sha256": "96b9c33759d46d0f5b3706d354dbb729c808909f919ae8b8b1bd8524eb2576a7",
+    "decoded_source_sample_count": 14,
+    "mandarin_source_sample_count": 7,
+    "measurement": "Event labels from the author table. Approximate review coordinates follow the labels and local transcript; selected gaps use delivery-profile.py at a 0.14-s minimum."
+  },
+  "samples": [
+    {
+      "id": "sample_02",
+      "language": "Mandarin",
+      "author_table": "Normal Source Samples: ZH",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/cmots/steb.github.io/9c8560e19de63512e4ae6be1d43d5488bb2c46fc/static/audio/benchmark/normal/zh/sample_02.wav",
+        "sha256": "a5e047db79dcf4a2e55987b982a81bcc7ad7945f3bb11a1386ec1afaa8a18505",
+        "bytes": 525164,
+        "duration_seconds": 10.94,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            0,
+            10.94
+          ],
+          "observation": "Spoken lecture retrieving a term with hesitation; the excerpt ends mid-thought.",
+          "chosen_low_energy_seconds": [
+            [
+              2.67,
+              3.08
+            ],
+            [
+              10.14,
+              10.34
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample_03",
+      "language": "Mandarin",
+      "author_table": "Normal Source Samples: ZH",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/cmots/steb.github.io/9c8560e19de63512e4ae6be1d43d5488bb2c46fc/static/audio/benchmark/normal/zh/sample_03.wav",
+        "sha256": "4e8d786b7ff1ea06f1cd17a9403d4713b9a5a1551b3ce5340c808623a8958f2e",
+        "bytes": 508432,
+        "duration_seconds": 10.591417,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            2.35,
+            7.3
+          ],
+          "observation": "A spoken literature commentary crosses a concession and its main claim.",
+          "chosen_low_energy_seconds": [
+            [
+              3.5,
+              4.05
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample_09",
+      "language": "Mandarin",
+      "author_table": "NV Source Samples: ZH",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/cmots/steb.github.io/9c8560e19de63512e4ae6be1d43d5488bb2c46fc/static/audio/benchmark/nv/zh/sample_09.wav",
+        "sha256": "566f10e6ceb1999116b53065fccca4f6a61c836388ea5cdc213f7f7d77a311da",
+        "bytes": 239026,
+        "duration_seconds": 2.709546,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            0,
+            0.65
+          ],
+          "observation": "Author places breathing before the first words. The whole-clip scan measures 0.39 s leading low energy.",
+          "chosen_low_energy_seconds": [],
+          "author_event_labels": [
+            "breathing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample_10",
+      "language": "Mandarin",
+      "author_table": "NV Source Samples: ZH",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/cmots/steb.github.io/9c8560e19de63512e4ae6be1d43d5488bb2c46fc/static/audio/benchmark/nv/zh/sample_10.wav",
+        "sha256": "5a87cceb4de956d9b8d37a93b1e26c55039ac49d0d299bd032f3dedd7c93df63",
+        "bytes": 325822,
+        "duration_seconds": 6.787042,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            3.2,
+            4.3
+          ],
+          "observation": "Author marks laughter inside the condition phrase. First low-energy region recorded here.",
+          "chosen_low_energy_seconds": [
+            [
+              3.62,
+              4.1
+            ]
+          ],
+          "author_event_labels": [
+            "laughter"
+          ]
+        },
+        {
+          "seconds": [
+            6.1,
+            6.78
+          ],
+          "observation": "Author marks a second laugh at the end of the statement.",
+          "chosen_low_energy_seconds": [
+            [
+              6.42,
+              6.74
+            ]
+          ],
+          "author_event_labels": [
+            "laughter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample_11",
+      "language": "Mandarin",
+      "author_table": "NV Source Samples: ZH",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/cmots/steb.github.io/9c8560e19de63512e4ae6be1d43d5488bb2c46fc/static/audio/benchmark/nv/zh/sample_11.wav",
+        "sha256": "ca02e7fb794c77167b93ead9e001f42d18b45ffb26da3c7b07c177ce4ddbed8c",
+        "bytes": 596216,
+        "duration_seconds": 6.75932,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            4.8,
+            6.5
+          ],
+          "observation": "Author marks two places of whispering next to spoken words. This subwindow has zero detected gaps of at least 0.14 s.",
+          "chosen_low_energy_seconds": [],
+          "author_event_labels": [
+            "whispering",
+            "whispering"
+          ]
+        }
+      ]
+    }
+  ]
+}
