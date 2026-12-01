@@ -232,5 +232,142 @@
         5.18
       ]
     }
+  ],
+  "conversation_windows": [
+    {
+      "recording_index": "mandarin-regional-corpus.json",
+      "sample_id": "d1",
+      "surrounding_language": "Cantonese",
+      "review_seconds": [
+        17,
+        22.57
+      ],
+      "speech_anchor_s": {
+        "dealer": 20.02
+      },
+      "energy_gate_dbfs": -31.7,
+      "low_energy_windows_seconds": [],
+      "observation": "The English loan word is inside the Cantonese phrase identifying a shop. The publisher's transcript specifies dealer; local ASR only locates approximated syllables."
+    },
+    {
+      "recording_index": "mandarin-regional-corpus.json",
+      "sample_id": "m",
+      "surrounding_language": "Cantonese",
+      "review_seconds": [
+        8,
+        12.52
+      ],
+      "speech_anchor_s": {
+        "partner": 8.96
+      },
+      "energy_gate_dbfs": -35.4,
+      "low_energy_windows_seconds": [],
+      "observation": "Partner is preceded by a Cantonese classifier and followed by the rest of the description. No qualifying gap in this window at the measured gate."
+    },
+    {
+      "recording_index": "mandarin-regional-corpus.json",
+      "sample_id": "m",
+      "surrounding_language": "Cantonese",
+      "review_seconds": [
+        32.1,
+        37.2
+      ],
+      "speech_anchor_s": {
+        "friend": 34.16
+      },
+      "energy_gate_dbfs": -34.4,
+      "low_energy_windows_seconds": [
+        [
+          33.63,
+          33.91
+        ],
+        [
+          34.87,
+          35.06
+        ]
+      ],
+      "observation": "The same speaker says friend before giving an assessment. Two measured low-energy windows frame the noun and its continuation on this extract."
+    },
+    {
+      "recording_index": "mandarin-regional-corpus.json",
+      "sample_id": "r1",
+      "surrounding_language": "Cantonese",
+      "review_seconds": [
+        34.45,
+        43
+      ],
+      "speech_anchor_s": {
+        "rock and roll": 35.18,
+        "band": 39.44,
+        "second rock and roll": 40.82
+      },
+      "energy_gate_dbfs": -45.0,
+      "low_energy_windows_seconds": [
+        [
+          39.24,
+          39.4
+        ]
+      ],
+      "observation": "The first music term is part of a comparison. The band is asked about by category. The publisher transcript supplies the confirmed lexical items despite variable ASR spellings."
+    },
+    {
+      "recording_index": "mandarin-long-speech-corpus.json",
+      "sample_id": "1ed3448d4764381f_D0000",
+      "surrounding_language": "Mandarin",
+      "review_seconds": [
+        0,
+        4.2
+      ],
+      "speech_anchor_s": {
+        "Hello": 0.06,
+        "Mandarin greeting": 0.36,
+        "second speaker": 2.22
+      },
+      "energy_gate_dbfs": -32.3,
+      "low_energy_windows_seconds": [
+        [
+          2.09,
+          2.26
+        ],
+        [
+          3.39,
+          3.79
+        ]
+      ],
+      "observation": "Opening host greeting continues immediately in Mandarin. A second speaker then introduces themselves. Use the author's labels to assign roles."
+    },
+    {
+      "recording_index": "mandarin-screen-corpus.json",
+      "sample_id": "an_se_tang_part013",
+      "surrounding_language": "Mandarin",
+      "review_seconds": [
+        24.6,
+        32.4
+      ],
+      "speech_anchor_s": {
+        "OK": 24.9,
+        "next Mandarin statement": 27.84
+      },
+      "energy_gate_dbfs": -46.0,
+      "low_energy_windows_seconds": [
+        [
+          25.23,
+          28.01
+        ],
+        [
+          29.32,
+          29.72
+        ],
+        [
+          30.28,
+          30.47
+        ],
+        [
+          31.32,
+          31.54
+        ]
+      ],
+      "observation": "Short acknowledgment answers the previous turn. The following Mandarin statement opens a fuller confirmation after an interval on the film mix."
+    }
   ]
 }
