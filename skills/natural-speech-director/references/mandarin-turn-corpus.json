@@ -381,5 +381,82 @@
       ],
       "observation": "A remote conversation first restores mutual hearing, then names the point at which to resume."
     }
+  ],
+  "radio_examples": [
+    {
+      "id": "apollo11-landing-radio-60s",
+      "source": "NASA Apollo 11 radio communications, public excerpt reposted for transcription demonstration",
+      "source_landing_account": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html",
+      "source_media_guidance": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "excerpt_revision": "d04c53718f520989fe13013617127c882e2bf194",
+      "publisher_readme": "https://raw.githubusercontent.com/Jun-Morita/whisperx-webapp/d04c53718f520989fe13013617127c882e2bf194/README.md",
+      "publisher_readme_sha256": "1d6c30ad3754bd2ca319d1cc2071769373f5fe51c8fd9b672fa0932d646ce2f0",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Jun-Morita/whisperx-webapp/d04c53718f520989fe13013617127c882e2bf194/samples/apollo11_sample.wav",
+        "sha256": "8e8b0479437617ebd78188bf981a2cf21cb0756e88da801323117e6d1b65747d",
+        "bytes": 1920084,
+        "duration_seconds": 60.0001875,
+        "sample_rate_hz": 16000,
+        "channels": 1,
+        "decoded_mono_16k_f32le_sha256": "2fa9de91d11b871eb7a3a04d3bcc787bae8695c787c90021ec39ec7b5b909d55"
+      },
+      "review_windows": [
+        {
+          "review_seconds": [
+            38.6,
+            48
+          ],
+          "anchors": {
+            "ground_copy": 38.9,
+            "new_call_sign": 45.28,
+            "landing_report": 47.02
+          },
+          "author_times_and_speakers": [
+            {
+              "mission_time": "102:45:57",
+              "speaker": "Charles Duke"
+            },
+            {
+              "mission_time": "102:45:58",
+              "speaker": "Neil Armstrong"
+            }
+          ],
+          "observation": "Ground acknowledges the vehicle; the next report uses a different call sign and confirms the event."
+        },
+        {
+          "review_seconds": [
+            48,
+            59.9
+          ],
+          "anchors": {
+            "acknowledgment": 48.24,
+            "new_call_sign": 49.14,
+            "relief": 53.34,
+            "brief_response": 58.76
+          },
+          "author_times_and_speakers": [
+            {
+              "mission_time": "102:46:06",
+              "speaker": "Charles Duke"
+            },
+            {
+              "mission_time": "102:46:16",
+              "speaker": "Buzz Aldrin"
+            }
+          ],
+          "observation": "The ground speaker acknowledges, starts to say the changed call sign, corrects it, and moves from confirmation into a personal response. The final brief thanks is assigned to Aldrin in NASA's transcript."
+        }
+      ],
+      "mixed_track_measurement": {
+        "review_seconds": [
+          35,
+          60
+        ],
+        "energy_gate_dbfs": -46.0,
+        "minimum_gap_seconds": 0.16,
+        "internal_low_energy_window_count": 0
+      },
+      "timing_note": "Local approximate word anchors measured from the start of the excerpt. Mission elapsed times identify lines, not a transformation between the two time bases. The first clip label mentions the commander and mission control; NASA's timeline also assigns speech to the lunar module pilot."
+    }
   ]
 }

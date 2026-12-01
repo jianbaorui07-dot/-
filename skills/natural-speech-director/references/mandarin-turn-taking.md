@@ -37,6 +37,14 @@ python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py skills/
 
 通话一断，先听每边当前在等什么。对方问通了没有时，先给足一句短答，然后交代现在回到哪一步。遇到还在断续的回话，保留下一轮再次确认的位置。排练用「刚才卡了一下，能听见吗？」及回复「能听见。刚才说到第五题，我们接着来。」。第二条把确认说完整，给等着的对方一个收尾，再回到题号。听者先确认通没通，再复述接回了第几题。 [同稿计划](../assets/mandarin-call-resume-audition.json)
 
+## 先确认收到再复述刚变过的信息
+
+核对了 Apollo 11 的一分钟无线电原声及 NASA 逐句时间。约 38.90 秒地面确认收到，约 45.28 秒听到任务状态改变后的新呼号。地面在约 48.24 秒先应声，接着重新说清呼号和落地状态，后来才表达如释重负。最后约 58.76 秒有一声短谢。NASA 逐句标注把它交给 Aldrin，可与前面的地面话分开。 [NASA 逐句标注](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html) · [原声编号和位置](mandarin-turn-corpus.json)
+
+35–60 秒混音在 −46 dBFS 门限下没有达到 0.16 秒的内部低能量窗。先按话里的称呼和动词定位应答，逐句标出谁刚报告、谁先确认、谁在最后补了一声。设备声和底噪保存在原声里，复听时连上前后句。
+
+原创排练用「收到，西门。人已经到齐，等你的信号。」。对方刚补充说集合改到了西门。第二条先让对方听见你收到，再说清改到的新地点。末句按还在等下一步的任务收在「信号」。听者要能说出已经确认了哪两件事，还等什么。 [同稿练习](../assets/mandarin-radio-confirmation-audition.json)
+
 ## 分轨核对短答和第三个人的起话
 
 同发布页的四段 DuplexConv 样本来自真人聊天和教学，作者轮次是模型辅助标注。看轨道和字幕时以导出视频起点为准，另记画面上显示的长录音位置。 [发布方示例](https://qualialabsai.github.io/SmoothConv-DuplexConv/) · [声道、标注和原声复核](mandarin-duplex-corpus.json)
