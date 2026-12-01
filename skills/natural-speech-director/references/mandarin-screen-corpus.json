@@ -1721,6 +1721,246 @@
           ]
         }
       ]
+    },
+    {
+      "id": "msu_bench_screen_demos",
+      "name": "MSU-Bench Chinese screen demonstration excerpts",
+      "revision": "5e57df2106f8256318078fb2cb98226cce668b8d",
+      "author_page": "https://aslp-lab.github.io/msu-bench.github.io/",
+      "usage_notes": "https://github.com/ASLP-lab/MSU-Bench/blob/5e57df2106f8256318078fb2cb98226cce668b8d/README.md#license",
+      "use": "从发布版音频和片段观察影视接话用法。作者将音频与标注限于非商业学术研究。",
+      "measurement_notes": "Video windows checked against frames, local transcription and author segment labels. MP3 reference clips cross-correlated against each full audio after decoding at 8 kHz. Low-energy coordinates from delivery-profile.py.",
+      "samples": [
+        {
+          "id": "msu_bench_mingdynesty_ep41",
+          "title": "大明王朝1566",
+          "language": "Mandarin",
+          "source_recording": "Author video excerpt with original screen performances and scene audio",
+          "video": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/video-example/mingdynesty-ep41.mp4",
+            "sha256": "6d534be4c54b26adb7d2712217ab3474f437c1600c0d4e337bdcfa8f47fd78fa",
+            "bytes": 10820391,
+            "duration_seconds": 327.2,
+            "width": 640,
+            "height": 480
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/annotations/mingdynesty-ep41.json",
+          "label_sha256": "ad6ed5c8fbc35089358d2dbaeac2f4c2604b64c52a3122d448886c7bd8e54d97",
+          "review_windows": [
+            {
+              "review_seconds": [
+                19,
+                27.5
+              ],
+              "checked_frames_seconds": [
+                19,
+                20.5,
+                21.7,
+                22.45,
+                23.25,
+                24.65,
+                25.75,
+                27.4
+              ],
+              "author_turns": [
+                {
+                  "id": "seg_006",
+                  "speaker": "Emperor Jiajing",
+                  "seconds": [
+                    19.9,
+                    22.1
+                  ],
+                  "emotion_label": "Anger"
+                },
+                {
+                  "id": "seg_007",
+                  "speaker": "Zhao Zhenji",
+                  "seconds": [
+                    22.7,
+                    25.0
+                  ],
+                  "emotion_label": "Fear"
+                },
+                {
+                  "id": "seg_008",
+                  "speaker": "Emperor Jiajing",
+                  "seconds": [
+                    25.2,
+                    26.7
+                  ],
+                  "emotion_label": "Anger"
+                }
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  22.16,
+                  22.6
+                ]
+              ],
+              "observation": "Speaker states who took the object before explaining how. The next question changes the focus to authorization."
+            },
+            {
+              "review_seconds": [
+                265,
+                284
+              ],
+              "checked_frames_seconds": [
+                265.1,
+                266.4,
+                270.0,
+                273.4,
+                275.3,
+                277.8,
+                279.2,
+                280.6,
+                282.3
+              ],
+              "author_turns": [
+                {
+                  "id": "seg_050",
+                  "speaker": "Emperor Jiajing",
+                  "seconds": [
+                    266.1,
+                    274.0
+                  ],
+                  "emotion_label": "Anger"
+                },
+                {
+                  "id": "seg_051",
+                  "speaker": "Emperor Jiajing",
+                  "seconds": [
+                    274.5,
+                    276.7
+                  ],
+                  "emotion_label": "快乐"
+                },
+                {
+                  "id": "seg_052",
+                  "speaker": "Official 1 (Elder)",
+                  "seconds": [
+                    277.4,
+                    278.0
+                  ],
+                  "emotion_label": "Fear"
+                },
+                {
+                  "id": "seg_053",
+                  "speaker": "官员2_老年",
+                  "seconds": [
+                    278.2,
+                    278.8
+                  ],
+                  "emotion_label": "Fear"
+                },
+                {
+                  "id": "seg_054",
+                  "speaker": "Zhao Zhenji",
+                  "seconds": [
+                    279.1,
+                    282.5
+                  ],
+                  "emotion_label": "Sadness"
+                }
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  276.79,
+                  277.43
+                ]
+              ],
+              "observation": "Same speaker has two different author emotion labels; two quick interjections precede the second character’s reply."
+            }
+          ]
+        },
+        {
+          "id": "e_nv_2023_part008",
+          "title": "恶女",
+          "language": "Mandarin",
+          "source_recording": "Publisher original movie soundtrack excerpt with separately labeled speech reference",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/dialogue_act/zh_full.mp3",
+            "sha256": "3eda8b84c25c4efb1af8fd3d805cbb0491c8f527f1eae9ea94e797b13aa6ef48",
+            "bytes": 549273,
+            "duration_seconds": 68.55,
+            "sample_rate_hz": 22050,
+            "channels": 1
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/dialogue_act.json",
+          "label_sha256": "14f89d5929fd278ae46de83327aff6d0d2073817324cef1b22fc634305bd824e",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/dialogue_act/zh_ref_a.mp3",
+            "sha256": "117568767f905c7f6d5713ea88dbfb72873552f5f1d155eeb98c23b71615829e",
+            "author_speaker": "spk_03",
+            "author_seconds": [
+              6.08,
+              15.44
+            ],
+            "measured_start_seconds": 6.08,
+            "alignment_pearson": 0.999841
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                5.5,
+                23.5
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  15.72,
+                  17.19
+                ]
+              ],
+              "observation": "A reason and a requested commitment. Next character verbally redirects to protecting the people who matter to them."
+            }
+          ]
+        },
+        {
+          "id": "small_alley_1981_part016",
+          "title": "小街",
+          "language": "Mandarin",
+          "source_recording": "Publisher original movie soundtrack excerpt with separately labeled speech reference",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/emotion/zh_full.mp3",
+            "sha256": "abdaf883c76bbd3ea0c78ac1309c5b1afc1be72ab1a6b64164f1a97f237dc8b9",
+            "bytes": 643282,
+            "duration_seconds": 80.31,
+            "sample_rate_hz": 22050,
+            "channels": 1
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/emotion.json",
+          "label_sha256": "832d9b1aec12e465a718b8289168f8da38decd39a6b258ea0d3e1535659eac4e",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/emotion/zh_ref_a.mp3",
+            "sha256": "53e26dc4105a8370740f404f6f2219c69ca7b369306005de2a426b4b966d3c5a",
+            "author_speaker": "spk_03",
+            "author_seconds": [
+              3.52,
+              4.52
+            ],
+            "measured_start_seconds": 3.52,
+            "alignment_pearson": 0.999607
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                0,
+                14
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  3.05,
+                  3.52
+                ],
+                [
+                  6.1,
+                  8.01
+                ]
+              ],
+              "observation": "Recognition is followed by an initial rejection of the claimed identity. The next turn appeals to the relationship."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
