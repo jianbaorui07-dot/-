@@ -348,6 +348,57 @@
             ]
           ],
           "observed_video_cuts_seconds": []
+        },
+        {
+          "id": "zh_monologue_1",
+          "category": "独白",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference with dark on-screen two-person composition",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_1.mp4",
+            "sha256": "1c065151ac6e2338fabda7c1a1fad3e9899ea693e0a4dcbbf070d3bcc72afa26",
+            "bytes": 1276621,
+            "duration_seconds": 4.36,
+            "width": 1920,
+            "height": 818
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_1.wav",
+            "sha256": "73593205aa35b11fd0645f532d5e277c98cf4a3560c0f1ec098794711d1562ba",
+            "bytes": 382830,
+            "duration_seconds": 4.339977,
+            "sample_rate_hz": 44100,
+            "channels": 1
+          },
+          "review_seconds": [
+            0.0,
+            4.32
+          ],
+          "checked_frames_seconds": [
+            0.5,
+            1.25,
+            2.35,
+            3.55
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 1.06
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 1.47,
+              "end_seconds": 4.32
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              0.75,
+              1.75
+            ]
+          ],
+          "observed_video_cuts_seconds": []
         }
       ]
     },
@@ -571,6 +622,85 @@
                   "start_seconds": 143.613,
                   "end_seconds": 145.105
                 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sintel",
+      "name": "Sintel",
+      "author_page": "https://durian.blender.org/sharing/",
+      "attribution": "© copyright Blender Foundation | www.sintel.org",
+      "license": "CC BY 3.0",
+      "revision": "f160bcf2db52b60820a7728aa9b3fa88568cfc38",
+      "label_url": "https://raw.githubusercontent.com/mdn/shared-assets/f160bcf2db52b60820a7728aa9b3fa88568cfc38/misc/sintel-en.vtt",
+      "label_sha256": "82da8127b0620ec080d99b99f1954783389482add071a896c3251bb88a42c600",
+      "labels_note": "English captions from MDN shared-assets for this excerpt. Cue times are relative to the excerpt.",
+      "samples": [
+        {
+          "id": "sintel_mdn_excerpt",
+          "language": "English",
+          "source_recording": "Open animated film with performed character voices",
+          "video": {
+            "url": "https://raw.githubusercontent.com/mdn/shared-assets/f160bcf2db52b60820a7728aa9b3fa88568cfc38/videos/sintel-short.mp4",
+            "sha256": "358447f332663e6f3794816e32b8072526fcba8bf8744dc7fb3387afb5b2fceb",
+            "bytes": 22306323,
+            "duration_seconds": 120.0,
+            "width": 720,
+            "height": 306
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                46.0,
+                61.75
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 8,
+                  "start_seconds": 46.0,
+                  "end_seconds": 48.5
+                },
+                {
+                  "id": 9,
+                  "start_seconds": 49.0,
+                  "end_seconds": 53.2
+                },
+                {
+                  "id": 10,
+                  "start_seconds": 54.4,
+                  "end_seconds": 56.0
+                },
+                {
+                  "id": 11,
+                  "start_seconds": 58.85,
+                  "end_seconds": 61.75
+                }
+              ],
+              "checked_frames_seconds": [
+                46.5,
+                49.5,
+                52.8,
+                54.25,
+                55.1,
+                57.9,
+                59.8
+              ],
+              "analysis_span_seconds": [
+                45.0,
+                67.0
+              ],
+              "chosen_audio_low_energy_windows_seconds": [
+                [
+                  52.11,
+                  54.75
+                ],
+                [
+                  55.35,
+                  57.27
+                ]
               ]
             }
           ]
