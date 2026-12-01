@@ -299,5 +299,309 @@
         }
       ]
     }
-  ]
+  ],
+  "english_examples": {
+    "labels_url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/case_data_en.json",
+    "labels_sha256": "018677358fab04334b2f7dfd8098f52f4e401275fc8877c4e8caf7d1063ada75",
+    "usage": "Review the DRAMA-Eval publisher's English Ground Truth listening examples for reference.",
+    "decoded_duration_s": 303.224,
+    "samples": [
+      {
+        "id": "0006",
+        "publisher_context": "Football studio commentary",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/en_6.wav",
+          "sha256": "d0758a4d2ac20d0266aee3760ef357ad1f4c1c0b510cd3e57447e8aca19a3ccc",
+          "bytes": 1698636,
+          "duration_s": 53.081,
+          "channels": 1,
+          "sample_rate_hz": 16000
+        },
+        "whole_decode_windows": 6,
+        "author_turn_count": 14,
+        "review_windows": [
+          {
+            "seconds": [
+              17.323,
+              29.275
+            ],
+            "turns": [
+              5,
+              6,
+              7
+            ],
+            "anchors_s": {
+              "adopts_other_team_view": 20.715
+            },
+            "observation": "The same speaker states the main positional decision, then changes analytical perspective and explains the consequences.",
+            "author_turns": [
+              {
+                "number": 5,
+                "speaker": "Male_Commentator_B_Middle-aged",
+                "start_s": 17.323,
+                "end_s": 20.075
+              },
+              {
+                "number": 6,
+                "speaker": "Male_Commentator_B_Middle-aged",
+                "start_s": 20.475,
+                "end_s": 24.075
+              },
+              {
+                "number": 7,
+                "speaker": "Male_Commentator_B_Middle-aged",
+                "start_s": 24.475,
+                "end_s": 29.275
+              }
+            ]
+          },
+          {
+            "seconds": [
+              45.212,
+              53.081
+            ],
+            "turns": [
+              13,
+              14
+            ],
+            "anchors_s": {
+              "new_speaker_opens": 47.241
+            },
+            "observation": "Third analyst refers to another studio comment after the preceding analyst finishes.",
+            "author_turns": [
+              {
+                "number": 13,
+                "speaker": "Male_Commentator_B_Middle-aged",
+                "start_s": 45.212,
+                "end_s": 46.721
+              },
+              {
+                "number": 14,
+                "speaker": "Male_Commentator_C_Middle-aged",
+                "start_s": 47.121,
+                "end_s": 53.081
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0005",
+        "publisher_context": "Broadcast interview",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/en_5.wav",
+          "sha256": "0f44f75834c862fe8fee2939117dca5b439b9815cf4f7661ba414e64d2fc732f",
+          "bytes": 2763148,
+          "duration_s": 86.347,
+          "channels": 1,
+          "sample_rate_hz": 16000
+        },
+        "whole_decode_windows": 9,
+        "author_turn_count": 14,
+        "review_windows": []
+      },
+      {
+        "id": "0266",
+        "publisher_context": "Courtroom argument",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/en_266.wav",
+          "sha256": "ee17110e39c20f60e84a5fa13e37929a1224a53142b27b22bb64fa560a966e6f",
+          "bytes": 1904108,
+          "duration_s": 59.502,
+          "channels": 1,
+          "sample_rate_hz": 16000
+        },
+        "whole_decode_windows": 6,
+        "author_turn_count": 9,
+        "review_windows": []
+      },
+      {
+        "id": "0026",
+        "publisher_context": "Two-guest podcast excerpt",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/en_26.wav",
+          "sha256": "326723a81a02db3820292bf10a9c36a5c332773f5b0b61bc2e43219cabf8c946",
+          "bytes": 2144652,
+          "duration_s": 67.019,
+          "channels": 1,
+          "sample_rate_hz": 16000
+        },
+        "whole_decode_windows": 7,
+        "author_turn_count": 10,
+        "review_windows": []
+      },
+      {
+        "id": "0027",
+        "publisher_context": "Football studio host and guest",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/en_27.wav",
+          "sha256": "35e7494722baf0b53266ab8bb1b8efdfc448aa47c81599198c338bd2a6468808",
+          "bytes": 1192844,
+          "duration_s": 37.275,
+          "channels": 1,
+          "sample_rate_hz": 16000
+        },
+        "whole_decode_windows": 4,
+        "author_turn_count": 9,
+        "review_windows": [
+          {
+            "seconds": [
+              20.04,
+              37.275
+            ],
+            "turns": [
+              7,
+              8,
+              9
+            ],
+            "anchors_s": {
+              "begins_second_part_of_host_comment": 25.579,
+              "new_kind_of_tactic": 36.267
+            },
+            "observation": "The presenter retells complimentary talk between the coaches and asks a follow-up. The separate final-turn recognizer rendered the introductory phrase as a statement.",
+            "author_turns": [
+              {
+                "number": 7,
+                "speaker": "Female_Host_Young",
+                "start_s": 20.04,
+                "end_s": 25.119
+              },
+              {
+                "number": 8,
+                "speaker": "Female_Host_Young",
+                "start_s": 25.519,
+                "end_s": 35.567
+              },
+              {
+                "number": 9,
+                "speaker": "Female_Host_Young",
+                "start_s": 35.967,
+                "end_s": 37.275
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "published_gap_verification": {
+    "recordings": 10,
+    "author_turns": 115,
+    "adjacent_intervals": 105,
+    "model_tabs_per_language": 12,
+    "common_note": "All per-case turn labels, role identifiers and times agree across model tabs. Inspect 16 kHz, 16-bit mono in the corresponding Ground Truth WAV. The 69 verified 400 ms intervals had all-zero center 396 ms.",
+    "fixed_400_ms_zero_interior_count": 69,
+    "summary_by_case": {
+      "0014": {
+        "turn_count": 11,
+        "gap_count": 10,
+        "distinct_gap_ms": [
+          0,
+          200,
+          650,
+          720,
+          800,
+          880,
+          1120,
+          1510,
+          1970
+        ],
+        "fixed_400_ms_zero_interior_count": 0
+      },
+      "0178": {
+        "turn_count": 13,
+        "gap_count": 12,
+        "distinct_gap_ms": [
+          920,
+          1180,
+          1300,
+          1350,
+          1380,
+          1660,
+          2670,
+          3060,
+          3250,
+          3440,
+          3860
+        ],
+        "fixed_400_ms_zero_interior_count": 0
+      },
+      "0396": {
+        "turn_count": 10,
+        "gap_count": 9,
+        "distinct_gap_ms": [
+          400
+        ],
+        "fixed_400_ms_zero_interior_count": 9
+      },
+      "0536": {
+        "turn_count": 10,
+        "gap_count": 9,
+        "distinct_gap_ms": [
+          400
+        ],
+        "fixed_400_ms_zero_interior_count": 9
+      },
+      "0149": {
+        "turn_count": 15,
+        "gap_count": 14,
+        "distinct_gap_ms": [
+          280,
+          320,
+          420,
+          440,
+          480,
+          550,
+          590,
+          600,
+          640,
+          680,
+          800,
+          1290,
+          1360
+        ],
+        "fixed_400_ms_zero_interior_count": 0
+      },
+      "0006": {
+        "turn_count": 14,
+        "gap_count": 13,
+        "distinct_gap_ms": [
+          400
+        ],
+        "fixed_400_ms_zero_interior_count": 13
+      },
+      "0005": {
+        "turn_count": 14,
+        "gap_count": 13,
+        "distinct_gap_ms": [
+          400
+        ],
+        "fixed_400_ms_zero_interior_count": 13
+      },
+      "0266": {
+        "turn_count": 9,
+        "gap_count": 8,
+        "distinct_gap_ms": [
+          400
+        ],
+        "fixed_400_ms_zero_interior_count": 8
+      },
+      "0026": {
+        "turn_count": 10,
+        "gap_count": 9,
+        "distinct_gap_ms": [
+          400
+        ],
+        "fixed_400_ms_zero_interior_count": 9
+      },
+      "0027": {
+        "turn_count": 9,
+        "gap_count": 8,
+        "distinct_gap_ms": [
+          400
+        ],
+        "fixed_400_ms_zero_interior_count": 8
+      }
+    }
+  }
 }
