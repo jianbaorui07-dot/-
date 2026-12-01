@@ -5543,9 +5543,9 @@
       "scope": "作者公开预览做影视语流分析，仓库收录定位、校验值和原创导演练习。",
       "note": "本地转写定位取词发生的大致时钟。独立参考校验同版音轨的位置，不沿用单条参考的说话人编号标注整段其余人物。",
       "decodes": {
-        "soundtracks": 10,
-        "reference_excerpts": 11,
-        "soundtrack_duration_s": 857.650812
+        "soundtracks": 16,
+        "soundtrack_duration_s": 1433.251126,
+        "reference_excerpts": 16
       },
       "samples": [
         {
@@ -5861,6 +5861,391 @@
               "candidate_start_s": 29.73,
               "correlation": 0.998858,
               "published_speaker": "spk_05"
+            }
+          ]
+        },
+        {
+          "category": "accent",
+          "source_recording_id": "big_shots_funeral_2001_part003",
+          "published_path": {
+            "src": "bench_examples/audio/accent/en_full.mp3"
+          },
+          "label_sha256": "422f9d66278f7a855e1cb98e631ed128d20b43bdc56150bd7ed5cc3ec7b22be0",
+          "sha256": "9a0b4b85cffeec3644c4fe0acd83fd6d862f183ac7b4b31446d12844adb26271",
+          "duration_s": 113.501063,
+          "local_transcript_windows": 11,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/accent/en_ref_a.mp3",
+              "sha256": "d36a382bc915546d761ec0a6b19b869d161e8e27e204952f57fd00f350adbaca",
+              "published_start_s": 91.97,
+              "candidate_start_s": 91.971,
+              "correlation": 0.999305,
+              "published_speaker": "spk_04"
+            }
+          ],
+          "review_windows": [
+            {
+              "window_s": [
+                0,
+                10
+              ],
+              "local_asr_anchors_s": {
+                "request_to_listen": 2.16,
+                "repeats_request_to_listen": 4.86,
+                "acknowledges_listening": 6.3
+              },
+              "gate_dbfs": -46,
+              "low_energy_windows_s": [
+                [
+                  0.28,
+                  0.51
+                ],
+                [
+                  0.98,
+                  1.16
+                ],
+                [
+                  1.29,
+                  2.14
+                ],
+                [
+                  3.35,
+                  3.71
+                ],
+                [
+                  4.08,
+                  4.25
+                ],
+                [
+                  5.35,
+                  6.08
+                ],
+                [
+                  6.47,
+                  7.06
+                ],
+                [
+                  7.95,
+                  8.44
+                ]
+              ]
+            },
+            {
+              "window_s": [
+                88,
+                97.4
+              ],
+              "local_asr_anchors_s": {
+                "first_credit_condition": 90.82,
+                "different_producer_raised": 92.62,
+                "credit_condition_repeated": 95.02
+              },
+              "gate_dbfs": -46,
+              "low_energy_windows_s": [
+                [
+                  88.44,
+                  88.76
+                ],
+                [
+                  89.25,
+                  89.5
+                ],
+                [
+                  91.29,
+                  91.43
+                ],
+                [
+                  91.51,
+                  91.7
+                ],
+                [
+                  91.8,
+                  92.06
+                ],
+                [
+                  92.96,
+                  93.13
+                ],
+                [
+                  93.6,
+                  93.89
+                ],
+                [
+                  94.1,
+                  94.39
+                ],
+                [
+                  95.54,
+                  95.68
+                ],
+                [
+                  96.26,
+                  96.4
+                ],
+                [
+                  96.73,
+                  96.9
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "category": "background",
+          "source_recording_id": "aces_go_places_4_1986_part001",
+          "published_path": {
+            "src": "bench_examples/audio/background/en_full.mp3"
+          },
+          "label_sha256": "b1ddffe662126010951db1acdb4a9439b1cba3484812a03a64f85d78ef849bd8",
+          "sha256": "cc93f153991b4815cfa218adfa51af6c06e0a0fcdefba99c13cbece939a14d14",
+          "duration_s": 92.849063,
+          "local_transcript_windows": 9,
+          "reference_waves": []
+        },
+        {
+          "category": "counting",
+          "source_recording_id": "dou_shi_part014",
+          "published_path": {
+            "src": "bench_examples/audio/counting/en_full.mp3"
+          },
+          "label_sha256": "ae9eb48f00212574faae8aa94f4873cc4ce9945452200fd1ee994843d5343572",
+          "sha256": "70e6b12c914d0501fe72dae6985a7776955177f165e5dad7c40330a7de419be9",
+          "duration_s": 96.290063,
+          "local_transcript_windows": 9,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/counting/en_ref_a.mp3",
+              "sha256": "ced52d864376c979f9d14e576fe7b21325ee01207edd3cf805070fd228d33d3d",
+              "published_start_s": 0.0,
+              "candidate_start_s": 0.0,
+              "correlation": 0.999999,
+              "published_speaker": "spk_01"
+            }
+          ]
+        },
+        {
+          "category": "emotion_interaction",
+          "source_recording_id": "dou_shi_part002",
+          "published_path": {
+            "src": "bench_examples/audio/emotion_interaction/en_full.mp3"
+          },
+          "label_sha256": "dc38a90555a9b2b35927d4f2d746e356e862e0fe6341f3128d3a91f712a111db",
+          "sha256": "2923ce72ae07696aabc77e05b4baf8edfc44677f848cc605fdc831b11c7cbab7",
+          "duration_s": 109.050062,
+          "local_transcript_windows": 10,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/emotion_interaction/en_ref_a.mp3",
+              "sha256": "35c6663109d4275075a4603f823502093526658585ed0a382e6ba2a672762b70",
+              "published_start_s": 82.47,
+              "candidate_start_s": 82.47,
+              "correlation": 0.999757,
+              "published_speaker": "spk_03"
+            }
+          ]
+        },
+        {
+          "category": "opinion_summary",
+          "source_recording_id": "hao_shi_cheng_shuang_1995_part007",
+          "published_path": {
+            "src": "bench_examples/audio/opinion_summary/en_full.mp3"
+          },
+          "label_sha256": "5a8f175618d7880f2d0df096c1c84a2387b7e60c20a9c08d8e2dfa0008fc8600",
+          "sha256": "1ba3893c99f5c9fca6584240aaa26a669ff979d6ad1347d3f2dd6ed2cd4cf8c4",
+          "duration_s": 61.12,
+          "local_transcript_windows": 6,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/opinion_summary/en_ref_a.mp3",
+              "sha256": "3616f2c8cad5e5b7fc941b81f632b212f805f04b3677a87ac1b933ba1e005607",
+              "published_start_s": 7.64,
+              "candidate_start_s": 7.64,
+              "correlation": 0.999799,
+              "published_speaker": "spk_01"
+            }
+          ],
+          "review_windows": [
+            {
+              "window_s": [
+                3,
+                17
+              ],
+              "local_asr_anchors_s": {
+                "daughter_returns_to_father_as_topic": 10.08,
+                "father_responds_to_underlying_concern": 15.48
+              },
+              "gate_dbfs": -46,
+              "low_energy_windows_s": [
+                [
+                  3.05,
+                  3.21
+                ],
+                [
+                  3.55,
+                  4.03
+                ],
+                [
+                  4.07,
+                  4.35
+                ],
+                [
+                  4.42,
+                  4.6
+                ],
+                [
+                  5.83,
+                  6.51
+                ],
+                [
+                  7.52,
+                  8.37
+                ],
+                [
+                  8.66,
+                  8.83
+                ],
+                [
+                  9.94,
+                  10.08
+                ],
+                [
+                  10.75,
+                  11.15
+                ],
+                [
+                  11.31,
+                  11.49
+                ],
+                [
+                  11.65,
+                  12.37
+                ],
+                [
+                  13.84,
+                  14.5
+                ]
+              ]
+            },
+            {
+              "window_s": [
+                14,
+                29
+              ],
+              "local_asr_anchors_s": {
+                "acknowledges_own_part": 17.24,
+                "own_shortcoming_father": 23.6
+              },
+              "gate_dbfs": -46,
+              "low_energy_windows_s": [
+                [
+                  16.21,
+                  17.1
+                ],
+                [
+                  17.47,
+                  18.28
+                ],
+                [
+                  19.27,
+                  19.53
+                ],
+                [
+                  20.26,
+                  20.76
+                ],
+                [
+                  21.1,
+                  21.8
+                ],
+                [
+                  21.82,
+                  22.43
+                ],
+                [
+                  25.85,
+                  26.44
+                ],
+                [
+                  27.68,
+                  27.83
+                ]
+              ]
+            },
+            {
+              "window_s": [
+                22,
+                41
+              ],
+              "local_asr_anchors_s": {
+                "new_plan": 27.4,
+                "offers_time_together": 36.46,
+                "checks_agreement": 39.4
+              },
+              "gate_dbfs": -46,
+              "low_energy_windows_s": [
+                [
+                  25.85,
+                  26.44
+                ],
+                [
+                  27.68,
+                  27.83
+                ],
+                [
+                  29.53,
+                  30.14
+                ],
+                [
+                  30.61,
+                  30.93
+                ],
+                [
+                  31.87,
+                  32.11
+                ],
+                [
+                  34.2,
+                  34.68
+                ],
+                [
+                  37.01,
+                  37.21
+                ],
+                [
+                  37.34,
+                  37.85
+                ],
+                [
+                  38.73,
+                  39.23
+                ],
+                [
+                  39.64,
+                  40.46
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "category": "retrieval",
+          "source_recording_id": "Sicario.2015.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT_part009",
+          "published_path": {
+            "src": "bench_examples/audio/retrieval/en_full.mp3"
+          },
+          "label_sha256": "1286d1be5da8bce390edb7c6ea2c7dbab85b7f525e33683646b31db5147e1a17",
+          "sha256": "b370b99f0df21280c2905df02338e3cf27baffb2afcc67a997ee67bedaf2f8d4",
+          "duration_s": 102.790063,
+          "local_transcript_windows": 10,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/retrieval/en_ref_a.mp3",
+              "sha256": "e8430e93e39c2bd6e5ed088b70f1697ad6ed1fa235044de8457e8ca220a96da9",
+              "published_start_s": 13.3,
+              "candidate_start_s": 13.3,
+              "correlation": 0.999926,
+              "published_speaker": "spk_01"
             }
           ]
         }
