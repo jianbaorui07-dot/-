@@ -231,6 +231,8 @@ MagicHub 现场电话靠近 900 秒的部分可练说到经验时怎样改用自
 
 《Tears of Steel》的两句陈述隔着动作和镜头变化，适合练先说听见，再说明自己在这件事里的责任。 [画面距离、人称和否定](mandarin-screen-dialogue.md#先说自己听到了再说明责任)
 
+《Sintel》可练安抚完以后，见同一个对象开始动，再给它一个简短提醒。 [动作触发的下一句](mandarin-screen-dialogue.md#安抚过后看到对方动了才请他停一下)
+
 MS-Bench 同一条直播的唱段和后续口头问句，可练背景声持续时怎样找准说话的起点。 [从试唱回到说话](mandarin-turn-taking.md#直播从试唱回到说话)
 
 WenetSpeech-Chuan 和 WenetSpeech-Yue 的作者页共解码核对 34 条四川话和粤语原录音，按场景选带转写的片段供复听。练习包含直播重复、影视评述、有声书转述、同一位讲解者的两段话以及粤语里不同条件的有无。 [方言回听与锁稿](regional-delivery.md)

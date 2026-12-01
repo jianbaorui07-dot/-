@@ -3105,6 +3105,265 @@
                 ]
               },
               "observation": "Cut/fade begins before Shaman finishes. Sintel's single line plays over the past-time city view. Two overlapping decode windows identify the same words and almost the same onsets, so repeated output describes one utterance. Later Sintel speaks to a new addressee in the remembered scene."
+            },
+            {
+              "review_seconds": [
+                199.5,
+                217.6
+              ],
+              "transcript_source": "https://en.wikisource.org/w/index.php?oldid=13782796&title=Sintel",
+              "transcript_order": [
+                "reassurance",
+                "shush",
+                "attention call and request to hold still"
+              ],
+              "window_outputs_note": "The early window emits a separate hey-like token without an earlier lexeme in the pinned transcript. The shush in that transcript does not appear as a distinct automatic token. The overlapped windows each return the same reassurance near the same time.",
+              "local_word_anchors_s": {
+                "earlier hey-like token": [
+                  206.38,
+                  206.46
+                ],
+                "almost": [
+                  208.08,
+                  208.2
+                ],
+                "done": [
+                  208.38,
+                  208.38
+                ],
+                "still": [
+                  211.44,
+                  211.44
+                ]
+              },
+              "local_decode_windows_s": [
+                [
+                  198,
+                  218
+                ],
+                [
+                  204.6,
+                  210.3
+                ],
+                [
+                  207.0,
+                  213.9
+                ],
+                [
+                  210.6,
+                  216.8
+                ],
+                [
+                  203.5,
+                  207
+                ],
+                [
+                  207.6,
+                  212.5
+                ]
+              ],
+              "mono_mix_energy_checks": [
+                {
+                  "gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "analysis_s": [
+                    203.5,
+                    216.8
+                  ],
+                  "ranges_s": [
+                    [
+                      204.75,
+                      205.13
+                    ],
+                    [
+                      206.69,
+                      206.96
+                    ],
+                    [
+                      207.32,
+                      207.89
+                    ],
+                    [
+                      208.64,
+                      209.06
+                    ],
+                    [
+                      209.15,
+                      209.67
+                    ],
+                    [
+                      210.86,
+                      211.01
+                    ],
+                    [
+                      211.76,
+                      215.2
+                    ]
+                  ]
+                },
+                {
+                  "gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "analysis_s": [
+                    203.5,
+                    216.8
+                  ],
+                  "ranges_s": [
+                    [
+                      203.57,
+                      203.94
+                    ],
+                    [
+                      204.78,
+                      205.13
+                    ],
+                    [
+                      206.7,
+                      206.95
+                    ],
+                    [
+                      207.43,
+                      207.88
+                    ],
+                    [
+                      208.78,
+                      209.05
+                    ],
+                    [
+                      209.16,
+                      209.65
+                    ],
+                    [
+                      211.8,
+                      212.22
+                    ],
+                    [
+                      212.23,
+                      212.86
+                    ],
+                    [
+                      212.99,
+                      215.19
+                    ]
+                  ]
+                }
+              ],
+              "frames": [
+                {
+                  "requested_s": 199.5,
+                  "actual_pts_s": 199.508313,
+                  "frame_checksum": "626BD903"
+                },
+                {
+                  "requested_s": 201.2,
+                  "actual_pts_s": 201.216717,
+                  "frame_checksum": "C2B686AD"
+                },
+                {
+                  "requested_s": 202.9,
+                  "actual_pts_s": 202.925122,
+                  "frame_checksum": "9E6F2515"
+                },
+                {
+                  "requested_s": 204.3,
+                  "actual_pts_s": 204.300179,
+                  "frame_checksum": "E8954592"
+                },
+                {
+                  "requested_s": 205.4,
+                  "actual_pts_s": 205.425226,
+                  "frame_checksum": "28BAF915"
+                },
+                {
+                  "requested_s": 206.2,
+                  "actual_pts_s": 206.216926,
+                  "frame_checksum": "AC68115F"
+                },
+                {
+                  "requested_s": 206.65,
+                  "actual_pts_s": 206.675278,
+                  "frame_checksum": "E5CB3850"
+                },
+                {
+                  "requested_s": 207.1,
+                  "actual_pts_s": 207.133631,
+                  "frame_checksum": "BD3BA66E"
+                },
+                {
+                  "requested_s": 207.72,
+                  "actual_pts_s": 207.758657,
+                  "frame_checksum": "19B8CCC0"
+                },
+                {
+                  "requested_s": 208.2,
+                  "actual_pts_s": 208.217009,
+                  "frame_checksum": "17C8096B"
+                },
+                {
+                  "requested_s": 209.4,
+                  "actual_pts_s": 209.425393,
+                  "frame_checksum": "14CC6DA7"
+                },
+                {
+                  "requested_s": 210.5,
+                  "actual_pts_s": 210.508771,
+                  "frame_checksum": "CBA5087F"
+                },
+                {
+                  "requested_s": 211.8,
+                  "actual_pts_s": 211.800492,
+                  "frame_checksum": "0AF6E036"
+                },
+                {
+                  "requested_s": 212.75,
+                  "actual_pts_s": 212.758865,
+                  "frame_checksum": "8E4CA307"
+                },
+                {
+                  "requested_s": 213.5,
+                  "actual_pts_s": 213.508896,
+                  "frame_checksum": "24BC3B3C"
+                },
+                {
+                  "requested_s": 214.9,
+                  "actual_pts_s": 214.925622,
+                  "frame_checksum": "9D1E1EF6"
+                },
+                {
+                  "requested_s": 216.1,
+                  "actual_pts_s": 216.134006,
+                  "frame_checksum": "315C0FEC"
+                },
+                {
+                  "requested_s": 217.6,
+                  "actual_pts_s": 217.634068,
+                  "frame_checksum": "87F43787"
+                }
+              ],
+              "frame_observations": [
+                {
+                  "range_s": [
+                    199.508313,
+                    204.300179
+                  ],
+                  "event": "The other character watches an approaching hand, followed by a close view of Sintel."
+                },
+                {
+                  "range_s": [
+                    206.216926,
+                    210.508771
+                  ],
+                  "event": "The distant view holds both characters while the reassurance is said and the other moves."
+                },
+                {
+                  "range_s": [
+                    211.800492,
+                    217.634068
+                  ],
+                  "event": "A closer view shows her hand settling the character after the request."
+                }
+              ],
+              "lesson": "Let the reassurance complete, put the small sound at the change in attention, and speak the request to the same listener as the view changes."
             }
           ]
         }
