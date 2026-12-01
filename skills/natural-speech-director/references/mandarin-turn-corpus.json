@@ -1743,6 +1743,119 @@
           "observation": "先征求进入，得到应答才交代事情，再询问什么时候可以做。末段有新请求，作者完整文字的末轮在目标试听中。"
         }
       ]
+    },
+    {
+      "id": "spokenwoz_cse_original_target_and_simulated_overlaps",
+      "data_source": "https://spokenwoz.github.io/",
+      "data_license": "CC BY-NC 4.0",
+      "study_page": "https://miraodasilva.github.io/cse-project-page/#CSE_SpokenWOZ",
+      "study_repository": "https://github.com/miraodasilva/cse-project-page",
+      "revision": "046e4b91641b1ef62dee6ca576da448e479b3abe",
+      "page_sha256": "a43bea145572d955333116222378f25e3c62a14474cdd4c6613bc5ecc95afe42",
+      "recording_condition": "SpokenWOZ 真人角色扮演问答的单轮话。实验证据同时包含不同对话片段组成的混音作为输入。只核对 Ground Truth 和 Mixed 两栏。",
+      "verification": "五对 16 kHz 单声道解码，两版每对长度相同。局部 Pearson 是在同一文件时钟、不移动时间的计算。投影给对应录音的近似增益及余量，未运行论文的分离算法。",
+      "pairs": [
+        {
+          "id": "MUL0234_22_0_MUL0234-MUL0082_33_1_MUL0082-_3.8115",
+          "paired_seconds": 10.26,
+          "zero_lag_pearson": 0.741418,
+          "global_projection_gain_estimate": 0.78735,
+          "estimated_projection_to_residual_rms_db": 0.87,
+          "gt_rms_dbfs": -21.6,
+          "original_target": {
+            "path": "audios/SpokenWOZ/GT/MUL0234_22_0_MUL0234-MUL0082_33_1_MUL0082-_3.8115.wav",
+            "sha256": "a5e20e450f8219338662c569b8abfe960be2fdbe40fec2304c6bb05440ced287",
+            "bytes": 164204
+          },
+          "constructed_mix": {
+            "path": "audios/SpokenWOZ/Mixed/MUL0234_22_0_MUL0234-MUL0082_33_1_MUL0082-_3.8115.wav",
+            "sha256": "aad1a1d3d931efebe425df89f1682bced476a1d5dd44866ced718dc2702f2dc1",
+            "bytes": 164204
+          },
+          "wording_note": "原声与混音都定位同伴人数和时刻，语义上说的是本人加五位朋友。"
+        },
+        {
+          "id": "MUL0288_37_1_MUL0288-MUL1943_4_0_MUL1943-_4.3719",
+          "paired_seconds": 1.35,
+          "zero_lag_pearson": 0.514551,
+          "global_projection_gain_estimate": 0.691324,
+          "estimated_projection_to_residual_rms_db": -4.44,
+          "gt_rms_dbfs": -18.76,
+          "original_target": {
+            "path": "audios/SpokenWOZ/GT/MUL0288_37_1_MUL0288-MUL1943_4_0_MUL1943-_4.3719.wav",
+            "sha256": "64dad299824a729026fdee7138346c6268e9a2f9dcac3f8c906b29306fd391b4",
+            "bytes": 21644
+          },
+          "constructed_mix": {
+            "path": "audios/SpokenWOZ/Mixed/MUL0288_37_1_MUL0288-MUL1943_4_0_MUL1943-_4.3719.wav",
+            "sha256": "752f63c90a6ae291075b5647abcd25f4fcc376f50f0268c1ecd4e32717a54414",
+            "bytes": 21644
+          }
+        },
+        {
+          "id": "MUL0382_26_0_MUL0382-MUL3778_12_0_MUL3778-_3.5534",
+          "paired_seconds": 8.019,
+          "zero_lag_pearson": 0.820369,
+          "global_projection_gain_estimate": 0.457278,
+          "estimated_projection_to_residual_rms_db": 3.13,
+          "gt_rms_dbfs": -14.36,
+          "original_target": {
+            "path": "audios/SpokenWOZ/GT/MUL0382_26_0_MUL0382-MUL3778_12_0_MUL3778-_3.5534.wav",
+            "sha256": "dc6b8fb0f491ff8f3404f5d34ef186fe006988436ea43ccc7a46e6a5d420d396",
+            "bytes": 128348
+          },
+          "constructed_mix": {
+            "path": "audios/SpokenWOZ/Mixed/MUL0382_26_0_MUL0382-MUL3778_12_0_MUL3778-_3.5534.wav",
+            "sha256": "6c95084a56a08b4cf15498a1b441680337ac00c2243d07509626b2a9dfdf2d7d",
+            "bytes": 128348
+          }
+        },
+        {
+          "id": "MUL0824_14_0_MUL0824-MUL0355_12_0_MUL0355-_0.4527",
+          "paired_seconds": 19.28,
+          "zero_lag_pearson": 0.921979,
+          "global_projection_gain_estimate": 1.000956,
+          "estimated_projection_to_residual_rms_db": 7.53,
+          "gt_rms_dbfs": -24.19,
+          "original_target": {
+            "path": "audios/SpokenWOZ/GT/MUL0824_14_0_MUL0824-MUL0355_12_0_MUL0355-_0.4527.wav",
+            "sha256": "c5a71e196fee92bd88ecedc2e65be71132c4f70da34c5a0fdefa5ceeb91614e3",
+            "bytes": 308524
+          },
+          "constructed_mix": {
+            "path": "audios/SpokenWOZ/Mixed/MUL0824_14_0_MUL0824-MUL0355_12_0_MUL0355-_0.4527.wav",
+            "sha256": "fbe1c65ee0a6fcbe6709e940786a5386abb34007dd00ae81cb226dfb0f861890",
+            "bytes": 308524
+          },
+          "local_zero_lag_pearson": {
+            "0-2.6": 0.595399,
+            "2.6-6": 0.995013,
+            "6-9": 1.0,
+            "9-13": 1.0,
+            "13-19.28": 1.0
+          },
+          "wording_note": "原声开头先表示赞同，混音开头识别成别的话，随后两版接同一项列车需求。"
+        },
+        {
+          "id": "MUL0843_44_0_MUL0843-MUL1010_32_0_MUL1010-_3.0912",
+          "paired_seconds": 1.62,
+          "zero_lag_pearson": 0.578652,
+          "global_projection_gain_estimate": 0.681023,
+          "estimated_projection_to_residual_rms_db": -2.98,
+          "gt_rms_dbfs": -16.7,
+          "original_target": {
+            "path": "audios/SpokenWOZ/GT/MUL0843_44_0_MUL0843-MUL1010_32_0_MUL1010-_3.0912.wav",
+            "sha256": "0e8ed0264c40226f549738013fc4e9a40911396a73e07fb3cf208101802ab7a3",
+            "bytes": 25964
+          },
+          "constructed_mix": {
+            "path": "audios/SpokenWOZ/Mixed/MUL0843_44_0_MUL0843-MUL1010_32_0_MUL1010-_3.0912.wav",
+            "sha256": "aab7c30b99641313de8f4980fb7d6482322a98ae050dfa893d96ecc41daf0b24",
+            "bytes": 25964
+          },
+          "wording_note": "原声自动识别为三个数字，混音完全转为礼貌应答。样本为不同对话叠加的实验输入。"
+        }
+      ]
     }
   ]
 }
