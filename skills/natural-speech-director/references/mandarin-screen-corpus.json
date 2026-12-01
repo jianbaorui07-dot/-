@@ -7332,5 +7332,308 @@
         }
       ]
     }
-  ]
+  ],
+  "frame_time_audit": {
+    "method": "Decode one video frame using input-side ffmpeg seek, then read the first output pts_time relative to the requested time. For Agent 327, match delayed frame checksums against sequential decoding. The observed range applies to these media and positions.",
+    "source_count": 7,
+    "mp4_position_count": 32,
+    "sources": [
+      {
+        "id": "elephants",
+        "source": "elephants_dream",
+        "url": "https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/bf5d196e085a245328c0e272acb936a4aa9dea35/elephants_dream.mp4",
+        "sha256": "9e815b3c8518bd882011ee47b571d56a106ecdd82bd7145902aefd4129da59b7",
+        "container": "mp4",
+        "observed_seek_positions": [
+          {
+            "asked_s": 17.0,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 17.0,
+            "frame_checksum": "79593F4F"
+          },
+          {
+            "asked_s": 27.5,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 27.5,
+            "frame_checksum": "2395DB0F"
+          },
+          {
+            "asked_s": 178.0,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 178.0,
+            "frame_checksum": "BD84FD13"
+          },
+          {
+            "asked_s": 266.8,
+            "first_frame_offset_s": 0.0333333,
+            "approx_first_frame_s": 266.833333,
+            "frame_checksum": "3B506AB0"
+          },
+          {
+            "asked_s": 269.5,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 269.5,
+            "frame_checksum": "B1755B60"
+          },
+          {
+            "asked_s": 278.3,
+            "first_frame_offset_s": 0.0333333,
+            "approx_first_frame_s": 278.333333,
+            "frame_checksum": "DF3F87DA"
+          },
+          {
+            "asked_s": 364.3,
+            "first_frame_offset_s": 0.0333333,
+            "approx_first_frame_s": 364.333333,
+            "frame_checksum": "2A190BF4"
+          }
+        ]
+      },
+      {
+        "id": "steel",
+        "source": "tears_of_steel",
+        "url": "https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/bf5d196e085a245328c0e272acb936a4aa9dea35/tears_of_steel.mp4",
+        "sha256": "90090f8e3c2b7a210b1e21c6480a9eab0f7b78cda4509a38259a89e907260a12",
+        "container": "mp4",
+        "observed_seek_positions": [
+          {
+            "asked_s": 206.0,
+            "first_frame_offset_s": 0.00858369,
+            "approx_first_frame_s": 206.008584,
+            "frame_checksum": "B9A81772"
+          },
+          {
+            "asked_s": 340.5,
+            "first_frame_offset_s": 0.0141673,
+            "approx_first_frame_s": 340.514167,
+            "frame_checksum": "B9255A44"
+          },
+          {
+            "asked_s": 405.3,
+            "first_frame_offset_s": 0.00854202,
+            "approx_first_frame_s": 405.308542,
+            "frame_checksum": "3C44F682"
+          },
+          {
+            "asked_s": 518.5,
+            "first_frame_offset_s": 0.0215842,
+            "approx_first_frame_s": 518.521584,
+            "frame_checksum": "15EB2495"
+          },
+          {
+            "asked_s": 519.0,
+            "first_frame_offset_s": 0.0216259,
+            "approx_first_frame_s": 519.021626,
+            "frame_checksum": "231C66DC"
+          },
+          {
+            "asked_s": 535.0,
+            "first_frame_offset_s": 0.0222926,
+            "approx_first_frame_s": 535.022293,
+            "frame_checksum": "A8A16A0E"
+          },
+          {
+            "asked_s": 560.3,
+            "first_frame_offset_s": 0.0150006,
+            "approx_first_frame_s": 560.315001,
+            "frame_checksum": "D2DF4DB7"
+          }
+        ]
+      },
+      {
+        "id": "sintel",
+        "source": "sintel",
+        "url": "https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/bf5d196e085a245328c0e272acb936a4aa9dea35/sintel.mp4",
+        "sha256": "8a9c1c0ca9c64659e4c05c0d3386ed2b05eca5737873eb3c0b4fe2dc22df8197",
+        "container": "mp4",
+        "observed_seek_positions": [
+          {
+            "asked_s": 226.8,
+            "first_frame_offset_s": 0.00112505,
+            "approx_first_frame_s": 226.801125,
+            "frame_checksum": "8B14F017"
+          },
+          {
+            "asked_s": 243.5,
+            "first_frame_offset_s": 0.0101254,
+            "approx_first_frame_s": 243.510125,
+            "frame_checksum": "E58C1B22"
+          },
+          {
+            "asked_s": 249.6,
+            "first_frame_offset_s": 0.0354181,
+            "approx_first_frame_s": 249.635418,
+            "frame_checksum": "8884DE98"
+          },
+          {
+            "asked_s": 619.3,
+            "first_frame_offset_s": 0.0174591,
+            "approx_first_frame_s": 619.317459,
+            "frame_checksum": "0F97DA6F"
+          },
+          {
+            "asked_s": 628.5,
+            "first_frame_offset_s": 0.0261678,
+            "approx_first_frame_s": 628.526168,
+            "frame_checksum": "9C84529D"
+          },
+          {
+            "asked_s": 670.0,
+            "first_frame_offset_s": 0.0279178,
+            "approx_first_frame_s": 670.027918,
+            "frame_checksum": "E16BB28D"
+          }
+        ]
+      },
+      {
+        "id": "cosmos",
+        "source": "cosmos_laundromat_first_cycle",
+        "url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Cosmos.Laundromat.(2015)/video_426x178_SDR/video_426x178_SDR.m3u8",
+        "sha256": "dbc07221a0cf927ca0ba89bd9b247f441bdf99503e794c91732a8c4e295a5fd9",
+        "container": "mp4",
+        "observed_seek_positions": [
+          {
+            "asked_s": 150.0,
+            "first_frame_offset_s": 0.025025,
+            "approx_first_frame_s": 150.025025,
+            "frame_checksum": "B322C4B3"
+          },
+          {
+            "asked_s": 201.0,
+            "first_frame_offset_s": 0.0343677,
+            "approx_first_frame_s": 201.034368,
+            "frame_checksum": "DCAE5266"
+          },
+          {
+            "asked_s": 239.5,
+            "first_frame_offset_s": 0.0311979,
+            "approx_first_frame_s": 239.531198,
+            "frame_checksum": "755C8787"
+          },
+          {
+            "asked_s": 248.5,
+            "first_frame_offset_s": 0.0402069,
+            "approx_first_frame_s": 248.540207,
+            "frame_checksum": "FD372E21"
+          },
+          {
+            "asked_s": 330.0,
+            "first_frame_offset_s": 0.0383717,
+            "approx_first_frame_s": 330.038372,
+            "frame_checksum": "DCED7572"
+          },
+          {
+            "asked_s": 531.0,
+            "first_frame_offset_s": 0.031031,
+            "approx_first_frame_s": 531.031031,
+            "frame_checksum": "7CF0E1F6"
+          },
+          {
+            "asked_s": 537.0,
+            "first_frame_offset_s": 0.037037,
+            "approx_first_frame_s": 537.037037,
+            "frame_checksum": "0234D33F"
+          }
+        ]
+      },
+      {
+        "id": "glass_half",
+        "source": "glass_half_nonlexical_performance",
+        "url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Glass.Half.(2015)/video_1920x1080_SDR/video_1920x1080_SDR.m3u8",
+        "sha256": "0699487657107c73449d08ac70dea9b4a4d4828f7e376f97c72998eea8949a52",
+        "container": "mp4",
+        "assembled_ts_sha256": "acca5e536b6c4bd7f937eed52bff8544f484ad7646ae3117c6143b30deb7c88e",
+        "prepared_as": "Remux of the checked TS fragments to MP4 using FFmpeg stream copy.",
+        "observed_seek_positions": [
+          {
+            "asked_s": 12.0,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 12.0,
+            "frame_checksum": "2A78DE99"
+          },
+          {
+            "asked_s": 30.0,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 30.0,
+            "frame_checksum": "60B8ACFB"
+          },
+          {
+            "asked_s": 46.1,
+            "first_frame_offset_s": 0.025,
+            "approx_first_frame_s": 46.125,
+            "frame_checksum": "018EE638"
+          },
+          {
+            "asked_s": 72.0,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 72.0,
+            "frame_checksum": "FCDFBF4B"
+          },
+          {
+            "asked_s": 98.5,
+            "first_frame_offset_s": 0.0,
+            "approx_first_frame_s": 98.5,
+            "frame_checksum": "ABCCD109"
+          }
+        ]
+      },
+      {
+        "id": "agent327",
+        "source": "agent327_barbershop_author_film",
+        "url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Agent.327.Operation.Barbershop.(2017)/video_1920x795_SDR/video_1920x795_SDR.m3u8",
+        "sha256": "e3020b6165623d2e3713302c6fa3e7dd809288408da28dc3a375baaf1d38c690",
+        "container": "ts",
+        "observed_seek_positions": [
+          {
+            "asked_s": 42.0,
+            "first_frame_offset_s": 10.083333,
+            "approx_first_frame_s": 52.083333,
+            "frame_checksum": "EEBCEB2D"
+          },
+          {
+            "asked_s": 53.6,
+            "first_frame_offset_s": 8.9,
+            "approx_first_frame_s": 62.5,
+            "frame_checksum": "07700E1B"
+          },
+          {
+            "asked_s": 64.4,
+            "first_frame_offset_s": 8.516667,
+            "approx_first_frame_s": 72.916667,
+            "frame_checksum": "894557A9"
+          }
+        ]
+      },
+      {
+        "id": "wing_it",
+        "source": "Wing It! (CC BY 4.0, Blender Foundation / Blender Studio)",
+        "url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Wing.It.(2023)/video_1920x1072_SDR/video_1920x1072_SDR.m3u8",
+        "sha256": "ee8995f2a4e26df7d849ba1f165e8833175ced7b2bc504af479fcb9a8ee30126",
+        "container": "ts",
+        "author_film": "https://studio.blender.org/films/wing-it/",
+        "sequential_pts_s_at_23": 23.0,
+        "sequential_frame_checksum_at_23": "A9FA0875",
+        "observed_seek_positions": [
+          {
+            "asked_s": 23.0,
+            "first_frame_offset_s": 8.25,
+            "approx_first_frame_s": 31.25,
+            "frame_checksum": "A46D9359"
+          },
+          {
+            "asked_s": 62.0,
+            "first_frame_offset_s": 0.5,
+            "approx_first_frame_s": 62.5,
+            "frame_checksum": "F5D1580F"
+          },
+          {
+            "asked_s": 152.0,
+            "first_frame_offset_s": 4.25,
+            "approx_first_frame_s": 156.25,
+            "frame_checksum": "50EBBD5E"
+          }
+        ]
+      }
+    ]
+  }
 }
