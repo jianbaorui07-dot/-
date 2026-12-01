@@ -138,6 +138,166 @@
           ],
           "measured_internal_gap_count": 3,
           "observation": "Audiobook narration moves from perceived age to the subject’s account and supporting object."
+        },
+        {
+          "id": "007",
+          "label_domain": "Documentary",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/007.wav",
+            "sha256": "c50287602a45ba8b13911d3c40db83a0d97da19c0f3d4c0944424bb7d327eef3",
+            "bytes": 243244,
+            "duration_seconds": 7.6,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            7.6
+          ],
+          "publisher_transcript_sha256": "07c075d2463b34f913f0346182d3bbe4c19b8339b4bac968d050f19d34bc4b3d",
+          "local_approximate_word_anchors_s": {
+            "first_action": 0.78,
+            "next_action": 2.52,
+            "describes_expression": 4.56
+          },
+          "fixed_energy_gate_dbfs_checks": {
+            "-42": [
+              [
+                1.82,
+                2.45
+              ],
+              [
+                3.66,
+                4.55
+              ]
+            ],
+            "-46": [
+              [
+                1.88,
+                2.45
+              ],
+              [
+                3.68,
+                4.55
+              ]
+            ]
+          },
+          "min_low_energy_window_s": 0.14,
+          "observation": "The documentary excerpt narrates posture and then expression as three linked clauses."
+        },
+        {
+          "id": "010",
+          "label_domain": "Audio book",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/010.wav",
+            "sha256": "634e9f0b5186a40cfe20828ffa3b7f1c3d4c665d5734a0d3afabb3b0dddba4d2",
+            "bytes": 262222,
+            "duration_seconds": 8.192,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            8.192
+          ],
+          "publisher_transcript_sha256": "7cc3177676eb929532cb24efd519e743e30edd9cfa9d3da36aec74a89977bee4",
+          "local_approximate_word_anchors_s": {
+            "quote_verb": 1.08,
+            "quoted_group_start": 1.5
+          },
+          "fixed_energy_gate_dbfs_checks": {
+            "-42": [
+              [
+                7.82,
+                8.01
+              ]
+            ],
+            "-46": [
+              [
+                7.82,
+                8.0
+              ]
+            ]
+          },
+          "min_low_energy_window_s": 0.14,
+          "observation": "The source clip follows a quotation reporting verb with the quoted words. Use the publisher wording when local ASR resolves older terms as modern near-homophones."
+        },
+        {
+          "id": "014",
+          "label_domain": "Entertainment",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/014.wav",
+            "sha256": "c77549a584009ec80b48fc6b4bda2131e935a37b43a6249463c6fb0bca5d81a9",
+            "bytes": 180404,
+            "duration_seconds": 5.632,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            5.632
+          ],
+          "publisher_transcript_sha256": "351c2661971384037d4b698e44fa06718f4a8e59a1691fe27f09cdd8d65538e7",
+          "local_approximate_word_anchors_s": {
+            "first_line_last_syllable": 2.34,
+            "changed_second_line_onset": 3.48
+          },
+          "fixed_energy_gate_dbfs_checks": {
+            "-42": [],
+            "-46": []
+          },
+          "min_low_energy_window_s": 0.14,
+          "observation": "The publisher labels this as an entertainment excerpt. The recognizer renders 有家 as a near-homophone; the word positions remain local clues."
+        },
+        {
+          "id": "016",
+          "label_domain": "Reading",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Chuan/7ac688dc47b1152c1a4a0eeed8559dbf64afbfc3/raw/samples/016.wav",
+            "sha256": "6a430d7c1deab94f05c1c33bf4afc29f14a24aca7764d3332729d5379892ea09",
+            "bytes": 180328,
+            "duration_seconds": 5.632,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            5.632
+          ],
+          "publisher_transcript_sha256": "3092ebed8184f1c249d3cd195c4257872ff154413caf0743b44d6ff13003eb6f",
+          "local_approximate_word_anchors_s": {
+            "evaluation_intro": 1.98,
+            "main_description": 3.48,
+            "era_last_character": 5.16
+          },
+          "fixed_energy_gate_dbfs_checks": {
+            "-42": [
+              [
+                1.83,
+                2.04
+              ],
+              [
+                2.86,
+                3.47
+              ],
+              [
+                3.77,
+                4.01
+              ]
+            ],
+            "-46": [
+              [
+                2.95,
+                3.46
+              ],
+              [
+                3.78,
+                4.01
+              ]
+            ]
+          },
+          "min_low_energy_window_s": 0.14,
+          "observation": "The clip has the same duration as 014 but its later group supplies the main part of an evaluative description."
         }
       ]
     },
