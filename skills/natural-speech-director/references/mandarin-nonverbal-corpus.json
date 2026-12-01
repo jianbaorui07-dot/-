@@ -345,5 +345,338 @@
         "[Uhm]"
       ]
     }
-  ]
+  ],
+  "emilia2_preview": {
+    "author_page": "https://charlesnii.github.io/Emilia2-demo/#preview",
+    "labels_url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/index.html",
+    "labels_sha256": "db1550e91f8bbb797628a5e82fdbb5999234cf057adf4bb45f92e45d74d88360",
+    "revision": "84def8c2c65e59a50ed4a7c55b0cddcc3571751b",
+    "recording_type": "The author presents these as recorded dataset examples after data processing. NVASR event annotations and local probes are separate.",
+    "review_counts": {
+      "samples": 5,
+      "decoded_duration_s": 26.145749
+    },
+    "min_quiet_window_s": 0.14,
+    "samples": [
+      {
+        "id": "07d9e6217a3aa5d7_240_000",
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/07d9e6217a3aa5d7_240_000.m4a",
+        "sha256": "b78ad134515389b7ac12c3a929d123bfd6ec9d172753770c31f8cbd294c05d70",
+        "git_blob": "4069867b00c6a1d74ce76bddddb7b0d4a76171e2",
+        "bytes": 37642,
+        "decoded_duration_s": 3.715187,
+        "publisher_NVASR_event_counts": {
+          "Tsk": 1
+        },
+        "low_energy_windows_s": {
+          "-36": [
+            [
+              1.53,
+              1.94
+            ],
+            [
+              2.0,
+              3.16
+            ]
+          ],
+          "-42": [
+            [
+              1.55,
+              1.94
+            ],
+            [
+              2.01,
+              3.16
+            ]
+          ],
+          "-46": [
+            [
+              1.55,
+              1.94
+            ],
+            [
+              2.01,
+              3.16
+            ]
+          ]
+        },
+        "anchors_s": {
+          "first_adjective_last_character": 1.32,
+          "second_adjective_first_character": 3.18
+        },
+        "probe_result": "A lexical model sees no word in 1.55–3.15 s even though the decoded peak is −6.74 dBFS. It reads a homophone in the isolated final probe.",
+        "noise_candidate_s": [
+          1.94,
+          2.01
+        ],
+        "narrow_probe_intervals_s": [
+          [
+            0,
+            1.55
+          ],
+          [
+            1.55,
+            3.15
+          ],
+          [
+            3.1,
+            3.715
+          ]
+        ]
+      },
+      {
+        "id": "524690d55b65ea2a_1418_000",
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/524690d55b65ea2a_1418_000.m4a",
+        "sha256": "bc1107324e328a65b539890f5592700e9a9b4032f77f0381d795f3ceae4b90ae",
+        "git_blob": "288aa3895f9d05d04fbf9aaa5ff0f12d627c46b0",
+        "bytes": 42056,
+        "decoded_duration_s": 4.620813,
+        "publisher_NVASR_event_counts": {
+          "Shh": 1
+        },
+        "low_energy_windows_s": {
+          "-36": [
+            [
+              0.21,
+              1.09
+            ],
+            [
+              1.92,
+              2.73
+            ],
+            [
+              3.35,
+              3.87
+            ]
+          ],
+          "-42": [
+            [
+              0.25,
+              1.06
+            ],
+            [
+              2.0,
+              2.69
+            ],
+            [
+              3.4,
+              3.86
+            ]
+          ],
+          "-46": [
+            [
+              0.26,
+              1.06
+            ],
+            [
+              2.01,
+              2.69
+            ],
+            [
+              3.42,
+              3.86
+            ]
+          ]
+        },
+        "anchors_s": {
+          "first_full_word_after_opening_noise": 1.04,
+          "return_to_topic": 2.71
+        },
+        "probe_result": "Full-clip recognition renders the opening as 嘘. The 0–0.40 s recognition renders it as 是. The source label Shh comes from the publisher NVASR preview.",
+        "narrow_probe_intervals_s": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.8,
+            2.06
+          ],
+          [
+            2.65,
+            4.62
+          ]
+        ]
+      },
+      {
+        "id": "1d11460a0ef88c4d_000_000",
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/1d11460a0ef88c4d_000_000.m4a",
+        "sha256": "861b8a5edee9f44f9739a34151b8f1ae26beb0bd1e81049de5ebd18c98018c23",
+        "git_blob": "81263a5e49467597ea066da311da35ee67c767e9",
+        "bytes": 48986,
+        "decoded_duration_s": 4.295687,
+        "publisher_NVASR_event_counts": {
+          "Question-yi": 1
+        },
+        "low_energy_windows_s": {
+          "-36": [
+            [
+              0.53,
+              1.17
+            ],
+            [
+              2.6,
+              3.27
+            ]
+          ],
+          "-42": [
+            [
+              0.68,
+              1.16
+            ],
+            [
+              2.64,
+              3.27
+            ]
+          ],
+          "-46": [
+            [
+              0.72,
+              1.15
+            ],
+            [
+              2.65,
+              3.26
+            ]
+          ]
+        },
+        "anchors_s": {
+          "brief_event": 0.24,
+          "observed_name": 1.34,
+          "followup_question_group": 3.14
+        },
+        "probe_result": "The short window renders the Question-yi label as 耶. The full recognition adds an ending particle not present in the author text.",
+        "narrow_probe_intervals_s": [
+          [
+            0,
+            1.11
+          ],
+          [
+            1.1,
+            4.295
+          ]
+        ]
+      },
+      {
+        "id": "baa2e5bddaf5366d_1043_000",
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/baa2e5bddaf5366d_1043_000.m4a",
+        "sha256": "e305bf5cfb98ce54bd4c9f31f6665594688a8aaa210971aeb9c66644ae269b62",
+        "git_blob": "88ddf186038adb6834e8f6c358a318c5153a04cf",
+        "bytes": 78446,
+        "decoded_duration_s": 8.753937,
+        "publisher_NVASR_event_counts": {
+          "Question-oh": 1,
+          "Surprise-yo": 1
+        },
+        "low_energy_windows_s": {
+          "-36": [
+            [
+              1.85,
+              3.16
+            ],
+            [
+              3.58,
+              4.8
+            ],
+            [
+              5.86,
+              7.12
+            ]
+          ],
+          "-42": [
+            [
+              1.89,
+              3.16
+            ],
+            [
+              3.6,
+              4.8
+            ],
+            [
+              5.88,
+              7.12
+            ]
+          ],
+          "-46": [
+            [
+              1.9,
+              3.16
+            ],
+            [
+              3.62,
+              4.8
+            ],
+            [
+              5.89,
+              7.11
+            ]
+          ]
+        },
+        "anchors_s": {
+          "brief_reaction_asr_word": 3.31,
+          "assessment_after_reaction": 4.74
+        },
+        "probe_result": "The 2.83–4.50 s window renders the interim nonverbal reaction as two characters. The next sentiment group can be located separately.",
+        "narrow_probe_intervals_s": [
+          [
+            2.83,
+            4.5
+          ],
+          [
+            4.5,
+            8.75
+          ]
+        ]
+      },
+      {
+        "id": "e7b52b1f7f766a41_2969_000",
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/e7b52b1f7f766a41_2969_000.m4a",
+        "sha256": "fec6adabbe238f44434abe525b9020450aaaee3ec0a0d4479161b267432c058c",
+        "git_blob": "1bdb4c8a83234c93eb82a70073cba7ad81cd45bc",
+        "bytes": 37134,
+        "decoded_duration_s": 4.760125,
+        "publisher_NVASR_event_counts": {
+          "Sigh": 1
+        },
+        "low_energy_windows_s": {
+          "-36": [
+            [
+              0.64,
+              2.61
+            ],
+            [
+              4.05,
+              4.19
+            ]
+          ],
+          "-42": [
+            [
+              0.77,
+              2.6
+            ]
+          ],
+          "-46": [
+            [
+              0.92,
+              2.6
+            ]
+          ]
+        },
+        "anchors_s": {
+          "first_following_lexical_group_estimate": 2.44
+        },
+        "probe_result": "In both full and narrow windows the lexical recognizer renders 嗯 for the publisher Sigh label. A following quiet section varies with the energy gate.",
+        "narrow_probe_intervals_s": [
+          [
+            0,
+            1.05
+          ],
+          [
+            2.2,
+            4.76
+          ]
+        ]
+      }
+    ]
+  }
 }
