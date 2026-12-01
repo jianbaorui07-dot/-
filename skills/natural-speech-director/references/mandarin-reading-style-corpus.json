@@ -3072,6 +3072,630 @@
           }
         }
       ]
+    },
+    "same_sentence_recognition": {
+      "sentence_id": "ITS",
+      "source_instruction": "fear, unspecified intensity",
+      "total_fear_instructed_recordings": 91,
+      "top_label_counts": {
+        "VoiceVote": {
+          "fear_tied": 8,
+          "fear_unique": 45,
+          "other": 38
+        },
+        "FaceVote": {
+          "fear_unique": 63,
+          "other": 23,
+          "fear_tied": 5
+        },
+        "MultiModalVote": {
+          "fear_unique": 73,
+          "fear_tied": 4,
+          "other": 14
+        }
+      },
+      "changed_from_audio_only_neutral_to_audio_video_fear": 18,
+      "method": "Top votes from pinned source summary, tied votes separately. Exact original WAV/FLV hashes verified against both author repository pointers. WAV and FLV estimates use waveform correlation over central speech. None of these ratings are new listening tests.",
+      "samples": [
+        {
+          "id": "1007_ITS_NEU_XX",
+          "wav": {
+            "path": "AudioWAV/1007_ITS_NEU_XX.wav",
+            "sha256": "41cabf1ef35c74eef57d3216f31c8c6ed511557f57d995afd58981b0489220c7",
+            "bytes": 110020
+          },
+          "decoded_s": 3.43675,
+          "lufs": -34.54,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 176.26,
+            "90-600": 166.62
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 0.84,
+            "seen": 1.44,
+            "before": 2.1
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 1,
+                "F": 1,
+                "H": 0,
+                "N": 7,
+                "S": 1
+              },
+              "raters": 10
+            },
+            "video_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 0,
+                "H": 0,
+                "N": 7,
+                "S": 1
+              },
+              "raters": 8
+            },
+            "audio_video": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 1,
+                "F": 1,
+                "H": 0,
+                "N": 8,
+                "S": 1
+              },
+              "raters": 11
+            }
+          }
+        },
+        {
+          "id": "1007_ITS_FEA_XX",
+          "wav": {
+            "path": "AudioWAV/1007_ITS_FEA_XX.wav",
+            "sha256": "d5c755df8eb3dbce25676de6a7e1e397dc8b32af78ac7f078a6c493af5668d41",
+            "bytes": 121766
+          },
+          "decoded_s": 3.803812,
+          "lufs": -34.25,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 218.07,
+            "90-600": 211.33
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 1.14,
+            "seen": 1.56,
+            "before": 1.98
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 4,
+                "H": 0,
+                "N": 5,
+                "S": 1
+              },
+              "raters": 10
+            },
+            "video_only": {
+              "top_label": "F",
+              "counts": {
+                "A": 0,
+                "D": 1,
+                "F": 7,
+                "H": 0,
+                "N": 1,
+                "S": 1
+              },
+              "raters": 10
+            },
+            "audio_video": {
+              "top_label": "F",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 9,
+                "H": 0,
+                "N": 1,
+                "S": 0
+              },
+              "raters": 10
+            }
+          },
+          "video": {
+            "path": "VideoFlash/1007_ITS_FEA_XX.flv",
+            "sha256": "240165969d81163ff96f2968ff3bc74bf6fb01c79d1af1d455e585306cdaa6f7",
+            "bytes": 482542,
+            "wav_minus_flv_seconds": -0.051937,
+            "alignment_pearson": 0.996654
+          },
+          "actual_frames": [
+            {
+              "requested_s": 0.84,
+              "pts_s": 0.861,
+              "frame_checksum": "B6726E6E"
+            },
+            {
+              "requested_s": 1.2,
+              "pts_s": 1.228,
+              "frame_checksum": "666DE05C"
+            },
+            {
+              "requested_s": 1.62,
+              "pts_s": 1.628,
+              "frame_checksum": "ADEBB291"
+            },
+            {
+              "requested_s": 2.29,
+              "pts_s": 2.296,
+              "frame_checksum": "23A0F4A5"
+            }
+          ]
+        },
+        {
+          "id": "1038_ITS_NEU_XX",
+          "wav": {
+            "path": "AudioWAV/1038_ITS_NEU_XX.wav",
+            "sha256": "a5c3188fb4c87fd96cc77c3d74361725fa60d0f95e48e89efc8efd704a5bbe74",
+            "bytes": 83328
+          },
+          "decoded_s": 2.602625,
+          "lufs": -33.62,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 135.59,
+            "90-600": 134.03
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 0.72,
+            "seen": 1.32,
+            "before": 1.8
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 9,
+                "S": 0
+              },
+              "raters": 10
+            },
+            "video_only": {
+              "top_label": "D",
+              "counts": {
+                "A": 0,
+                "D": 4,
+                "F": 0,
+                "H": 0,
+                "N": 3,
+                "S": 1
+              },
+              "raters": 8
+            },
+            "audio_video": {
+              "top_label": "D:N",
+              "counts": {
+                "A": 1,
+                "D": 4,
+                "F": 0,
+                "H": 0,
+                "N": 4,
+                "S": 0
+              },
+              "raters": 9
+            }
+          }
+        },
+        {
+          "id": "1038_ITS_FEA_XX",
+          "wav": {
+            "path": "AudioWAV/1038_ITS_FEA_XX.wav",
+            "sha256": "c3c3c7f033269bccca1e9e0034460d5a66fbd2b25da4be9164eb9680171f0d52",
+            "bytes": 72650
+          },
+          "decoded_s": 2.268937,
+          "lufs": -24.39,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 235.95,
+            "90-600": 244.23
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 0.42,
+            "seen": 0.9,
+            "before": 1.26
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "H",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 3,
+                "H": 5,
+                "N": 1,
+                "S": 0
+              },
+              "raters": 9
+            },
+            "video_only": {
+              "top_label": "F",
+              "counts": {
+                "A": 3,
+                "D": 1,
+                "F": 6,
+                "H": 0,
+                "N": 0,
+                "S": 0
+              },
+              "raters": 10
+            },
+            "audio_video": {
+              "top_label": "F",
+              "counts": {
+                "A": 0,
+                "D": 1,
+                "F": 8,
+                "H": 0,
+                "N": 0,
+                "S": 0
+              },
+              "raters": 9
+            }
+          },
+          "video": {
+            "path": "VideoFlash/1038_ITS_FEA_XX.flv",
+            "sha256": "cdde539feac6cc932467a9fd0d83498437932c40088c3a5315566de1cb7bfd5d",
+            "bytes": 283356,
+            "wav_minus_flv_seconds": -0.051937,
+            "alignment_pearson": 0.994595
+          },
+          "actual_frames": [
+            {
+              "requested_s": 0.12,
+              "pts_s": 0.127,
+              "frame_checksum": "45AC461D"
+            },
+            {
+              "requested_s": 0.42,
+              "pts_s": 0.427,
+              "frame_checksum": "2DC7C05B"
+            },
+            {
+              "requested_s": 0.9,
+              "pts_s": 0.927,
+              "frame_checksum": "A9497FF4"
+            },
+            {
+              "requested_s": 1.57,
+              "pts_s": 1.594,
+              "frame_checksum": "AD3A3311"
+            }
+          ]
+        },
+        {
+          "id": "1056_ITS_NEU_XX",
+          "wav": {
+            "path": "AudioWAV/1056_ITS_NEU_XX.wav",
+            "sha256": "2f04c22bf971c55028ec869bc695f45c469f68236f697f9bbf0085ef3bef3d6a",
+            "bytes": 67312
+          },
+          "decoded_s": 2.102125,
+          "lufs": -32.2,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 155.01,
+            "90-600": 156.81
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 0.54,
+            "seen": 1.08,
+            "before": 1.5
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 8,
+                "S": 0
+              },
+              "raters": 9
+            },
+            "video_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 1,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 8,
+                "S": 0
+              },
+              "raters": 10
+            },
+            "audio_video": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 2,
+                "F": 0,
+                "H": 0,
+                "N": 7,
+                "S": 0
+              },
+              "raters": 9
+            }
+          }
+        },
+        {
+          "id": "1056_ITS_FEA_XX",
+          "wav": {
+            "path": "AudioWAV/1056_ITS_FEA_XX.wav",
+            "sha256": "1230f8b8d034f17325c7fce72babedd88ad4e6bcac749a5f720287fe9f9a8f52",
+            "bytes": 86530
+          },
+          "decoded_s": 2.702688,
+          "lufs": -25.42,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 266.0,
+            "90-600": 263.93
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 0.72,
+            "seen": 1.2,
+            "before": 1.68
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "F",
+              "counts": {
+                "A": 0,
+                "D": 1,
+                "F": 5,
+                "H": 0,
+                "N": 3,
+                "S": 1
+              },
+              "raters": 10
+            },
+            "video_only": {
+              "top_label": "F",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 8,
+                "H": 0,
+                "N": 0,
+                "S": 2
+              },
+              "raters": 10
+            },
+            "audio_video": {
+              "top_label": "F",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 9,
+                "H": 0,
+                "N": 0,
+                "S": 1
+              },
+              "raters": 10
+            }
+          },
+          "video": {
+            "path": "VideoFlash/1056_ITS_FEA_XX.flv",
+            "sha256": "1e95ddde59e2b76e945ca65286cb49edfa0ef4409d06be5bb57afc1c23d7e1f9",
+            "bytes": 370134,
+            "wav_minus_flv_seconds": -0.051937,
+            "alignment_pearson": 0.996351
+          },
+          "actual_frames": [
+            {
+              "requested_s": 0.42,
+              "pts_s": 0.427,
+              "frame_checksum": "305F8D56"
+            },
+            {
+              "requested_s": 0.78,
+              "pts_s": 0.794,
+              "frame_checksum": "41D9B73F"
+            },
+            {
+              "requested_s": 1.26,
+              "pts_s": 1.261,
+              "frame_checksum": "5D59BD9E"
+            },
+            {
+              "requested_s": 1.99,
+              "pts_s": 1.995,
+              "frame_checksum": "31351C73"
+            }
+          ]
+        },
+        {
+          "id": "1068_ITS_NEU_XX",
+          "wav": {
+            "path": "AudioWAV/1068_ITS_NEU_XX.wav",
+            "sha256": "ff5a5fe7923c57a30d0c30d4787128491c547c7de4b45458ec7c034c9bb80d3c",
+            "bytes": 76920
+          },
+          "decoded_s": 2.402375,
+          "lufs": -32.94,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 113.99,
+            "90-600": 115.53
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 0.48,
+            "seen": 0.9,
+            "before": 1.38
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 1,
+                "H": 1,
+                "N": 8,
+                "S": 0
+              },
+              "raters": 10
+            },
+            "video_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 1,
+                "H": 0,
+                "N": 8,
+                "S": 1
+              },
+              "raters": 10
+            },
+            "audio_video": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 2,
+                "H": 0,
+                "N": 8,
+                "S": 0
+              },
+              "raters": 10
+            }
+          }
+        },
+        {
+          "id": "1068_ITS_FEA_XX",
+          "wav": {
+            "path": "AudioWAV/1068_ITS_FEA_XX.wav",
+            "sha256": "74319e1a36824ec6103f7d776f3f18964d222c0d71805e438ab82ab04d630db9",
+            "bytes": 68378
+          },
+          "decoded_s": 2.135438,
+          "lufs": -38.19,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 118.34,
+            "90-600": 114.44
+          },
+          "local_estimated_word_anchors_s": {
+            "think": 0.72,
+            "seen": 1.08,
+            "before": 1.32
+          },
+          "author_ratings": {
+            "audio_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 0,
+                "D": 0,
+                "F": 3,
+                "H": 0,
+                "N": 5,
+                "S": 0
+              },
+              "raters": 8
+            },
+            "video_only": {
+              "top_label": "N",
+              "counts": {
+                "A": 3,
+                "D": 3,
+                "F": 0,
+                "H": 0,
+                "N": 5,
+                "S": 0
+              },
+              "raters": 11
+            },
+            "audio_video": {
+              "top_label": "N",
+              "counts": {
+                "A": 1,
+                "D": 2,
+                "F": 0,
+                "H": 1,
+                "N": 5,
+                "S": 1
+              },
+              "raters": 10
+            }
+          },
+          "video": {
+            "path": "VideoFlash/1068_ITS_FEA_XX.flv",
+            "sha256": "1c699ecf7128914d2d2bc1107ddecaf6a07a7facf539294682cd0af9d6f2e9af",
+            "bytes": 278691,
+            "wav_minus_flv_seconds": -0.051937,
+            "alignment_pearson": 0.997142
+          },
+          "actual_frames": [
+            {
+              "requested_s": 0.42,
+              "pts_s": 0.427,
+              "frame_checksum": "28DF0894"
+            },
+            {
+              "requested_s": 0.78,
+              "pts_s": 0.794,
+              "frame_checksum": "349E6C3A"
+            },
+            {
+              "requested_s": 1.14,
+              "pts_s": 1.161,
+              "frame_checksum": "B6DE7891"
+            },
+            {
+              "requested_s": 1.63,
+              "pts_s": 1.661,
+              "frame_checksum": "C3A742E9"
+            }
+          ]
+        }
+      ],
+      "frame_observations": [
+        {
+          "id": "1007_ITS_FEA_XX",
+          "seconds": [
+            0.861,
+            2.296
+          ],
+          "observation": "Mouth has opened before the first estimated spoken word; changes continue through the face frames paired with the phrase."
+        },
+        {
+          "id": "1038_ITS_FEA_XX",
+          "seconds": [
+            0.127,
+            1.594
+          ],
+          "observation": "Eyes and brows visibly change as the mouth opens. The voice-only top label differs from the top label in the audiovisual condition."
+        },
+        {
+          "id": "1068_ITS_FEA_XX",
+          "seconds": [
+            0.427,
+            1.661
+          ],
+          "observation": "Mouth and brows change more subtly across these four sampled frames. The author top vote is neutral in all three conditions."
+        }
+      ]
     }
   }
 }
