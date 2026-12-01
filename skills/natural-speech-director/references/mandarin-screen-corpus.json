@@ -3512,7 +3512,126 @@
           },
           "minimum_low_energy_window_s": 0.14,
           "review_note": "The fixed gate changes the shape of the long quiet interval. The comparison reference was rendered as a homophone in local recognition."
-        }
+        },
+          {
+            "id": "passing_names_a_relative",
+            "publisher_clip_id": "从你的全世界路过_1_88",
+            "title": "从你的全世界路过",
+            "character": "陈末",
+            "language": "Mandarin",
+            "source_recording": "Separately clipped original human screen performance",
+            "audio": {
+              "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E4%BB%8E%E4%BD%A0%E7%9A%84%E5%85%A8%E4%B8%96%E7%95%8C%E8%B7%AF%E8%BF%87/%E9%99%88%E6%9C%AB/%E4%BB%8E%E4%BD%A0%E7%9A%84%E5%85%A8%E4%B8%96%E7%95%8C%E8%B7%AF%E8%BF%87_1_88.wav",
+              "sha256": "7338256fde02f66f5b9e2c42765ff5d894572e391c7566230ca2ba349c53eb1c",
+              "bytes": 292868,
+              "duration_seconds": 1.66,
+              "sample_rate_hz": 44100,
+              "channels": 2
+            },
+            "review_seconds": [
+              0,
+              1.66
+            ],
+            "transcript_sha256": "947f770f7c7bc934373209f9fc74a3cd25363b9427256251b6d140770578be2a",
+            "local_asr_anchors_seconds": {
+              "kinship": 0.36,
+              "introduces_name": 0.84,
+              "name": 1.08
+            },
+            "local_terminology_note": "作者稿写茅十八，普通话自动转写写成同音的毛十八。介绍关系和名字时回核专名。",
+            "low_energy_windows_s_by_fixed_gate": {
+              "-42": [
+                [
+                  0.65,
+                  0.94
+                ]
+              ],
+              "-46": [
+                [
+                  0.65,
+                  0.94
+                ]
+              ]
+            },
+            "trailing_low_energy_s_by_gate": {
+              "-42": 0.075,
+              "-46": 0.035
+            },
+            "minimum_low_energy_window_s": 0.14
+          },
+          {
+            "id": "passing_checks_an_assumption",
+            "publisher_clip_id": "从你的全世界路过_1_207",
+            "title": "从你的全世界路过",
+            "character": "陈末",
+            "language": "Mandarin",
+            "source_recording": "Separately clipped original human screen performance",
+            "audio": {
+              "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E4%BB%8E%E4%BD%A0%E7%9A%84%E5%85%A8%E4%B8%96%E7%95%8C%E8%B7%AF%E8%BF%87/%E9%99%88%E6%9C%AB/%E4%BB%8E%E4%BD%A0%E7%9A%84%E5%85%A8%E4%B8%96%E7%95%8C%E8%B7%AF%E8%BF%87_1_207.wav",
+              "sha256": "43dab3c16055c5e7bb1d0aba61aa6628553eb84a2b929f6958ff76a0b4d13721",
+              "bytes": 240832,
+              "duration_seconds": 1.365011,
+              "sample_rate_hz": 44100,
+              "channels": 2
+            },
+            "review_seconds": [
+              0,
+              1.365
+            ],
+            "transcript_sha256": "c932e18c42a476480adc1e6f94535c328ccd7dfe4abeb64077381d967254d702",
+            "local_asr_anchors_seconds": {
+              "second_you": 0.3,
+              "suspicion": 0.54,
+              "reason": 0.84,
+              "question_particle": 1.08
+            },
+            "local_terminology_note": "作者稿保留这个。自动转写留下这而未给个，原稿重复的两个你要单独核对。",
+            "low_energy_windows_s_by_fixed_gate": {
+              "-42": [],
+              "-46": []
+            },
+            "trailing_low_energy_s_by_gate": {
+              "-42": 0.1,
+              "-46": 0.09
+            },
+            "minimum_low_energy_window_s": 0.14
+          },
+          {
+            "id": "passing_ends_on_a_condition_clip",
+            "publisher_clip_id": "从你的全世界路过_1_506",
+            "title": "从你的全世界路过",
+            "character": "陈末",
+            "language": "Mandarin",
+            "source_recording": "Separately clipped original human screen performance",
+            "audio": {
+              "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E4%BB%8E%E4%BD%A0%E7%9A%84%E5%85%A8%E4%B8%96%E7%95%8C%E8%B7%AF%E8%BF%87/%E9%99%88%E6%9C%AB/%E4%BB%8E%E4%BD%A0%E7%9A%84%E5%85%A8%E4%B8%96%E7%95%8C%E8%B7%AF%E8%BF%87_1_506.wav",
+              "sha256": "638d52afd8dccd68923750099909771e768c16eb0ec7c727f66a6c08a775c928",
+              "bytes": 464860,
+              "duration_seconds": 2.635011,
+              "sample_rate_hz": 44100,
+              "channels": 2
+            },
+            "review_seconds": [
+              0,
+              2.635
+            ],
+            "transcript_sha256": "88c2ad198a8770ac8475137f6e0df196ccbd3fcf38f1421a3157148d64ee4022",
+            "local_asr_anchors_seconds": {
+              "if": 0.06,
+              "decision": 2.28,
+              "decision_tail": 2.46
+            },
+            "local_terminology_note": "原声片段只收录如果开头的条件。自动转写在末尾加句号，来源未给后续，不能据短段判断角色把整句话说完或停口。",
+            "low_energy_windows_s_by_fixed_gate": {
+              "-42": [],
+              "-46": []
+            },
+            "trailing_low_energy_s_by_gate": {
+              "-42": 0,
+              "-46": 0
+            },
+            "minimum_low_energy_window_s": 0.14
+          }
       ]
     },
     {
