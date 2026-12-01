@@ -213,5 +213,255 @@
       "sha256": "4d5b8afd37124b6d09fbd872dea6f4c253cb669101b6425f20ebe51d9cb5ba23",
       "duration_s": 5.0
     }
-  ]
+  ],
+  "restoration_examples": {
+    "source": "LibriTTS-R author ground-truth examples",
+    "repository": "https://github.com/google/df-conformer",
+    "revision": "b08d0fd9266c65fe19382715a875aab4f55827ed",
+    "page": "https://google.github.io/df-conformer/librittsr/#intermediate",
+    "page_sha256": "d27ebfbabbc4698bbe00cb1550f0f2ad4d79fe08af4f2ede2c333f5efa6f64e2",
+    "data_card": "https://openslr.org/141/",
+    "data_card_license": "CC BY 4.0",
+    "source_condition": "同一次英文有声书朗读在 LibriTTS 的原录音及 LibriTTS-R 的声音修复。页面另有合成栏，本项仅使用 Ground-truth 表。作者提示修复也可能丢失或改变音素。",
+    "verification": {
+      "file_count": 10,
+      "pcm_format": "24 kHz mono PCM 16-bit",
+      "timeline_and_rescan": "比较 −24 LUFS 固定增益分析副本的两个低能量门限。词位取本地转写的近似起点。",
+      "waveform": "原声与修复版在 ±0.2 秒内找单声道最大相关。分数约 0.089 至 0.226，不能直接以波形偏移量转写词位。"
+    },
+    "pairs": [
+      {
+        "pair": 1,
+        "versions": [
+          {
+            "role": "original",
+            "path": "librittsr/data/gt1_orig.wav",
+            "blob_sha1": "e195faf349c32acbfbd5988a070421d11c43a363",
+            "sha256": "3e7276ba98678893dda7f8b5aa86dabd7a86cee304abee913ffdcb76be55369a",
+            "duration_s": 2.56,
+            "source_lufs": -24.0,
+            "fixed_gain": 0.0
+          },
+          {
+            "role": "restored",
+            "path": "librittsr/data/gt1_r.wav",
+            "blob_sha1": "78d1b5cd1e6d12a28e98abd3badc7d36325cfb6c",
+            "sha256": "625e2fc8b782170709563317f253d96ed94306560090e0b3849f3b6150990739",
+            "duration_s": 2.52,
+            "source_lufs": -16.0,
+            "fixed_gain": -8.0
+          }
+        ],
+        "waveform": {
+          "aligned_original_later_than_restored_ms": 5.4375,
+          "correlation_after_lag": 0.174378
+        }
+      },
+      {
+        "pair": 2,
+        "versions": [
+          {
+            "role": "original",
+            "path": "librittsr/data/gt2_orig.wav",
+            "blob_sha1": "cec3cad320733a9f977a996bb4a8deb89dc8542e",
+            "sha256": "0759e7ac95ddf6126d3b2a919909700fb68c8624d1f8312cf109e4f444ba961f",
+            "duration_s": 3.02,
+            "source_lufs": -22.33,
+            "fixed_gain": -1.6700000000000017,
+            "low_energy_by_gate": {
+              "-42": [
+                [
+                  1.65,
+                  2.05
+                ]
+              ],
+              "-46": [
+                [
+                  1.67,
+                  2.05
+                ]
+              ]
+            },
+            "asr_locators_s": {
+              "help": 2.22
+            }
+          },
+          {
+            "role": "restored",
+            "path": "librittsr/data/gt2_r.wav",
+            "blob_sha1": "39f35099cf517d6d971147b202b78388513dad98",
+            "sha256": "caf4f0ff1aaa15746ef78e5fe4efac883cf692255d2d4b0b21fa494a590506cc",
+            "duration_s": 3.0,
+            "source_lufs": -13.55,
+            "fixed_gain": -10.45,
+            "low_energy_by_gate": {
+              "-42": [
+                [
+                  1.61,
+                  1.77
+                ],
+                [
+                  1.78,
+                  2.04
+                ],
+                [
+                  2.42,
+                  2.56
+                ]
+              ],
+              "-46": []
+            },
+            "asr_locators_s": {
+              "help": 2.22
+            }
+          }
+        ],
+        "waveform": {
+          "aligned_original_later_than_restored_ms": 22.75,
+          "correlation_after_lag": 0.226396
+        }
+      },
+      {
+        "pair": 3,
+        "versions": [
+          {
+            "role": "original",
+            "path": "librittsr/data/gt3_orig.wav",
+            "blob_sha1": "cda592c23f136bfbef71afde3ffb7b856a8dd497",
+            "sha256": "87a2b8767fd10dc4682436945c77d2286bdb349430f6d23b0f4a327322feb6e8",
+            "duration_s": 4.26,
+            "source_lufs": -18.83,
+            "fixed_gain": -5.170000000000002
+          },
+          {
+            "role": "restored",
+            "path": "librittsr/data/gt3_r.wav",
+            "blob_sha1": "68ead7ee0127090af11fef6b2c06c556937915d3",
+            "sha256": "6b57e5a16adc4c568f8e0beced421493ed6c1bda5282b56eba6f7db1d8523627",
+            "duration_s": 4.24,
+            "source_lufs": -16.98,
+            "fixed_gain": -7.02
+          }
+        ],
+        "waveform": {
+          "aligned_original_later_than_restored_ms": -13.6875,
+          "correlation_after_lag": 0.128473
+        }
+      },
+      {
+        "pair": 4,
+        "versions": [
+          {
+            "role": "original",
+            "path": "librittsr/data/gt4_orig.wav",
+            "blob_sha1": "1f3d1f115643a84c144d864b025c0c2e5fed69c6",
+            "sha256": "e759eb013919fa73fa6eb73d2b8e9f4f57ddc29a0bc5bd79b3595719c7f8f5e9",
+            "duration_s": 4.31,
+            "source_lufs": -21.71,
+            "fixed_gain": -2.289999999999999
+          },
+          {
+            "role": "restored",
+            "path": "librittsr/data/gt4_r.wav",
+            "blob_sha1": "b267addf5bf5b5917a10836383795d812d710cbc",
+            "sha256": "134bd075550918c5f86291eac9295c6a07c110517bf76f33e6de9ee87a22a98b",
+            "duration_s": 4.28,
+            "source_lufs": -15.08,
+            "fixed_gain": -8.92
+          }
+        ],
+        "waveform": {
+          "aligned_original_later_than_restored_ms": -4.625,
+          "correlation_after_lag": 0.218368
+        }
+      },
+      {
+        "pair": 5,
+        "versions": [
+          {
+            "role": "original",
+            "path": "librittsr/data/gt5_orig.wav",
+            "blob_sha1": "7a62aab31a605f9c1ba2520232e0f09188e0d85b",
+            "sha256": "7f03c42bfacc32475bae850bc65ff02c8dcd34ef473716155861add4381e2221",
+            "duration_s": 4.8,
+            "source_lufs": -25.25,
+            "fixed_gain": 1.25,
+            "low_energy_by_gate": {
+              "-42": [
+                [
+                  1.43,
+                  1.85
+                ],
+                [
+                  2.46,
+                  3.17
+                ]
+              ],
+              "-46": [
+                [
+                  1.44,
+                  1.84
+                ],
+                [
+                  2.52,
+                  3.17
+                ]
+              ]
+            },
+            "asr_locators_s": {
+              "i": 3.0,
+              "there": 2.28,
+              "but": 1.98,
+              "she": 1.14
+            }
+          },
+          {
+            "role": "restored",
+            "path": "librittsr/data/gt5_r.wav",
+            "blob_sha1": "bbd6425fed4f901038fbc01ae376475e2c0a0981",
+            "sha256": "0fb010758849cd6ebefa71a959c2e16276d5737e741476450e417bafddcee529",
+            "duration_s": 4.76,
+            "source_lufs": -18.89,
+            "fixed_gain": -5.109999999999999,
+            "low_energy_by_gate": {
+              "-42": [
+                [
+                  1.41,
+                  1.84
+                ],
+                [
+                  2.49,
+                  2.72
+                ],
+                [
+                  2.73,
+                  3.13
+                ]
+              ],
+              "-46": [
+                [
+                  1.53,
+                  1.7
+                ],
+                [
+                  2.55,
+                  2.7
+                ]
+              ]
+            },
+            "asr_locators_s": {
+              "i": 3.0,
+              "there": 2.28,
+              "but": 2.04,
+              "she": 1.14
+            }
+          }
+        ],
+        "waveform": {
+          "aligned_original_later_than_restored_ms": 27.75,
+          "correlation_after_lag": 0.088652
+        }
+      }
+    ]
+  }
 }
