@@ -2531,6 +2531,205 @@
           "measured_pitch_frames": 27,
           "audio_low_energy_windows_seconds": [],
           "observation": "The speaker refers briefly to knowing what it feels like to be treated poorly."
+        },
+        {
+          "id": "race_question_has_problem",
+          "publisher_clip_id": "飞驰人生_1_179",
+          "title": "飞驰人生",
+          "character": "张驰",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F/%E5%BC%A0%E9%A9%B0/%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F_1_179.wav",
+            "sha256": "39564451871565cda87c9fdb471c48cfc9d2d1ebb561b34c6bb0e0d461e5ce70",
+            "bytes": 151748,
+            "duration_seconds": 0.86,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            0.86
+          ],
+          "transcript_sha256": "293ad725a263a90843f5985c0c920a1693ddc3b0b48edf31c836d3ae7061d8d4",
+          "local_asr_anchors_seconds": {
+            "opens": 0.06,
+            "problem": 0.42,
+            "final_particle": 0.6
+          },
+          "approx_pitch_median_and_range": {
+            "n_valid": 64,
+            "range_hz": [
+              124.11,
+              143.09,
+              156.49
+            ],
+            "range_st": 4.01
+          },
+          "pitch_method": "Praat autocorrelation via Parselmouth 0.4.7, 0.01 s step, 85–550 Hz, voicing threshold 0.55. range_hz is P10, P50, P90 across candidate voiced frames in the single clip; estimate may include soundtrack audio.",
+          "energy_gate_dbfs": -40.0,
+          "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "race_invitation_to_stay",
+          "publisher_clip_id": "飞驰人生_1_895",
+          "title": "飞驰人生",
+          "character": "张驰",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F/%E5%BC%A0%E9%A9%B0/%E9%A3%9E%E9%A9%B0%E4%BA%BA%E7%94%9F_1_895.wav",
+            "sha256": "73285b5e0c7d85fa270cd8221e17c42d1813ff49ea19bf5c4af61ffa12bfb4c6",
+            "bytes": 151748,
+            "duration_seconds": 0.86,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            0.86
+          ],
+          "transcript_sha256": "dfffd5436804985d6b817ebc9f307d3159c8b5266dc08a20bbb9d777a1f6f198",
+          "local_asr_anchors_seconds": {
+            "negative_opening": 0.0,
+            "leave_or_stay": 0.12,
+            "meal": 0.42,
+            "last_word": 0.66
+          },
+          "approx_pitch_median_and_range": {
+            "n_valid": 74,
+            "range_hz": [
+              153.89,
+              175.24,
+              201.67
+            ],
+            "range_st": 4.68
+          },
+          "pitch_method": "Praat autocorrelation via Parselmouth 0.4.7, 0.01 s step, 85–550 Hz, voicing threshold 0.55. range_hz is P10, P50, P90 across candidate voiced frames in the single clip; estimate may include soundtrack audio.",
+          "energy_gate_dbfs": -37.4,
+          "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "pig_story_correction",
+          "publisher_clip_id": "春光灿烂猪八戒_1_175",
+          "title": "春光灿烂猪八戒",
+          "character": "小龙女",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E6%98%A5%E5%85%89%E7%81%BF%E7%83%82%E7%8C%AA%E5%85%AB%E6%88%92/%E5%B0%8F%E9%BE%99%E5%A5%B3/%E6%98%A5%E5%85%89%E7%81%BF%E7%83%82%E7%8C%AA%E5%85%AB%E6%88%92_1_175.wav",
+            "sha256": "d925e57fc72ecfa2f0d2266b2e5456df0b901cdfbbb9750b8b45c9add637da40",
+            "bytes": 545120,
+            "duration_seconds": 3.09,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            3.09
+          ],
+          "transcript_sha256": "d74725d410991a87c8a8539011b28ff440a7c3ba824c0ef5d8099dab4d687f59",
+          "local_asr_anchors_seconds": {
+            "corrects": 0.06,
+            "coordinates_second_item": 1.32,
+            "final_interjection_in_asr": 2.76
+          },
+          "approx_pitch_median_and_range": {
+            "n_valid": 191,
+            "range_hz": [
+              210.42,
+              314.88,
+              414.85
+            ],
+            "range_st": 11.75
+          },
+          "pitch_method": "Praat autocorrelation via Parselmouth 0.4.7, 0.01 s step, 85–550 Hz, voicing threshold 0.55. range_hz is P10, P50, P90 across candidate voiced frames in the single clip; estimate may include soundtrack audio.",
+          "energy_gate_dbfs": -42.3,
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              1.11,
+              1.33
+            ],
+            [
+              2.13,
+              2.64
+            ]
+          ]
+        },
+        {
+          "id": "pig_story_self_introduction",
+          "publisher_clip_id": "春光灿烂猪八戒_1_237",
+          "title": "春光灿烂猪八戒",
+          "character": "小龙女",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E6%98%A5%E5%85%89%E7%81%BF%E7%83%82%E7%8C%AA%E5%85%AB%E6%88%92/%E5%B0%8F%E9%BE%99%E5%A5%B3/%E6%98%A5%E5%85%89%E7%81%BF%E7%83%82%E7%8C%AA%E5%85%AB%E6%88%92_1_237.wav",
+            "sha256": "7b430776418dd110418bec1fca8c75f0cb27410870ef8ad0de42dd477ea7b145",
+            "bytes": 193204,
+            "duration_seconds": 1.095011,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            1.095011
+          ],
+          "transcript_sha256": "a2e0c0849cacf1db834c44a87a335e018495f7fe7dd42c8b35d9dc79c956f539",
+          "local_asr_anchors_seconds": {
+            "opens": 0.06,
+            "name": 0.36
+          },
+          "approx_pitch_median_and_range": {
+            "n_valid": 72,
+            "range_hz": [
+              174.9,
+              212.65,
+              382.14
+            ],
+            "range_st": 13.53
+          },
+          "pitch_method": "Praat autocorrelation via Parselmouth 0.4.7, 0.01 s step, 85–550 Hz, voicing threshold 0.55. range_hz is P10, P50, P90 across candidate voiced frames in the single clip; estimate may include soundtrack audio.",
+          "energy_gate_dbfs": -45.8,
+          "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "pig_story_asks_what_happened",
+          "publisher_clip_id": "春光灿烂猪八戒_1_383",
+          "title": "春光灿烂猪八戒",
+          "character": "小龙女",
+          "language": "Mandarin",
+          "source_recording": "Publisher demonstration excerpt of performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E6%98%A5%E5%85%89%E7%81%BF%E7%83%82%E7%8C%AA%E5%85%AB%E6%88%92/%E5%B0%8F%E9%BE%99%E5%A5%B3/%E6%98%A5%E5%85%89%E7%81%BF%E7%83%82%E7%8C%AA%E5%85%AB%E6%88%92_1_383.wav",
+            "sha256": "a04839ecb381f25c44b223e108b42b26ec1c4d924f24d7b6e785d499ea2eb877",
+            "bytes": 181736,
+            "duration_seconds": 1.03,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            1.03
+          ],
+          "transcript_sha256": "aeec37e0d51c944cd01f950ca94176d614286b9c16467f6a691df2fd086d216c",
+          "local_asr_anchors_seconds": {
+            "opens": 0.0,
+            "why": 0.36,
+            "negative": 0.54
+          },
+          "approx_pitch_median_and_range": {
+            "n_valid": 88,
+            "range_hz": [
+              211.07,
+              295.22,
+              359.18
+            ],
+            "range_st": 9.2
+          },
+          "pitch_method": "Praat autocorrelation via Parselmouth 0.4.7, 0.01 s step, 85–550 Hz, voicing threshold 0.55. range_hz is P10, P50, P90 across candidate voiced frames in the single clip; estimate may include soundtrack audio.",
+          "energy_gate_dbfs": -42.1,
+          "chosen_audio_low_energy_windows_seconds": []
         }
       ]
     },
