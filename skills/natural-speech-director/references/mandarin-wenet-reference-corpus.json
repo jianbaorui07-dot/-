@@ -1,0 +1,213 @@
+{
+  "source": {
+    "name": "WenetSpeech4TTS public reference speaker examples",
+    "revision": "01d7039fcb2e240be1a31ebec1e61d2dc04c4445",
+    "publisher_page": "https://wenetspeech4tts.github.io/wenetspeech4tts/",
+    "publisher_index_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/index.html",
+    "publisher_index_sha256": "db31972195beb4d651c33daefa1e491bddc4005cad87e870400fa565715e57e2",
+    "paper": "https://www.isca-archive.org/interspeech_2024/ma24d_interspeech.html",
+    "usage_notes": "https://huggingface.co/datasets/Wenetspeech4TTS/WenetSpeech4TTS#terms-of-access",
+    "use": "Research listening via the public author examples. The dataset access terms limit audio use to non-commercial research and education."
+  },
+  "checks": {
+    "displayed_target_rows": 26,
+    "distinct_published_reference_files": 13,
+    "distinct_decoded_pcm_streams": 13,
+    "alignment_note": "Each row displays target text for synthesis. The human reference WAV has independent speech.",
+    "measurement_note": "FFmpeg mono s16le at 16000 Hz; delivery-profile.py energy gate -46 dBFS. Local SenseVoice observations are approximate.",
+    "same_copy_pair": [
+      "unseen4",
+      "unseen5"
+    ]
+  },
+  "samples": [
+    {
+      "id": "seen1",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/seen1_spk.wav",
+      "audio_sha256": "ea34eaf4a3568482e5abc3dcc96a0b87a1ab72714c34219d9e0355ccab3c6a4b",
+      "bytes": 249900,
+      "pcm_16khz_mono_s16le_sha256": "ecbc2904de0ca090f3a31305b0ffd36d82d3c26093f8866f5f51fea1c4459764",
+      "duration_seconds": 7.808,
+      "publisher_synthesis_target_ids": [
+        "text18",
+        "text19"
+      ]
+    },
+    {
+      "id": "seen2",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/seen2_spk.wav",
+      "audio_sha256": "71600e62fa592c96b5c78614c432f2cdd27cccfed62a638f85c888c6f8fa5de3",
+      "bytes": 167980,
+      "pcm_16khz_mono_s16le_sha256": "a078c9467769e0cd25474577c6817f8c6bc3cc5d534a56340abcdaf4cc88c17e",
+      "duration_seconds": 5.248,
+      "publisher_synthesis_target_ids": [
+        "text20",
+        "text22"
+      ],
+      "leading_low_energy_seconds": 0.19,
+      "internal_low_energy_intervals_seconds": [
+        [
+          2.64,
+          3.0
+        ]
+      ],
+      "observation": "Reference recording states where a manuscript was left, followed by a detail that was absent; both adjacent texts are for synthesis."
+    },
+    {
+      "id": "seen3",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/seen3_spk.wav",
+      "audio_sha256": "e2d71c0ae37ece8be5a9045a9143beca87453322e99e219774fed71fb66373a1",
+      "bytes": 188460,
+      "pcm_16khz_mono_s16le_sha256": "c86fcc56877ba57ae344d1619bf678c1fbe21453fa070ff98f9d28ae7859509a",
+      "duration_seconds": 5.888,
+      "publisher_synthesis_target_ids": [
+        "text21",
+        "text9"
+      ]
+    },
+    {
+      "id": "seen4",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/seen4_spk.wav",
+      "audio_sha256": "c8133d49f982df5ced43cf8847cf7969895bf8244bade2038eba9dc94e6652b9",
+      "bytes": 180268,
+      "pcm_16khz_mono_s16le_sha256": "38579348f496b9a3b03a6c464fa2a3e29fda5fc5fe7ace06c1dcc1f9022aa728",
+      "duration_seconds": 5.632,
+      "publisher_synthesis_target_ids": [
+        "text23",
+        "text5"
+      ],
+      "leading_low_energy_seconds": 0.5,
+      "internal_low_energy_intervals_seconds": [
+        [
+          2.32,
+          2.92
+        ]
+      ],
+      "observation": "Reads a time in years before adding the landmark that anchors the date."
+    },
+    {
+      "id": "unseen1",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen1_spk.wav",
+      "audio_sha256": "66e228c74bf70a3876b4f662abcb8e9350f99513573b9494891104f2e0291e91",
+      "bytes": 217966,
+      "pcm_16khz_mono_s16le_sha256": "ab15060728a3431953b00f0b43851e5a6496c7a6198361c83d98bc2402a0ecba",
+      "duration_seconds": 6.8100625,
+      "publisher_synthesis_target_ids": [
+        "text1",
+        "text2"
+      ]
+    },
+    {
+      "id": "unseen2",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen2_spk.wav",
+      "audio_sha256": "6770c62ae623f8f8b75f1dc9e84631e6160166829358d93166816c8c0e65b544",
+      "bytes": 213356,
+      "pcm_16khz_mono_s16le_sha256": "82cb7652e434b27debf46fb99fc300f713dd93323a6b038d1298da0c7fe2f94a",
+      "duration_seconds": 6.666,
+      "publisher_synthesis_target_ids": [
+        "text3",
+        "text4"
+      ]
+    },
+    {
+      "id": "unseen3",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen3_spk.wav",
+      "audio_sha256": "0c8b666edd0408cd5441fccec2700bd297e9ccf5a64c0565b890b68a7efa04d4",
+      "bytes": 148298,
+      "pcm_16khz_mono_s16le_sha256": "9ba12cb845fbbc90f18ad591ce3478a78a456f0a0c20f24b0b274ddedd039cdf",
+      "duration_seconds": 4.6329375,
+      "publisher_synthesis_target_ids": [
+        "text5",
+        "text6"
+      ]
+    },
+    {
+      "id": "unseen4",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen4_spk.wav",
+      "audio_sha256": "72f3b49afefbd03dcee583bcfec64b0de32abfc97bda0d84ec1c03b7609823ea",
+      "bytes": 126508,
+      "pcm_16khz_mono_s16le_sha256": "e20af5a34333561e12adaf1f2d8a7c319d487ef2ea0896edba4158a8865f0a3c",
+      "duration_seconds": 3.952,
+      "publisher_synthesis_target_ids": [
+        "text7",
+        "text8"
+      ],
+      "leading_low_energy_seconds": 0.1,
+      "internal_low_energy_intervals_seconds": [
+        [
+          1.97,
+          2.32
+        ]
+      ],
+      "observation": "The place phrase and main action are spoken as two groups."
+    },
+    {
+      "id": "unseen5",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen5_spk.wav",
+      "audio_sha256": "cd613feede32ef7fb1e8ba669d324fd0b7ef635332bc984d3faf1a99d353696f",
+      "bytes": 172758,
+      "pcm_16khz_mono_s16le_sha256": "e16f8831e6f9893a008146179778debad419458b4dda4afe9be1628726bfe58c",
+      "duration_seconds": 5.3973125,
+      "publisher_synthesis_target_ids": [
+        "text9",
+        "text10"
+      ],
+      "leading_low_energy_seconds": 0.95,
+      "internal_low_energy_intervals_seconds": [
+        [
+          3.07,
+          3.4
+        ]
+      ],
+      "observation": "Same wording as unseen4 in local ASR. The first character arrives later; the group boundary remains close in length."
+    },
+    {
+      "id": "unseen6",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen6_spk.wav",
+      "audio_sha256": "5871a0a338bebf7e6ff463a8f89b048a8c22e19ea33f530c43b7132e7474e5b9",
+      "bytes": 276136,
+      "pcm_16khz_mono_s16le_sha256": "74b3c73f38178260c530abf8394401a8d41dcc462f9db7edccaa7a08a76092f5",
+      "duration_seconds": 8.627875,
+      "publisher_synthesis_target_ids": [
+        "text11",
+        "text12"
+      ]
+    },
+    {
+      "id": "unseen7",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen7_spk.wav",
+      "audio_sha256": "0fb6c2607d23a738b02b3de3cabdd70e72793d881166f751b5f34e248e168aa9",
+      "bytes": 249004,
+      "pcm_16khz_mono_s16le_sha256": "e4dfa1f28372308ba632d8ca996ae61b0ce48ccbdf1539e67b9f6b74296d8e38",
+      "duration_seconds": 7.78,
+      "publisher_synthesis_target_ids": [
+        "text13",
+        "text14"
+      ]
+    },
+    {
+      "id": "unseen8",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen8_spk.wav",
+      "audio_sha256": "652bf61d27d6196b674ee2d2030db2c46a09cd0c0163ffe12e349eeee7a8dcc2",
+      "bytes": 225324,
+      "pcm_16khz_mono_s16le_sha256": "108bd6bb6dc002c9be0b3b0954ae25b23c7cdf561aa40e30d52819140c0c60c4",
+      "duration_seconds": 7.04,
+      "publisher_synthesis_target_ids": [
+        "text15",
+        "text16"
+      ]
+    },
+    {
+      "id": "unseen9",
+      "audio_url": "https://raw.githubusercontent.com/wenetspeech4tts/wenetspeech4tts/01d7039fcb2e240be1a31ebec1e61d2dc04c4445/raw/demos/Ref/unseen9_spk.wav",
+      "audio_sha256": "0e2c8b7b6ea8605d90d986014477ab89739e8ba72e282bbcd6455781d8b99216",
+      "bytes": 188204,
+      "pcm_16khz_mono_s16le_sha256": "adf59fcad060f238e512b35bfd2794e019ee005b1656134c6be81b36ef48dbee",
+      "duration_seconds": 5.88,
+      "publisher_synthesis_target_ids": [
+        "text17",
+        "text13"
+      ]
+    }
+  ]
+}
