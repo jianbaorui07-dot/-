@@ -1155,6 +1155,167 @@
           "frame_checksum": "DCE744E6"
         }
       ]
+    },
+    {
+      "id": "afrispeech_dialog_public_malaria_example",
+      "source": "Intron Innovation AfriSpeech-Dialog author public simulated dialogue sample",
+      "revision": "066c2bda5bc274131d526ea19832923648a88165",
+      "paper": "https://aclanthology.org/2025.naacl-long.426/",
+      "dataset_card": "https://huggingface.co/datasets/intronhealth/afrispeech-dialog",
+      "scope": "CC BY-NC-SA 4.0 数据卡。使用作者 GitHub 明确发布的范例，观察真人模拟问答中的前后礼貌语。仓库记录定位、出处和原创练习。",
+      "recording": "English speaking role-play, one 16 kHz mono PCM WAV. Transcript labels two roles and whole-second onsets.",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/intron-innovation/AfriSpeech-Dialog/066c2bda5bc274131d526ea19832923648a88165/data/Malaria/Malaria.wav",
+        "sha256": "41dabdc49ccc538229be7375165a51f6559a0f04fc52603aa01b9dcbd3b5ea09",
+        "bytes": 9639980,
+        "duration_seconds": 301.248,
+        "channels": 1,
+        "sample_rate_hz": 16000
+      },
+      "transcript": {
+        "url": "https://raw.githubusercontent.com/intron-innovation/AfriSpeech-Dialog/066c2bda5bc274131d526ea19832923648a88165/data/Malaria/Malaria.txt",
+        "sha256": "3c698cfec663a21030e2c52e6d47beb6865825e8ab18ad3066adc910e62c3252",
+        "bytes": 5771
+      },
+      "opening": {
+        "review_seconds": [
+          0,
+          14
+        ],
+        "whole_second_roles": [
+          [
+            1,
+            "接待方"
+          ],
+          [
+            2,
+            "来访方"
+          ],
+          [
+            3,
+            "接待方"
+          ],
+          [
+            4,
+            "来访方"
+          ],
+          [
+            5,
+            "接待方"
+          ],
+          [
+            12,
+            "来访方"
+          ]
+        ],
+        "local_approximate_word_anchors_s": {
+          "first_hello": [
+            1.74,
+            1.8
+          ],
+          "returned_hello": [
+            2.68,
+            2.76
+          ],
+          "first_afternoon_greeting": [
+            3.46,
+            3.49
+          ],
+          "returned_afternoon_greeting": [
+            4.5,
+            4.51
+          ],
+          "self_introduction": [
+            5.04,
+            5.16
+          ],
+          "question_starts": [
+            9.18,
+            9.23
+          ],
+          "response_starts": [
+            12.06,
+            12.1
+          ]
+        },
+        "minimum_energy_window_s": 0.14,
+        "low_energy_windows_by_gate_dbfs": {
+          "-42": [
+            [
+              2.25,
+              2.64
+            ],
+            [
+              4.3,
+              4.52
+            ],
+            [
+              11.07,
+              11.31
+            ],
+            [
+              11.34,
+              12.2
+            ]
+          ],
+          "-46": [
+            [
+              1.17,
+              1.7
+            ],
+            [
+              11.63,
+              11.77
+            ],
+            [
+              11.93,
+              12.19
+            ]
+          ]
+        }
+      },
+      "closing": {
+        "review_seconds": [
+          294.6,
+          301.248
+        ],
+        "whole_second_roles": [
+          [
+            295,
+            "接待方"
+          ],
+          [
+            296,
+            "来访方"
+          ],
+          [
+            297,
+            "接待方"
+          ],
+          [
+            298,
+            "来访方"
+          ],
+          [
+            298,
+            "接待方"
+          ]
+        ],
+        "local_approximate_word_anchors_s": {
+          "initial_thanks": [
+            295.32,
+            295.36
+          ],
+          "returned_thanks": [
+            296.46,
+            296.52
+          ],
+          "wish_lovely": [
+            297.78
+          ]
+        },
+        "local_note": "后两声告别按原作者标注留作复听。局部自动识别没有分别稳定检出它们。"
+      }
     }
   ]
 }
