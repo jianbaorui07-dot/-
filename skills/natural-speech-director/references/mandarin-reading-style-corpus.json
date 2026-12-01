@@ -1169,5 +1169,235 @@
         }
       }
     ]
+  },
+  "same_read_projection_and_whisper": {
+    "publisher_passage_id": "rainbow_05",
+    "publisher_transcript_sha256": "28e6c188b36c0a5a196b47dd240420380acf00969d95ca07feedc05495d17d67",
+    "read_styles": [
+      "loud",
+      "regular",
+      "whisper"
+    ],
+    "measurement": "The participant reads the same author prompt using three instructions. The first recognition probe locates the same subject and action in every recording.",
+    "pitch_method": "Praat autocorrelation at 10 ms and two pitch ranges. Fractions use all analyzed frames of the in-memory gain-adjusted float data at a −24 LUFS target. Candidate periodicity is distinct from the recording style label.",
+    "gain_method": "FFmpeg fixed gain and readback of native-source integrated loudness and true peak. The comparisons did not export audio files.",
+    "samples": [
+      {
+        "speaker": "p067",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p067.zip",
+        "member": "p067/rainbow_05_loud.wav",
+        "bytes": 3132182,
+        "zip_crc32": "c5ac79ac",
+        "sha256": "11ebf012fd6330029238dde124ee71318e5ba6184cb262f0c9b1ad976aee039d",
+        "read_style": "loud",
+        "decoded_duration_s": 16.313125,
+        "input_lufs": -37.03,
+        "local_autocorrelation_candidates_from_gain_matched_16khz_float": {
+          "70-500": {
+            "all_frames": 1628,
+            "voiced_frames": 978,
+            "fraction": 0.60074,
+            "median_hz": 226.17
+          },
+          "85-550": {
+            "all_frames": 1628,
+            "voiced_frames": 964,
+            "fraction": 0.59214,
+            "median_hz": 226.37
+          }
+        },
+        "minus_24_lufs_readback_dbtp": -2.74,
+        "minus_27_lufs_readback": {
+          "gain_db": 10.03,
+          "integrated_lufs": -27.01,
+          "true_peak_dbtp": -5.74
+        },
+        "local_first_probe_seconds": [
+          0,
+          14
+        ],
+        "local_approximate_first_token_s": 0.54
+      },
+      {
+        "speaker": "p067",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p067.zip",
+        "member": "p067/rainbow_05_regular.wav",
+        "bytes": 3111402,
+        "zip_crc32": "0cee2a7f",
+        "sha256": "08d638d7d7986c1e9d5f7549613239eafa380f8a673d0359c987810da901f8b8",
+        "read_style": "regular",
+        "decoded_duration_s": 16.204937,
+        "input_lufs": -46.43,
+        "local_autocorrelation_candidates_from_gain_matched_16khz_float": {
+          "70-500": {
+            "all_frames": 1617,
+            "voiced_frames": 902,
+            "fraction": 0.55782,
+            "median_hz": 192.73
+          },
+          "85-550": {
+            "all_frames": 1617,
+            "voiced_frames": 888,
+            "fraction": 0.54917,
+            "median_hz": 192.44
+          }
+        },
+        "minus_24_lufs_readback_dbtp": -2.02,
+        "minus_27_lufs_readback": {
+          "gain_db": 19.43,
+          "integrated_lufs": -26.99,
+          "true_peak_dbtp": -5.02
+        },
+        "local_first_probe_seconds": [
+          0,
+          14
+        ],
+        "local_approximate_first_token_s": 0.54
+      },
+      {
+        "speaker": "p067",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p067.zip",
+        "member": "p067/rainbow_05_whisper.wav",
+        "bytes": 3613970,
+        "zip_crc32": "8de16d41",
+        "sha256": "6ea8376a7adf8f990165423cad95c57908ab63499a68729d19c69bd327f4d0e9",
+        "read_style": "whisper",
+        "decoded_duration_s": 18.822437,
+        "input_lufs": -56.51,
+        "local_autocorrelation_candidates_from_gain_matched_16khz_float": {
+          "70-500": {
+            "all_frames": 1878,
+            "voiced_frames": 973,
+            "fraction": 0.5181,
+            "median_hz": 317.07
+          },
+          "85-550": {
+            "all_frames": 1879,
+            "voiced_frames": 856,
+            "fraction": 0.45556,
+            "median_hz": 309.63
+          }
+        },
+        "minus_24_lufs_readback_dbtp": 0.3,
+        "minus_27_lufs_readback": {
+          "gain_db": 29.51,
+          "integrated_lufs": -27.0,
+          "true_peak_dbtp": -2.7
+        },
+        "local_first_probe_seconds": [
+          0,
+          14
+        ],
+        "local_approximate_first_token_s": 0.36
+      },
+      {
+        "speaker": "p084",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p084.zip",
+        "member": "p084/rainbow_05_loud.wav",
+        "bytes": 2679438,
+        "zip_crc32": "163f53c8",
+        "sha256": "4d8e3d97bc45ad96110b49e45feda9883fbb86cb7e684b2686843850f1692777",
+        "read_style": "loud",
+        "decoded_duration_s": 13.955125,
+        "input_lufs": -31.32,
+        "local_autocorrelation_candidates_from_gain_matched_16khz_float": {
+          "70-500": {
+            "all_frames": 1392,
+            "voiced_frames": 766,
+            "fraction": 0.55029,
+            "median_hz": 179.54
+          },
+          "85-550": {
+            "all_frames": 1392,
+            "voiced_frames": 782,
+            "fraction": 0.56178,
+            "median_hz": 179.0
+          }
+        },
+        "minus_24_lufs_readback_dbtp": -2.94,
+        "minus_27_lufs_readback": {
+          "gain_db": 4.32,
+          "integrated_lufs": -27.0,
+          "true_peak_dbtp": -5.94
+        },
+        "local_first_probe_seconds": [
+          0,
+          13.955125
+        ],
+        "local_approximate_first_token_s": 0.3
+      },
+      {
+        "speaker": "p084",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p084.zip",
+        "member": "p084/rainbow_05_regular.wav",
+        "bytes": 2743182,
+        "zip_crc32": "2a5f1962",
+        "sha256": "fe2aa5c71b5e63daa35cd4b189d159d3a89fbe08557072b3ec972117d250f78a",
+        "read_style": "regular",
+        "decoded_duration_s": 14.287125,
+        "input_lufs": -38.67,
+        "local_autocorrelation_candidates_from_gain_matched_16khz_float": {
+          "70-500": {
+            "all_frames": 1425,
+            "voiced_frames": 654,
+            "fraction": 0.45895,
+            "median_hz": 146.69
+          },
+          "85-550": {
+            "all_frames": 1426,
+            "voiced_frames": 670,
+            "fraction": 0.46985,
+            "median_hz": 143.84
+          }
+        },
+        "minus_24_lufs_readback_dbtp": -0.17,
+        "minus_27_lufs_readback": {
+          "gain_db": 11.67,
+          "integrated_lufs": -27.0,
+          "true_peak_dbtp": -3.17
+        },
+        "local_first_probe_seconds": [
+          0,
+          14
+        ],
+        "local_approximate_first_token_s": 0.36
+      },
+      {
+        "speaker": "p084",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p084.zip",
+        "member": "p084/rainbow_05_whisper.wav",
+        "bytes": 2786346,
+        "zip_crc32": "9588fc82",
+        "sha256": "3ac119e4e8eb16aaeb00ecc7792259980a60045852b6f9fbf8f870ee73096f72",
+        "read_style": "whisper",
+        "decoded_duration_s": 14.511938,
+        "input_lufs": -48.73,
+        "local_autocorrelation_candidates_from_gain_matched_16khz_float": {
+          "70-500": {
+            "all_frames": 1447,
+            "voiced_frames": 321,
+            "fraction": 0.22184,
+            "median_hz": 148.58
+          },
+          "85-550": {
+            "all_frames": 1448,
+            "voiced_frames": 320,
+            "fraction": 0.22099,
+            "median_hz": 145.58
+          }
+        },
+        "minus_24_lufs_readback_dbtp": -0.78,
+        "minus_27_lufs_readback": {
+          "gain_db": 21.73,
+          "integrated_lufs": -27.01,
+          "true_peak_dbtp": -3.78
+        },
+        "local_first_probe_seconds": [
+          0,
+          14
+        ],
+        "local_approximate_first_token_s": 0.3
+      }
+    ]
   }
 }
