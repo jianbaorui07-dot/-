@@ -39,6 +39,7 @@
 | 两个时间都说了，听者以为其中一个已经确定 | [等过之后再答清楚](../assets/mandarin-answer-a-repeated-question-with-what-you-know-audition.json) | 哪个是寄出时间？哪两个到达时间还在确认？ [两次发问及回答](mandarin-turn-taking.md#回应一再追问时把确定和待确认的说开) |
 | 粤语里只听到了预计数字 | [把数字和条件连着说](../assets/cantonese-give-the-forecast-with-its-condition-audition.json) | 还要确认什么？满足了条件以后会早多久？ [粤语原声的条件词](regional-delivery.md#报出数字时一起保留成立的条件) |
 | 中文接英文或英文接中文时，气声听起来像多念了一个词 | [咳声后接回固定台词](../assets/mandarin-mixed-cough-around-the-english-line-audition.json) | 英文句听全了吗？气声发生在哪一句之前或之后？ [原声及锁稿设置](mandarin-mixed-delivery.md#咳声过后把英文和接回的中文说完整) |
+| 演法一变，听者分不清是可以晚一点还是被要求晚一点 | [说清可以晚一点和最迟到达时间](../assets/mandarin-keep-the-choice-clear-in-three-deliveries-audition.json) | 第一班车还可以搭吗？周六最迟几点到？ [演示的字词复核](#三种语气都要交代同一件事) |
 
 在确定演法前，先查原稿里的否定、日期、称呼和动作顺序。需要更多同类例子时，从上表的听审问题选两处有前后文的原音。使用同稿入口批量核对计划，实际听感按当次试听记录。 [锁稿](audition.md#锁稿校对) · [同稿检查](cloud-handoff.md#云端第一轮)
 
@@ -76,9 +77,15 @@ python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py \
 
 ## 同一句消息怎么当面说和悄悄说
 
-用户提供的视频在 32 秒画面上显示 Breeze TTS 2。约 81.8–94.3 秒，同一句画面台词先后配上兴奋、委屈、压低声说给一人听的三个方向。最后一种连着听，先看说话的人从哪儿收住音量、关键信息有没有听清、话在哪个字上收完。第一遍的自动转写在「说」后多报了一个「啊」，复查时用原声判断有没有额外说字。三次画面文字相同，锁稿仍要逐条验收。 [示范时间与复核记录](mandarin-screen-corpus.json) · [官方声音指导说明](https://github.com/breezeblue-ai/breeze-tts/blob/a43d19e718b322e1cb3b2aa66f6d37d7945f4b21/README.md#-voice-direction)
+用户提供的视频在 32 秒画面上显示 Breeze TTS 2。约 81.8–94.3 秒，同一句画面台词先后配上兴奋、委屈、压低声说给一人听的三个方向。最后一种连着听，先听说话的人从哪儿收住音量、关键信息有没有听清、话在哪个字上收完。 [示范时间与复核记录](mandarin-screen-corpus.json) · [官方声音指导说明](https://github.com/breezeblue-ai/breeze-tts/blob/a43d19e718b322e1cb3b2aa66f6d37d7945f4b21/README.md#-voice-direction)
 
 练习「时间已经定了，周五下午两点。」。一条是在和旁边的人核对时间。另一条向同一个人靠近，旁边有人正在睡觉；从开口就只说给对方听，把日期和时刻完整交代。回听时保留两条的原始音量，另准备响度一致的片段，先请听者复述时间，再听句尾能不能让人感到他在顾及旁边的人。 [同稿练习](../assets/mandarin-quiet-news-audition.json) · [锁稿与回听](audition.md#锁稿校对)
+
+### 三种语气都要交代同一件事
+
+演示三个版本的画面都写着「不用」。在约 87.50–91.30 秒的委屈版本，SenseVoice 写出「不要」，Zipformer 写出「不用」。兴奋版本里，一套识别多报了「啊」。耳语版本里，两套识别在「来」这个字上有分歧。把委屈版本的截窗从 90.90 秒延到 91.40 秒，两套都补出了句末「了」。逐条检查时把这些位置标给实际听者，先放带前后文的整句，再定位否定、相邻动词和句尾。 [画面与两套自动识别记录](mandarin-screen-corpus.json)
+
+原创练习用「不用赶第一班车。周六十点前到就行。」。仍然用同一声线，分别给同伴松快地报新消息、带着临时改计划的失落转达、顾及旁边的人轻声说。先请听者复述能不能搭第一班和最迟几点到，再核对最关键的字和尾句。必要时用响度一致的版本确认字词好不好辨。 [三种演法同稿](../assets/mandarin-keep-the-choice-clear-in-three-deliveries-audition.json) · [锁稿校对](audition.md#锁稿校对)
 
 ## 把一次短应夹进完整对话
 

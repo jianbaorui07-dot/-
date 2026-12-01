@@ -5053,7 +5053,45 @@
               ]
             }
           ],
-          "measurements_note": "Approximate coordinates from frames and local SenseVoice token timestamps. Original audio includes music and edits."
+          "copy_verification": {
+            "display_frames": [
+              {"actual_pts_s": 82.0, "frame_checksum": "A2703AB8", "direction": "Excited"},
+              {"actual_pts_s": 89.1, "frame_checksum": "9CDD25BF", "direction": "Disbelief and feeling wronged"},
+              {"actual_pts_s": 93.2, "frame_checksum": "60855E82", "direction": "A quiet aside"}
+            ],
+            "screen_negation": "不用",
+            "local_recognizers": [
+              {"model": "SenseVoice zh-en-ja-ko-yue int8 2024-07-17", "language": "zh", "itn": [true, false], "window_count_per_setting": 11},
+              {"model": "Zipformer streaming zh 14M int8 2023-02-23", "search": ["greedy_search", "modified_beam_search"], "window_count_per_setting": 7}
+            ],
+            "comparisons": [
+              {
+                "seconds": [81.8, 85.6],
+                "sensevoice": "Extra 啊 after 说, near 82.64 s with ITN on",
+                "zipformer": "Both searches omit 啊 and give the displayed words",
+                "mix_rms_dbfs": -15.977
+              },
+              {
+                "seconds": [87.5, 91.3],
+                "sensevoice": "不要",
+                "zipformer": "不用",
+                "mix_rms_dbfs": -17.651
+              },
+              {
+                "seconds": [92.0, 94.3],
+                "sensevoice": "不用来",
+                "zipformer": "不用外",
+                "mix_rms_dbfs": -20.723
+              }
+            ],
+            "tail_boundary_check": {
+              "short_seconds": [86.3, 90.9],
+              "extended_seconds": [86.3, 91.4],
+              "observation": "Both recognizers omit the displayed final 了 in the short local window and include it in the extended window."
+            },
+            "observation": "The edited screen text is consistent across the performances. The automatic results disagree at the interjection, negation, and following word. The records identify where to resolve those differences by listening and do not determine exact spoken copy."
+          },
+          "measurements_note": "Approximate coordinates from frames and local recognizers. Original audio includes music and edits. RMS refers to each indicated mixed-track window."
         }
       ]
     },
