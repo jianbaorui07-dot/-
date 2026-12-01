@@ -485,6 +485,77 @@
                 590.87
               ]
             ]
+          },
+          {
+            "label": "narrator_repeats_an_address_then_changes_the_word_order",
+            "review_seconds": [
+              549.976,
+              568.07
+            ],
+            "local_anchors_s": {
+              "three_address_starts": [
+                552.316,
+                552.856,
+                553.396
+              ],
+              "first_discovery": [
+                559.05,
+                559.066
+              ],
+              "earlier_male_word": [
+                560.43,
+                560.446
+              ],
+              "earlier_female_word": [
+                560.866,
+                560.91
+              ],
+              "later_female_word": [
+                567.133
+              ],
+              "later_male_word": [
+                567.493
+              ]
+            },
+            "observation": "CLDF transcript and both local ASR settings agree that the two gender terms come in opposite order in the two spoken descriptions. Treat the order as an observed event. The author does not state what the narrator intended.",
+            "author_intervals": [
+              {
+                "id": "hml_0149",
+                "milliseconds": [
+                  549976,
+                  556786
+                ]
+              },
+              {
+                "id": "hml_0150",
+                "milliseconds": [
+                  556786,
+                  558816
+                ]
+              },
+              {
+                "id": "hml_0151",
+                "milliseconds": [
+                  558816,
+                  561633
+                ]
+              },
+              {
+                "id": "hml_0152",
+                "milliseconds": [
+                  561633,
+                  564013
+                ]
+              },
+              {
+                "id": "hml_0153",
+                "milliseconds": [
+                  564013,
+                  568070
+                ]
+              }
+            ],
+            "verification_mode": "Matched CLDF and EAF timestamps. SenseVoice automatic language and forced zh spot locators."
           }
         ]
       },
@@ -810,6 +881,65 @@
                 487.481
               ]
             ]
+          },
+          {
+            "label": "narrator_restarts_the_result_then_reveals_the_new_fact",
+            "review_seconds": [
+              248.812,
+              265.396
+            ],
+            "local_anchors_s": {
+              "first_repetition": [
+                251.212
+              ],
+              "restarts": [
+                252.472
+              ],
+              "surprise": [
+                253.612
+              ],
+              "joy_auto": [
+                253.972
+              ],
+              "discovery": [
+                254.907
+              ],
+              "addresses_listener": [
+                261.695
+              ]
+            },
+            "observation": "The narrator restarts the result before revealing a changed understanding. One local ASR setting confused the last syllable of the author's joy word. Author supplies the reviewed wording.",
+            "author_intervals": [
+              {
+                "id": "lzh_0062",
+                "milliseconds": [
+                  248812,
+                  254787
+                ]
+              },
+              {
+                "id": "lzh_0063",
+                "milliseconds": [
+                  254787,
+                  259535
+                ]
+              },
+              {
+                "id": "lzh_0064",
+                "milliseconds": [
+                  259535,
+                  262830
+                ]
+              },
+              {
+                "id": "lzh_0065",
+                "milliseconds": [
+                  262830,
+                  265396
+                ]
+              }
+            ],
+            "verification_mode": "Matched CLDF and EAF timestamps. SenseVoice automatic language and forced zh spot locators."
           }
         ]
       }
