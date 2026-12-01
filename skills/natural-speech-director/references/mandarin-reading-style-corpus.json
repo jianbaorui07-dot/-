@@ -209,5 +209,93 @@
       },
       "observation": "Three readings explain a condition involving colors and then the result. The slow mode elongates the paragraph substantially and leaves many more low-energy frames. Compare the location of the result and the next reason, not just total time."
     }
-  ]
+  ],
+  "freeform_observation": {
+    "speaker": "p020",
+    "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p020.zip",
+    "archive_bytes": 718072404,
+    "duration_s": 390.0975,
+    "loudness_target_lufs": -24,
+    "gate_dbfs": -42,
+    "minimum_gap_s": 0.16,
+    "diagnostic_filter": "FFmpeg highpass=f=70:p=2, analysis copy only",
+    "timestamp_origin": "Local automatic word locators and profile windows, original recording clock.",
+    "observation": "The same recorded monologue corrects a description and later a count. In the other recording the speaker asks and answers a question before choosing a new topic.",
+    "members": [
+      {
+        "member": "p020/freeform_speech_01.wav",
+        "bytes": 34539302,
+        "zip_crc32": "573ea53e",
+        "sha256": "c63555906e74ccd7c337e47185335027dc4384e3abec525bcc3105d1e482fe98",
+        "duration_s": 179.891875,
+        "condition": "freeform studio monologue",
+        "input_integrated_lufs": -48.15,
+        "fixed_gain_db": 24.15,
+        "raw_gain_matched_gap_count": 0,
+        "gain_matched_and_highpassed_gap_count": 78,
+        "review_windows": [
+          {
+            "window_s": [
+              38.8,
+              46.2
+            ],
+            "correction_marker_s": 43.44,
+            "more_precise_description_s": 45.72,
+            "filtered_low_energy_s": [
+              44.39,
+              44.86
+            ]
+          },
+          {
+            "window_s": [
+              62.6,
+              69.6
+            ],
+            "correction_marker_s": 66.52,
+            "updated_quantity_s": 67.24,
+            "filtered_low_energy_s": [
+              66.0,
+              66.43
+            ]
+          }
+        ]
+      },
+      {
+        "member": "p020/freeform_speech_02.wav",
+        "bytes": 35260422,
+        "zip_crc32": "2e2f498e",
+        "sha256": "6312be2552ea254fdfffbb5801379d3451b95d7e8c54c681fefb09293ad64648",
+        "duration_s": 183.64775,
+        "condition": "freeform studio monologue",
+        "input_integrated_lufs": -47.64,
+        "fixed_gain_db": 23.64,
+        "raw_gain_matched_gap_count": 0,
+        "gain_matched_and_highpassed_gap_count": 108,
+        "review_windows": [
+          {
+            "window_s": [
+              38.3,
+              46.9
+            ],
+            "self_directed_question_s": 38.64,
+            "self_answer_s": 40.38,
+            "next_topic_s": 43.86
+          }
+        ]
+      },
+      {
+        "member": "p020/rainbow_05_regular.wav",
+        "bytes": 5099170,
+        "zip_crc32": "6cfc7667",
+        "sha256": "88f509bdbfc3f4f2ddb01cd83241681a740d93df2a5adbee65bc73c34b1e2f6b",
+        "duration_s": 26.557875,
+        "condition": "regular prompted reading",
+        "input_integrated_lufs": -43.45,
+        "fixed_gain_db": 19.45,
+        "raw_gain_matched_gap_count": 0,
+        "gain_matched_and_highpassed_gap_count": 8,
+        "review_windows": []
+      }
+    ]
+  }
 }
