@@ -6927,6 +6927,98 @@
               ],
               "measured_low_energy_interval_count": 10,
               "observation": "The person challenges the amount they received. The answer gives the accounting reason and another amount."
+            },
+            {
+              "review_seconds": [
+                36.4,
+                62.65
+              ],
+              "local_decode_windows_s": [
+                [
+                  36.4,
+                  47.8
+                ],
+                [
+                  41.9,
+                  49.15
+                ],
+                [
+                  42.5,
+                  48.25
+                ],
+                [
+                  47.3,
+                  56.9
+                ],
+                [
+                  49.0,
+                  54.89
+                ],
+                [
+                  55.4,
+                  62.65
+                ],
+                [
+                  56.1,
+                  60.15
+                ]
+              ],
+              "anchors_s": {
+                "first_explicit_assertion": [
+                  44.42,
+                  44.44
+                ],
+                "repeated_assertion": [
+                  47.14,
+                  47.18
+                ],
+                "first_defensive_response": [
+                  49.94,
+                  49.96
+                ],
+                "cites_instructions": [
+                  51.46,
+                  51.5
+                ],
+                "says_where_to_raise_question": [
+                  59.22,
+                  59.24
+                ]
+              },
+              "low_energy_profiles": [
+                {
+                  "gate_dbfs": -42,
+                  "analysis_s": [
+                    39.3,
+                    62.65
+                  ],
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 16,
+                  "near_repetition_seconds": [
+                    [
+                      43.92,
+                      44.45
+                    ]
+                  ]
+                },
+                {
+                  "gate_dbfs": -46,
+                  "analysis_s": [
+                    39.3,
+                    62.65
+                  ],
+                  "minimum_gap_s": 0.14,
+                  "internal_gap_count": 5,
+                  "near_repetition_seconds": [
+                    [
+                      43.98,
+                      44.39
+                    ]
+                  ]
+                }
+              ],
+              "observation": "The queried amount is stated again. A speaker emphasizes the earlier claim twice before challenging the decision. The response describes who gave the instruction and who can be asked about it.",
+              "attribution_note": "The publisher provides the excerpt and a background question. Later words are approximate local estimates in the original mono mix, without source timing for each speaker."
             }
           ]
         },
