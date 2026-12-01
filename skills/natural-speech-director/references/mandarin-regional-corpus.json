@@ -1,6 +1,6 @@
 {
   "use": "观察作者公开播放的原录音。以索引与原声位置供回听和表演练习。",
-  "analysis": "Domain, speaker labels and transcript from the Data Samples tables. The nine retained samples were cross-checked with local recognition. Dates and spoken forms use author text and dialect review when automatic recognition disagrees. Low-energy minimum length 0.14 s.",
+  "analysis": "Each sample preserves author domain and transcript context, release audio identity, and separately described local measurement or transcript checks. Low-energy windows are used for replay.",
   "sources": [
     {
       "name": "WenetSpeech-Chuan",
@@ -283,6 +283,207 @@
             ]
           ],
           "observation": "Repeats a Cantonese discourse particle and then begins the first step with a local expression for we."
+        }
+      ]
+    },
+    {
+      "name": "KeSpeech",
+      "language": "Standard Mandarin and Mandarin subvarieties",
+      "revision": "4bb188745c8991ea712c2ab9282726ca7bf5d5a1",
+      "demo": "https://wen2cheng.github.io/",
+      "paper": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/0336dcbab05b9d5ad24f4333c7658a0e-Paper-round2.pdf",
+      "usage_notes": "https://github.com/tzyll/KeSpeech/blob/8cf70993b273bf473cd535625437be714eb99c64/dataset_license.md",
+      "use": "Research listening via public author examples. Author dataset license restricts commercial use and distribution.",
+      "labels_url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/index.html",
+      "labels_sha256": "ce289306075371b9a7d5f98abe48296e26316f1bc1ad3483e7754fd40ab59213",
+      "scanned_recording_count": 46,
+      "total_decoded_duration_seconds": 221.419375,
+      "publisher_same_text_pairs": 7,
+      "measurement_notes": "Use original GT and Source audio rows. For the six compared clips, FFmpeg integrated loudness measured around -24 LUFS after fixed gain. Recheck output level and use a shared -42 dBFS energy gate. Local SenseVoice transcription locates the wording.",
+      "samples": [
+        {
+          "id": "1017637_p2_46ec078e",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Standard Mandarin",
+          "same_copy_pair_id": "county_term",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/mandarin/eval/1017637_p2_46ec078e.wav",
+            "sha256": "c64997a5ff80b646ec12b5670681a5204c11de74e0f552418b6933716ae127fb",
+            "bytes": 183044,
+            "duration_seconds": 5.658625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "05ca03f9cbc532422cc8589d325d3df5b1d2710ff34d6c3cf4b8b5842e332174",
+          "review_seconds": [
+            0,
+            5.658625
+          ],
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -23.99,
+            "fixed_gain_db": -4.46,
+            "energy_gate_dbfs": -42.0,
+            "leading_low_energy_s": 0.78,
+            "trailing_low_energy_s": 0.204,
+            "chosen_audio_low_energy_seconds": []
+          },
+          "observation": "Both readings were locally transcribed with a homophone for the county-district term."
+        },
+        {
+          "id": "1017637_p2_76ec2be7",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Standard Mandarin",
+          "same_copy_pair_id": "fruit_comparison",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/mandarin/eval/1017637_p2_76ec2be7.wav",
+            "sha256": "fada1447e2bd39c8219f089ea8464439807246208bf4c92fbd210d06a50aa6d5",
+            "bytes": 105044,
+            "duration_seconds": 3.258625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "e7430b10e383d7b791cbf112df2a2144c0d85ad7d261912755919e775733e4c9",
+          "review_seconds": [
+            0,
+            3.258625
+          ],
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.0,
+            "fixed_gain_db": -3.41,
+            "energy_gate_dbfs": -42.0,
+            "leading_low_energy_s": 0.37,
+            "trailing_low_energy_s": 0.114,
+            "chosen_audio_low_energy_seconds": []
+          },
+          "observation": "Keep the short comparison and conclusion together; the automatically transcribed pronoun is a homophone of the published form."
+        },
+        {
+          "id": "1017637_p2_779519df",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Standard Mandarin",
+          "same_copy_pair_id": "tower_view",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/mandarin/eval/1017637_p2_779519df.wav",
+            "sha256": "8eb0e3ffeef5f3d3f47c70a6b8bd8228aae901e63eccaf0687c07c010b4e94b4",
+            "bytes": 162044,
+            "duration_seconds": 5.038625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "7b31b8d85dc2a3aa9a48fe91b3be5c1c741aa8a9f59f1c96e2c55fc998986ba6",
+          "review_seconds": [
+            0,
+            5.038625
+          ],
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.0,
+            "fixed_gain_db": -2.44,
+            "energy_gate_dbfs": -42.0,
+            "leading_low_energy_s": 0.41,
+            "trailing_low_energy_s": 0.054,
+            "chosen_audio_low_energy_seconds": [
+              [
+                2.2,
+                2.57
+              ]
+            ]
+          },
+          "observation": "Describe the shape at a distance, then finish where it stands."
+        },
+        {
+          "id": "1017637_43dae8a6",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Zhongyuan Mandarin (Zhengzhou)",
+          "same_copy_pair_id": "fruit_comparison",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/dialect/eval/1017637_43dae8a6.wav",
+            "sha256": "0e9953f402edd1d0e9449b0c0002e539e8c9118ae7d6527476c23acec2196b28",
+            "bytes": 129044,
+            "duration_seconds": 3.958625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "e9037d078c67b003a99d6296de3be1c22f8af620549837fac2ffb0c0a2b21341",
+          "review_seconds": [
+            0,
+            3.958625
+          ],
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.01,
+            "fixed_gain_db": 0.84,
+            "energy_gate_dbfs": -42.0,
+            "leading_low_energy_s": 0.46,
+            "trailing_low_energy_s": 0.454,
+            "chosen_audio_low_energy_seconds": []
+          },
+          "observation": "Keep the short comparison and conclusion together; the automatically transcribed pronoun is a homophone of the published form."
+        },
+        {
+          "id": "1017637_bcbb0fc4",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Zhongyuan Mandarin (Zhengzhou)",
+          "same_copy_pair_id": "tower_view",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/dialect/eval/1017637_bcbb0fc4.wav",
+            "sha256": "8bf522dd5c64d2ca8d29f930448dd7ad2938bf0ac64615a9093ecbf4ff7dabdd",
+            "bytes": 222044,
+            "duration_seconds": 6.878625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "a011e921245aaf119d0ca9372c3db52996d6bac40df9f3e0d75ba1f6d41edc39",
+          "review_seconds": [
+            0,
+            6.878625
+          ],
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -23.99,
+            "fixed_gain_db": -1.41,
+            "energy_gate_dbfs": -42.0,
+            "leading_low_energy_s": 1.0,
+            "trailing_low_energy_s": 0.194,
+            "chosen_audio_low_energy_seconds": [
+              [
+                4.01,
+                4.39
+              ]
+            ]
+          },
+          "observation": "Describe the shape at a distance, then finish where it stands."
+        },
+        {
+          "id": "1017637_d8b6c152",
+          "label_domain": "Read speech",
+          "publisher_speaker_group": "Speaker A (Zhengzhou section)",
+          "publisher_variant": "Zhongyuan Mandarin (Zhengzhou)",
+          "same_copy_pair_id": "county_term",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/wen2cheng/wen2cheng.github.io/4bb188745c8991ea712c2ab9282726ca7bf5d5a1/gt/zhengzhou_1017637/dialect/eval/1017637_d8b6c152.wav",
+            "sha256": "0518d074a8e28e0c79c785a7e5e07c2847f87258367e5736c8d67fb7566933a0",
+            "bytes": 165044,
+            "duration_seconds": 5.098625,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "0e76f5f3e3f7f85e2f4d1e06e73534fa4dd15b3a343200f312797284deab0340",
+          "review_seconds": [
+            0,
+            5.098625
+          ],
+          "matched_playback_measurement": {
+            "verified_integrated_lufs": -24.0,
+            "fixed_gain_db": -0.51,
+            "energy_gate_dbfs": -42.0,
+            "leading_low_energy_s": 0.56,
+            "trailing_low_energy_s": 0.314,
+            "chosen_audio_low_energy_seconds": []
+          },
+          "observation": "Both readings were locally transcribed with a homophone for the county-district term."
         }
       ]
     }
