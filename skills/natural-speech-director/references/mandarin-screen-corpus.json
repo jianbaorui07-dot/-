@@ -6874,6 +6874,264 @@
           }
         }
       ]
+    },
+    {
+      "id": "agent327_barbershop_author_film",
+      "name": "Agent 327: Operation Barbershop",
+      "attribution": "(C) Blender Foundation / Blender Institute, co-directed by Hjalti Hjálmarsson and Colin Levy.",
+      "publisher_film": "https://www.youtube.com/watch?v=mN0zPOpADL4",
+      "publisher_credits": "https://studio.blender.org/projects/agent-327/pages/credits/",
+      "license": "CC BY-ND, as stated in the rights holder’s film-release announcement.",
+      "rights_holder_license_url": "https://studio.blender.org/blog/agent-327-film-file-released-as-cc-by-nd/",
+      "revision": "e461de82740be03b17a5ea24ac46d88f5edf6d1f",
+      "source_master": {
+        "url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Agent.327.Operation.Barbershop.(2017)/Agent.327.Operation.Barbershop.(2017).NoMercy.m3u8",
+        "sha256": "16edeb0c73a86388259d813bf91dc530460e95493bf9fcf8fbe3fcd7248c7dec"
+      },
+      "subtitle_track": {
+        "url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Agent.327.Operation.Barbershop.(2017)/subtitles/Agent.327.Operation.Barbershop.(2017).NoMercy.eng.full.vtt",
+        "sha256": "5031a456ba899c24e0846f58f8cb6fa2e85a1cd945306bccc919eff7561599b2"
+      },
+      "measurement_note": "Assemble transport streams in playlist order and decode from the beginning. Check frame presentation timestamps on the local source clock. Decode audio to 16 kHz mono for ASR. Compare short clips against a full decode before using the source timestamps.",
+      "samples": [
+        {
+          "id": "agent327-hls-eng-film",
+          "recording_condition": "Animated open film with actor voice, music and effects.",
+          "tracks": [
+            {
+              "variant": "audio_eng_aac",
+              "segments": 58,
+              "playlist_duration_s": 231.524289,
+              "playlist_sha256": "806db4b91501a26ad335540cc33f571474fce2fa1dbee38bef190fe89134dcf9",
+              "combined_sha256": "2864db341bad4ee85a20d201c11b83832a5164112f3bf1cc55d9a79aafa9fdb6",
+              "bytes": 4152920,
+              "probe": {
+                "programs": [
+                  {
+                    "streams": [
+                      {
+                        "codec_name": "aac",
+                        "codec_type": "audio",
+                        "sample_rate": "48000",
+                        "channels": 2,
+                        "r_frame_rate": "0/0",
+                        "start_time": "1.400000",
+                        "duration": "231.445333"
+                      }
+                    ]
+                  }
+                ],
+                "stream_groups": [],
+                "streams": [
+                  {
+                    "codec_name": "aac",
+                    "codec_type": "audio",
+                    "sample_rate": "48000",
+                    "channels": 2,
+                    "r_frame_rate": "0/0",
+                    "start_time": "1.400000",
+                    "duration": "231.445333"
+                  }
+                ],
+                "format": {
+                  "start_time": "1.400000",
+                  "duration": "231.445333"
+                }
+              },
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Agent.327.Operation.Barbershop.(2017)/audio_eng_aac/audio_eng_aac.m3u8"
+            },
+            {
+              "variant": "video_1920x795_SDR",
+              "segments": 23,
+              "playlist_duration_s": 231.458341,
+              "playlist_sha256": "324e92fab3a3379df5db3e75dd844380c17a686fdf1517d271eb1891d4a819bb",
+              "combined_sha256": "e3020b6165623d2e3713302c6fa3e7dd809288408da28dc3a375baaf1d38c690",
+              "bytes": 250154868,
+              "probe": {
+                "programs": [
+                  {
+                    "streams": [
+                      {
+                        "codec_name": "h264",
+                        "codec_type": "video",
+                        "width": 1920,
+                        "height": 796,
+                        "r_frame_rate": "24/1",
+                        "start_time": "1.400000",
+                        "duration": "231.458333"
+                      }
+                    ]
+                  }
+                ],
+                "stream_groups": [],
+                "streams": [
+                  {
+                    "codec_name": "h264",
+                    "codec_type": "video",
+                    "width": 1920,
+                    "height": 796,
+                    "r_frame_rate": "24/1",
+                    "start_time": "1.400000",
+                    "duration": "231.458333"
+                  }
+                ],
+                "format": {
+                  "start_time": "1.400000",
+                  "duration": "231.458333"
+                }
+              },
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Agent.327.Operation.Barbershop.(2017)/video_1920x795_SDR/video_1920x795_SDR.m3u8"
+            }
+          ],
+          "decoded_audio_seconds": 231.530687,
+          "local_transcript_windows": 22,
+          "review_windows": [
+            {
+              "review_seconds": [
+                42,
+                88
+              ],
+              "frame_pts_s": [
+                42.0,
+                43.583333,
+                45.916667,
+                47.791667,
+                49.791667,
+                53.583333,
+                55.208333,
+                57.916667,
+                60.083333,
+                62.083333,
+                64.416667,
+                71.0,
+                80.791667,
+                85.5,
+                87.208333
+              ],
+              "local_asr_anchors_s": {
+                "greeting": 43.44,
+                "haircut_fragment": 55.86,
+                "polite_request": 56.58,
+                "question_opens": 60.84,
+                "observed_target_word_this": 61.56,
+                "second_request_starts": 86.24,
+                "trim": 86.72,
+                "please": 87.02
+              },
+              "caption_windows_s": [
+                [
+                  43.44,
+                  46.0
+                ],
+                [
+                  54.84,
+                  57.55
+                ],
+                [
+                  57.56,
+                  63.39
+                ],
+                [
+                  85.2,
+                  88.0
+                ]
+              ],
+              "word_timing_disagreement": {
+                "word": "empty",
+                "caption_cue_starts_s": 85.2,
+                "earlier_local_candidate_s": 62.3,
+                "note": "Short-window recognitions differ on this word. Treat both times as listening points; a few ASR windows fill the syntax when the word is uncertain. No confirmed onset given."
+              },
+              "seek_comparison": [
+                {
+                  "time_s": 43.4,
+                  "input_seek": {
+                    "offset_s": 0.0,
+                    "correlation": 0.999959
+                  },
+                  "sequential_trim": {
+                    "offset_s": 0.0,
+                    "correlation": 1.0
+                  }
+                },
+                {
+                  "time_s": 45.8,
+                  "input_seek": {
+                    "offset_s": 0.0,
+                    "correlation": 0.999591
+                  },
+                  "sequential_trim": {
+                    "offset_s": 0.0,
+                    "correlation": 1.0
+                  }
+                },
+                {
+                  "time_s": 53.7,
+                  "input_seek": {
+                    "offset_s": 0.0,
+                    "correlation": 1.0
+                  },
+                  "sequential_trim": {
+                    "offset_s": 0.0,
+                    "correlation": 1.0
+                  }
+                },
+                {
+                  "time_s": 59.4,
+                  "input_seek": {
+                    "offset_s": 0.0,
+                    "correlation": 0.999853
+                  },
+                  "sequential_trim": {
+                    "offset_s": 0.0,
+                    "correlation": 1.0
+                  }
+                },
+                {
+                  "time_s": 62.2,
+                  "input_seek": {
+                    "offset_s": 0.0,
+                    "correlation": 0.999996
+                  },
+                  "sequential_trim": {
+                    "offset_s": 0.0,
+                    "correlation": 1.0
+                  }
+                },
+                {
+                  "time_s": 84.5,
+                  "input_seek": {
+                    "offset_s": 0.0,
+                    "correlation": 0.999997
+                  },
+                  "sequential_trim": {
+                    "offset_s": 0.0,
+                    "correlation": 1.0
+                  }
+                }
+              ],
+              "picture_observation": "The visitor looks toward an ornament, turns and opens the greeting. The shot cuts to the other person. The chair and mirror are visible before the later question from the seated visitor.",
+              "video_fast_seek_comparison": [
+                {
+                  "asked_s": 42,
+                  "first_frame_from_input_seek_s": 52.083333,
+                  "verified_sequential_frame_checksum": "EEBCEB2D"
+                },
+                {
+                  "asked_s": 53.6,
+                  "first_frame_from_input_seek_s": 62.5,
+                  "verified_sequential_frame_checksum": "07700E1B"
+                },
+                {
+                  "asked_s": 64.4,
+                  "first_frame_from_input_seek_s": 72.916667,
+                  "verified_sequential_frame_checksum": "894557A9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
