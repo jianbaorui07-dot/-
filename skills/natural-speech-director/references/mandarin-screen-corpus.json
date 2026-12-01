@@ -10,7 +10,7 @@
       "label_url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/demo.jsonl",
       "label_sha256": "d2d3eea0e9fc608acdb20cd41ab00a6739ec361d44fd2d78ccc5dcd0d7f17da4",
       "labels_note": "Label times and speaker IDs come from demo.jsonl. Times are relative to each clip.",
-      "measurements_note": "WAV measurements use delivery-profile.py with --min-gap 0.14. Video cuts were verified by frame inspection. For the three added clips with waveform_alignment, decoded mono WAV and video audio were cross-correlated at 8000 Hz within +/-100 ms.",
+      "measurements_note": "WAV measurements use delivery-profile.py with --min-gap 0.14. Video cuts were verified by frame inspection. For clips with waveform_alignment, decoded mono WAV and video audio were cross-correlated at 8000 Hz within +/-100 ms.",
       "samples": [
         {
           "id": "zh_dialogue_1",
@@ -594,6 +594,304 @@
           "waveform_alignment": {
             "pearson_correlation": 0.99682,
             "wav_offset_from_video_ms": 0
+          }
+        },
+        {
+          "id": "en_dialogue_1",
+          "category": "对话",
+          "language": "English",
+          "source_recording": "Publisher-provided acted reference. Argument: question followed by a response to the premise.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_dialogue_1.mp4",
+            "sha256": "01c29f128f462bc5824cbc22ff3669f9f3876be97d08345db801b3dd0a0fe7c4",
+            "bytes": 1418906,
+            "duration_seconds": 4.920767,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_dialogue_1.wav",
+            "sha256": "33d2a1d689e9f584ac3f0613567d214e8ff9749b46f3ddb62f25e2abb5532e83",
+            "bytes": 860906,
+            "duration_seconds": 4.879977,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            4.4
+          ],
+          "checked_frames_seconds": [
+            0.6,
+            1.7,
+            2.15,
+            4.03
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 1.875
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 1.875,
+              "end_seconds": 4.4
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [],
+          "waveform_alignment": {
+            "pearson_correlation": 0.99319,
+            "wav_offset_from_video_ms": 0.0
+          }
+        },
+        {
+          "id": "en_dialogue_2",
+          "category": "对话",
+          "language": "English",
+          "source_recording": "Publisher-provided acted reference. Request, refusal, then a follow-up from the first speaker.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_dialogue_2.mp4",
+            "sha256": "a7196cbc95f3235d7d5206fec83a12cfa7379c08f79de6852910601be3ae010b",
+            "bytes": 1215378,
+            "duration_seconds": 4.42035,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_dialogue_2.wav",
+            "sha256": "172f326da43523119e9b4a32ac5c315ccd665bd7eb0e5ece95367afeb1963363",
+            "bytes": 776238,
+            "duration_seconds": 4.4,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            4.4
+          ],
+          "checked_frames_seconds": [
+            0.55,
+            2.58,
+            3.18,
+            3.98
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 2.855
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 2.855,
+              "end_seconds": 3.648
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 3.648,
+              "end_seconds": 4.41
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              3.56,
+              3.71
+            ]
+          ],
+          "waveform_alignment": {
+            "pearson_correlation": 0.97731,
+            "wav_offset_from_video_ms": 0.0
+          },
+          "review_note": "Local ASR omitted the negative in the refusal. Publisher transcript and burned captions agree on the negative. The speaker label extends to 4.41 s and the WAV ends at 4.40 s."
+        },
+        {
+          "id": "en_monologue_6",
+          "category": "独白",
+          "language": "English",
+          "source_recording": "Publisher-provided acted reference. Speech introducing a dancer. The closing evaluation stays with the speaker while the recipient is on screen.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_6.mp4",
+            "sha256": "8f688624f012ee0ef70f829c5b7f83ce9c2d6db9ed018673963127c27919da6f",
+            "bytes": 1060417,
+            "duration_seconds": 8.8,
+            "width": 1024,
+            "height": 576
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_6.wav",
+            "sha256": "05c2ae5ce663739bcee8ec898fff60bf54832be91413bedef894bd5a47725e5e",
+            "bytes": 1552394,
+            "duration_seconds": 8.799977,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            8.78
+          ],
+          "checked_frames_seconds": [
+            1.5,
+            5.8,
+            7.3,
+            8.3
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 7.125
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 7.125,
+              "end_seconds": 8.78
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              6.17,
+              7.19
+            ]
+          ],
+          "waveform_alignment": {
+            "pearson_correlation": 0.9965,
+            "wav_offset_from_video_ms": 0.0
+          }
+        },
+        {
+          "id": "en_monologue_7",
+          "category": "独白",
+          "language": "English",
+          "source_recording": "Publisher-provided acted reference. Repeated reference to concern near the start and end. The camera shows the listener at the end.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_7.mp4",
+            "sha256": "29ca768aeae91ccf67263664e156f4baa7aae736f19d12d4696ee161f1ef9250",
+            "bytes": 1080747,
+            "duration_seconds": 10.68,
+            "width": 1024,
+            "height": 576
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_7.wav",
+            "sha256": "d96e756ae08c15b36106c566a3d3ccc038ca9ac395868e6e989481724678601e",
+            "bytes": 1876974,
+            "duration_seconds": 10.64,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            10.62
+          ],
+          "checked_frames_seconds": [
+            0.7,
+            1.98,
+            4.1,
+            6.68,
+            8.1,
+            10.22
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 0.96
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 1.67,
+              "end_seconds": 3.27
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 3.56,
+              "end_seconds": 5.43
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 6.37,
+              "end_seconds": 10.62
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              0.51,
+              3.87
+            ],
+            [
+              5.11,
+              6.63
+            ],
+            [
+              8.58,
+              9.77
+            ]
+          ],
+          "waveform_alignment": {
+            "pearson_correlation": 0.99266,
+            "wav_offset_from_video_ms": 0.0
+          },
+          "review_note": "A possible second line is displayed in the burned captions at 10.22 s. The publisher speech label and local cropped ASR end with the first speaker’s line."
+        },
+        {
+          "id": "en_narration_3",
+          "category": "对话",
+          "language": "English",
+          "source_recording": "Publisher-provided acted reference. A remark from offscreen gives way to a hallway question from a distinct labeled speaker.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_narration_3.mp4",
+            "sha256": "4ab6ef9e213776dcfb2b61855d82f342042769e6bb9d121764c2796a72449642",
+            "bytes": 3009698,
+            "duration_seconds": 7.625,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_narration_3.wav",
+            "sha256": "2f342f5a8a24b7e5f2c74a22281367a393e33fe3939940647928ee61e1b90223",
+            "bytes": 1340718,
+            "duration_seconds": 7.6,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            7.58
+          ],
+          "checked_frames_seconds": [
+            0.8,
+            3.7,
+            4.24,
+            5.4,
+            6.52,
+            7.18
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 4.125
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 4.125,
+              "end_seconds": 7.58
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              3.7,
+              3.99
+            ],
+            [
+              4.31,
+              5.11
+            ]
+          ],
+          "waveform_alignment": {
+            "pearson_correlation": 0.94473,
+            "wav_offset_from_video_ms": 0.0
           }
         }
       ]
