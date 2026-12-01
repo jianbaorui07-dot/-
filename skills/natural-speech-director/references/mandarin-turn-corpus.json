@@ -458,5 +458,128 @@
       },
       "timing_note": "Local approximate word anchors measured from the start of the excerpt. Mission elapsed times identify lines, not a transformation between the two time bases. The first clip label mentions the commander and mission control; NASA's timeline also assigns speech to the lunar module pilot."
     }
+  ],
+  "telephone_examples": [
+    {
+      "id": "magicdata_ctelecsc_public_sample",
+      "source": "MagicHub ASR-CTeleCSC official open preview",
+      "source_site": "https://magichub.com/datasets/mandarin-chinese-conversational-speech-corpus-telephony/",
+      "terms": "CC BY-NC-ND 4.0, cited from original catalog. Keep the source audio at publisher.",
+      "recording_condition": "Native Mandarin thematic spontaneous telephone conversation, mono recording.",
+      "revision": "0add18e0cae0c7827435080434d86d77a818427b",
+      "project_readme_sha256": "35290147974bf497c250bf122bb1f162d57e65a9e1e9aeb5cee27aea676df10f",
+      "original": {
+        "source_path": "Samples - Mandarin Chinese Conversational Speech Corpus - Telephony/Sample.wav",
+        "raw_url": "https://raw.githubusercontent.com/magichub-opensource/Magichub-Awesome-Datasets-and-Competitions/0add18e0cae0c7827435080434d86d77a818427b/Samples%20-%20Mandarin%20Chinese%20Conversational%20Speech%20Corpus%20-%20Telephony/Sample.wav",
+        "sha256": "116197df086cf936bfc2191c14752236892e0d0c250e9da16c1990353884c6b7",
+        "bytes": 20912684,
+        "duration_s": 1307.04,
+        "native_sample_rate_hz": 8000,
+        "channels": 1,
+        "format": "pcm_s16le"
+      },
+      "verification": {
+        "decode_rate_hz": 16000,
+        "decoded_duration_s": 1307.04,
+        "local_transcript_window_count": 109,
+        "window_s": 17,
+        "hop_s": 12,
+        "timestamp_kind": "Approximate local ASR. The mono sample has no separately published speaker-aligned timestamps in this repository.",
+        "energy_gate_dbfs": -46,
+        "minimum_gap_s": 0.14
+      },
+      "review_windows": [
+        {
+          "label": "向熟人发起通话和接入主题",
+          "windows_s": [
+            [
+              0,
+              10
+            ],
+            [
+              14,
+              25
+            ]
+          ],
+          "greeting_s": 1.26,
+          "introduce_topic_s": 7.56,
+          "respond_to_topic_s": 20.84
+        },
+        {
+          "label": "回答没有并补自己的经历",
+          "windows_s": [
+            [
+              122,
+              138
+            ]
+          ],
+          "asks_about_experience_s": 125.84,
+          "answer_s": 128.9,
+          "short_replies_s": [
+            131.48,
+            132.26
+          ]
+        },
+        {
+          "label": "答一个类目并提出下一步",
+          "windows_s": [
+            [
+              584,
+              599.4
+            ]
+          ],
+          "topic_pickup_s": 593.54,
+          "action_offer_s": [
+            597.44,
+            598.34
+          ]
+        },
+        {
+          "label": "先同意结束再各自道别",
+          "windows_s": [
+            [
+              1292,
+              1307.04
+            ]
+          ],
+          "initiates_closing_s": 1294.18,
+          "acknowledges_s": 1297.4,
+          "goodbye_start_s": [
+            1302.8,
+            1304.06
+          ],
+          "measured_low_energy_s": [
+            [
+              1296.18,
+              1297.09
+            ],
+            [
+              1297.26,
+              1297.51
+            ],
+            [
+              1298.24,
+              1298.54
+            ],
+            [
+              1300.71,
+              1301.05
+            ],
+            [
+              1301.93,
+              1302.34
+            ],
+            [
+              1303.09,
+              1303.81
+            ],
+            [
+              1303.92,
+              1304.12
+            ]
+          ]
+        }
+      ]
+    }
   ]
 }
