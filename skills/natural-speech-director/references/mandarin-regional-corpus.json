@@ -283,6 +283,97 @@
             ]
           ],
           "observation": "Repeats a Cantonese discourse particle and then begins the first step with a local expression for we."
+        },
+        {
+          "id": "gd0039300_608520_611030",
+          "label_domain": "Drama",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/gd0039300_608520_611030.wav",
+            "sha256": "5aa24c1cb91e96b0f98e0314c98a628b54d206a07f230b31d4b8ca1cf1cda00a",
+            "bytes": 86094,
+            "duration_seconds": 2.688,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            2.68
+          ],
+          "approximate_local_asr_word_anchors_s": {
+            "无论": 0.54,
+            "嘅": 1.74,
+            "要求": 1.92
+          },
+          "verified_observation": "发布片段只包括条件。自动标点用句号，原场景的后半句未随样音发布。"
+        },
+        {
+          "id": "gd0015582_0_4280",
+          "label_domain": "Vlog",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/gd0015582_0_4280.wav",
+            "sha256": "657f87220dd26f173d43dce00b6c7ad2b69c910bc49918a984f97c7b7dcd78cb",
+            "bytes": 139342,
+            "duration_seconds": 4.352,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0,
+            4.34
+          ],
+          "approximate_local_asr_word_anchors_s": {
+            "今日": 0.3,
+            "带大家": 0.78,
+            "咧": 3.78
+          },
+          "verified_observation": "先把现场关系设成一起看，再完整说出对象和句尾语气词。"
+        },
+        {
+          "id": "gd0039538_413900_420790",
+          "label_domain": "Podcast",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/gd0039538_413900_420790.wav",
+            "sha256": "111ca24baff5e94ce910eded2628ab902dfb61388eea025b16235c3c406db7cb",
+            "bytes": 229454,
+            "duration_seconds": 7.168,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            0.5,
+            7.15
+          ],
+          "approximate_local_asr_word_anchors_s": {
+            "谂唔到": 1.02,
+            "竟然": 3.06,
+            "变埋": 6.3
+          },
+          "verified_observation": "从没料到转到对方的行为，最后落到自己的反应。"
+        },
+        {
+          "id": "xg0055639_31550_45350",
+          "label_domain": "News",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/xg0055639_31550_45350.wav",
+            "sha256": "f3eea7710e27f883095387415e76c7b64c55cf8d5442f889c861b62b836e6f84",
+            "bytes": 450638,
+            "duration_seconds": 14.08,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "review_seconds": [
+            4.5,
+            13.7
+          ],
+          "approximate_local_asr_word_anchors_s": {
+            "夜间": 4.98,
+            "不过": 6.12,
+            "暂时": 7.5,
+            "冇": 8.04,
+            "有旅客": 9.54,
+            "长啲": 12.84
+          },
+          "verified_observation": "保持不同时间段的有和无，以及之后提出的希望。作者转写写凌晨，本地自动识别写零晨。"
         }
       ]
     },
