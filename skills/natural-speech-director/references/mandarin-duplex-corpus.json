@@ -1,0 +1,168 @@
+{
+  "source": {
+    "name": "DuplexConv recorded conversation examples",
+    "revision": "d8a62ea32bc545c7f6bf1745ff9613b83205cbe7",
+    "publisher_page": "https://qualialabsai.github.io/SmoothConv-DuplexConv/",
+    "publisher_index_url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/index.html",
+    "publisher_index_sha256": "d9605ec69245782b5ff974114096a084dc214bec2ad021d4d7ec93966608cd0f",
+    "dataset_card": "https://huggingface.co/datasets/OpenT2S/DuplexConv",
+    "license": "CC BY-NC 4.0",
+    "use": "Research listening to public author previews of recorded interaction.",
+    "publisher_label_origin": "Model-assisted annotation. Frame captions include source-recording time.",
+    "measurement": "Decoded individual AAC channels at 16 kHz; waveform hashes use little-endian float32. SenseVoice word anchors are approximate. The speech-band audit sums power from mean-removed, Hann-windowed 1-second frames on a 0.5-second hop with RMS at least -60 dBFS."
+  },
+  "samples": [
+    {
+      "id": "example_Tutoring_01",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Duplex_examples/example_Tutoring_01.mp4",
+      "sha256": "bc01e0361300be5159e320fb7e8651c9b2d4a92b7451db06e0654e35aff40435",
+      "bytes": 1186791,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 2,
+      "audio_sample_rate_hz": 48000,
+      "recording_condition": "Tutoring",
+      "container_audio_layout": "stereo",
+      "decoded_channel_hashes_16khz_f32le": [
+        "166e5d0b2a6b5136bd68f1d10996c53370d1f4395d731b845f43e1bfc13fae99",
+        "1c4ac8bacdad8f7b67d4d72ae7e4b5abfa4572e202668edee1ca283fb3e040cf"
+      ],
+      "pair_0_1_pearson": 3.1e-05,
+      "review_windows": [
+        {
+          "review_seconds": [
+            12,
+            31.2
+          ],
+          "approximate_local_word_anchors_seconds": {
+            "ch1_requests_calculation_time": 13.46,
+            "ch1_first_answer": 19.42,
+            "ch0_english_phrase": 22.18,
+            "ch1_second_answer": 30.12
+          },
+          "observation": "One participant asks for time to calculate, followed by answers in that same channel. The other channel supplies short English words between results."
+        }
+      ]
+    },
+    {
+      "id": "example_Tutoring_02",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Duplex_examples/example_Tutoring_02.mp4",
+      "sha256": "f1d0d9aa30ca9142e2299807fa9d5275d0bb1e24ea917aa935d303ba06b01df7",
+      "bytes": 1185954,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 2,
+      "audio_sample_rate_hz": 48000,
+      "recording_condition": "Tutoring",
+      "container_audio_layout": "stereo",
+      "decoded_channel_hashes_16khz_f32le": [
+        "6008ed96923b4b74eef3c956cba46eb5c7acf922b17c9721820a37e60440fdd7",
+        "5f3e7c6fe74202326ad92ce4d0d8c81744fcea4d9d4a6a51c9f8f2ecb7bf9e5f"
+      ],
+      "pair_0_1_pearson": -0.001701,
+      "review_windows": [
+        {
+          "review_seconds": [
+            3.5,
+            22.9
+          ],
+          "approximate_local_word_anchors_seconds": {
+            "ch0_question": 3.96,
+            "ch1_answer": 9.5,
+            "ch1_material_question": 15.14,
+            "ch0_material_reply": 16.72,
+            "ch1_reassured": 21.76
+          },
+          "publisher_visual_checks": [
+            {
+              "clip_frame_seconds": 7.4,
+              "source_display_seconds": 46.8,
+              "channel": 1,
+              "label": "backchannel",
+              "observation": "Caption includes words answering whether the previous session is remembered."
+            },
+            {
+              "clip_frame_seconds": 17.9,
+              "source_display_seconds": 57.3,
+              "channel": 0,
+              "label": "complete",
+              "observation": "Caption explains location of the handout."
+            }
+          ],
+          "observation": "Published turn label describes a backchannel. The included words answer a concrete question in this context."
+        }
+      ]
+    },
+    {
+      "id": "example_Social_Chat_01",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Duplex_examples/example_Social_Chat_01.mp4",
+      "sha256": "977be4c14ba04998480e032f0517bf6037fb2c27e6d8111a5cd27d7d0672f6d5",
+      "bytes": 1322808,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 3,
+      "audio_sample_rate_hz": 48000,
+      "recording_condition": "Social Chat",
+      "container_audio_layout": "2.1",
+      "decoded_channel_hashes_16khz_f32le": [
+        "3fbda3c61b5118ed1ff70a8f050937838fbab417bf6c8a6745b051613e62ff17",
+        "f068b2d505b5a8abbbad87a6736ad54024668d03b20027e659b9161ad88f7e99",
+        "2f975d41df183ed3f2c5b3b7da4260aec231ed1d300bb3d9076b5b9094178894"
+      ],
+      "pair_0_1_pearson": 0.003191,
+      "speech_band_audit": [
+        {
+          "channel": 0,
+          "rms": 0.186814,
+          "share_below_160_hz": 0.00368,
+          "share_above_300_hz": 0.807557,
+          "peak_hz": 297
+        },
+        {
+          "channel": 1,
+          "rms": 0.081796,
+          "share_below_160_hz": 0.488638,
+          "share_above_300_hz": 0.247339,
+          "peak_hz": 117
+        },
+        {
+          "channel": 2,
+          "rms": 0.029322,
+          "share_below_160_hz": 0.383941,
+          "share_above_300_hz": 0.00096,
+          "peak_hz": 251
+        }
+      ],
+      "review_windows": [
+        {
+          "review_seconds": [
+            19.0,
+            24.0
+          ],
+          "publisher_visual_checks": [
+            {
+              "clip_frame_seconds": 21.7,
+              "source_display_seconds": 33.0,
+              "channel": 2,
+              "label": "complete"
+            }
+          ],
+          "observation": "The video annotates a third participant. The decoded LFE-position channel contains low-band energy; local ASR did not recover words."
+        }
+      ]
+    },
+    {
+      "id": "example_Social_Chat_02",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Duplex_examples/example_Social_Chat_02.mp4",
+      "sha256": "882465f71fe00549b07d3a514ee6c2ee9c755601b3f4a67ee3e5d51509169a8b",
+      "bytes": 1141558,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 2,
+      "audio_sample_rate_hz": 48000,
+      "recording_condition": "Social Chat",
+      "container_audio_layout": "stereo",
+      "decoded_channel_hashes_16khz_f32le": [
+        "f7623afa792f12c47ddc7d9eafa800c4f81b3ce09e894c734f3ca2cf41a175c6",
+        "da9d282359b7329a2c2f4479610f6f128bf9e562a34fb622683ddc33ffbb691a"
+      ],
+      "pair_0_1_pearson": -6.2e-05
+    }
+  ]
+}

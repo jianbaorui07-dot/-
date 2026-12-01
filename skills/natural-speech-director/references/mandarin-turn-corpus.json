@@ -43,6 +43,34 @@
       "video_duration_seconds": 45.0,
       "audio_channels": 2,
       "audio_sample_rate_hz": 48000
+    },
+    {
+      "id": "example_Tutoring_01",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Smooth_examples/example_Tutoring_01.mp4",
+      "sha256": "ade078d6c2232f3f7ed7aa1da20e10f9bbb67176f636c45a4c6ccdfa74d86d61",
+      "bytes": 1081512,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 2,
+      "audio_sample_rate_hz": 48000,
+      "recording_condition": "Remote tutoring; annotated with separate speech channels.",
+      "publisher_label_origin": "Expert human annotation.",
+      "approximate_local_word_anchors_seconds": {
+        "ch0_hearing_question": 31.44,
+        "ch1_hearing_confirmation": 32.9,
+        "ch1_found_material": 34.28,
+        "ch1_topic_resumption": 41.14,
+        "ch0_reports_connection_interrupting": 42.38
+      },
+      "checked_frames_seconds": [
+        25.2,
+        29.7,
+        34.3,
+        41.5
+      ],
+      "decoded_channel_hashes_16khz_f32le": [
+        "52441f831e15bcef4ac5a2918d6b6ab88ca5ed24b771e0dc9cfe9700c67142a2",
+        "11132312fc333f2265b0bc7d499f7d6c170e6b754439964efeacc47af0ef8ace"
+      ]
     }
   ],
   "windows": [
@@ -321,6 +349,37 @@
           "caption_check_seconds": 16.5
         }
       ]
+    },
+    {
+      "id": "remote_call_reconfirmation_then_topic",
+      "sample_id": "example_Tutoring_01",
+      "review_seconds": [
+        24.0,
+        44.8
+      ],
+      "publisher_visual_checks": [
+        {
+          "clip_frame_seconds": 29.7,
+          "source_display_seconds": 401.0,
+          "channel": 1,
+          "observation": "Publisher marks background noise."
+        },
+        {
+          "clip_frame_seconds": 34.3,
+          "source_display_seconds": 405.6,
+          "channel": 1,
+          "label": "complete",
+          "observation": "Publisher annotates pause and stutter around the confirmation and the material being found."
+        },
+        {
+          "clip_frame_seconds": 41.5,
+          "source_display_seconds": 412.8,
+          "channel": 1,
+          "label": "complete",
+          "observation": "A question number is being reconfirmed."
+        }
+      ],
+      "observation": "A remote conversation first restores mutual hearing, then names the point at which to resume."
     }
   ]
 }
