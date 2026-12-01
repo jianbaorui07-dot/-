@@ -205,5 +205,140 @@
         "separation_s": 4.8
       }
     }
-  ]
+  ],
+  "teasing_clips_review": {
+    "recording_note": "Four individual speaker examples from the study's existing public preview. Emotion codes describe the author's annotation. Word positions and pitch estimates are local algorithmic review points.",
+    "pitch_method": "Praat autocorrelation 10 ms step, two lower/upper f0 cutoffs. No new listener labels.",
+    "common_loudness_target_lufs": -24,
+    "minimum_low_energy_window_s": 0.14,
+    "samples": [
+      {
+        "published_file": "F/F0175-0054-0.wav",
+        "speaker_code": "F0175",
+        "author_observation_codes": [
+          "0"
+        ],
+        "sha256": "c265f3302788083870d68ce3b6d8b474f99d6cea0b15e7e74803265850ec69fc",
+        "git_blob": "c00de1b2c3d6939c29950db5d83911e8ae4090f9",
+        "duration_s": 2.436,
+        "input_integrated_lufs": -14.43,
+        "comparison_fixed_gain_db": -9.57,
+        "normalized_internal_low_energy_windows_s": {
+          "-42": [],
+          "-46": []
+        },
+        "pitch_candidate_by_range_hz": {
+          "70_500": {
+            "median_hz": 215.05,
+            "frames": 207
+          },
+          "85_550": {
+            "median_hz": 215.54,
+            "frames": 201
+          }
+        },
+        "local_approximate_anchors_s": {
+          "time_clause_start": 0.12
+        },
+        "observation": "A past-time clause in a broadcast interview."
+      },
+      {
+        "published_file": "F/F0175-0057-H2_W2.wav",
+        "speaker_code": "F0175",
+        "author_observation_codes": [
+          "H2",
+          "W2"
+        ],
+        "sha256": "98ed96025e4497038abb9bcbec37dc86e8eb0cf1f5a1fa53ea4d04eb679b7688",
+        "git_blob": "5a057cb9fb289b8a3c4d3f026c207c0766784310",
+        "duration_s": 3.643875,
+        "input_integrated_lufs": -12.5,
+        "comparison_fixed_gain_db": -11.5,
+        "normalized_internal_low_energy_windows_s": {
+          "-42": [],
+          "-46": []
+        },
+        "pitch_candidate_by_range_hz": {
+          "70_500": {
+            "median_hz": 257.05,
+            "frames": 311
+          },
+          "85_550": {
+            "median_hz": 259.54,
+            "frames": 302
+          }
+        },
+        "local_approximate_anchors_s": {
+          "negation": 0.24,
+          "mentions_endorsement": 2.16,
+          "frustration_word": 3.12
+        },
+        "observation": "The filename encodes happy and aroused labels. The speaker states a negative outcome and uses an adverse feeling word."
+      },
+      {
+        "published_file": "M/M0127-0013-H3_W3.wav",
+        "speaker_code": "M0127",
+        "author_observation_codes": [
+          "H3",
+          "W3"
+        ],
+        "sha256": "a86962eba5ca7e1627646583c3e6e260b53fb82b4100232d5364e453f20f60c2",
+        "git_blob": "7a9b1006574b94bc36eae01631e803fc85ab0a2c",
+        "duration_s": 1.747375,
+        "input_integrated_lufs": -12.09,
+        "comparison_fixed_gain_db": -11.91,
+        "normalized_internal_low_energy_windows_s": {
+          "-42": [],
+          "-46": []
+        },
+        "pitch_candidate_by_range_hz": {
+          "70_500": {
+            "median_hz": 226.7,
+            "frames": 129
+          },
+          "85_550": {
+            "median_hz": 226.66,
+            "frames": 132
+          }
+        },
+        "local_approximate_anchors_s": {
+          "direct_address_first": 0.06,
+          "direct_address_second": 0.96
+        },
+        "observation": "One phrase addresses a hearer twice."
+      },
+      {
+        "published_file": "M/M0127-0014-H2_W2.wav",
+        "speaker_code": "M0127",
+        "author_observation_codes": [
+          "H2",
+          "W2"
+        ],
+        "sha256": "ef668d6cd332397661e991ea4de38e45fa15754ba1309aff9a3c3d2f2823edf3",
+        "git_blob": "69415a11bc48faf60ef16eb4a1b8c284b5956f2f",
+        "duration_s": 3.6685625,
+        "input_integrated_lufs": -16.0,
+        "comparison_fixed_gain_db": -8.0,
+        "normalized_internal_low_energy_windows_s": {
+          "-42": [],
+          "-46": []
+        },
+        "pitch_candidate_by_range_hz": {
+          "70_500": {
+            "median_hz": 156.16,
+            "frames": 275
+          },
+          "85_550": {
+            "median_hz": 157.82,
+            "frames": 278
+          }
+        },
+        "local_approximate_anchors_s": {
+          "comic_extension": 1.86,
+          "confirmation_question": 2.94
+        },
+        "observation": "The speaker makes a self-directed comic reference before a confirmation tag."
+      }
+    ]
+  }
 }
