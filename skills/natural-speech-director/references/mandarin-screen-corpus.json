@@ -4376,6 +4376,123 @@
           ]
         }
       ]
+    },
+    {
+      "id": "susuinteracts_actor_motion_capture",
+      "name": "SuSuInterActs audio and rendered motion capture examples",
+      "author_page": "https://sentiavatar.github.io/#dataset",
+      "revision": "e2bb9e387d619140fd2e4d7185e3d59d08998c85",
+      "paper": "https://arxiv.org/html/2604.02908v2",
+      "usage_notes": "CC BY-NC 4.0 stated by the dataset authors. Review their public preview audio and rendered pose without redistributing their media. Actor-recorded source voice and captured motion on a rendered character. Script scenarios were generated for performed dialogue sessions, with light improvisation permitted.",
+      "license_url": "https://huggingface.co/datasets/Chuhaojin/SuSuInterActs#license",
+      "label_url": "https://raw.githubusercontent.com/SentiAvatar/SentiAvatar.github.io/e2bb9e387d619140fd2e4d7185e3d59d08998c85/index.html",
+      "label_sha256": "d8abe6ba7e41a6ea818ff05d27fa53ec91b176657e0d9899dea8dd6acd61a9dc",
+      "measurements_note": "Video frame sheets sampled at three frames per second. Speech positions from local SenseVoice and the publisher's displayed lines. Low-energy windows use delivery-profile.py with min-gap 0.15 s and the per-recording gate. Both clocks are relative to each example MP4.",
+      "samples": [
+        {
+          "id": "a-1",
+          "audio_video": {
+            "url": "https://raw.githubusercontent.com/SentiAvatar/SentiAvatar.github.io/e2bb9e387d619140fd2e4d7185e3d59d08998c85/case/a-1.mp4",
+            "sha256": "e04c49050f47ef043bfec2e9bb56d6b398c1e29c0459b9e1cdce90af43ee0141",
+            "decoded_mono_16k_f32le_sha256": "2c84c37efed01b16001498a3d6144f97d5212a4099975e74814645e05109b789",
+            "bytes": 3811133,
+            "video_duration_seconds": 3.853991,
+            "decoded_audio_duration_seconds": 3.8545,
+            "audio_sample_rate_hz": 44100,
+            "audio_channels": 2
+          },
+          "review_seconds": [
+            0,
+            3.84
+          ],
+          "energy_gate_dbfs": -40.7,
+          "low_energy_windows_seconds": [],
+          "observation": "The character marches through the initial affirmation and description, then raises one arm around 2.67–3.00 s as the spoken description resolves. The page labels the closing particle 呢; the local recognizer writes 的. Recheck the final sound before altering copy."
+        },
+        {
+          "id": "b-1",
+          "audio_video": {
+            "url": "https://raw.githubusercontent.com/SentiAvatar/SentiAvatar.github.io/e2bb9e387d619140fd2e4d7185e3d59d08998c85/case/b-1.mp4",
+            "sha256": "c865cae3929307cfa7f67d5ccb96d3dfd6fa304a07e5599374064907054f7ea5",
+            "decoded_mono_16k_f32le_sha256": "402dfb3353c596b24b40121530f47081b55db5596c22dd5cfb32a8a866374a50",
+            "bytes": 4218716,
+            "video_duration_seconds": 5.200998,
+            "decoded_audio_duration_seconds": 5.20125,
+            "audio_sample_rate_hz": 44100,
+            "audio_channels": 2
+          },
+          "review_seconds": [
+            1.0,
+            4.42
+          ],
+          "energy_gate_dbfs": -43.3,
+          "low_energy_windows_seconds": [
+            [
+              2.67,
+              3.27
+            ]
+          ],
+          "observation": "After a question challenging the relevance of the situation, the character says why they cannot act. The hands rise between 3.00 and 3.33 s, close to the start of the explanation. The local low-energy window between the utterances is 2.67–3.27 s."
+        },
+        {
+          "id": "d-1",
+          "audio_video": {
+            "url": "https://raw.githubusercontent.com/SentiAvatar/SentiAvatar.github.io/e2bb9e387d619140fd2e4d7185e3d59d08998c85/case/d-1.mp4",
+            "sha256": "4a27015810f6f97e58e9d94a3efefc53d6869e4347cd41618f0f6c5d619bca15",
+            "decoded_mono_16k_f32le_sha256": "2c729855eb8903a2b1308781c03edd4d41321a3de279e42ed378eaa2bff4e6b3",
+            "bytes": 5855655,
+            "video_duration_seconds": 7.035011,
+            "decoded_audio_duration_seconds": 7.0356875,
+            "audio_sample_rate_hz": 44100,
+            "audio_channels": 2
+          },
+          "review_seconds": [
+            0.7,
+            6.17
+          ],
+          "energy_gate_dbfs": -44.6,
+          "low_energy_windows_seconds": [
+            [
+              0.07,
+              0.82
+            ],
+            [
+              3.86,
+              4.02
+            ],
+            [
+              4.09,
+              4.96
+            ]
+          ],
+          "observation": "The character asks if the girl in the picture is herself, then reflects on how unfamiliar it feels. Arms open from around 2.00 s and cross in front around 5.33–5.67 s. The local 4.09–4.96 s low-energy window is near the spoken transition."
+        },
+        {
+          "id": "e-1",
+          "audio_video": {
+            "url": "https://raw.githubusercontent.com/SentiAvatar/SentiAvatar.github.io/e2bb9e387d619140fd2e4d7185e3d59d08998c85/case/e-1.mp4",
+            "sha256": "0313c866d1bf8a7f0b08eeb1c7cb005a8ba3ed5f0ce097db826ca03813a2e439",
+            "decoded_mono_16k_f32le_sha256": "975286cfe7b8af6648ec91991c00b1cfdbc397dda07c292dbee6208a23fc8ec6",
+            "bytes": 4953631,
+            "video_duration_seconds": 5.038005,
+            "decoded_audio_duration_seconds": 5.03875,
+            "audio_sample_rate_hz": 44100,
+            "audio_channels": 2
+          },
+          "review_seconds": [
+            0.43,
+            4.5
+          ],
+          "energy_gate_dbfs": -43.7,
+          "low_energy_windows_seconds": [
+            [
+              1.08,
+              1.54
+            ]
+          ],
+          "observation": "The character moves the viewpoint and reports still not being able to see, then asks the other person to move. A lean is visible around 1.33 s with a change of side near 2.67–3.33 s. The local speech locator puts the request near 3.00 s."
+        }
+      ]
     }
   ]
 }
