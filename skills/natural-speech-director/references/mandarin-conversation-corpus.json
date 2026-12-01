@@ -846,6 +846,166 @@
                 ]
               }
             ]
+          },
+          {
+            "review_seconds": [
+              141.99,
+              174.05
+            ],
+            "author_intervals": [
+              {
+                "timeline_index_zero_based": 65,
+                "speaker": "spk_03",
+                "seconds": [
+                  141.99,
+                  149.85
+                ]
+              },
+              {
+                "timeline_index_zero_based": 66,
+                "speaker": "spk_02",
+                "seconds": [
+                  144.62,
+                  146.88
+                ]
+              },
+              {
+                "timeline_index_zero_based": 67,
+                "speaker": "spk_02",
+                "seconds": [
+                  147.63,
+                  149.01
+                ]
+              },
+              {
+                "timeline_index_zero_based": 68,
+                "speaker": "spk_02",
+                "seconds": [
+                  150.5,
+                  156.35
+                ]
+              },
+              {
+                "timeline_index_zero_based": 69,
+                "speaker": "spk_01",
+                "seconds": [
+                  152.41,
+                  153.23
+                ]
+              },
+              {
+                "timeline_index_zero_based": 70,
+                "speaker": "spk_03",
+                "seconds": [
+                  156.09,
+                  156.77
+                ]
+              },
+              {
+                "timeline_index_zero_based": 71,
+                "speaker": "spk_02",
+                "seconds": [
+                  156.4,
+                  161.71
+                ]
+              },
+              {
+                "timeline_index_zero_based": 72,
+                "speaker": "spk_03",
+                "seconds": [
+                  160.3,
+                  161.15
+                ]
+              },
+              {
+                "timeline_index_zero_based": 73,
+                "speaker": "spk_03",
+                "seconds": [
+                  161.51,
+                  162.07
+                ]
+              },
+              {
+                "timeline_index_zero_based": 74,
+                "speaker": "spk_02",
+                "seconds": [
+                  161.82,
+                  166.34
+                ]
+              },
+              {
+                "timeline_index_zero_based": 75,
+                "speaker": "spk_03",
+                "seconds": [
+                  165.93,
+                  173.76
+                ]
+              },
+              {
+                "timeline_index_zero_based": 76,
+                "speaker": "spk_02",
+                "seconds": [
+                  167.08,
+                  167.82
+                ]
+              },
+              {
+                "timeline_index_zero_based": 77,
+                "speaker": "spk_02",
+                "seconds": [
+                  171.2,
+                  172.71
+                ]
+              },
+              {
+                "timeline_index_zero_based": 78,
+                "speaker": "spk_01",
+                "seconds": [
+                  173.14,
+                  174.05
+                ]
+              }
+            ],
+            "local_decode_windows_s": [
+              [
+                149.4,
+                157.55
+              ],
+              [
+                155.65,
+                162.25
+              ],
+              [
+                156.25,
+                161.88
+              ],
+              [
+                161.36,
+                167.25
+              ],
+              [
+                164.9,
+                170.88
+              ],
+              [
+                165.67,
+                168.85
+              ],
+              [
+                168.6,
+                174.5
+              ]
+            ],
+            "interlocutor_response_overlap_s": 0.41,
+            "author_cue_indices": {
+              "asks_about_planning": 65,
+              "present_response": 68,
+              "past_preference": 71,
+              "updated_preference": 74,
+              "next_person_says_me_too": 75
+            },
+            "observations": "A participant initially says both, then distinguishes past and present. Another participant starts agreement near the end of the first person's present statement and adds their own experience.",
+            "local_limit": "The windows preserve the past negative and the next agreement. The narrow past-to-present window misses the full updated preference in the shared room audio."
           }
         ]
       },
