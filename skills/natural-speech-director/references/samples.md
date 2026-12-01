@@ -12,6 +12,7 @@
 
 ## 可以直接试听的成品
 
+- **本 Skill 的双人普通话样音**。13 秒同事问答，含确认、意外消息和下一步交接。本轮用 Kokoro 两个内置声线合成并校对锁稿。 [合成 MP3](../assets/mandarin-dialogue-demo.mp3) · [台词与复现办法](mandarin-dialogue-demo.md)
 - **IndexTTS2 中文情绪对照**。同一句、同一个音色提示有不同情绪权重的试听。适合比较哪些口气变化符合语境。 [GitHub](https://github.com/index-tts/index-tts) · [官方试听](https://index-tts.github.io/index-tts2.github.io/)
 
 - **Breeze TTS 2 中文样例**。先听「Research & News」的克制解说。角色演绎可以听别的场景，再按用途挑对照。 [官方中文试听](https://breezeblue.ai/zh/breeze-tts-2)
@@ -52,6 +53,8 @@ StoryTTS 的第二部分第四组同时有叙述和角色的多轮接话。作�
 
 CEAEval 作者页面的第二个案例提供对话上文与真人目标音频，原研究的语境贴合度为 4.0/5。试着在听前先看人物怎样开口安慰对方，再判断目标句如何接住上文。 [CEAEval 作者案例](https://wangtianrui.github.io/ceaeval/)
 
+另核验了该页第一和第三个案例的真人目标音频。先看下一句在回应对方的反应，还是沿着上一句追问同一个词。 [语境、评分与复听位置](mandarin-emotion.md#先确认问句接住了哪件事)
+
 ### 中文语气词和气口样音
 
 Emilia-NV 公开页有普通话录音的标注和模型识别结果。作者的换气例有三处标注，其中一个识别结果只报了两处。另一个录音的最后一声咳嗽被某个识别结果写成了笑。用原录音和标注核对发生了什么，再根据前后词判断它在帮听众做什么。 [Emilia-NV 作者样音与标注](https://nvspeech170k.github.io/)
@@ -74,7 +77,7 @@ Dai 等人的试音页有真人原录音、逐字韵律标注和三种条件的�
 
 ### 真人对话里的换人、短应与重叠
 
-SmoothConv 公开示例的两段闲聊均已解码为双通道音频。按作者人工标注和字幕核对了五个窗口，涵盖问答、短笑、同说和一声「对」。 [原音位置与接话练习](mandarin-turn-taking.md#作者样例的回听位置)
+SmoothConv 公开示例的两段闲聊和一段教学对话均已解码为双通道音频。按作者人工标注和字幕核对了七个窗口，涵盖问答、短笑、同说、抢答和承接答句的追问。 [原音位置与接话练习](mandarin-turn-taking.md#作者样例的回听位置)
 
 ### 同稿问句的语境与标点
 

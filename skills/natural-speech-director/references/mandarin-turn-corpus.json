@@ -34,6 +34,15 @@
       "video_duration_seconds": 45.0,
       "audio_channels": 2,
       "audio_sample_rate_hz": 48000
+    },
+    {
+      "id": "example_Tutoring_02",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Smooth_examples/example_Tutoring_02.mp4",
+      "sha256": "cca784f75b7eb48fd0904333e4c6c7bef3f42e3a5fd78f3baf60be57de6b0ed9",
+      "bytes": 1138365,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 2,
+      "audio_sample_rate_hz": 48000
     }
   ],
   "windows": [
@@ -233,6 +242,83 @@
             914
           ],
           "caption_check_seconds": 31.12
+        }
+      ]
+    },
+    {
+      "id": "incomplete_answer_during_two_part_question",
+      "sample_id": "example_Tutoring_02",
+      "annotations": [
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            8.1,
+            11.1
+          ],
+          "annotation_bar_x_edges": [
+            310,
+            386
+          ],
+          "caption_check_seconds": 10.17
+        },
+        {
+          "channel": 1,
+          "label": "incomplete",
+          "clip_time_seconds_approx": [
+            9.8,
+            10.4
+          ],
+          "annotation_bar_x_edges": [
+            354,
+            368
+          ],
+          "caption_check_seconds": 10.17
+        }
+      ]
+    },
+    {
+      "id": "repeat_answer_and_ask_next_question",
+      "sample_id": "example_Tutoring_02",
+      "annotations": [
+        {
+          "channel": 1,
+          "label": "incomplete",
+          "clip_time_seconds_approx": [
+            11.4,
+            12.3
+          ],
+          "annotation_bar_x_edges": [
+            395,
+            418
+          ],
+          "caption_check_seconds": 11.92
+        },
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            12.7,
+            14.8
+          ],
+          "annotation_bar_x_edges": [
+            426,
+            480
+          ],
+          "caption_check_seconds": 13.25
+        },
+        {
+          "channel": 1,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            15.4,
+            19.8
+          ],
+          "annotation_bar_x_edges": [
+            496,
+            608
+          ],
+          "caption_check_seconds": 16.5
         }
       ]
     }

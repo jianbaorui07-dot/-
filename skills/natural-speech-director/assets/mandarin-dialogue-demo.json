@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "id": "question",
+      "text": "这张封面你已经确认了吗？",
+      "sid": 3,
+      "voice": "zf_001",
+      "speed": 1.0,
+      "gain_db": 1.9,
+      "wav": "question.wav",
+      "gap_before_ms": 65
+    },
+    {
+      "id": "answer",
+      "text": "对，已经确认了。",
+      "sid": 58,
+      "voice": "zm_009",
+      "speed": 0.98,
+      "gain_db": 3.6,
+      "wav": "answer.wav",
+      "gap_before_ms": 45
+    },
+    {
+      "id": "update",
+      "text": "本来以为明天才有结果，没想到刚刚就过了。",
+      "sid": 58,
+      "voice": "zm_009",
+      "speed": 1.0,
+      "gain_db": 4.7,
+      "wav": "update.wav",
+      "gap_before_ms": 30
+    },
+    {
+      "id": "next",
+      "text": "你把预览文件发给小周吧，剩下的我来跟进。",
+      "sid": 58,
+      "voice": "zm_009",
+      "speed": 1.0,
+      "gain_db": 5.1,
+      "wav": "next.wav",
+      "gap_before_ms": 40
+    }
+  ]
+}

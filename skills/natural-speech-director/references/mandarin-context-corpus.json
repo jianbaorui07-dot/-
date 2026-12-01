@@ -1,0 +1,51 @@
+{
+  "collected_on": "2026-12-01",
+  "source": {
+    "name": "CEAEval-D",
+    "paper": "https://aclanthology.org/2026.acl-long.411/",
+    "demo_page": "https://wangtianrui.github.io/ceaeval/",
+    "dataset_card": "https://huggingface.co/datasets/TianRW/CEAEval-Data",
+    "dataset_card_license": "CC BY-NC 4.0",
+    "use": "非商业研究的语境与表演听辨",
+    "revision": "3333c760c48c1b57332536eebbb31079a4cb8c35",
+    "demo_index_url": "https://raw.githubusercontent.com/wangtianrui/wangtianrui.github.io/3333c760c48c1b57332536eebbb31079a4cb8c35/ceaeval/index.html",
+    "demo_index_sha256": "1c02d4b8f9b9caca17aa4e9e476e6405f4b3b56e9cec44911db59c8ff5e5685c"
+  },
+  "samples": [
+    {
+      "id": "sample1",
+      "type": "human_audiobook_performance",
+      "url": "https://raw.githubusercontent.com/wangtianrui/wangtianrui.github.io/3333c760c48c1b57332536eebbb31079a4cb8c35/ceaeval/wavs/sample1.wav",
+      "sha256": "d6ea98386f0f1db01b306a29ce96fc38478a0be38322585388562df9a2544ed8",
+      "bytes": 224078,
+      "target_line": 9,
+      "context_lines": [7, 8],
+      "author_human_appropriateness_score_out_of_5": 5.0,
+      "decoded_duration_seconds": 7.0,
+      "audio_channels": 1,
+      "audio_sample_rate_hz": 16000,
+      "review_window_seconds": [0.0, 0.8],
+      "low_energy_windows_seconds": [[0.2, 0.48], [4.0, 4.18], [6.12, 6.65]]
+    },
+    {
+      "id": "sample3",
+      "type": "human_audiobook_performance",
+      "url": "https://raw.githubusercontent.com/wangtianrui/wangtianrui.github.io/3333c760c48c1b57332536eebbb31079a4cb8c35/ceaeval/wavs/sample3.wav",
+      "sha256": "df9d5ac68811cdf32bf0effdc6e57d811d94daff7c6b0dc1d574b65c83cedc6a",
+      "bytes": 128078,
+      "target_line": 15,
+      "context_lines": [13, 14],
+      "author_human_appropriateness_score_out_of_5": 3.0,
+      "decoded_duration_seconds": 4.0,
+      "audio_channels": 1,
+      "audio_sample_rate_hz": 16000,
+      "review_window_seconds": [0.0, 4.0],
+      "low_energy_windows_seconds": []
+    }
+  ],
+  "measurement": {
+    "script": "../scripts/delivery-profile.py",
+    "min_internal_gap_seconds": 0.15,
+    "clock": "Seconds from the start of the target-line WAV"
+  }
+}
