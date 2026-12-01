@@ -824,5 +824,350 @@
         ]
       }
     ]
+  },
+  "directed_emotion_reads": {
+    "source_script_url": "https://raw.githubusercontent.com/facebookresearch/ears_dataset/613935413a2eac115d191fffc5c74b34ca7cc884/transcripts.json",
+    "source_script_sha256": "c8be56989f2cef88b004d92f5c706a56648c56de5f9bfddfb295ddc7fbfd9fd8",
+    "recording_note": "Acted studio material. Use identical assigned prompts within each emotion, with local minor lexical variants. Confusion uses the first what-clause and final where-clause. Relief uses the onset of the preceding group's with and the final thank. Differences are word-onset distances.",
+    "f0_method": "Praat autocorrelation on the stated sections, 10 ms step and two pitch ranges for comparison. In relief the direction of the median shift flips with the range for p021 and p028.",
+    "total_decoded_duration_s": 66.084812,
+    "samples": [
+      {
+        "speaker": "p014",
+        "author_utterance_group": "relief",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p014.zip",
+        "member": "p014/emo_relief_sentences.wav",
+        "bytes": 2556550,
+        "zip_crc32": "b05b57aa",
+        "sha256": "b44c8d6a743bbfe49429e6567723b218ec4bbc7c97921fa3eebf2eed04ce354c",
+        "decoded_duration_s": 13.315062,
+        "source_sample_rate_hz": 48000,
+        "input_lufs": -39.83,
+        "gain_db_for_minus_24_lufs": 15.829999999999998,
+        "word_anchors_s": [
+          7.32,
+          11.34
+        ],
+        "difference_between_word_starts_s": 4.02,
+        "fixed_gain_low_energy_window_count_by_gate": {
+          "-42": 0,
+          "-46": 0
+        },
+        "sections_for_f0_estimates": {
+          "earlier_stress": {
+            "seconds": [
+              2.94,
+              4.58
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 173.4,
+                "voiced_frames": 70
+              },
+              "85_550": {
+                "median_f0_hz": 171.16,
+                "voiced_frames": 64
+              }
+            }
+          },
+          "closing_relief": {
+            "seconds": [
+              11.34,
+              13.15
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 166.9,
+                "voiced_frames": 120
+              },
+              "85_550": {
+                "median_f0_hz": 166.27,
+                "voiced_frames": 111
+              }
+            }
+          }
+        }
+      },
+      {
+        "speaker": "p014",
+        "author_utterance_group": "confusion",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p014.zip",
+        "member": "p014/emo_confusion_sentences.wav",
+        "bytes": 2518062,
+        "zip_crc32": "cba06f7f",
+        "sha256": "47098260c0ec2f10b98ca2b15e1d6996014e0c39e581c90548adc2e82ebdf079",
+        "decoded_duration_s": 13.114625,
+        "source_sample_rate_hz": 48000,
+        "input_lufs": -39.81,
+        "gain_db_for_minus_24_lufs": 15.810000000000002,
+        "word_anchors_s": [
+          3.12,
+          11.4
+        ],
+        "difference_between_word_starts_s": 8.28,
+        "fixed_gain_low_energy_window_count_by_gate": {
+          "-42": 0,
+          "-46": 0
+        },
+        "sections_for_f0_estimates": {
+          "first_question": {
+            "seconds": [
+              3.12,
+              4.66
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 336.59,
+                "voiced_frames": 101
+              },
+              "85_550": {
+                "median_f0_hz": 335.39,
+                "voiced_frames": 97
+              }
+            }
+          },
+          "last_question": {
+            "seconds": [
+              11.4,
+              13.05
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 248.94,
+                "voiced_frames": 101
+              },
+              "85_550": {
+                "median_f0_hz": 248.55,
+                "voiced_frames": 97
+              }
+            }
+          }
+        }
+      },
+      {
+        "speaker": "p021",
+        "author_utterance_group": "relief",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p021.zip",
+        "member": "p021/emo_relief_sentences.wav",
+        "bytes": 2894378,
+        "zip_crc32": "93f28f97",
+        "sha256": "8c2717c7b25659170652dfa1a964d888fcf35f61217350096be863dd5568b0e9",
+        "decoded_duration_s": 15.074563,
+        "source_sample_rate_hz": 48000,
+        "input_lufs": -39.33,
+        "gain_db_for_minus_24_lufs": 15.329999999999998,
+        "word_anchors_s": [
+          10.44,
+          11.88
+        ],
+        "difference_between_word_starts_s": 1.44,
+        "fixed_gain_low_energy_window_count_by_gate": {
+          "-42": 2,
+          "-46": 0
+        },
+        "sections_for_f0_estimates": {
+          "earlier_stress": {
+            "seconds": [
+              4.14,
+              5.92
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 201.99,
+                "voiced_frames": 93
+              },
+              "85_550": {
+                "median_f0_hz": 111.16,
+                "voiced_frames": 86
+              }
+            }
+          },
+          "closing_relief": {
+            "seconds": [
+              11.88,
+              14.86
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 188.27,
+                "voiced_frames": 152
+              },
+              "85_550": {
+                "median_f0_hz": 190.61,
+                "voiced_frames": 142
+              }
+            }
+          }
+        }
+      },
+      {
+        "speaker": "p021",
+        "author_utterance_group": "confusion",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p021.zip",
+        "member": "p021/emo_confusion_sentences.wav",
+        "bytes": 1693954,
+        "zip_crc32": "3285a4d6",
+        "sha256": "7d3e11c3e19e07f7984646c4904fc7ec15f6422c48b13a1fb94da20bc4383396",
+        "decoded_duration_s": 8.822375,
+        "source_sample_rate_hz": 48000,
+        "input_lufs": -30.05,
+        "gain_db_for_minus_24_lufs": 6.050000000000001,
+        "word_anchors_s": [
+          2.22,
+          7.26
+        ],
+        "difference_between_word_starts_s": 5.04,
+        "fixed_gain_low_energy_window_count_by_gate": {
+          "-42": 7,
+          "-46": 2
+        },
+        "sections_for_f0_estimates": {
+          "first_question": {
+            "seconds": [
+              2.22,
+              3.76
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 258.75,
+                "voiced_frames": 131
+              },
+              "85_550": {
+                "median_f0_hz": 266.57,
+                "voiced_frames": 126
+              }
+            }
+          },
+          "last_question": {
+            "seconds": [
+              7.26,
+              8.7
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 246.8,
+                "voiced_frames": 108
+              },
+              "85_550": {
+                "median_f0_hz": 246.31,
+                "voiced_frames": 108
+              }
+            }
+          }
+        }
+      },
+      {
+        "speaker": "p028",
+        "author_utterance_group": "relief",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p028.zip",
+        "member": "p028/emo_relief_sentences.wav",
+        "bytes": 1848318,
+        "zip_crc32": "314c7267",
+        "sha256": "43dfd94e3b071bc5bff6126ebbed5315b73ff875ebab50a129c5d22dddc1cd25",
+        "decoded_duration_s": 9.626375,
+        "source_sample_rate_hz": 48000,
+        "input_lufs": -43.13,
+        "gain_db_for_minus_24_lufs": 19.130000000000003,
+        "word_anchors_s": [
+          6.48,
+          7.38
+        ],
+        "difference_between_word_starts_s": 0.9,
+        "fixed_gain_low_energy_window_count_by_gate": {
+          "-42": 0,
+          "-46": 0
+        },
+        "sections_for_f0_estimates": {
+          "earlier_stress": {
+            "seconds": [
+              3.3,
+              4.48
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 267.05,
+                "voiced_frames": 72
+              },
+              "85_550": {
+                "median_f0_hz": 295.81,
+                "voiced_frames": 66
+              }
+            }
+          },
+          "closing_relief": {
+            "seconds": [
+              7.38,
+              9.54
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 272.7,
+                "voiced_frames": 111
+              },
+              "85_550": {
+                "median_f0_hz": 266.04,
+                "voiced_frames": 99
+              }
+            }
+          }
+        }
+      },
+      {
+        "speaker": "p028",
+        "author_utterance_group": "confusion",
+        "archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p028.zip",
+        "member": "p028/emo_confusion_sentences.wav",
+        "bytes": 1177366,
+        "zip_crc32": "7c05fd39",
+        "sha256": "52bb58e67a24600ee14f08f4ef37eda505273ef1e1ed08ada35daffccf7ef977",
+        "decoded_duration_s": 6.131812,
+        "source_sample_rate_hz": 48000,
+        "input_lufs": -38.87,
+        "gain_db_for_minus_24_lufs": 14.869999999999997,
+        "word_anchors_s": [
+          1.32,
+          5.1
+        ],
+        "difference_between_word_starts_s": 3.78,
+        "fixed_gain_low_energy_window_count_by_gate": {
+          "-42": 0,
+          "-46": 0
+        },
+        "sections_for_f0_estimates": {
+          "first_question": {
+            "seconds": [
+              1.32,
+              2.65
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 326.29,
+                "voiced_frames": 97
+              },
+              "85_550": {
+                "median_f0_hz": 325.64,
+                "voiced_frames": 97
+              }
+            }
+          },
+          "last_question": {
+            "seconds": [
+              5.1,
+              6.06
+            ],
+            "per_range": {
+              "70_500": {
+                "median_f0_hz": 270.67,
+                "voiced_frames": 43
+              },
+              "85_550": {
+                "median_f0_hz": 277.53,
+                "voiced_frames": 43
+              }
+            }
+          }
+        }
+      }
+    ]
   }
 }
