@@ -143,7 +143,219 @@
               8.74
             ]
           ],
-          "observed_video_cuts_seconds": []
+          "observed_video_cuts_seconds": [],
+          "follow_up_review": {
+            "review_seconds": [
+              3.23,
+              17.72
+            ],
+            "author_intervals": [
+              {
+                "speaker": "2",
+                "start_seconds": 6.12,
+                "end_seconds": 7.04
+              },
+              {
+                "speaker": "2",
+                "start_seconds": 8.47,
+                "end_seconds": 11.59
+              },
+              {
+                "speaker": "2",
+                "start_seconds": 12.08,
+                "end_seconds": 14.1
+              },
+              {
+                "speaker": "2",
+                "start_seconds": 14.61,
+                "end_seconds": 15.64
+              }
+            ],
+            "copublished_audio_comparison": {
+              "source": "zh_dialogue_2.mp4",
+              "reference": "zh_dialogue_2.wav",
+              "search_start_s": 0.0,
+              "searched_duration_s": 21.81,
+              "reference_duration_s": 21.81,
+              "candidate_start_s": 0.0,
+              "waveform_correlation": 0.994316
+            },
+            "frames": [
+              {
+                "requested_s": 3.23,
+                "actual_pts_s": 3.24,
+                "frame_checksum": "D61CC158"
+              },
+              {
+                "requested_s": 4.4,
+                "actual_pts_s": 4.4,
+                "frame_checksum": "A6A783CE"
+              },
+              {
+                "requested_s": 5.85,
+                "actual_pts_s": 5.88,
+                "frame_checksum": "B252B0DF"
+              },
+              {
+                "requested_s": 6.14,
+                "actual_pts_s": 6.16,
+                "frame_checksum": "181D3AA0"
+              },
+              {
+                "requested_s": 6.7,
+                "actual_pts_s": 6.72,
+                "frame_checksum": "2BD4B5F6"
+              },
+              {
+                "requested_s": 7.39,
+                "actual_pts_s": 7.4,
+                "frame_checksum": "6357D622"
+              },
+              {
+                "requested_s": 8.54,
+                "actual_pts_s": 8.56,
+                "frame_checksum": "834BDCE4"
+              },
+              {
+                "requested_s": 9.75,
+                "actual_pts_s": 9.76,
+                "frame_checksum": "EE9C1A91"
+              },
+              {
+                "requested_s": 11.15,
+                "actual_pts_s": 11.16,
+                "frame_checksum": "6D05FE5A"
+              },
+              {
+                "requested_s": 12.14,
+                "actual_pts_s": 12.16,
+                "frame_checksum": "0B596405"
+              },
+              {
+                "requested_s": 13.35,
+                "actual_pts_s": 13.36,
+                "frame_checksum": "46387739"
+              },
+              {
+                "requested_s": 14.2,
+                "actual_pts_s": 14.2,
+                "frame_checksum": "EE05EF02"
+              },
+              {
+                "requested_s": 14.74,
+                "actual_pts_s": 14.76,
+                "frame_checksum": "06B98C4B"
+              },
+              {
+                "requested_s": 15.4,
+                "actual_pts_s": 15.4,
+                "frame_checksum": "B83D289D"
+              },
+              {
+                "requested_s": 15.9,
+                "actual_pts_s": 15.92,
+                "frame_checksum": "A3007B72"
+              },
+              {
+                "requested_s": 16.8,
+                "actual_pts_s": 16.8,
+                "frame_checksum": "AA2443C5"
+              },
+              {
+                "requested_s": 17.7,
+                "actual_pts_s": 17.72,
+                "frame_checksum": "A2EA6304"
+              }
+            ],
+            "local_decoded_windows_s": [
+              [
+                5.9,
+                7.25
+              ],
+              [
+                7.25,
+                11.65
+              ],
+              [
+                8.1,
+                13.92
+              ],
+              [
+                11.8,
+                14.48
+              ],
+              [
+                13.82,
+                15.9
+              ],
+              [
+                6,
+                15.9
+              ]
+            ],
+            "available_decodes": [
+              "author WAV",
+              "published MP4 audio"
+            ],
+            "local_anchor_ranges_s": {
+              "short_agreement": [
+                6.26,
+                6.3
+              ],
+              "brings_in_past_detail": [
+                8.93,
+                8.99
+              ],
+              "makes_a_more_certain_inference": [
+                12.54,
+                12.58
+              ],
+              "moves_to_what_the_other_person_should_do": [
+                14.7,
+                14.78
+              ]
+            },
+            "wav_measurements": [
+              {
+                "gate_dbfs": -42,
+                "minimum_gap_s": 0.14,
+                "internal_low_energy_ranges_s": [
+                  [
+                    6.84,
+                    8.74
+                  ],
+                  [
+                    11.29,
+                    12.34
+                  ],
+                  [
+                    13.82,
+                    14.89
+                  ]
+                ]
+              },
+              {
+                "gate_dbfs": -46,
+                "minimum_gap_s": 0.14,
+                "internal_low_energy_ranges_s": [
+                  [
+                    6.85,
+                    8.74
+                  ],
+                  [
+                    11.33,
+                    12.34
+                  ],
+                  [
+                    13.83,
+                    14.89
+                  ]
+                ]
+              }
+            ],
+            "visible_subtitle_note": "The burned-in subtitle preserves the place name. Narrow and broad decodes are inconsistent despite a high waveform match.",
+            "observation": "Both people stay together in the picture. The same person gives a short agreement, recalls a relevant detail, states the conclusion and turns the conversation toward next steps."
+          }
         },
         {
           "id": "zh_monologue_2",

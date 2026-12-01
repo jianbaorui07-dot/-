@@ -251,6 +251,8 @@ Emilia-NV 和 Emilia2 的两条真人原声可回听咳声结束后怎样接回�
 
 KeSpeech 的三组追加同稿可练转述电话、说到限制但还没给结果，以及并列说出食材。 [同一个人的两种地方读法](regional-delivery.md#把话转给另一位时先交代谁打来的)
 
+Fun-CineForge 中文对话 2 的后段可复听第二位先认同，再说自己回想起的依据，最后对另一个人交代下一步。 [真人对白里的三层话](mandarin-screen-dialogue.md#先让对方知道你同意再谈要做的事)
+
 MS-Bench 同一条直播的唱段和后续口头问句，可练背景声持续时怎样找准说话的起点。 [从试唱回到说话](mandarin-turn-taking.md#直播从试唱回到说话)
 
 WenetSpeech-Chuan 和 WenetSpeech-Yue 的作者页共解码核对 34 条四川话和粤语原录音，按场景选带转写的片段供复听。练习包含直播重复、影视评述、有声书转述、同一位讲解者的两段话以及粤语里不同条件的有无。 [方言回听与锁稿](regional-delivery.md)
