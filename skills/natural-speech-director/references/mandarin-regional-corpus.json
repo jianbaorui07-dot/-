@@ -799,6 +799,114 @@
             ]
           ],
           "observation": "An enumeration continues through hesitations and has an open item at the excerpt ending."
+        },
+        {
+          "id": "219299857220_ApkyE_95_5940",
+          "label_domain": "News",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/News/219299857220_ApkyE_95_5940.wav",
+            "sha256": "eaeab757a0550335355de1726025ef2c0fc4ca17d3e8faf3aa33bff0fa6bb566",
+            "bytes": 190124,
+            "duration_seconds": 5.94,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "7cb105df029fe4b8bae4e4cb761d6c8dd404fdf9e37c2f8cbe613d4a5a0c81eb",
+          "review_seconds": [
+            0,
+            5.94
+          ],
+          "publisher_transcript_keywords": [
+            "观众朋友们",
+            "小诀窍",
+            "屋里向"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "观众",
+            "小诀窍",
+            "屋里"
+          ],
+          "local_asr_window_probe_seconds": [
+            [
+              0,
+              3
+            ],
+            [
+              1.55,
+              5.9
+            ],
+            [
+              0,
+              5.94
+            ]
+          ],
+          "local_asr_anchor_seconds": {
+            "addresses_audience": 0.48,
+            "introduces_tip": 1.8,
+            "example_place": 3.29
+          },
+          "energy_gate_dbfs": -46.0,
+          "chosen_audio_low_energy_seconds": [
+            [
+              1.48,
+              1.83
+            ],
+            [
+              2.61,
+              2.96
+            ],
+            [
+              3.22,
+              3.37
+            ]
+          ],
+          "observation": "A short address to the viewers leads into what the host is about to show. The shorter Mandarin ASR setting locates the greeting, with place and other words subject to the published Wu transcript."
+        },
+        {
+          "id": "2233271261_gCeoE_71_6840",
+          "label_domain": "Interview",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Interview/2233271261_gCeoE_71_6840.wav",
+            "sha256": "8f44eab6435cbe5cdda67208cfd8077f74b58ff5aaf4dfc8104f19ef10a7119a",
+            "bytes": 218924,
+            "duration_seconds": 6.84,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "03fdc5d2c497b9fb6c0393026061746f0e43e81b383d0564d65cc27ddf23cccb",
+          "review_seconds": [
+            0,
+            6.84
+          ],
+          "publisher_transcript_keywords": [
+            "对伐",
+            "觉着",
+            "外加"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "对吧",
+            "感觉",
+            "再加上"
+          ],
+          "local_asr_window_probe_seconds": [
+            [
+              0,
+              2.85
+            ],
+            [
+              1.1,
+              5.55
+            ]
+          ],
+          "local_asr_anchor_seconds": {
+            "initial_filler": 0.3,
+            "checks_audience": 0.84,
+            "continues_topic": 2.1,
+            "moves_to_next_point": 3.8
+          },
+          "energy_gate_dbfs": -32.8,
+          "chosen_audio_low_energy_seconds": [],
+          "observation": "The tagged question occurs early in one continuous address before the argument continues. Use the surrounding words to judge whether the speaker asks for a response."
         }
       ]
     },
