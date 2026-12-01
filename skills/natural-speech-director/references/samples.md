@@ -13,6 +13,7 @@
 ## 可以直接试听的成品
 
 - **本 Skill 的双人普通话样音**。13 秒同事问答，含确认、意外消息和下一步交接。本轮用 Kokoro 两个内置声线合成并校对锁稿。 [合成 MP3](../assets/mandarin-dialogue-demo.mp3) · [台词与复现办法](mandarin-dialogue-demo.md)
+- **本 Skill 的会议进度问答**。约 8 秒的双人合成，带先应答、再交代进度的同稿停连练习。 [合成 MP3](../assets/mandarin-meeting-demo.mp3) · [测量与复现](mandarin-turn-taking.md#同稿练习接过话轮)
 - **IndexTTS2 中文情绪对照**。同一句、同一个音色提示有不同情绪权重的试听。适合比较哪些口气变化符合语境。 [GitHub](https://github.com/index-tts/index-tts) · [官方试听](https://index-tts.github.io/index-tts2.github.io/)
 
 - **Breeze TTS 2 中文样例**。先听「Research & News」的克制解说。角色演绎可以听别的场景，再按用途挑对照。 [官方中文试听](https://breezeblue.ai/zh/breeze-tts-2)
@@ -78,6 +79,8 @@ Dai 等人的试音页有真人原录音、逐字韵律标注和三种条件的�
 ### 真人对话里的换人、短应与重叠
 
 SmoothConv 公开示例的两段闲聊和一段教学对话均已解码为双通道音频。按作者人工标注和字幕核对了七个窗口，涵盖问答、短笑、同说、抢答和承接答句的追问。 [原音位置与接话练习](mandarin-turn-taking.md#作者样例的回听位置)
+
+MS-Bench 示例 1 和 8 来自 AISHELL-4 和 AliMeeting 现场会议录音。按原音和作者逐句标注核对了三个窗口，能听到请人开口、问题中途短应和多条话题并行。 [会议回听位置](mandarin-turn-taking.md#会议里的短应和接过话轮)
 
 ### 同稿问句的语境与标点
 

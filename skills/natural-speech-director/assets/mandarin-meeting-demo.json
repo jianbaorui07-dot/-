@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "id": "question",
+      "text": "谁先说一下进度？",
+      "sid": 3,
+      "voice": "zf_001",
+      "speed": 1.0,
+      "gain_db": 2.0,
+      "wav": "question.wav",
+      "gap_before_ms": 65
+    },
+    {
+      "id": "answer",
+      "text": "我先说两句。",
+      "sid": 58,
+      "voice": "zm_009",
+      "speed": 0.98,
+      "gain_db": 4.0,
+      "wav": "answer.wav",
+      "gap_before_ms": 120
+    },
+    {
+      "id": "detail",
+      "text": "两个页面已经改完了，首页还在等数据。",
+      "sid": 58,
+      "voice": "zm_009",
+      "speed": 0.98,
+      "gain_db": 4.0,
+      "wav": "detail.wav",
+      "gap_before_ms": 45
+    }
+  ],
+  "comparison": {
+    "cue_id": "detail",
+    "extra_gap_ms": 450
+  }
+}

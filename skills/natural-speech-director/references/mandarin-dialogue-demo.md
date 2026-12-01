@@ -23,7 +23,7 @@
 export MANDARIN_SKILL_DIR="$PWD/skills/natural-speech-director"
 export MANDARIN_DEMO_DIR="$(mktemp -d)"
 export MANDARIN_KOKORO_DIR=/path/to/kokoro-int8-multi-lang-v1_1
-cp "$MANDARIN_SKILL_DIR/assets/mandarin-dialogue-demo.json" "$MANDARIN_DEMO_DIR/plan.json"
+cp "$MANDARIN_SKILL_DIR/assets/${MANDARIN_DEMO_PLAN:-mandarin-dialogue-demo.json}" "$MANDARIN_DEMO_DIR/plan.json"
 
 python - <<'PY'
 import json
@@ -69,8 +69,9 @@ for cue in plan["cues"]:
         str(work_dir / cue["wav"]),
     ], check=True)
 
-answer = next(cue for cue in plan["cues"] if cue["id"] == "answer")
-answer["gap_before_ms"] += 500
+comparison = plan.get("comparison", {"cue_id": "answer", "extra_gap_ms": 500})
+cue = next(cue for cue in plan["cues"] if cue["id"] == comparison["cue_id"])
+cue["gap_before_ms"] += comparison["extra_gap_ms"]
 (work_dir / "plan-later.json").write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
 PY
 

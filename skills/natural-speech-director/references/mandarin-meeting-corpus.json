@@ -1,0 +1,85 @@
+{
+  "collected_on": "2026-12-01",
+  "source": {
+    "name": "MS-Bench 公开会议录音示例",
+    "demo_page": "https://aslp-lab.github.io/MS-Bench/",
+    "paper": "https://arxiv.org/abs/2610.25824",
+    "revision": "f1869a5207de857dbe75d681971986d261329065",
+    "timeline_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/demo-data/representative_examples.json",
+    "timeline_sha256": "3c0963e3e579fac741f3e7c9dc0cffaf959b5460aea88a3cc4444528c4bddfab",
+    "clock": "Seconds from each MP3 excerpt start. Both excerpts start at source timestamp 0."
+  },
+  "samples": [
+    {
+      "id": "aishell4::M_R003S01C01",
+      "demo_sample_number": 1,
+      "recording_condition": "AISHELL-4 真人会议，原录音为八通道圆形麦克风阵列，作者预览为单声道",
+      "upstream_release": "https://www.openslr.org/111/",
+      "upstream_license": "CC BY-SA 4.0",
+      "audio_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/audio/meeting-aishell4.mp3",
+      "audio_sha256": "e384d682f9715cf1d2c983fc1ba92b1867732351163cd2175bacc9108b92c0a3",
+      "bytes": 2400237,
+      "decoded_duration_seconds": 299.9,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "textgrid_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/textgrids/aishell4__M_R003S01C01.TextGrid",
+      "textgrid_sha256": "df0cc57848812903dc7e14434b7d899955f9fedf1e326f0878b50b44d73ba701"
+    },
+    {
+      "id": "alimeeting_far::R8005_M8009",
+      "demo_sample_number": 8,
+      "recording_condition": "AliMeeting 真人会议，原录音为远场八通道麦克风阵列，作者预览为单声道",
+      "upstream_release": "https://www.openslr.org/119/",
+      "upstream_license": "CC BY-SA 4.0",
+      "audio_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/audio/heavy-overlap-alimeeting.mp3",
+      "audio_sha256": "3e85f3e97fade1fe3a30deae879a159fcc0853903dc63ebc304a91a9665dd94d",
+      "bytes": 2400237,
+      "decoded_duration_seconds": 299.9,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "textgrid_url": "https://raw.githubusercontent.com/ASLP-lab/MS-Bench/f1869a5207de857dbe75d681971986d261329065/assets/textgrids/alimeeting_far__R8005_M8009.TextGrid",
+      "textgrid_sha256": "dde3ed15bd8f28ca94dde4bd79729dd6bed63305271daa4f8db7297409b0f0d8"
+    }
+  ],
+  "windows": [
+    {
+      "sample_id": "aishell4::M_R003S01C01",
+      "id": "invitation_to_speak",
+      "review_seconds": [163.7, 181.25],
+      "author_timeline_indices_zero_based": [24, 25, 26],
+      "question": {"speaker": "spk_01_M", "start_seconds": 163.90662, "end_seconds": 168.64709},
+      "response": {"speaker": "spk_06_F", "start_seconds": 170.11724, "end_seconds": 181.09084},
+      "annotation_gap_seconds": 1.47015,
+      "measured_low_energy_windows_seconds": [[168.31, 170.51]]
+    },
+    {
+      "sample_id": "alimeeting_far::R8005_M8009",
+      "id": "acknowledgements_then_change_of_question",
+      "review_seconds": [70.7, 90.0],
+      "measurement_span_seconds": [70.7, 81.2],
+      "author_timeline_indices_zero_based": [40, 41, 42, 43, 47],
+      "question": {"speaker": "spk_03", "start_seconds": 71.0, "end_seconds": 75.2},
+      "overlapping_responses": [
+        {"speaker": "spk_04", "start_seconds": 73.66, "end_seconds": 74.46},
+        {"speaker": "spk_01", "start_seconds": 74.18, "end_seconds": 74.6}
+      ],
+      "next_full_turn": {"speaker": "spk_04", "start_seconds": 75.69, "end_seconds": 89.88},
+      "annotation_gap_seconds": 0.49,
+      "measured_low_energy_windows_seconds": [[75.3, 75.48]]
+    },
+    {
+      "sample_id": "alimeeting_far::R8005_M8009",
+      "id": "question_threads_overlap",
+      "review_seconds": [109.5, 123.1],
+      "author_timeline_indices_zero_based": [71, 72, 73, 74, 75],
+      "question": {"speaker": "spk_01", "start_seconds": 112.42, "end_seconds": 115.07},
+      "prior_turn_overlap_seconds": [112.42, 112.62],
+      "overlapping_turn": {"speaker": "spk_04", "start_seconds": 114.14, "end_seconds": 120.52}
+    }
+  ],
+  "measurement": {
+    "script": "../scripts/delivery-profile.py",
+    "min_internal_gap_seconds": 0.14,
+    "note": "Author timing and text were cross-checked against the matching TextGrid intervals. Energy windows are measurements of the published mono mixes."
+  }
+}
