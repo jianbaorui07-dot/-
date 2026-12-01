@@ -33,6 +33,12 @@
 | 气口以后像丢了一句或多念了个字 | [叹气之后继续说结果](../assets/mandarin-sigh-and-return-to-the-result-audition.json) | 刚才找到了什么？今天那份还要不要再找？ |
 | 英文词都念出来了，听众不知道下一步做什么 | [把会议和文档接到动作](../assets/mandarin-mixed-meeting-and-action-plan-audition.json) | 什么时候可以开文件？打开哪一份，填哪一栏？ |
 | 情绪说得很有力，听者分不清事实和调侃 | [交代情况和轻轻打趣](../assets/mandarin-report-or-tease-about-being-last-audition.json) | 约定实现了吗？谁关的灯？哪里听出了打趣？ |
+| 听者插话后，讲的人忘了自己刚讲到哪儿 | [把故事接回原来那天](../assets/mandarin-bring-the-story-back-to-the-rainy-day-audition.json) | 从哪个词接回原来的时间？先发生了什么？ [车内闲聊](mandarin-turn-taking.md#听者听得着急时仍然把故事讲完) |
+| 第三个人进了画面，台词听起来仍朝着原来的搭档 | [把新来的人请进话里](../assets/mandarin-screen-bring-a-third-person-into-the-discussion-audition.json) | 哪句话开始换了对象？第三个人要看哪张画？ [画面定位](mandarin-screen-line-reading.md#两个人争论时把新来的人请进话里) |
+| 整句变响，吃惊还是没有落到具体的消息上 | [同一条消息的三个演法](../assets/mandarin-surprised-without-losing-uncertainty-audition.json) | 哪个词之前已经感到吃惊？听者还能否说清这只是可能？ [真人同稿的词位](mandarin-emotion.md#吃惊时也把消息的不确定说出来) |
+| 两个时间都说了，听者以为其中一个已经确定 | [等过之后再答清楚](../assets/mandarin-answer-a-repeated-question-with-what-you-know-audition.json) | 哪个是寄出时间？哪两个到达时间还在确认？ [两次发问及回答](mandarin-turn-taking.md#回应一再追问时把确定和待确认的说开) |
+| 粤语里只听到了预计数字 | [把数字和条件连着说](../assets/cantonese-give-the-forecast-with-its-condition-audition.json) | 还要确认什么？满足了条件以后会早多久？ [粤语原声的条件词](regional-delivery.md#报出数字时一起保留成立的条件) |
+| 中文接英文或英文接中文时，气声听起来像多念了一个词 | [咳声后接回固定台词](../assets/mandarin-mixed-cough-around-the-english-line-audition.json) | 英文句听全了吗？气声发生在哪一句之前或之后？ [原声及锁稿设置](mandarin-mixed-delivery.md#咳声过后把英文和接回的中文说完整) |
 
 在确定演法前，先查原稿里的否定、日期、称呼和动作顺序。需要更多同类例子时，从上表的听审问题选两处有前后文的原音。使用同稿入口批量核对计划，实际听感按当次试听记录。 [锁稿](audition.md#锁稿校对) · [同稿检查](cloud-handoff.md#云端第一轮)
 
@@ -59,11 +65,11 @@
 
 先为角色选定声线。已有获准参考时，Breeze 的 Voice Direction 计划在 `ref_audio` 和 `ref_text` 填同一段录音与对应逐字稿，三条用相同模型版本、种子和 CFG。依据文本设计新声线时，先选定并保存角色音色，再用这份参考比较演法。把上文和语气放进导演提示，台词字段保留要说出口的字。 [角色参考与 Breeze 参数](mandarin-delivery.md#breeze-中文同稿试音)
 
-只做导演准备时，可以用现成的校验入口检查计划的正文、候选编号和采样字段。
+准备导演稿时，可以用离线入口逐一检查计划正文、候选编号、采样字段和计划引用的文件。读报告中的计划数和候选数，再从上表选一份需要进一步复听的稿。
 
 ~~~bash
 python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py \
-  skills/natural-speech-director/assets/mandarin-speaking-styles-audition.json --check
+  skills/natural-speech-director/assets --check
 ~~~
 
 笑和叹气沿用角色的当时处境。比如确认对方回来后松口气，可以把 `你回来了。[叹气]我刚想给你打电话。` 作为这个位置的附加练习。原台词和字幕仍用原稿，用锁稿工具检查标记以外的字，并单独比较这个声音有没有接住前后两句。 [发声标记与锁稿](mandarin-delivery.md#同稿试音里只加一个声音) · [Breeze 官方模式说明](https://github.com/breezeblue-ai/breeze-tts)
