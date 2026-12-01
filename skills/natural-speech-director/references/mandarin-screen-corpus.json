@@ -3122,6 +3122,151 @@
               "measured_low_energy_interval_count": 8
             }
           ]
+        },
+        {
+          "id": "msu_bench_cardhouse_ep2",
+          "title": "纸牌屋",
+          "language": "English",
+          "source_recording": "Author video preview with original screen performances and scene audio",
+          "video": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/video-example/cardhouse-ep2.mp4",
+            "sha256": "c1bfa5868aa7bdb9063b364b09113ba5a35c9fc6c9177a0ecb15094e89ce0a4e",
+            "bytes": 4994233,
+            "duration_seconds": 192.058725,
+            "decoded_audio_duration_seconds": 192.0290625,
+            "width": 640,
+            "height": 480
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/annotations/cardhouse-ep2.json",
+          "label_sha256": "290bdbeb41a289531d444c714a897bc64b238db8875821dbd50c1f5553dc5e2d",
+          "label_check": {
+            "author_segments": 43,
+            "author_end_seconds": 308.0,
+            "segments_extending_beyond_video": 12,
+            "status": "Separate edits; review windows use the decoded video timeline.",
+            "local_transcript": "Offline SenseVoice; treat word positions as approximate.",
+            "reference_matching": "Normalized correlation of decoded mono signals at 8000 Hz. A match identifies clip origin."
+          },
+          "reference_clip_checks": [
+            {
+              "author_id": "seg_003",
+              "publisher_claimed_speaker": "spk_3",
+              "author_seconds": [
+                8.3,
+                9.9
+              ],
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/demo_qa_audio/level1/cardhouse-ep2/Speaker_Attribute_Recognition-Speaker_Profiling_spk_a.mp3",
+              "sha256": "c6a4edcfc86844cf873a7f4860fa6e10e6fe9ece25494042bd116114ab6801ac",
+              "matched_start_seconds": 8.3,
+              "alignment_pearson": 0.999741,
+              "local_asr_observation": "Local transcript agrees on the days versus months correction."
+            },
+            {
+              "author_id": "seg_022",
+              "publisher_claimed_speaker": "spk_3",
+              "author_seconds": [
+                118.5,
+                123.7
+              ],
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/demo_qa_audio/level1/cardhouse-ep2/Speaker_Attribute_Recognition-Emotion_Recognition_spk_a.mp3",
+              "sha256": "241592bd7e7d41154baf292a55bf5463ace6809642abd0e8e8252a64f73bbdc4",
+              "matched_start_seconds": 118.5004,
+              "alignment_pearson": 0.983436,
+              "local_asr_observation": "Local transcript discusses who should handle the matter; the line labelled for this clip is located around 79.02 seconds of the preview."
+            },
+            {
+              "author_id": "seg_029",
+              "publisher_claimed_speaker": "spk_5",
+              "author_seconds": [
+                143.2,
+                144.5
+              ],
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/demo_qa_audio/level2/cardhouse-ep2/Dialogue_Structure_Analysis-QA_Structure_ID_spk_a.mp3",
+              "sha256": "ff7ecf1db066afaa9b795abe9e7372be276570fe78d9dc77dc4fd8c4b3aff2d5",
+              "matched_start_seconds": 143.2004,
+              "alignment_pearson": 0.998467,
+              "local_asr_observation": "Local transcript has an acknowledgement; the line labelled for this clip is located around 103.56 seconds of the preview."
+            },
+            {
+              "author_id": "seg_031",
+              "publisher_claimed_speaker": "spk_3",
+              "author_seconds": [
+                149.6,
+                159.3
+              ],
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/demo_qa_audio/level2/cardhouse-ep2/Dialogue_Contextual_Reasoning-Multi-speaker_Viewpoint_Summarization_spk_a.mp3",
+              "sha256": "c9c43d351452762edaadd94837af2de7df2213e13627fc5dfa8b9785a1495e72",
+              "matched_start_seconds": 149.6006,
+              "alignment_pearson": 0.992633,
+              "local_asr_observation": "Local transcript discusses somebody being respected; the line labelled for this clip is located around 109.68 seconds of the preview."
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                6.4,
+                14.5
+              ],
+              "checked_frames_seconds": [
+                6.9,
+                8.4,
+                9.45,
+                10.6,
+                12.9,
+                14.2
+              ],
+              "measured_low_energy_seconds": [
+                [
+                  9.88,
+                  10.18
+                ],
+                [
+                  10.91,
+                  11.12
+                ]
+              ],
+              "matched_turn_id": "seg_003",
+              "observation": "The line revises months to days; the shot cuts to the standing speaker during the line."
+            },
+            {
+              "review_seconds": [
+                62.7,
+                76.3
+              ],
+              "checked_frames_seconds": [
+                63.1,
+                64.9,
+                68.9,
+                71.4,
+                72.6,
+                73.9
+              ],
+              "local_asr_start_seconds": 64.4,
+              "related_author_start_seconds": 102.8,
+              "observation": "Discussion of a first impression is located in the decoded edit and precedes a close-up of the other person."
+            },
+            {
+              "review_seconds": [
+                181.8,
+                188.5
+              ],
+              "checked_frames_seconds": [
+                182.9,
+                184.7,
+                185.4,
+                186.15,
+                187.1,
+                188.2
+              ],
+              "local_asr_thanks_and_response_seconds": [
+                185.34,
+                186.66
+              ],
+              "related_author_start_seconds": 305.1,
+              "measured_low_energy_interval_count": 0,
+              "observation": "The two people move from seated conversation to an acknowledgement at the doorway."
+            }
+          ]
         }
       ],
       "catalogue_check": {
