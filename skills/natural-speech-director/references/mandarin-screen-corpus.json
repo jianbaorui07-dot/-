@@ -989,6 +989,82 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sintel_full_durian_mirror",
+          "language": "English",
+          "revision": "bf5d196e085a245328c0e272acb936a4aa9dea35",
+          "source_recording": "Complete licensed animated film with original human character dialogue and soundtrack",
+          "video": {
+            "url": "https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/bf5d196e085a245328c0e272acb936a4aa9dea35/sintel.mp4",
+            "sha256": "8a9c1c0ca9c64659e4c05c0d3386ed2b05eca5737873eb3c0b4fe2dc22df8197",
+            "bytes": 133131952,
+            "duration_seconds": 888.000726,
+            "width": 512,
+            "height": 292
+          },
+          "dialogue_reference": "https://en.wikisource.org/wiki/Sintel",
+          "timing_note": "Full-film times. Approximate name onsets come from local recognition in overlapping windows and are supported by frame and dialogue checks. The MDN excerpt uses its own edit clock.",
+          "review_windows": [
+            {
+              "review_seconds": [
+                226.8,
+                231.0
+              ],
+              "approximate_name_onsets_seconds": [
+                228.42
+              ],
+              "checked_frames_seconds": [
+                227.3,
+                228.2,
+                230.9
+              ],
+              "measured_low_energy_window_count": 1,
+              "observation": "Sintel says good night and then says the name as part of the same phrase."
+            },
+            {
+              "review_seconds": [
+                249.6,
+                267.0
+              ],
+              "approximate_name_onsets_seconds": [
+                250.56,
+                264.96
+              ],
+              "checked_frames_seconds": [
+                249.6,
+                251.0,
+                252.58,
+                263.6,
+                265.1,
+                267.0
+              ],
+              "measured_low_energy_window_count": 4,
+              "observation": "Name during a playful chase in the market, then a more isolated call while searching."
+            },
+            {
+              "review_seconds": [
+                619.3,
+                634.1
+              ],
+              "approximate_name_onsets_seconds": [
+                621.42,
+                625.86
+              ],
+              "checked_frames_seconds": [
+                619.3,
+                621.55,
+                622.9,
+                624.84,
+                625.83,
+                628.25,
+                631.61,
+                634.1
+              ],
+              "measured_low_energy_window_count": 0,
+              "observation": "Two detected calls accompany a look back at the companion she is trying to recognize. Compare the adjacent reaction shots."
+            }
+          ]
         }
       ],
       "accessibility_caption_url": "https://raw.githubusercontent.com/chrisdavidmills/html5-captions-and-subtitles-content-kit/400f234c4dcafb7505f67ee7262f748662d667bf/demo/step4/vtt/sintel-captions-en.vtt",
