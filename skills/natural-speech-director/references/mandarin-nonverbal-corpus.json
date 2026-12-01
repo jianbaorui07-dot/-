@@ -523,7 +523,33 @@
       "duration_s": 5.056,
       "author_event_tags": [
         "[Cough]"
-      ]
+      ],
+      "review": {
+        "author_event_position": "before the first spoken phrase",
+        "local_decode_windows_seconds": [
+          [
+            0,
+            0.9
+          ],
+          [
+            0,
+            1.8
+          ],
+          [
+            0.45,
+            2.85
+          ],
+          [
+            0,
+            4.5
+          ]
+        ],
+        "local_first_word_seconds_uncut_windows": [
+          0.36,
+          0.42
+        ],
+        "observation": "The local short and whole windows find the first English phrase but return no separate cough token."
+      }
     },
     {
       "source_path": "asr_en/04.wav",
@@ -621,8 +647,8 @@
     "revision": "84def8c2c65e59a50ed4a7c55b0cddcc3571751b",
     "recording_type": "The author presents these as recorded dataset examples after data processing. NVASR event annotations and local probes are separate.",
     "review_counts": {
-      "samples": 5,
-      "decoded_duration_s": 26.145749
+      "samples": 6,
+      "decoded_duration_s": 30.186061
     },
     "min_quiet_window_s": 0.14,
     "samples": [
@@ -944,6 +970,43 @@
             4.76
           ]
         ]
+      },
+      {
+        "id": "eb310bc5b8476537_191_000",
+        "source_path": "assets/preview/eb310bc5b8476537_191_000.m4a",
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/eb310bc5b8476537_191_000.m4a",
+        "sha256": "fe796122ab5fcb935604597bfae257ac19cfa71eacc5bb8c848d039371a12812",
+        "bytes": 43111,
+        "decoded_seconds": 4.040312,
+        "author_event_tags": [
+          "[Cough]"
+        ],
+        "review": {
+          "author_event_position": "after a false start and before the complete Mandarin action phrase",
+          "local_decode_windows_seconds": [
+            [
+              0,
+              1.6
+            ],
+            [
+              0.32,
+              1.35
+            ],
+            [
+              0.8,
+              3.25
+            ],
+            [
+              0,
+              4.25
+            ]
+          ],
+          "local_restart_seconds": [
+            1.32,
+            1.4
+          ],
+          "observation": "Narrow recognition inside the approximate nonspeech window returns an unrelated sound. Beginning and ending words are clearer when read around the full restart."
+        }
       }
     ]
   }

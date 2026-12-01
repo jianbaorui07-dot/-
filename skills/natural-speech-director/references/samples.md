@@ -247,6 +247,8 @@ EARS 新核对的两位各有两段即兴独白。用两个选段比较先提出
 
 《Tears of Steel》的片头倒数及后段演出开始口令，可练在配乐和动作里保留每一个数，再把话交给画内人物。 [倒数和画内起音](mandarin-screen-dialogue.md#数完以后把开始的口令交给演员)
 
+Emilia-NV 和 Emilia2 的两条真人原声可回听咳声结束后怎样接回词句。对应的中英混用练习可离线核对两种写法。 [咳声和中英切换](mandarin-mixed-delivery.md#咳声过后把英文和接回的中文说完整)
+
 MS-Bench 同一条直播的唱段和后续口头问句，可练背景声持续时怎样找准说话的起点。 [从试唱回到说话](mandarin-turn-taking.md#直播从试唱回到说话)
 
 WenetSpeech-Chuan 和 WenetSpeech-Yue 的作者页共解码核对 34 条四川话和粤语原录音，按场景选带转写的片段供复听。练习包含直播重复、影视评述、有声书转述、同一位讲解者的两段话以及粤语里不同条件的有无。 [方言回听与锁稿](regional-delivery.md)

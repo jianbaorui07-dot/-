@@ -10,7 +10,9 @@ import unicodedata
 
 
 PAUSE_MARKS = re.compile(r"[\s,、。.!?;:…“”‘’「」『』《》()]+")
-BREEZE_EVENT_TAGS = re.compile(r"\[(?:笑|咳嗽|清嗓子|叹气)\]")
+BREEZE_EVENT_TAGS = re.compile(
+    r"\[(?:笑|咳嗽|清嗓子|叹气)\]|\((?:laugh|cough|clears throat|sigh)\)"
+)
 TOKEN_CHAR = r"A-Za-z0-9_.:+%/,~−–—±\-"
 
 

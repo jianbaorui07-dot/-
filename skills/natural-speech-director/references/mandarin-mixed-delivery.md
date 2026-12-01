@@ -21,6 +21,12 @@ python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py skills/
 
 两条等响并打乱顺序。先听完整段落，请听者复述三个词及对应的动作。再记录哪一处出现多余停顿、字母不清或切回中文时口气断开。听者能辨明信息后，以整段听感决定是否保留连读提示。 [盲听前校准响度](audition.md#盲听前校准响度)
 
+### 咳声过后把英文和接回的中文说完整
+
+Emilia-NV 的英语原始识别输入 `03` 在首句前标了咳声，自动词位约 0.36–0.42 秒已给出第一个词，没有单独报咳声。Emilia2 的中英混用片段 `eb310bc5b8476537_191_000` 把咳声标在没说完整的一次起头和后续陈述之间，约 1.32–1.40 秒有继续说的词位。事件附近的局部识别容易只有一个杂音或标点。先听事件后谁接着说，复核整句再标气口。 [英语原音](https://nvspeech170k.github.io/#asr-demo) · [混用预览](https://charlesnii.github.io/Emilia2-demo/#preview) · [标注和局部量测](mandarin-nonverbal-corpus.json)
+
+用「你等我一下。I can explain. 我先把刚才的顺序说清楚。」练。保留一个短咳的位置变化，在英文起头前用 `(cough)`，或在说完英文回到中文前用 `[咳嗽]`。两条仍是同一份原稿。用发声标记模式核对位置和字，用普通模式复查转写有没有把咳声识别成要念的词。让听者复述英文句及后面的行动，再指出听到的声音是在开口前还是说完后。 [原创同稿](../assets/mandarin-mixed-cough-around-the-english-line-audition.json) · [发声标记校对](mandarin-delivery.md#同稿试音里只加一个声音)
+
 ## 样音的复听位置
 
 从 DOTA-ME-CS 采集了 12 条以普通话为主的真人朗读，覆盖五组录音编号，解码合计约 57 秒。每条通过编号对应作者的录制稿，筛选时核过作者的增强样本清单。下面几条可以直接起练。录音用于观察换语位置和听感，数据页保留作者发布的入口。 [论文与录制方法](https://doi.org/10.1007/s12652-026-05119-x) · [原稿表](https://github.com/zifanwei/asr-code-switch/blob/ab774a8c0dad05e742680b93a63a3d03fbb4444e/data/recorded_text/short_audio.csv)

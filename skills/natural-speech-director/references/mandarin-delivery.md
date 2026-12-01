@@ -37,7 +37,7 @@
 
 同一个熟人敲门的背景，固定声线、同一导演提示和采样设置。A 用「啊，原来是你。快进来吧。」。B 的合成输入是 `啊，原来是你。[笑]快进来吧。`。用同一底稿校对两条，再回听笑放在这个位置是否像刚认出人、前面的「啊」和后面的「吧」是否自然、两句是否接得上。先听整段，再比较中间那个气口。
 
-用 `review-copy.py` 的 `--breeze-input` 模式检查合成用稿。第二个文件传准备送入 Breeze 的文字，报告列出带方括号的四种已核实事件和它们的位置，其余内容继续按锁稿检查。回到自动转写时使用普通模式，把被念出来的标记词当作待复听的字词差异。
+用 `review-copy.py` 的 `--breeze-input` 模式检查合成用稿。第二个文件传准备送入 Breeze 的文字，报告列出方括号里的中文标记与圆括号里的英文标记及其位置。四种英文写法为 `(laugh)`、`(cough)`、`(clears throat)`、`(sigh)`。回到自动转写时使用普通模式，把被念出来的标记词当作待复听的字词差异。 [Breeze 发声标记说明](https://github.com/breezeblue-ai/breeze-tts/blob/a43d19e718b322e1cb3b2aa66f6d37d7945f4b21/README.md)
 
 ```text
 python -X utf8 <Skill目录>/scripts/review-copy.py <核准台词.txt> <Breeze用稿.txt> --breeze-input --focus 啊 --focus 吧
@@ -92,7 +92,7 @@ Emilia-NV 识别演示里的 18 条中文录音和五条英语录音都已解码
 
 ### 短声过后接回那句要紧的话
 
-Emilia2 作者的五条普通话发声预览约 26.15 秒。作者的方括号来自发声识别标注，本地又按整条和较窄的窗口定位词句。复听时把发声和它要接上的字分别对到原录音。 [作者预览](https://charlesnii.github.io/Emilia2-demo/#preview) · [发声标签与时间](mandarin-nonverbal-corpus.json)
+这组 Emilia2 普通话发声预览的首批五条约 26.15 秒。作者的方括号来自发声识别标注，本地又按整条和较窄的窗口定位词句。复听时把发声和它要接上的字分别对到原录音。 [作者预览](https://charlesnii.github.io/Emilia2-demo/#preview) · [发声标签与时间](mandarin-nonverbal-corpus.json)
 
 | 复听入口 | 两边的话怎样接 |
 | --- | --- |
