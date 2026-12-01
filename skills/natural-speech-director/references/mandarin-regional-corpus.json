@@ -486,6 +486,230 @@
           "observation": "Both readings were locally transcribed with a homophone for the county-district term."
         }
       ]
+    },
+    {
+      "name": "WenetSpeech-Wu",
+      "language": "Wu Chinese (publisher designation)",
+      "revision": "67210fcd61dd71180a49c928ee1541de319ca961",
+      "demo": "https://hujingbin1.github.io/WenetSpeechWu-Demo-Page-Public/#Data-Samples",
+      "paper": "https://arxiv.org/abs/2601.11027",
+      "usage_notes": "https://huggingface.co/datasets/ASLP-lab/WenetSpeech-Wu",
+      "use": "Public original recordings in the author domain showcase, used to study phrasing. Dataset card lists Apache 2.0.",
+      "labels_url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/index.html",
+      "labels_sha256": "35670cc8540c044afed3927259a076cf494b3cba5f4f1acc5584d4aac050ddf2",
+      "scanned_recording_count": 24,
+      "domain_counts": {
+        "Audiobook": 2,
+        "Children": 2,
+        "Commentary": 2,
+        "Culture": 2,
+        "Education": 2,
+        "Entertainment": 2,
+        "Interview": 2,
+        "Music": 2,
+        "News": 2,
+        "Podcast": 2,
+        "RadioDrama": 2,
+        "Vlog": 2
+      },
+      "total_decoded_duration_seconds": 172.2,
+      "measurement_notes": "Publisher Wu transcript and Mandarin translation are separate. Local Mandarin SenseVoice word positions are approximate replay cues. Energy measurements use adaptive gates described for each file.",
+      "samples": [
+        {
+          "id": "223327125017_iUyFc_15_7340",
+          "label_domain": "Children",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Children/223327125017_iUyFc_15_7340.wav",
+            "sha256": "85ec5d418edaf0a0a7e7d48bd03778dcd37e342d3f16746aeb8e587ba7d6870e",
+            "bytes": 234924,
+            "duration_seconds": 7.34,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "e45d33aad046b1abbeed4b289e18073d2de9c71b12f8e7cef02a248d14d9233e",
+          "review_seconds": [
+            0,
+            7.34
+          ],
+          "publisher_transcript_keywords": [
+            "囥",
+            "物事",
+            "呢"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "藏",
+            "东西"
+          ],
+          "local_asr_anchor_seconds": {
+            "rhetorical_question": 3.24,
+            "sentence_particle": 6.66
+          },
+          "energy_gate_dbfs": -33.3,
+          "chosen_audio_low_energy_seconds": [
+            [
+              0.62,
+              1.08
+            ],
+            [
+              2.6,
+              2.82
+            ],
+            [
+              4.24,
+              4.47
+            ]
+          ],
+          "observation": "The author transcript continues from narration into a rhetorical question. Local ASR locates the question and ending particle, while another core word is mistranscribed."
+        },
+        {
+          "id": "223327121325_nh7uf_216_7600",
+          "label_domain": "Education",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Education/223327121325_nh7uf_216_7600.wav",
+            "sha256": "f546cb59af2c062478a967c9fe92be8cc839855c592eac659d7ac243840dd99f",
+            "bytes": 243244,
+            "duration_seconds": 7.6,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "58ab30c101baa16ef8b013bc53ea0621d12b1e906401b8681a529f7db50d9c62",
+          "review_seconds": [
+            0,
+            7.6
+          ],
+          "publisher_transcript_keywords": [
+            "也就是",
+            "阿拉"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "我们"
+          ],
+          "local_asr_anchor_seconds": {
+            "opening_term": 0.72,
+            "definition_transition": 2.34
+          },
+          "energy_gate_dbfs": -35.6,
+          "chosen_audio_low_energy_seconds": [
+            [
+              1.55,
+              2.48
+            ]
+          ],
+          "observation": "States a term, then begins the explanation after a low-energy window."
+        },
+        {
+          "id": "223327129788_wmj9K_106_5780",
+          "label_domain": "Podcast",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Podcast/223327129788_wmj9K_106_5780.wav",
+            "sha256": "4584ddaf79f2e4c3332db9f193a8375b311a361b377a2ee95fe9fd932b314b85",
+            "bytes": 185004,
+            "duration_seconds": 5.78,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "236753dc8a9b182a07297f4c184dc87f3ebfd01b5fc0bb1df250bd2244bdb2cf",
+          "review_seconds": [
+            0,
+            5.78
+          ],
+          "publisher_transcript_keywords": [
+            "侬",
+            "对"
+          ],
+          "publisher_mandarin_gloss_keywords": [
+            "你",
+            "对"
+          ],
+          "local_asr_anchor_seconds": {
+            "first_agreement": 1.08,
+            "second_agreement": 1.98,
+            "direct_address": 2.34
+          },
+          "energy_gate_dbfs": -36.4,
+          "chosen_audio_low_energy_seconds": [
+            [
+              1.42,
+              2.1
+            ],
+            [
+              2.89,
+              3.25
+            ]
+          ],
+          "observation": "Repeated acknowledgement flows into directly addressing the other participant."
+        },
+        {
+          "id": "223327118769_4kMcH_397_5900",
+          "label_domain": "RadioDrama",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/RadioDrama/223327118769_4kMcH_397_5900.wav",
+            "sha256": "49984d27a2639a0252417880e6696404dab46d233bb638f9c3c60ab6dcd98617",
+            "bytes": 188844,
+            "duration_seconds": 5.9,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "78385dbd5c129352b791b579b2013a2a14476003bd8661ec981f21db9fe70fe0",
+          "review_seconds": [
+            0,
+            5.9
+          ],
+          "publisher_transcript_keywords": [
+            "因为"
+          ],
+          "publisher_mandarin_gloss_keywords": [],
+          "local_asr_anchor_seconds": {},
+          "energy_gate_dbfs": -32.8,
+          "chosen_audio_low_energy_seconds": [
+            [
+              3.08,
+              4.32
+            ]
+          ],
+          "observation": "The author labels a radio-drama passage that gives the person’s state before the reason."
+        },
+        {
+          "id": "223327128304_bs461_145_5760",
+          "label_domain": "Vlog",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/hujingbin1/WenetSpeechWu-Demo-Page-Public/67210fcd61dd71180a49c928ee1541de319ca961/audios/domain_samples/Vlog/223327128304_bs461_145_5760.wav",
+            "sha256": "d25aaa5c418371b41763ad546af2ed23cd9c5a56abe1998f265f96194772deb6",
+            "bytes": 184364,
+            "duration_seconds": 5.76,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "decoded_pcm_mono_16khz_f32le_sha256": "db6addd9baf199e41b46154bbb62090e87d4ed9093d85d21430ff9cd6b0df95a",
+          "review_seconds": [
+            0,
+            5.76
+          ],
+          "publisher_transcript_keywords": [
+            "呃",
+            "啊",
+            "还有"
+          ],
+          "publisher_mandarin_gloss_keywords": [],
+          "local_asr_anchor_seconds": {
+            "hesitation": 1.68,
+            "following_item": 1.92,
+            "ongoing_list": 4.44
+          },
+          "energy_gate_dbfs": -46.0,
+          "chosen_audio_low_energy_seconds": [
+            [
+              2.51,
+              2.88
+            ],
+            [
+              3.78,
+              4.5
+            ]
+          ],
+          "observation": "An enumeration continues through hesitations and has an open item at the excerpt ending."
+        }
+      ]
     }
   ]
 }
