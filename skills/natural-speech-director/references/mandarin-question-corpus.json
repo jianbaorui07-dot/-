@@ -1,0 +1,248 @@
+{
+  "collected_on": "2026-12-01",
+  "source": {
+    "revision": "19d1115d11975ebf6a5a576536226347eed2540f",
+    "demo_url": "https://aslp-lab.github.io/M5-TTS-Demo-Page/#chinese",
+    "index_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/assets/chinese-samples.js",
+    "index_sha256": "9f751572118b062b46ea6b276b2777ab0c65a6bb948b9e93ba38452bbe07d79f"
+  },
+  "studies": {
+    "natural_conversation_confirmation_requests": {
+      "doi": "10.1515/opli-2024-0011",
+      "count": 200,
+      "falling": 172,
+      "level": 17,
+      "rising": 11
+    },
+    "declarative_question_final_lexical_tones": {
+      "doi": "10.1515/phon-2026-0025"
+    }
+  },
+  "analysis": {
+    "script": "../scripts/delivery-profile.py",
+    "min_internal_gap_seconds": 0.14
+  },
+  "cases": [
+    {
+      "demo_number": "133",
+      "author_id": "m5tts__emotion_surprise__zh_to_zh__003",
+      "category": "emotion_surprise",
+      "final_words": "吗",
+      "outputs": [
+        {
+          "model": "M5-TTS",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/emotion/emotion_surprise/133/m5.wav",
+          "sha256": "bbbf07d0273cfceade14793a35e3963cb3e0b7523eb516d603cc506c2de08c4a",
+          "bytes": 358934,
+          "decoded_duration_seconds": 7.477,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 0.88,
+              "end_s": 1.26,
+              "duration_s": 0.38
+            },
+            {
+              "start_s": 2.38,
+              "end_s": 3.46,
+              "duration_s": 1.08
+            },
+            {
+              "start_s": 5.45,
+              "end_s": 6.2,
+              "duration_s": 0.75
+            }
+          ]
+        },
+        {
+          "model": "MOSS-TTS-Nano",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/emotion/emotion_surprise/133/moss.wav",
+          "sha256": "84d127e60ce2df51f267ea1839082cba5a6607b4475c72e494a2bedd2f3e5370",
+          "bytes": 1274958,
+          "decoded_duration_seconds": 6.64,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 0.44,
+              "end_s": 0.85,
+              "duration_s": 0.41
+            },
+            {
+              "start_s": 2.15,
+              "end_s": 2.9,
+              "duration_s": 0.75
+            },
+            {
+              "start_s": 4.95,
+              "end_s": 5.37,
+              "duration_s": 0.42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "demo_number": "179",
+      "author_id": "m5tts__prosody_question__zh_to_zh__009",
+      "category": "prosody_question",
+      "final_words": "拐",
+      "outputs": [
+        {
+          "model": "M5-TTS",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/prosody_question/179/m5.wav",
+          "sha256": "228156a2b7d01004617bdcc24f0a02dc1d462652e7adde02a898999ba034747f",
+          "bytes": 247574,
+          "decoded_duration_seconds": 5.157,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 2.86,
+              "end_s": 3.21,
+              "duration_s": 0.35
+            }
+          ]
+        },
+        {
+          "model": "MOSS-TTS-Nano",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/prosody_question/179/moss.wav",
+          "sha256": "c76cb16a895c3a427c6f327c86e0bd3ea1f0d3fcab522f97c5112614dd539824",
+          "bytes": 1290318,
+          "decoded_duration_seconds": 6.72,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 1.23,
+              "end_s": 1.52,
+              "duration_s": 0.29
+            },
+            {
+              "start_s": 1.55,
+              "end_s": 1.78,
+              "duration_s": 0.23
+            },
+            {
+              "start_s": 2.75,
+              "end_s": 3.07,
+              "duration_s": 0.32
+            },
+            {
+              "start_s": 3.93,
+              "end_s": 4.23,
+              "duration_s": 0.3
+            },
+            {
+              "start_s": 5.95,
+              "end_s": 6.2,
+              "duration_s": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "demo_number": "201",
+      "author_id": "m5tts__pause_minimal_pair__zh_to_zh__001",
+      "category": "pause_minimal_pair",
+      "final_words": "好吗",
+      "outputs": [
+        {
+          "model": "M5-TTS",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/pause_minimal_pair/pair_201_202/201/m5.wav",
+          "sha256": "f8bf855f6e0d3c09c16b2f576a0fa89ceb32e89d15f0e8d045678e4dc0099c80",
+          "bytes": 124694,
+          "decoded_duration_seconds": 2.597,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 2.0,
+              "end_s": 2.32,
+              "duration_s": 0.32
+            }
+          ]
+        },
+        {
+          "model": "MOSS-TTS-Nano",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/pause_minimal_pair/pair_201_202/201/moss.wav",
+          "sha256": "a7b8faa545e7d61f88460bd0581dc28fe359b55a5a1b499e071900c6617af83e",
+          "bytes": 599118,
+          "decoded_duration_seconds": 3.12,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 0.97,
+              "end_s": 1.35,
+              "duration_s": 0.38
+            },
+            {
+              "start_s": 1.97,
+              "end_s": 2.74,
+              "duration_s": 0.77
+            }
+          ]
+        }
+      ],
+      "minimal_pair": "pair_201_202",
+      "voice_reference": {
+        "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/pause_minimal_pair/pair_201_202/201/reference.wav",
+        "sha256": "9498ad160d3e57bb74926413a30d746b50272e83ed01083b7190e6a590d8c3f2",
+        "bytes": 207404
+      }
+    },
+    {
+      "demo_number": "202",
+      "author_id": "m5tts__pause_minimal_pair__zh_to_zh__002",
+      "category": "pause_minimal_pair",
+      "final_words": "好吗",
+      "outputs": [
+        {
+          "model": "M5-TTS",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/pause_minimal_pair/pair_201_202/202/m5.wav",
+          "sha256": "564b32a275c9f57a6a21b390e834766286daef02b82b143628d7c5b7ba88bff8",
+          "bytes": 120854,
+          "decoded_duration_seconds": 2.517,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 1.18,
+              "end_s": 1.37,
+              "duration_s": 0.19
+            },
+            {
+              "start_s": 1.94,
+              "end_s": 2.18,
+              "duration_s": 0.24
+            }
+          ]
+        },
+        {
+          "model": "MOSS-TTS-Nano",
+          "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/pause_minimal_pair/pair_201_202/202/moss.wav",
+          "sha256": "b8861eebd41a7818e83b1940768d25bc978b41fd904775e48eea81166e15afa2",
+          "bytes": 1336398,
+          "decoded_duration_seconds": 6.96,
+          "internal_low_energy_intervals": [
+            {
+              "start_s": 0.94,
+              "end_s": 2.18,
+              "duration_s": 1.24
+            },
+            {
+              "start_s": 2.23,
+              "end_s": 2.84,
+              "duration_s": 0.61
+            },
+            {
+              "start_s": 3.57,
+              "end_s": 3.73,
+              "duration_s": 0.16
+            },
+            {
+              "start_s": 3.76,
+              "end_s": 5.91,
+              "duration_s": 2.15
+            }
+          ]
+        }
+      ],
+      "minimal_pair": "pair_201_202",
+      "voice_reference": {
+        "audio_url": "https://raw.githubusercontent.com/ASLP-lab/M5-TTS-Demo-Page/19d1115d11975ebf6a5a576536226347eed2540f/chinese/prosody/pause_minimal_pair/pair_201_202/202/reference.wav",
+        "sha256": "9498ad160d3e57bb74926413a30d746b50272e83ed01083b7190e6a590d8c3f2",
+        "bytes": 207404
+      }
+    }
+  ]
+}
