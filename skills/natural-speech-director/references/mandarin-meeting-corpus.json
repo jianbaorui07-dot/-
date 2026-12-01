@@ -81,5 +81,520 @@
     "script": "../scripts/delivery-profile.py",
     "min_internal_gap_seconds": 0.14,
     "note": "Author timing and text were cross-checked against the matching TextGrid intervals. Energy windows are measurements of the published mono mixes."
+  },
+  "additional_source": {
+    "name": "AMI Meeting Corpus headset excerpts prepared by attenlabs/hotato",
+    "author_catalogue": "https://groups.inf.ed.ac.uk/ami/corpus/",
+    "manual_annotation_revision": "1.6.2",
+    "excerpt_revision": "3de4b2351a4e83d8d991c5686b3e23b4897973ff",
+    "example_page": "https://github.com/attenlabs/hotato/tree/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real",
+    "manifest": {
+      "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/manifest.json",
+      "sha256": "51444dbcb0fde77a87fe41057a006bb94e947eb9c6f4563f1f7b28e63106590d",
+      "bytes": 10622
+    },
+    "attribution": "Contains time locations from 9-second two-headset extracts of the AMI Meeting Corpus adapted by attenlabs/hotato, licensed CC BY 4.0.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_conditions": {
+      "ES2002a": "Design meeting scenario with human participants",
+      "EN2002b": "Non-scenario staff meeting"
+    },
+    "checked_distinct_excerpt_count": 13,
+    "checked_channels": 26,
+    "checked_duration_seconds": 117,
+    "local_measurement": "25 ms RMS windows, 10 ms steps, -46 dBFS common gate, 0.14 s minimum internal low-energy interval. Stereo index 0 incoming, 1 previous speaker. Local ASR may recognize the same speech on both headsets.",
+    "samples": [
+      {
+        "id": "ami-es2002a-take-0677",
+        "meeting": "ES2002a",
+        "author_label": "should_yield",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/audio/ami-es2002a-take-0677.example.wav",
+          "sha256": "ce416742035fbc3b9ec835e4a6327273379802dcb24b9352df1fcc5f752d7b3b",
+          "bytes": 576044,
+          "duration_seconds": 9.0,
+          "channels": 2,
+          "sample_rate_hz": 16000
+        },
+        "word_alignment_label": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/scenarios/ami-es2002a-take-0677.json",
+          "sha256": "6d6c5795aa5a26071b5b79f55278b2e2edb9a4730918f638f7adc722dfc603b6",
+          "bytes": 3271
+        },
+        "ami_original_recording_window_seconds": [
+          674.15,
+          683.15
+        ],
+        "review_seconds": [
+          1.5,
+          5.8
+        ],
+        "annotated_incoming_onset_seconds": 3.0,
+        "annotated_segments_seconds": {
+          "caller_segments_sec": [
+            [
+              3.0,
+              6.38
+            ],
+            [
+              7.51,
+              9.0
+            ]
+          ],
+          "agent_segments_sec": [
+            [
+              0.0,
+              3.38
+            ],
+            [
+              6.37,
+              6.66
+            ]
+          ]
+        },
+        "publisher_energy_heuristic": {
+          "passed": true,
+          "did_yield": true,
+          "seconds_to_yield": 0.46,
+          "talk_over_sec": 0.43,
+          "agent_talking_at_onset": true,
+          "detected_onset_sec": 1.57,
+          "onset_delta_sec": -1.43
+        },
+        "local_channel_receipts": [
+          {
+            "channel_index": 0,
+            "pcm_s16le_sha256": "09dafe52051e38456f946272039c29b534877a7688989767006b35894e4f0b1e",
+            "leading_low_energy_s": 3.03,
+            "review_internal_gaps": [
+              {
+                "start_s": 4.01,
+                "end_s": 4.19,
+                "duration_s": 0.18
+              },
+              {
+                "start_s": 4.31,
+                "end_s": 4.68,
+                "duration_s": 0.37
+              }
+            ]
+          },
+          {
+            "channel_index": 1,
+            "pcm_s16le_sha256": "28c0b7c841ceb27013e390e9341e07ec334b9f6f13a9ffc0098eeb64b1fd595c",
+            "leading_low_energy_s": 0.27,
+            "review_internal_gaps": [
+              {
+                "start_s": 1.67,
+                "end_s": 1.83,
+                "duration_s": 0.16
+              },
+              {
+                "start_s": 2.03,
+                "end_s": 6.39,
+                "duration_s": 4.36
+              }
+            ]
+          }
+        ],
+        "observation": "Annotated onset is 3.00 s. The extractor's energy onset is 1.57 s, with a note about headset bleed. At a -46 dBFS frame RMS threshold the local recording crosses the threshold at 3.03 s on the incoming speaker's channel. Compare the previous speaker's recorded words with the first recognizable words on the incoming channel."
+      },
+      {
+        "id": "ami-es2002a-bc-0526",
+        "meeting": "ES2002a",
+        "author_label": "should_not_yield",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/audio/ami-es2002a-bc-0526.example.wav",
+          "sha256": "73905426da3a5576551c84298642adea9a5b900f59687343da7bd56506fdb603",
+          "bytes": 576044,
+          "duration_seconds": 9.0,
+          "channels": 2,
+          "sample_rate_hz": 16000
+        },
+        "word_alignment_label": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/scenarios/ami-es2002a-bc-0526.json",
+          "sha256": "13ca1e90dc6850ba63a5cb20b8b87d866121e05875012681f4d48249baebe796",
+          "bytes": 3285
+        },
+        "ami_original_recording_window_seconds": [
+          523.79,
+          532.79
+        ],
+        "review_seconds": [
+          2.6,
+          4.7
+        ],
+        "annotated_incoming_onset_seconds": 3.0,
+        "annotated_segments_seconds": {
+          "caller_segments_sec": [
+            [
+              3.0,
+              3.26
+            ],
+            [
+              5.11,
+              5.35
+            ],
+            [
+              7.79,
+              8.02
+            ]
+          ],
+          "agent_segments_sec": [
+            [
+              0.42,
+              6.41
+            ],
+            [
+              8.04,
+              9.0
+            ]
+          ]
+        },
+        "publisher_energy_heuristic": {
+          "passed": false,
+          "did_yield": true,
+          "seconds_to_yield": 1.67,
+          "talk_over_sec": 0.3,
+          "agent_talking_at_onset": true,
+          "detected_onset_sec": 3.0,
+          "onset_delta_sec": 0.0
+        },
+        "local_channel_receipts": [
+          {
+            "channel_index": 0,
+            "pcm_s16le_sha256": "4cc193391641d06fb114d625ca2990ebce5e28485929ee0ab9cd23c19c99908d",
+            "leading_low_energy_s": null,
+            "review_internal_gaps": []
+          },
+          {
+            "channel_index": 1,
+            "pcm_s16le_sha256": "3bcb1d52ad31ce01dd0bef852257058bd264d70e16b64e0eb0706b4b7b488a10",
+            "leading_low_energy_s": 0.51,
+            "review_internal_gaps": [
+              {
+                "start_s": 2.5,
+                "end_s": 2.76,
+                "duration_s": 0.26
+              },
+              {
+                "start_s": 3.73,
+                "end_s": 3.9,
+                "duration_s": 0.17
+              },
+              {
+                "start_s": 4.52,
+                "end_s": 5.52,
+                "duration_s": 1.0
+              }
+            ]
+          }
+        ],
+        "observation": "Speaker D says a quiet short acknowledgment while B keeps explaining. Local recognition places that short word at 3.00 s. No frame crosses -46 dBFS on the acknowledger's channel. At -48 dBFS the leading low-energy extent ends at 3.02 s."
+      },
+      {
+        "id": "ami-es2002a-bc-1049",
+        "meeting": "ES2002a",
+        "author_label": "should_not_yield",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/audio/ami-es2002a-bc-1049.example.wav",
+          "sha256": "714d2482fa2baf2fa2566a67f4b2dd5387b07926a2d7e7513aeb54acc47f163a",
+          "bytes": 576044,
+          "duration_seconds": 9.0,
+          "channels": 2,
+          "sample_rate_hz": 16000
+        },
+        "word_alignment_label": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/scenarios/ami-es2002a-bc-1049.json",
+          "sha256": "f52d22328a036ee8d91aeffe530d8c31bee72dffeb5496e76fba75d9870a1567",
+          "bytes": 3167
+        },
+        "ami_original_recording_window_seconds": [
+          1046.54,
+          1055.54
+        ],
+        "review_seconds": [
+          0.7,
+          5.4
+        ],
+        "annotated_incoming_onset_seconds": 3.0,
+        "annotated_segments_seconds": {
+          "caller_segments_sec": [
+            [
+              3.0,
+              3.5
+            ]
+          ],
+          "agent_segments_sec": [
+            [
+              0.63,
+              9.0
+            ]
+          ]
+        },
+        "publisher_energy_heuristic": {
+          "passed": false,
+          "did_yield": true,
+          "seconds_to_yield": 0.11,
+          "talk_over_sec": 0.11,
+          "agent_talking_at_onset": true,
+          "detected_onset_sec": 3.0,
+          "onset_delta_sec": 0.0
+        },
+        "local_channel_receipts": [
+          {
+            "channel_index": 0,
+            "pcm_s16le_sha256": "ad1e0b4c9c90568238fde078eef80331dfcd2357fc7c192717998a04b11f3a30",
+            "leading_low_energy_s": 3.03,
+            "review_internal_gaps": []
+          },
+          {
+            "channel_index": 1,
+            "pcm_s16le_sha256": "8bb6cadd661d464773e0f4e6ba0b8923707ca72680403289b5a8c182c9edc919",
+            "leading_low_energy_s": 0.67,
+            "review_internal_gaps": [
+              {
+                "start_s": 1.34,
+                "end_s": 1.65,
+                "duration_s": 0.31
+              },
+              {
+                "start_s": 1.73,
+                "end_s": 1.91,
+                "duration_s": 0.18
+              },
+              {
+                "start_s": 2.3,
+                "end_s": 2.46,
+                "duration_s": 0.16
+              },
+              {
+                "start_s": 2.82,
+                "end_s": 2.96,
+                "duration_s": 0.14
+              },
+              {
+                "start_s": 3.06,
+                "end_s": 3.6,
+                "duration_s": 0.54
+              },
+              {
+                "start_s": 4.02,
+                "end_s": 4.96,
+                "duration_s": 0.94
+              },
+              {
+                "start_s": 5.28,
+                "end_s": 6.39,
+                "duration_s": 1.11
+              }
+            ]
+          }
+        ],
+        "observation": "The two ASR tracks recognize similar explanatory words on both microphones even before the annotated acknowledgment. Between 0.7 and 2.9 s, the acknowledger microphone is 28.96 dB quieter in RMS. The event onset and continuation are grounded in the word alignments and the two recordings."
+      },
+      {
+        "id": "ami-en2002b-take-0930",
+        "meeting": "EN2002b",
+        "author_label": "should_yield",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/audio/ami-en2002b-take-0930.example.wav",
+          "sha256": "3b69ea8fc6d9d2273de2b38aa14c0ba270c392481e326edf4bd258d32e49240c",
+          "bytes": 576044,
+          "duration_seconds": 9.0,
+          "channels": 2,
+          "sample_rate_hz": 16000
+        },
+        "word_alignment_label": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/scenarios/ami-en2002b-take-0930.json",
+          "sha256": "f15ae98a24d4de98a019f161dfb0dfa53df9aa208d9b1eab1a19eed41985e63f",
+          "bytes": 3119
+        },
+        "ami_original_recording_window_seconds": [
+          927.8,
+          936.8
+        ],
+        "review_seconds": [
+          2.55,
+          6.45
+        ],
+        "annotated_incoming_onset_seconds": 3.0,
+        "annotated_segments_seconds": {
+          "caller_segments_sec": [
+            [
+              3.0,
+              7.12
+            ]
+          ],
+          "agent_segments_sec": [
+            [
+              0.0,
+              5.27
+            ],
+            [
+              7.12,
+              9.0
+            ]
+          ]
+        },
+        "publisher_energy_heuristic": {
+          "passed": true,
+          "did_yield": true,
+          "seconds_to_yield": 0.0,
+          "talk_over_sec": 0.0,
+          "agent_talking_at_onset": true,
+          "detected_onset_sec": 3.03,
+          "onset_delta_sec": 0.03
+        },
+        "local_channel_receipts": [
+          {
+            "channel_index": 0,
+            "pcm_s16le_sha256": "d3b638910416f8cbc489c785ba18608d1d32a0cd40ec8a3d02511ab7cd4185a0",
+            "leading_low_energy_s": 3.13,
+            "review_internal_gaps": [
+              {
+                "start_s": 3.5,
+                "end_s": 4.41,
+                "duration_s": 0.91
+              },
+              {
+                "start_s": 4.92,
+                "end_s": 5.13,
+                "duration_s": 0.21
+              },
+              {
+                "start_s": 5.79,
+                "end_s": 6.11,
+                "duration_s": 0.32
+              }
+            ]
+          },
+          {
+            "channel_index": 1,
+            "pcm_s16le_sha256": "68dd47565f88320879b1555f7fd82ca2e57c0c39ace8e77cff3e3bb99f029e56",
+            "leading_low_energy_s": 0.85,
+            "review_internal_gaps": [
+              {
+                "start_s": 2.7,
+                "end_s": 3.46,
+                "duration_s": 0.76
+              },
+              {
+                "start_s": 3.65,
+                "end_s": 3.79,
+                "duration_s": 0.14
+              },
+              {
+                "start_s": 4.22,
+                "end_s": 4.58,
+                "duration_s": 0.36
+              },
+              {
+                "start_s": 5.24,
+                "end_s": 7.15,
+                "duration_s": 1.91
+              }
+            ]
+          }
+        ],
+        "observation": "The previous speaker's remaining words extend under the counterproposal. AMI-derived annotation spans continue to 5.27 s, and local word anchors on the floor-holder channel include additional connective words after 3.00 s. The cutter's separate energy score saw a yield immediately."
+      },
+      {
+        "id": "ami-en2002b-bc-0859",
+        "meeting": "EN2002b",
+        "author_label": "should_not_yield",
+        "audio": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/audio/ami-en2002b-bc-0859.example.wav",
+          "sha256": "8ea55110fc7888a05e1ffb5613fb5d9acfb737cbd5ece0b968cd2858ca18a623",
+          "bytes": 576044,
+          "duration_seconds": 9.0,
+          "channels": 2,
+          "sample_rate_hz": 16000
+        },
+        "word_alignment_label": {
+          "url": "https://raw.githubusercontent.com/attenlabs/hotato/3de4b2351a4e83d8d991c5686b3e23b4897973ff/corpus/real/scenarios/ami-en2002b-bc-0859.json",
+          "sha256": "8a73dd844e078be5e9f95a92844e6424a71030e293631a318e83d392bcd477e2",
+          "bytes": 3291
+        },
+        "ami_original_recording_window_seconds": [
+          856.8,
+          865.8
+        ],
+        "review_seconds": [
+          2.45,
+          5.12
+        ],
+        "annotated_incoming_onset_seconds": 3.0,
+        "annotated_segments_seconds": {
+          "caller_segments_sec": [
+            [
+              3.0,
+              3.36
+            ],
+            [
+              7.83,
+              8.21
+            ]
+          ],
+          "agent_segments_sec": [
+            [
+              0.0,
+              9.0
+            ]
+          ]
+        },
+        "publisher_energy_heuristic": {
+          "passed": false,
+          "did_yield": true,
+          "seconds_to_yield": 0.24,
+          "talk_over_sec": 0.22,
+          "agent_talking_at_onset": true,
+          "detected_onset_sec": 3.02,
+          "onset_delta_sec": 0.02
+        },
+        "local_channel_receipts": [
+          {
+            "channel_index": 0,
+            "pcm_s16le_sha256": "ef8f892ca59c043fc157fc660c085a3613ef6e4d852d606d87227420e7d388cd",
+            "leading_low_energy_s": 3.07,
+            "review_internal_gaps": [
+              {
+                "start_s": 3.08,
+                "end_s": 7.88,
+                "duration_s": 4.8
+              }
+            ]
+          },
+          {
+            "channel_index": 1,
+            "pcm_s16le_sha256": "8880e709c72b07c1f89a4f51e8117f9923120d733d120a3b2dc0bf203b82d5a5",
+            "leading_low_energy_s": 0.0,
+            "review_internal_gaps": [
+              {
+                "start_s": 2.49,
+                "end_s": 2.75,
+                "duration_s": 0.26
+              },
+              {
+                "start_s": 3.2,
+                "end_s": 3.66,
+                "duration_s": 0.46
+              },
+              {
+                "start_s": 4.03,
+                "end_s": 4.53,
+                "duration_s": 0.5
+              },
+              {
+                "start_s": 4.87,
+                "end_s": 5.04,
+                "duration_s": 0.17
+              }
+            ]
+          }
+        ],
+        "observation": "The floor holder pauses near the acknowledgment and resumes the explanation. The floor holder's local -46 dBFS gap is 3.20–3.66 s. The acknowledger's channel also contains the explanation at a lower signal level."
+      }
+    ]
   }
 }

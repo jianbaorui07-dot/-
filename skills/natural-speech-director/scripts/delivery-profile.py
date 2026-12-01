@@ -10,12 +10,26 @@ import numpy as np
 SAMPLE_RATE = 16000
 
 
-def decode(source, start, duration):
+def decode(source, start, duration, channel=None):
     command = ["ffmpeg", "-v", "error", "-nostdin", "-ss", str(start), "-i", str(source)]
     if duration is not None:
         command.extend(["-t", str(duration)])
+    command.extend(["-map", "0:a:0"])
+    if channel is not None:
+        probe = subprocess.run([
+            "ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",
+            "stream=channels", "-of", "csv=p=0", "-i", str(source),
+        ], capture_output=True, text=True, check=False)
+        if probe.returncode:
+            raise ValueError(probe.stderr.strip())
+        count = probe.stdout.strip()
+        if not count.isdecimal():
+            raise ValueError("The first audio stream has no readable channel count")
+        if not 0 <= channel < int(count):
+            raise ValueError(f"channel must be between 0 and {int(count) - 1} for this audio stream")
+        command.extend(["-af", f"pan=mono|c0=c{channel}"])
     command.extend([
-        "-map", "0:a:0", "-ac", "1", "-ar", str(SAMPLE_RATE),
+        "-ac", "1", "-ar", str(SAMPLE_RATE),
         "-c:a", "pcm_s16le", "-f", "s16le", "pipe:1",
     ])
     result = subprocess.run(command, capture_output=True, check=False)
@@ -116,6 +130,7 @@ def main():
     parser.add_argument("--start", type=float, default=0.0)
     parser.add_argument("--duration", type=float)
     parser.add_argument("--min-gap", type=float, default=0.14)
+    parser.add_argument("--channel", type=int, help="analyze one channel of the first audio stream, starting at 0")
     parser.add_argument(
         "--energy-gate-dbfs", type=float,
         help="use a fixed low-energy threshold across recordings instead of adapting to each recording",
@@ -127,7 +142,7 @@ def main():
         parser.error("energy-gate-dbfs must be between -100 and 0")
 
     try:
-        signal = decode(args.source, args.start, args.duration)
+        signal = decode(args.source, args.start, args.duration, args.channel)
     except (OSError, ValueError) as error:
         parser.error(str(error))
     if len(signal) < SAMPLE_RATE // 4:
@@ -137,6 +152,7 @@ def main():
         "file": args.source.name,
         "start_s": args.start,
         "duration_s": round(len(signal) / SAMPLE_RATE, 3),
+        **({"channel_index": args.channel} if args.channel is not None else {}),
         **level_profile(signal),
         **pause_profile(signal, args.start, args.min_gap, args.energy_gate_dbfs),
         **pitch_profile(signal),
