@@ -2645,6 +2645,249 @@
                 ]
               ],
               "observation": "The older character responds to the younger speaker’s judgement, then explains what can be inferred from their location."
+            },
+            {
+              "review_seconds": [
+                142,
+                169
+              ],
+              "later_reference_seconds": [
+                196.5,
+                215.5
+              ],
+              "dialogue_reference": "https://en.wikisource.org/wiki/Sintel",
+              "narrow_recognition_windows_s": [
+                [
+                  143.9,
+                  150.3
+                ],
+                [
+                  148,
+                  153.6
+                ],
+                [
+                  150.6,
+                  156.9
+                ],
+                [
+                  153,
+                  159.4
+                ],
+                [
+                  159.2,
+                  169
+                ],
+                [
+                  196.5,
+                  215.5
+                ],
+                [
+                  207,
+                  215
+                ]
+              ],
+              "local_asr_anchors_seconds": {
+                "shaman_dangerous": [
+                  149.12,
+                  149.14
+                ],
+                "shaman_hunt": [
+                  150.64
+                ],
+                "Sintel_I_in_overlapping_windows": [
+                  152.94,
+                  153.06
+                ],
+                "Sintel_alone": [
+                  153.54,
+                  153.58
+                ],
+                "Sintel_remember": [
+                  154.78,
+                  154.8
+                ],
+                "Sintel_later_almost": [
+                  208.08,
+                  208.14
+                ],
+                "Sintel_later_still": [
+                  211.44
+                ]
+              },
+              "frame_anchors": [
+                {
+                  "requested_s": 142.8,
+                  "actual_pts_s": 142.839285,
+                  "frame_checksum": "C482041E"
+                },
+                {
+                  "requested_s": 144.2,
+                  "actual_pts_s": 144.214342,
+                  "frame_checksum": "81A631F6"
+                },
+                {
+                  "requested_s": 145.4,
+                  "actual_pts_s": 145.422726,
+                  "frame_checksum": "1617FA9B"
+                },
+                {
+                  "requested_s": 147.7,
+                  "actual_pts_s": 147.714488,
+                  "frame_checksum": "6A93F56B"
+                },
+                {
+                  "requested_s": 149.4,
+                  "actual_pts_s": 149.422893,
+                  "frame_checksum": "2CE28CB8"
+                },
+                {
+                  "requested_s": 150.7,
+                  "actual_pts_s": 150.714613,
+                  "frame_checksum": "0511BD44"
+                },
+                {
+                  "requested_s": 152,
+                  "actual_pts_s": 152.006334,
+                  "frame_checksum": "2A9A1E98"
+                },
+                {
+                  "requested_s": 153,
+                  "actual_pts_s": 153.006375,
+                  "frame_checksum": "067874DD"
+                },
+                {
+                  "requested_s": 153.7,
+                  "actual_pts_s": 153.714738,
+                  "frame_checksum": "5C4DDBAA"
+                },
+                {
+                  "requested_s": 154.3,
+                  "actual_pts_s": 154.339764,
+                  "frame_checksum": "9B45D7D7"
+                },
+                {
+                  "requested_s": 155.2,
+                  "actual_pts_s": 155.214801,
+                  "frame_checksum": "366863CD"
+                },
+                {
+                  "requested_s": 156.7,
+                  "actual_pts_s": 156.714863,
+                  "frame_checksum": "DB05AF06"
+                },
+                {
+                  "requested_s": 158.3,
+                  "actual_pts_s": 158.339931,
+                  "frame_checksum": "216536F2"
+                },
+                {
+                  "requested_s": 160.8,
+                  "actual_pts_s": 160.840035,
+                  "frame_checksum": "7154C8F2"
+                },
+                {
+                  "requested_s": 163.7,
+                  "actual_pts_s": 163.715155,
+                  "frame_checksum": "9E010372"
+                },
+                {
+                  "requested_s": 165.6,
+                  "actual_pts_s": 165.631901,
+                  "frame_checksum": "DC03FC84"
+                },
+                {
+                  "requested_s": 198,
+                  "actual_pts_s": 198.00825,
+                  "frame_checksum": "81F3E163"
+                },
+                {
+                  "requested_s": 201.6,
+                  "actual_pts_s": 201.633401,
+                  "frame_checksum": "932F05C0"
+                },
+                {
+                  "requested_s": 209.1,
+                  "actual_pts_s": 209.133714,
+                  "frame_checksum": "2D1D5CCC"
+                },
+                {
+                  "requested_s": 213.2,
+                  "actual_pts_s": 213.217217,
+                  "frame_checksum": "321A2A5B"
+                }
+              ],
+              "energy_measurement_seconds": [
+                147,
+                159.6
+              ],
+              "minimum_low_energy_duration_s": 0.14,
+              "low_energy_windows_s_by_gate_dbfs": {
+                "-42": [
+                  [
+                    147.31,
+                    148.97
+                  ],
+                  [
+                    150.8,
+                    153.18
+                  ],
+                  [
+                    154.94,
+                    158.43
+                  ],
+                  [
+                    158.45,
+                    158.84
+                  ],
+                  [
+                    158.89,
+                    159.21
+                  ]
+                ],
+                "-46": [
+                  [
+                    148.44,
+                    148.95
+                  ],
+                  [
+                    150.87,
+                    151.8
+                  ],
+                  [
+                    151.81,
+                    152.35
+                  ],
+                  [
+                    152.52,
+                    152.89
+                  ],
+                  [
+                    154.96,
+                    155.95
+                  ],
+                  [
+                    156.25,
+                    156.44
+                  ],
+                  [
+                    156.71,
+                    156.91
+                  ],
+                  [
+                    156.98,
+                    157.2
+                  ],
+                  [
+                    157.23,
+                    158.1
+                  ],
+                  [
+                    158.12,
+                    158.42
+                  ]
+                ]
+              },
+              "observation": "Cut/fade begins before Shaman finishes. Sintel's single line plays over the past-time city view. Two overlapping decode windows identify the same words and almost the same onsets, so repeated output describes one utterance. Later Sintel speaks to a new addressee in the remembered scene."
             }
           ]
         }
