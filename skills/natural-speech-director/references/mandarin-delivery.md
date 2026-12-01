@@ -43,7 +43,7 @@
 python -X utf8 <Skill目录>/scripts/review-copy.py <核准台词.txt> <Breeze用稿.txt> --breeze-input --focus 啊 --focus 吧
 ```
 
-复听气口可参考 [中文语气词和气口样音](samples.md#中文语气词和气口样音) 的作者原音和同稿合成。
+复听气口可参考作者原音和同稿合成。影视对白里可以连着上一轮发声、人物反应和续句回听。 [中文语气词和气口样音](samples.md#中文语气词和气口样音) · [笑和安抚怎样接在台词里](mandarin-screen-dialogue.md#笑和安抚怎样接在台词里)
 
 ## 字幕写法和口播读法
 

@@ -623,6 +623,62 @@
                   "end_seconds": 145.105
                 }
               ]
+            },
+            {
+              "review_seconds": [
+                4.3,
+                14.0
+              ],
+              "author_dialogue_segments": [
+                {
+                  "timeline_index": 0,
+                  "speaker": "spk_01",
+                  "start_seconds": 4.459,
+                  "end_seconds": 5.654
+                },
+                {
+                  "timeline_index": 1,
+                  "speaker": "spk_02",
+                  "start_seconds": 8.681,
+                  "end_seconds": 10.086
+                },
+                {
+                  "timeline_index": 2,
+                  "speaker": "spk_01",
+                  "start_seconds": 13.01,
+                  "end_seconds": 13.835
+                }
+              ],
+              "transcribed_event_text": "嘿嘿",
+              "transcribed_event_segment_index": 1
+            },
+            {
+              "review_seconds": [
+                38.4,
+                53.1
+              ],
+              "author_dialogue_segments": [
+                {
+                  "timeline_index": 7,
+                  "speaker": "spk_02",
+                  "start_seconds": 38.513,
+                  "end_seconds": 40.016
+                },
+                {
+                  "timeline_index": 8,
+                  "speaker": "spk_02",
+                  "start_seconds": 40.995,
+                  "end_seconds": 47.953
+                },
+                {
+                  "timeline_index": 9,
+                  "speaker": "spk_02",
+                  "start_seconds": 48.192,
+                  "end_seconds": 52.972
+                }
+              ],
+              "transcribed_event_text": "哈哈",
+              "transcribed_event_segment_index": 9
             }
           ]
         }
@@ -702,10 +758,45 @@
                   57.27
                 ]
               ]
+            },
+            {
+              "review_seconds": [
+                115.8,
+                119.8
+              ],
+              "checked_frames_seconds": [
+                115.8,
+                116.5,
+                117.25,
+                118.35,
+                118.75,
+                119.35
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 13,
+                  "start_seconds": 118.25,
+                  "end_seconds": 119.5
+                }
+              ],
+              "accessibility_cues": [
+                {
+                  "id": 20,
+                  "start_seconds": 116.5,
+                  "end_seconds": 117.5
+                },
+                {
+                  "id": 21,
+                  "start_seconds": 118.25,
+                  "end_seconds": 119.5
+                }
+              ]
             }
           ]
         }
-      ]
+      ],
+      "accessibility_caption_url": "https://raw.githubusercontent.com/chrisdavidmills/html5-captions-and-subtitles-content-kit/400f234c4dcafb7505f67ee7262f748662d667bf/demo/step4/vtt/sintel-captions-en.vtt",
+      "accessibility_caption_sha256": "34441b619a7ae7285b32b35234485abf5ad933c0defc933d3966cc60585c2992"
     }
   ]
 }
