@@ -243,6 +243,14 @@ SuSuInterActs 公开的四条视频采用演员的录音和动作捕捉，画面
 
 排「你先借我一分钟。要是赶时间，半分钟也行。」。一条把它当作普通请求说完。另一条让对方听见「一分钟」之后有机会反问或迟疑，第二句再说出调整过的时长。请听者复述请求最初多长、现在哪个长度也可以。 [原创同稿计划](../assets/mandarin-screen-shorten-a-request-audition.json)
 
+## 先有反应再认出眼前的东西
+
+《Cosmos Laundromat: First Cycle》约 525–543 秒，镜头先给林中树冠，约 537 秒露出角色身体的局部，约 539 秒看到他在新场景里。另一编码的字幕将 525.68 秒附近记为抽气，527.08 秒附近记为连续喘息，536.02 秒起记为几声疑问式反应，539.92 秒起另记摩擦声。画面、字幕和混音各自沿所用版本的时钟核对。 [字幕第 99–103 条](https://commons.wikimedia.org/wiki/TimedText:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm.en.srt) · [片源和窗口](mandarin-screen-corpus.json)
+
+默认混音在 536.00–538.25 秒的左右共同成分比左右之差高约 15.4 dB。三条版本的短窗转写没有定位出字幕里的感叹词。这里可以按字幕和画面把抽气、观察和发声排开。剪辑或配音时把抽气与摩擦声记在表演或声音提示栏，已核准要说出的感叹词仍留在原稿。 [发声、动作与锁稿](mandarin-screen-line-reading.md)
+
+用「咦？那是我的围巾吗？」排两条。第一条看到围巾就随口核对。第二条先发现窗边多了东西，视线停一下才认出颜色，再问是不是自己的。请听者复述问的是哪件东西，再判断角色在第一个音时是否已经认出来。 [原创同稿计划](../assets/mandarin-screen-notice-then-recognize-audition.json)
+
 ## 一句问完以后轮到谁说
 
 NCSSD 作者公开演示有三组普通话电视剧原声和三组按情景即兴的录音，共解码 47 条。每个文件按发布版的单句时钟计，原场景的轮次间隔要有连贯的原轨才能核对。以下只用单句和作者排列看两人先后说了什么。 [作者试听页](https://walker-hyf.github.io/GPT-Talker/) · [原音、说话人和时间窗](mandarin-ncssd-corpus.json)

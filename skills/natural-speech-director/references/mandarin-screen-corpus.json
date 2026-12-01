@@ -5201,6 +5201,181 @@
                 "local_recognition": "Time request words found in common component of all three versions. Difference component did not locate the target words in the three probes."
               },
               "observation": "An echoed phrase and its reaction separate the first request from the speaker's later request for less time. The shot often stays on the listener while the first speaker continues."
+            },
+            {
+              "review_seconds": [
+                524.0,
+                543.0
+              ],
+              "picture_checked_s": [
+                523,
+                525,
+                527,
+                529,
+                531,
+                533,
+                535,
+                537,
+                539,
+                541,
+                543,
+                545
+              ],
+              "picture_observation": "Tree canopy shown before the change to a glimpse of the body around 537 s and a wider character shot around 539 s.",
+              "separate_caption_clock": [
+                {
+                  "cue_id": 99,
+                  "seconds": [
+                    525.68,
+                    526.545
+                  ],
+                  "event": "gasp"
+                },
+                {
+                  "cue_id": 100,
+                  "seconds": [
+                    527.08,
+                    529.155
+                  ],
+                  "event": "panting"
+                },
+                {
+                  "cue_id": 101,
+                  "seconds": [
+                    536.02,
+                    538.188
+                  ],
+                  "event": "two questioning interjections"
+                },
+                {
+                  "cue_id": 102,
+                  "seconds": [
+                    538.292,
+                    539.83
+                  ],
+                  "event": "questioning interjection"
+                },
+                {
+                  "cue_id": 103,
+                  "seconds": [
+                    539.92,
+                    542.24
+                  ],
+                  "event": "rubbing and squeaking"
+                }
+              ],
+              "asr_windows_s": [
+                [
+                  520,
+                  532
+                ],
+                [
+                  526,
+                  536
+                ],
+                [
+                  530,
+                  542
+                ],
+                [
+                  537,
+                  550
+                ]
+              ],
+              "asr_observation": "Local ASR produced only punctuation in the checked windows on the three tracks. Interjection descriptions and times come from the separate caption encode.",
+              "energy_gate_dbfs": -46.0,
+              "min_reported_gap_s": 0.16,
+              "default_low_energy_windows_s": [
+                [
+                  525.6,
+                  525.77
+                ],
+                [
+                  528.8,
+                  529.05
+                ],
+                [
+                  535.1,
+                  535.32
+                ],
+                [
+                  537.19,
+                  537.35
+                ],
+                [
+                  539.55,
+                  540.03
+                ]
+              ],
+              "stereo_check": [
+                {
+                  "track": 0,
+                  "name": "breath_run",
+                  "seconds": [
+                    527.0,
+                    529.4
+                  ],
+                  "sum_half_rms_dbfs": -28.28,
+                  "difference_half_rms_dbfs": -47.42,
+                  "channel_correlation": 0.976
+                },
+                {
+                  "track": 0,
+                  "name": "question_sounds",
+                  "seconds": [
+                    536.0,
+                    538.25
+                  ],
+                  "sum_half_rms_dbfs": -30.7,
+                  "difference_half_rms_dbfs": -46.09,
+                  "channel_correlation": 0.9439
+                },
+                {
+                  "track": 1,
+                  "name": "breath_run",
+                  "seconds": [
+                    527.0,
+                    529.4
+                  ],
+                  "sum_half_rms_dbfs": -28.26,
+                  "difference_half_rms_dbfs": -47.44,
+                  "channel_correlation": 0.9762
+                },
+                {
+                  "track": 1,
+                  "name": "question_sounds",
+                  "seconds": [
+                    536.0,
+                    538.25
+                  ],
+                  "sum_half_rms_dbfs": -30.69,
+                  "difference_half_rms_dbfs": -46.12,
+                  "channel_correlation": 0.9444
+                },
+                {
+                  "track": 2,
+                  "name": "breath_run",
+                  "seconds": [
+                    527.0,
+                    529.4
+                  ],
+                  "sum_half_rms_dbfs": -28.36,
+                  "difference_half_rms_dbfs": -47.21,
+                  "channel_correlation": 0.9743
+                },
+                {
+                  "track": 2,
+                  "name": "question_sounds",
+                  "seconds": [
+                    536.0,
+                    538.25
+                  ],
+                  "sum_half_rms_dbfs": -30.81,
+                  "difference_half_rms_dbfs": -46.84,
+                  "channel_correlation": 0.9514
+                }
+              ],
+              "observation": "The physical reaction, gaze, and questioning sounds occupy different story beats. Make the cue for an approved interjection separate from nonverbal breaths and the sound of movement."
             }
           ]
         }
