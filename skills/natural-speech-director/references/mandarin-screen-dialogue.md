@@ -125,6 +125,14 @@ MSU-Bench 展示了《大明王朝1566》第 41 集片段和两条带参考语�
 
 锁稿只说「小满。」。用同一个人的日常声线分别练睡前轻声叫熟人、隔一点距离找他、看到一个人很像他后试着确认。听者先辨认说的人在做哪件事，再给出用来判断的起音或收尾。保留原文两个字，语势随开口的原因走。 [三种演法计划](../assets/mandarin-screen-call-a-name-audition.json)
 
+### 一口气有两个名字时在叫谁
+
+《Cosmos Laundromat》约 341.20–351.80 秒，角色叫住正在走远的同伴。约 342.80 和 345.18 秒还看见同一个人在远处，约 346.01 秒后画面回到喊人的角色，349.27 秒为他的近景。默认音轨约 341.56 和 343.24 秒两次起短声，344.80 秒起「等一下」的意思，随后迟疑着叫出称呼。 [制片方原片](https://gooseberry.blender.org/about/) · [三条原声和实际帧](mandarin-screen-corpus.json)
+
+另一编码版的字幕第 82 号里，同一人先后猜了两个称呼。三条对应音轨在约 347.62–347.74 秒都能定位第一个名字的开头。第二个在单独截窗时有近似读法，较宽窗口多把它写成英语短语。保留字幕里的两个尝试、前后画面及可复听的位置。现场实际叫错名字时，先听第二个称呼是在改口还是叫到另一位。 [字幕](https://commons.wikimedia.org/wiki/TimedText:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm.en.srt) · [版本和辨词记录](mandarin-screen-corpus.json)
+
+用「小周，小吴，等我一下。」排两条。第一条叫两位走向门口的同事，最后才让他们一同等你。第二条只朝一位说，第二个名字从认出他时自然改出来。让听者分别判断谁应停下，以及两次叫名是在分别招呼还是在改口。两个名字都按原稿出声。 [原创同稿计划](../assets/mandarin-screen-two-names-one-addressee-audition.json)
+
 ## 拒绝、追问与画外声的换人
 
 Fun-CineForge 的五段英语样片用于对照场上的动作、发言次序和转录易错处。中文版练习沿用台词关系与戏里的反应。 [发布方示例](https://github.com/QwenAudio/FunCineForge/tree/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data) · [角色时间、音轨和画面](mandarin-screen-corpus.json)
