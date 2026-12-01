@@ -81,8 +81,192 @@
               96.88
             ]
           ]
+        },
+        {
+          "review_seconds": [
+            21.25,
+            45.2
+          ],
+          "observations": "One speaker uses hypothetical first-person lines, then returns to explaining the relationship.",
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 4,
+              "speaker": "spk_01",
+              "seconds": [
+                21.256,
+                23.706
+              ]
+            },
+            {
+              "timeline_index_zero_based": 5,
+              "speaker": "spk_01",
+              "seconds": [
+                23.836,
+                29.821
+              ]
+            },
+            {
+              "timeline_index_zero_based": 6,
+              "speaker": "spk_01",
+              "seconds": [
+                30.135,
+                36.666
+              ]
+            },
+            {
+              "timeline_index_zero_based": 7,
+              "speaker": "spk_01",
+              "seconds": [
+                36.7,
+                45.168
+              ]
+            }
+          ],
+          "energy_gate_dbfs": -46.0,
+          "low_energy_windows_s": [
+            [
+              23.59,
+              23.88
+            ],
+            [
+              28.42,
+              28.61
+            ],
+            [
+              36.52,
+              36.8
+            ],
+            [
+              38.04,
+              38.19
+            ],
+            [
+              38.97,
+              39.25
+            ]
+          ]
+        },
+        {
+          "review_seconds": [
+            101.74,
+            121.4
+          ],
+          "observations": "A brief affirmation occurs during the other person's explanation; a full turn follows later.",
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 18,
+              "speaker": "spk_02",
+              "seconds": [
+                101.745,
+                104.593
+              ]
+            },
+            {
+              "timeline_index_zero_based": 19,
+              "speaker": "spk_01",
+              "seconds": [
+                104.582,
+                104.956
+              ]
+            },
+            {
+              "timeline_index_zero_based": 20,
+              "speaker": "spk_02",
+              "seconds": [
+                104.952,
+                112.036
+              ]
+            },
+            {
+              "timeline_index_zero_based": 21,
+              "speaker": "spk_02",
+              "seconds": [
+                112.17,
+                116.718
+              ]
+            },
+            {
+              "timeline_index_zero_based": 22,
+              "speaker": "spk_01",
+              "seconds": [
+                116.68,
+                121.391
+              ]
+            }
+          ],
+          "energy_gate_dbfs": -46.0,
+          "low_energy_windows_s": [
+            [
+              101.96,
+              102.1
+            ],
+            [
+              106.99,
+              107.15
+            ],
+            [
+              111.95,
+              112.22
+            ]
+          ]
+        },
+        {
+          "review_seconds": [
+            322.9,
+            339.4
+          ],
+          "observations": "Speaker 1 gives a short acknowledgment while speaker 2 resumes the film example. Approx. 0.169 s annotation overlap into the next full turn.",
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 68,
+              "speaker": "spk_02",
+              "seconds": [
+                322.915,
+                330.226
+              ]
+            },
+            {
+              "timeline_index_zero_based": 69,
+              "speaker": "spk_01",
+              "seconds": [
+                330.225,
+                330.669
+              ]
+            },
+            {
+              "timeline_index_zero_based": 70,
+              "speaker": "spk_02",
+              "seconds": [
+                330.5,
+                339.322
+              ]
+            }
+          ],
+          "energy_gate_dbfs": -46.0,
+          "low_energy_windows_s": [
+            [
+              323.76,
+              323.97
+            ],
+            [
+              324.93,
+              325.07
+            ],
+            [
+              327.22,
+              327.48
+            ],
+            [
+              334.95,
+              335.15
+            ]
+          ]
         }
-      ]
+      ],
+      "full_decode_review": {
+        "decoded_seconds": 373.03,
+        "local_transcript_windows": 34
+      }
     },
     {
       "id": "aishell5_DX01C01::eval1-013-DX01C01",
