@@ -4172,6 +4172,210 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mm_dia_public_original_video_examples",
+      "name": "MM-Dia public original video comparisons",
+      "revision": "80abcb51534c64295c79374c47ad2392c8d53dde",
+      "author_page": "https://mmdiaiclr26.github.io/mmdiaiclr26/",
+      "usage_notes": "https://huggingface.co/datasets/jessyjin/MM-Dia#access-and-eula",
+      "use": "Observe dialogue timing in original videos embedded by the authors in public research demonstrations.",
+      "label_url": "https://raw.githubusercontent.com/mmdiaiclr26/mmdiaiclr26/80abcb51534c64295c79374c47ad2392c8d53dde/index.html",
+      "label_sha256": "a8a95eca72d6539b9f73ee4059f12b1c538c2be75312ebe8797dc32e07738fa8",
+      "original_previews_decoded": 5,
+      "measurement_notes": "Frame checks and local word anchors use time from each released excerpt start. Local word timestamps are approximate.",
+      "samples": [
+        {
+          "id": "tt0059742_clip_130",
+          "title": "音乐之声",
+          "language": "English",
+          "source_recording": "Public research showcase item marked Original Video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/mmdiaiclr26/mmdiaiclr26/80abcb51534c64295c79374c47ad2392c8d53dde/static/images/tt0059742_clip_130.mp4",
+            "sha256": "9b9d4e63f839da66ef14a9fdf932a397705dd5f88b7aab7cce9869b7c8a4bb02",
+            "bytes": 745017,
+            "duration_seconds": 7.382375,
+            "width": 800,
+            "height": 360
+          },
+          "original_audio": {
+            "channels": 6,
+            "sample_rate_hz": 48000,
+            "decoded_duration_seconds": 7.36,
+            "decoded_mono_16khz_f32le_sha256": "943f628d39f38905c06be458101f341d5b535091a399db522e0379a6cbc380a8"
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                0.35,
+                7.2
+              ],
+              "checked_frames_seconds": [
+                0.35,
+                2.5,
+                5.8
+              ],
+              "local_asr_anchors_seconds": {
+                "boundary_statement": 0.36,
+                "next_response": 2.04
+              },
+              "energy_gate_dbfs": -46.0,
+              "measured_low_energy_interval_count": 1,
+              "chosen_low_energy_seconds": [
+                [
+                  2.5,
+                  2.75
+                ]
+              ],
+              "observation": "A character objects to a way of discussing the children. A reply starts before a reverse shot."
+            }
+          ]
+        },
+        {
+          "id": "tv_04_LBLMLMS_S01E21_clip_033",
+          "title": "老爸老妈的浪漫史 S01E21",
+          "language": "English",
+          "source_recording": "Public research showcase item marked Original Video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/mmdiaiclr26/mmdiaiclr26/80abcb51534c64295c79374c47ad2392c8d53dde/static/images/tv_04_LBLMLMS%20S01E21_clip_033.mp4",
+            "sha256": "512e5897cc20897a6fc8980a11757889d41ce5fd8f590e3f8bc12b084ba97399",
+            "bytes": 3327299,
+            "duration_seconds": 9.634635,
+            "width": 1920,
+            "height": 1080
+          },
+          "original_audio": {
+            "channels": 2,
+            "sample_rate_hz": 48000,
+            "decoded_duration_seconds": 9.6,
+            "decoded_mono_16khz_f32le_sha256": "7baeb79ba819b5cdabb4e99aa7bd262ddcf5e291f8a4253887abb132eaba42ec"
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                0.9,
+                9.55
+              ],
+              "checked_frames_seconds": [
+                0.9,
+                3.6,
+                7.8
+              ],
+              "local_asr_anchors_seconds": {
+                "invitation": 1.32,
+                "polite_refusal": 2.64,
+                "new_detail": 6.24,
+                "brief_reply": 8.06
+              },
+              "energy_gate_dbfs": -44.5,
+              "measured_low_energy_interval_count": 0,
+              "chosen_low_energy_seconds": [],
+              "observation": "A brief apology leads to a refusal. A new detail receives a brief reaction before the clip ends."
+            }
+          ]
+        },
+        {
+          "id": "tv_04_LBLMLMS_S09E07_clip_007",
+          "title": "老爸老妈的浪漫史 S09E07",
+          "language": "English",
+          "source_recording": "Public research showcase item marked Original Video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/mmdiaiclr26/mmdiaiclr26/80abcb51534c64295c79374c47ad2392c8d53dde/static/images/tv_04_LBLMLMS%20S09E07_clip_007.mp4",
+            "sha256": "08ef78598efaac68ab1ace80446659668c670d03b824fee7cefe0a10f94abf27",
+            "bytes": 5382585,
+            "duration_seconds": 19.402,
+            "width": 1912,
+            "height": 1072
+          },
+          "original_audio": {
+            "channels": 2,
+            "sample_rate_hz": 48000,
+            "decoded_duration_seconds": 19.4136875,
+            "decoded_mono_16khz_f32le_sha256": "d401a625145147788026d350995b62e6acb3a8adb60acc76285afdcaa375c084"
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                0.3,
+                19.25
+              ],
+              "checked_frames_seconds": [
+                1.4,
+                5.8,
+                12.9
+              ],
+              "local_asr_anchors_seconds": {
+                "question": 1.14,
+                "qualified_answer": 2.58,
+                "challenge": 8.18,
+                "specific_explanation": 12.14,
+                "repeated_object": 17.3
+              },
+              "energy_gate_dbfs": -44.1,
+              "measured_low_energy_interval_count": 9,
+              "chosen_low_energy_seconds": [
+                [
+                  2.07,
+                  2.28
+                ],
+                [
+                  11.85,
+                  12.07
+                ],
+                [
+                  14.48,
+                  14.63
+                ]
+              ],
+              "observation": "Telephone dialogue cuts between two locations. The second speaker gives a qualified answer; both participants continue discussing the same object. Credits visible on screen identify cast rather than a timed dialogue segment."
+            }
+          ]
+        },
+        {
+          "id": "tv_03_S02E08_clip_094",
+          "title": "了不起的麦瑟尔夫人 S02E08",
+          "language": "English",
+          "source_recording": "Public research showcase item marked Original Video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/mmdiaiclr26/mmdiaiclr26/80abcb51534c64295c79374c47ad2392c8d53dde/static/images/tv_03_S02E08_clip_094.mp4",
+            "sha256": "9d27b5d72e838a3d2712201dab9106c37b9605448abd1d544ec28c2cd2cd05c2",
+            "bytes": 1400891,
+            "duration_seconds": 4.81,
+            "width": 1920,
+            "height": 1080
+          },
+          "original_audio": {
+            "channels": 2,
+            "sample_rate_hz": 48000,
+            "decoded_duration_seconds": 4.8300625,
+            "decoded_mono_16khz_f32le_sha256": "8682958ccb1fdbf75cce9899d2a28677a0f38c13da004f14e7315126b9c3f094"
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                0,
+                4.8
+              ],
+              "checked_frames_seconds": [
+                0.4,
+                2.15,
+                4.5
+              ],
+              "local_asr_anchors_seconds": {
+                "first_event_statement": 0.3,
+                "reply_start": 1.98,
+                "first_emphasis": 2.7,
+                "repeated_emphasis": 3.12,
+                "checks_listener": 4.5
+              },
+              "energy_gate_dbfs": -46.0,
+              "measured_low_energy_interval_count": 0,
+              "chosen_low_energy_seconds": [],
+              "observation": "The response repeats emphasis inside a specific limit and then checks that the other person heard."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
