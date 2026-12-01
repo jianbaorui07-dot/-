@@ -545,5 +545,284 @@
         ]
       }
     ]
+  },
+  "same_text_directed_pitch": {
+    "method": "Controlled EARS reading. Compare pitch using Praat autocorrelation through Parselmouth 0.4.7 at a 10 ms step and voicing threshold 0.53. Measure integrated LUFS from the full original. Apply one constant gain to target -24 LUFS and verify the result on a local analysis copy. The actual pitch and durations vary together in these source takes.",
+    "groups": [
+      {
+        "speaker": "p012",
+        "passage": "rainbow_05",
+        "release_archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p012.zip",
+        "passage_sha256": "28e6c188b36c0a5a196b47dd240420380acf00969d95ca07feedc05495d17d67",
+        "samples": [
+          {
+            "member": "p012/rainbow_05_lowpitch.wav",
+            "mode": "lowpitch",
+            "sha256": "248fc6174920e745bc0fdc3d388750996e4d1620d0bdde100c161fb00c8af4a5",
+            "zip_crc32": "ef5ee810",
+            "bytes": 3598046,
+            "fixed_gain_db": 15.92,
+            "original_integrated_lufs": -39.92,
+            "duration_s": 18.739521,
+            "native_sample_rate_hz": 48000,
+            "pitch_stats": {
+              "initial": {
+                "pitch_bounds_hz": [
+                  65,
+                  650
+                ],
+                "p10_p50_p90_hz": [
+                  137.34,
+                  171.95,
+                  258.27
+                ],
+                "valid_frames": 1153,
+                "first_voiced_frame_s": 0.5548,
+                "last_voiced_frame_s": 18.1848
+              },
+              "check": {
+                "pitch_bounds_hz": [
+                  80,
+                  550
+                ],
+                "p10_p50_p90_hz": [
+                  137.2,
+                  171.15,
+                  247.66
+                ],
+                "valid_frames": 1129,
+                "first_voiced_frame_s": 0.5498,
+                "last_voiced_frame_s": 18.1898
+              }
+            },
+            "fixed_gain_checked_lufs": -24.05,
+            "local_transcript_windows": 2
+          },
+          {
+            "member": "p012/rainbow_05_regular.wav",
+            "mode": "regular",
+            "sha256": "0c9e06f0ef46bbecb49570975558a3abed4f74a2094921399ea08f362eaa6945",
+            "zip_crc32": "3d56ad62",
+            "bytes": 3471530,
+            "fixed_gain_db": 11.82,
+            "original_integrated_lufs": -35.82,
+            "duration_s": 18.080583,
+            "native_sample_rate_hz": 48000,
+            "pitch_stats": {
+              "initial": {
+                "pitch_bounds_hz": [
+                  65,
+                  650
+                ],
+                "p10_p50_p90_hz": [
+                  164.0,
+                  205.97,
+                  278.21
+                ],
+                "valid_frames": 942,
+                "first_voiced_frame_s": 0.4553,
+                "last_voiced_frame_s": 17.2553
+              },
+              "check": {
+                "pitch_bounds_hz": [
+                  80,
+                  550
+                ],
+                "p10_p50_p90_hz": [
+                  163.29,
+                  204.69,
+                  276.97
+                ],
+                "valid_frames": 943,
+                "first_voiced_frame_s": 0.4503,
+                "last_voiced_frame_s": 17.2503
+              }
+            },
+            "fixed_gain_checked_lufs": -24.0,
+            "local_transcript_windows": 2
+          },
+          {
+            "member": "p012/rainbow_05_highpitch.wav",
+            "mode": "highpitch",
+            "sha256": "92d93fd2fe0f7c7351e0c875357cd089f0cec90e7a287ab3601b0c2e62ee5a70",
+            "zip_crc32": "68e723fa",
+            "bytes": 2695894,
+            "fixed_gain_db": 3.57,
+            "original_integrated_lufs": -27.57,
+            "duration_s": 14.040812,
+            "native_sample_rate_hz": 48000,
+            "pitch_stats": {
+              "initial": {
+                "pitch_bounds_hz": [
+                  65,
+                  650
+                ],
+                "p10_p50_p90_hz": [
+                  375.39,
+                  471.52,
+                  541.03
+                ],
+                "valid_frames": 928,
+                "first_voiced_frame_s": 0.6954,
+                "last_voiced_frame_s": 13.5954
+              },
+              "check": {
+                "pitch_bounds_hz": [
+                  80,
+                  550
+                ],
+                "p10_p50_p90_hz": [
+                  301.76,
+                  460.45,
+                  524.52
+                ],
+                "valid_frames": 912,
+                "first_voiced_frame_s": 0.7004,
+                "last_voiced_frame_s": 13.6004
+              }
+            },
+            "fixed_gain_checked_lufs": -24.0,
+            "local_transcript_windows": 2
+          }
+        ]
+      },
+      {
+        "speaker": "p017",
+        "passage": "rainbow_08",
+        "release_archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p017.zip",
+        "passage_sha256": "adb3e494ebc11a673de748ab693e0ad873836b1092ec42148e38bc0a88181eae",
+        "samples": [
+          {
+            "member": "p017/rainbow_08_lowpitch.wav",
+            "mode": "lowpitch",
+            "sha256": "55952aa02feb5ab9d2f92fa46badb8620ea4df42069a93208afe38156927fba4",
+            "zip_crc32": "ce78b2d3",
+            "bytes": 4314122,
+            "fixed_gain_db": 7.34,
+            "original_integrated_lufs": -31.34,
+            "duration_s": 22.469083,
+            "native_sample_rate_hz": 48000,
+            "pitch_stats": {
+              "initial": {
+                "pitch_bounds_hz": [
+                  65,
+                  650
+                ],
+                "p10_p50_p90_hz": [
+                  76.01,
+                  88.39,
+                  105.0
+                ],
+                "valid_frames": 1562,
+                "first_voiced_frame_s": 0.6345,
+                "last_voiced_frame_s": 22.0045
+              },
+              "check": {
+                "pitch_bounds_hz": [
+                  80,
+                  550
+                ],
+                "p10_p50_p90_hz": [
+                  82.85,
+                  91.34,
+                  107.65
+                ],
+                "valid_frames": 1254,
+                "first_voiced_frame_s": 0.6395,
+                "last_voiced_frame_s": 21.9995
+              }
+            },
+            "fixed_gain_checked_lufs": -24.0,
+            "local_transcript_windows": 3
+          },
+          {
+            "member": "p017/rainbow_08_regular.wav",
+            "mode": "regular",
+            "sha256": "4724f3e0d9c3e76b63c7f258f96fa269b184cd98af0b755c868e4705d514ab9b",
+            "zip_crc32": "ff4cffef",
+            "bytes": 4264426,
+            "fixed_gain_db": 8.5,
+            "original_integrated_lufs": -32.5,
+            "duration_s": 22.21025,
+            "native_sample_rate_hz": 48000,
+            "pitch_stats": {
+              "initial": {
+                "pitch_bounds_hz": [
+                  65,
+                  650
+                ],
+                "p10_p50_p90_hz": [
+                  82.92,
+                  100.47,
+                  132.71
+                ],
+                "valid_frames": 1269,
+                "first_voiced_frame_s": 0.6351,
+                "last_voiced_frame_s": 21.6751
+              },
+              "check": {
+                "pitch_bounds_hz": [
+                  80,
+                  550
+                ],
+                "p10_p50_p90_hz": [
+                  87.05,
+                  101.68,
+                  132.83
+                ],
+                "valid_frames": 1171,
+                "first_voiced_frame_s": 0.6301,
+                "last_voiced_frame_s": 21.5001
+              }
+            },
+            "fixed_gain_checked_lufs": -24.0,
+            "local_transcript_windows": 2
+          },
+          {
+            "member": "p017/rainbow_08_highpitch.wav",
+            "mode": "highpitch",
+            "sha256": "2a0b6809958abe83ee998fe68f90884dc971c39e60d2db4e9bf666da5a95b5be",
+            "zip_crc32": "e4af59ad",
+            "bytes": 3633006,
+            "fixed_gain_db": 0.47,
+            "original_integrated_lufs": -24.47,
+            "duration_s": 18.921604,
+            "native_sample_rate_hz": 48000,
+            "pitch_stats": {
+              "initial": {
+                "pitch_bounds_hz": [
+                  65,
+                  650
+                ],
+                "p10_p50_p90_hz": [
+                  265.21,
+                  305.33,
+                  332.78
+                ],
+                "valid_frames": 1201,
+                "first_voiced_frame_s": 1.2658,
+                "last_voiced_frame_s": 18.5358
+              },
+              "check": {
+                "pitch_bounds_hz": [
+                  80,
+                  550
+                ],
+                "p10_p50_p90_hz": [
+                  263.65,
+                  304.57,
+                  332.62
+                ],
+                "valid_frames": 1197,
+                "first_voiced_frame_s": 1.2708,
+                "last_voiced_frame_s": 18.5308
+              }
+            },
+            "fixed_gain_checked_lufs": -24.0,
+            "local_transcript_windows": 2
+          }
+        ]
+      }
+    ]
   }
 }
