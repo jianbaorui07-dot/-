@@ -754,6 +754,278 @@
             "recognized_output": "句号"
           },
           "observation": "Both repeated questions are labeled to spk_02. A wider probe emitted a candidate short answer, while focused recognition returned only punctuation. No speaker attribution was added for the candidate."
+        },
+        {
+          "review_seconds": [
+            57.0,
+            103.5
+          ],
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 14,
+              "speaker": "spk_02",
+              "seconds": [
+                57.400663,
+                58.778614
+              ]
+            },
+            {
+              "timeline_index_zero_based": 15,
+              "speaker": "spk_01",
+              "seconds": [
+                60.13088,
+                63.095218
+              ]
+            },
+            {
+              "timeline_index_zero_based": 16,
+              "speaker": "spk_02",
+              "seconds": [
+                64.632693,
+                65.335541
+              ]
+            },
+            {
+              "timeline_index_zero_based": 17,
+              "speaker": "spk_02",
+              "seconds": [
+                68.163776,
+                69.936617
+              ]
+            },
+            {
+              "timeline_index_zero_based": 18,
+              "speaker": "spk_01",
+              "seconds": [
+                81.735421,
+                86.354794
+              ]
+            },
+            {
+              "timeline_index_zero_based": 19,
+              "speaker": "spk_01",
+              "seconds": [
+                88.020389,
+                89.62954
+              ]
+            },
+            {
+              "timeline_index_zero_based": 20,
+              "speaker": "spk_01",
+              "seconds": [
+                90.780915,
+                92.944946
+              ]
+            },
+            {
+              "timeline_index_zero_based": 21,
+              "speaker": "spk_01",
+              "seconds": [
+                93.66629,
+                95.067361
+              ]
+            },
+            {
+              "timeline_index_zero_based": 22,
+              "speaker": "spk_02",
+              "seconds": [
+                97.002491,
+                97.335419
+              ]
+            },
+            {
+              "timeline_index_zero_based": 23,
+              "speaker": "spk_01",
+              "seconds": [
+                99.188816,
+                102.318338
+              ]
+            }
+          ],
+          "labelled_delay_between_repeat_end_and_next_reply_s": 11.798804,
+          "measurements_on_released_mix": [
+            {
+              "label": "first_question",
+              "seconds": [
+                64.632693,
+                65.335541
+              ],
+              "duration_s": 0.702848,
+              "rms_dbfs": -19.707,
+              "pitch": {
+                "60-420": {
+                  "voiced_frames": 56,
+                  "total_frames": 66,
+                  "median_hz": 83.37
+                },
+                "90-600": {
+                  "voiced_frames": 24,
+                  "total_frames": 67,
+                  "median_hz": 111.37
+                }
+              }
+            },
+            {
+              "label": "repeated_question",
+              "seconds": [
+                68.163776,
+                69.936617
+              ],
+              "duration_s": 1.772841,
+              "rms_dbfs": -15.62,
+              "pitch": {
+                "60-420": {
+                  "voiced_frames": 171,
+                  "total_frames": 173,
+                  "median_hz": 91.88
+                },
+                "90-600": {
+                  "voiced_frames": 154,
+                  "total_frames": 174,
+                  "median_hz": 92.43
+                }
+              }
+            },
+            {
+              "label": "before_answer",
+              "seconds": [
+                69.936617,
+                81.735421
+              ],
+              "duration_s": 11.798804,
+              "rms_dbfs": -49.993,
+              "pitch": {
+                "60-420": {
+                  "voiced_frames": 657,
+                  "total_frames": 1175,
+                  "median_hz": 79.69
+                },
+                "90-600": {
+                  "voiced_frames": 373,
+                  "total_frames": 1177,
+                  "median_hz": 123.67
+                }
+              }
+            }
+          ],
+          "local_decode_windows_s": [
+            [
+              56.4,
+              65.75
+            ],
+            [
+              63.75,
+              66.1
+            ],
+            [
+              63.2,
+              71.3
+            ],
+            [
+              67.35,
+              70.6
+            ],
+            [
+              70.1,
+              81.6
+            ],
+            [
+              81.3,
+              94.9
+            ],
+            [
+              89.3,
+              96.6
+            ],
+            [
+              94.9,
+              103.5
+            ]
+          ],
+          "observation": "One participant repeats the same question, the second longer and stronger on this mixed track. The next annotated reply begins much later and first recalls a specific event. In that reply the count of days remains explicitly uncertain.",
+          "limits": "The pitch direction reverses depending on search range. The between-turn mix includes audio which is not attributed to either speaker; a local probe proposes text and does not establish a response.",
+          "fixed_gate_profiles": [
+            {
+              "gate_dbfs": -42,
+              "minimum_gap_s": 0.14,
+              "review_seconds": [
+                57,
+                96
+              ],
+              "selected_long_ranges_s": [
+                [
+                  58.74,
+                  60.14
+                ],
+                [
+                  63.03,
+                  64.64
+                ],
+                [
+                  65.26,
+                  67.81
+                ],
+                [
+                  70.86,
+                  81.46
+                ],
+                [
+                  86.26,
+                  88.07
+                ],
+                [
+                  89.59,
+                  90.79
+                ]
+              ]
+            },
+            {
+              "gate_dbfs": -46,
+              "minimum_gap_s": 0.14,
+              "review_seconds": [
+                57,
+                96
+              ],
+              "selected_long_ranges_s": [
+                [
+                  58.76,
+                  60.13
+                ],
+                [
+                  63.08,
+                  64.63
+                ],
+                [
+                  65.28,
+                  67.77
+                ],
+                [
+                  70.87,
+                  72.78
+                ],
+                [
+                  72.85,
+                  75.63
+                ],
+                [
+                  75.64,
+                  78.06
+                ],
+                [
+                  78.86,
+                  80.24
+                ],
+                [
+                  86.27,
+                  88.07
+                ],
+                [
+                  89.59,
+                  90.79
+                ]
+              ]
+            }
+          ]
         }
       ]
     }
