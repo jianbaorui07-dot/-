@@ -3075,6 +3075,186 @@
           "pitch_method": "Praat autocorrelation via Parselmouth 0.4.7, 0.01 s step, 85–550 Hz, voicing threshold 0.55. range_hz is P10, P50, P90 across candidate voiced frames in the single clip; estimate may include soundtrack audio.",
           "energy_gate_dbfs": -42.1,
           "chosen_audio_low_energy_windows_seconds": []
+        },
+        {
+          "id": "period_asks_when",
+          "publisher_clip_id": "大太监李莲英_1_14",
+          "title": "大太监李莲英",
+          "character": "慈禧",
+          "language": "Mandarin",
+          "source_recording": "Publisher preview of separately clipped performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E6%85%88%E7%A6%A7/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1_1_14.wav",
+            "sha256": "46eb4f63e22fc185366ba3a2a998c773be837e6c86f80f53b083422ffa86ad44",
+            "bytes": 400472,
+            "duration_seconds": 2.27,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            2.27
+          ],
+          "transcript_sha256": "bddbd35cfcee03112e70d3d0f2f070fdc471fe6e9355f8e22695d087343460e2",
+          "local_asr_anchors_seconds": {
+            "first_legal_term_candidate": 0.12,
+            "negative_question": 0.72,
+            "years": 1.08
+          },
+          "low_energy_windows_s_by_fixed_gate": {
+            "-42": [
+              [
+                0.46,
+                0.75
+              ]
+            ],
+            "-46": [
+              [
+                0.5,
+                0.75
+              ]
+            ]
+          },
+          "minimum_low_energy_window_s": 0.14,
+          "review_note": "The local automatic transcript reports a near-homophone for the initial legal expression; recheck against the publisher label."
+        },
+        {
+          "id": "period_confirms_prerequisite",
+          "publisher_clip_id": "大太监李莲英_1_159",
+          "title": "大太监李莲英",
+          "character": "李莲英",
+          "language": "Mandarin",
+          "source_recording": "Publisher preview of separately clipped performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1_1_159.wav",
+            "sha256": "4a9a2457273b6177fb3342a42ed3efe497d18eb3105df88531f75aa02dd9cd41",
+            "bytes": 413704,
+            "duration_seconds": 2.345011,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            2.345
+          ],
+          "transcript_sha256": "af966ce82a8ec132cf547cf844ea051400cfea1f46934df6e812d118acfd01ba",
+          "local_asr_anchors_seconds": {
+            "prerequisite": 0.06,
+            "requires": 1.26,
+            "same_legal_term": 1.74
+          },
+          "low_energy_windows_s_by_fixed_gate": {
+            "-42": [
+              [
+                0.71,
+                1.41
+              ]
+            ],
+            "-46": [
+              [
+                0.73,
+                1.4
+              ]
+            ]
+          },
+          "minimum_low_energy_window_s": 0.14,
+          "review_note": "Listen to the two parts of a prerequisite and the action it allows."
+        },
+        {
+          "id": "period_offers_polite_help",
+          "publisher_clip_id": "大太监李莲英_1_40",
+          "title": "大太监李莲英",
+          "character": "李莲英",
+          "language": "Mandarin",
+          "source_recording": "Publisher preview of separately clipped performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1_1_40.wav",
+            "sha256": "d9c60896f2a4c503096e08871501cc5ef05d1e1d38f0daf50f8f0c48bdd3f3b5",
+            "bytes": 650080,
+            "duration_seconds": 3.685011,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            3.685
+          ],
+          "transcript_sha256": "45932ca75454d9f331f2feece02633b60fbb5810e30a6272339ce71169421d4b",
+          "local_asr_anchors_seconds": {
+            "frames_as_small_obligation": 0.18,
+            "for_you": 2.1,
+            "again": 2.46
+          },
+          "low_energy_windows_s_by_fixed_gate": {
+            "-42": [
+              [
+                0.87,
+                1.52
+              ]
+            ],
+            "-46": [
+              [
+                0.89,
+                1.52
+              ]
+            ]
+          },
+          "minimum_low_energy_window_s": 0.14,
+          "review_note": "A formal address is part of the main clause, following a short introductory phrase."
+        },
+        {
+          "id": "period_states_preference_after_a_wait",
+          "publisher_clip_id": "大太监李莲英_1_53",
+          "title": "大太监李莲英",
+          "character": "慈禧",
+          "language": "Mandarin",
+          "source_recording": "Publisher preview of separately clipped performed screen dialogue",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/raydonld/TMCSPEECH/44b11c73094136b7d2767cd85fdb1fc01eebd0bc/sample/training_data/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1/%E6%85%88%E7%A6%A7/%E5%A4%A7%E5%A4%AA%E7%9B%91%E6%9D%8E%E8%8E%B2%E8%8B%B1_1_53.wav",
+            "sha256": "c1d3e4859cac2ea30e27f1d6d6ad5e4fec0d66ac2aad243299765e744bdeceb0",
+            "bytes": 1256896,
+            "duration_seconds": 7.125011,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            7.125
+          ],
+          "transcript_sha256": "bba548591c1898a0661888a2a60f31b97802f928c0c203214520a15d6e46048f",
+          "local_asr_anchors_seconds": {
+            "hopes": 0.3,
+            "name_of_role": 3.72,
+            "comparison_reference": 4.74
+          },
+          "low_energy_windows_s_by_fixed_gate": {
+            "-42": [
+              [
+                0.74,
+                3.71
+              ],
+              [
+                5.55,
+                5.89
+              ]
+            ],
+            "-46": [
+              [
+                0.8,
+                2.6
+              ],
+              [
+                2.61,
+                3.69
+              ],
+              [
+                5.62,
+                5.88
+              ]
+            ]
+          },
+          "minimum_low_energy_window_s": 0.14,
+          "review_note": "The fixed gate changes the shape of the long quiet interval. The comparison reference was rendered as a homophone in local recognition."
         }
       ]
     },
