@@ -1531,7 +1531,95 @@
               ],
               "measured_low_energy_window_count": 0,
               "chosen_audio_low_energy_windows_seconds": [],
-              "observation": "Short apologies in the control room following a line in the scene."
+              "observation": "Short apologies in the control room following a line in the scene.",
+              "apology_detail": {
+                "local_file_track": "AAC 44.1 kHz stereo; decode original as mono then the two independent channels at 16 kHz.",
+                "voice_anchors_s": {
+                  "first_apology": [
+                    302.63,
+                    302.66
+                  ],
+                  "second_apology": [
+                    303.75,
+                    303.81
+                  ],
+                  "third_apology_mono_only": [
+                    305.18,
+                    305.24
+                  ]
+                },
+                "narrow_recognition_windows_s": [
+                  [
+                    298.9,
+                    301.4
+                  ],
+                  [
+                    301.85,
+                    303.5
+                  ],
+                  [
+                    303.45,
+                    305
+                  ],
+                  [
+                    304.94,
+                    306.42
+                  ]
+                ],
+                "actual_frame_checks": [
+                  {
+                    "requested_s": 296.3,
+                    "actual_pts_s": 296.304013,
+                    "frame_checksum": "CFE35ED6"
+                  },
+                  {
+                    "requested_s": 298.2,
+                    "actual_pts_s": 298.220759,
+                    "frame_checksum": "D6615C2D"
+                  },
+                  {
+                    "requested_s": 299.8,
+                    "actual_pts_s": 299.804159,
+                    "frame_checksum": "05D6DEED"
+                  },
+                  {
+                    "requested_s": 300.8,
+                    "actual_pts_s": 300.8042,
+                    "frame_checksum": "3A2D23D2"
+                  },
+                  {
+                    "requested_s": 302.1,
+                    "actual_pts_s": 302.137589,
+                    "frame_checksum": "6B7019E9"
+                  },
+                  {
+                    "requested_s": 303.1,
+                    "actual_pts_s": 303.137631,
+                    "frame_checksum": "A685F17C"
+                  },
+                  {
+                    "requested_s": 304.6,
+                    "actual_pts_s": 304.637693,
+                    "frame_checksum": "960172B5"
+                  },
+                  {
+                    "requested_s": 305.6,
+                    "actual_pts_s": 305.637735,
+                    "frame_checksum": "14776C07"
+                  },
+                  {
+                    "requested_s": 306.6,
+                    "actual_pts_s": 306.637777,
+                    "frame_checksum": "1E17B7E8"
+                  },
+                  {
+                    "requested_s": 307.3,
+                    "actual_pts_s": 307.304471,
+                    "frame_checksum": "78D897F6"
+                  }
+                ],
+                "recognition_limits": "Wide mono and narrow mono identify the third sorry. In its narrow window the left channel outputs an incomplete syllable and the right gives punctuation only. The earlier name in the caption is not recovered reliably."
+              }
             },
             {
               "review_seconds": [
@@ -1560,7 +1648,89 @@
               ],
               "measured_low_energy_window_count": 0,
               "chosen_audio_low_energy_windows_seconds": [],
-              "observation": "An apology in the replayed scene is followed by an off-scene evaluation after a cut."
+              "observation": "An apology in the replayed scene is followed by an off-scene evaluation after a cut.",
+              "apology_detail": {
+                "voice_anchors_s": {
+                  "pronoun_I_all_tracks": 407.63,
+                  "apology_all_tracks": 407.93,
+                  "first_word_of_comment": [
+                    410.3,
+                    410.36
+                  ]
+                },
+                "narrow_recognition_windows_s": [
+                  [
+                    405.7,
+                    409.1
+                  ],
+                  [
+                    407.15,
+                    408.78
+                  ],
+                  [
+                    409.28,
+                    412
+                  ]
+                ],
+                "actual_frame_checks": [
+                  {
+                    "requested_s": 399.5,
+                    "actual_pts_s": 399.516647,
+                    "frame_checksum": "B2C5C18D"
+                  },
+                  {
+                    "requested_s": 402.5,
+                    "actual_pts_s": 402.516772,
+                    "frame_checksum": "05E2F49D"
+                  },
+                  {
+                    "requested_s": 404.5,
+                    "actual_pts_s": 404.516855,
+                    "frame_checksum": "2F73A80B"
+                  },
+                  {
+                    "requested_s": 405.3,
+                    "actual_pts_s": 405.308555,
+                    "frame_checksum": "3C44F682"
+                  },
+                  {
+                    "requested_s": 406.1,
+                    "actual_pts_s": 406.100254,
+                    "frame_checksum": "113862C4"
+                  },
+                  {
+                    "requested_s": 407.2,
+                    "actual_pts_s": 407.225301,
+                    "frame_checksum": "D1E8139A"
+                  },
+                  {
+                    "requested_s": 408.4,
+                    "actual_pts_s": 408.433685,
+                    "frame_checksum": "44E4934D"
+                  },
+                  {
+                    "requested_s": 409.5,
+                    "actual_pts_s": 409.517063,
+                    "frame_checksum": "790303AD"
+                  },
+                  {
+                    "requested_s": 411,
+                    "actual_pts_s": 411.017126,
+                    "frame_checksum": "AE1D26EC"
+                  },
+                  {
+                    "requested_s": 413.2,
+                    "actual_pts_s": 413.225551,
+                    "frame_checksum": "701F1584"
+                  },
+                  {
+                    "requested_s": 417.3,
+                    "actual_pts_s": 417.309055,
+                    "frame_checksum": "1B9A2D23"
+                  }
+                ],
+                "recognition_limits": "The caption gives a repeated pronoun in the apology. Each local channel gives only one I. The caption's evaluation is not transcribed consistently. Frames at 408.434 and 409.517 place the bridge performance and observer's comment on opposite sides of a cut."
+              }
             },
             {
               "review_seconds": [
