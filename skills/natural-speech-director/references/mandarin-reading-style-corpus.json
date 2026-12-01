@@ -1399,5 +1399,410 @@
         "local_approximate_first_token_s": 0.3
       }
     ]
+  },
+  "mandarin_esd_same_sentence": {
+    "source": "ESD Database Sample – Mandarin Speech Samples",
+    "author_page": "https://hltsingapore.github.io/ESD/download.html",
+    "repository": "https://github.com/HLTSingapore/ESD",
+    "revision": "ddf9cdbab81a4adc7b145cea3599ba341e706e1b",
+    "label_path": "download.html",
+    "label_sha256": "bdcc31e2be3e2fd36e6912970242aa138962cca5cc583b50889074f386e41207",
+    "license_information": "https://github.com/HLTSingapore/Emotional-Speech-Data/blob/03e4b70860054ef37f2aa10d43cc2bd612e32450/README.md#license",
+    "scope": "作者研究用途的 Database Sample 公开试听。只收录出处、测量和原创练习。完整语料需另完成作者许可。",
+    "recording_condition": "三位普通话说话人，五个指定情绪栏。同一句话的编号尾号相差 350。数据展示和合成转换演示页面分开。",
+    "measurement": "FFmpeg 16 kHz 单声道估算整段时长及自动词起点。原文件测综合 LUFS。Praat/Parselmouth 用 10 ms 帧及两套音高搜索范围，分别记录有效帧中位数。",
+    "total_decoded_seconds": 52.278,
+    "recordings": [
+      {
+        "path": "audio/0003_000008.wav",
+        "speaker": "0003",
+        "condition": "neutral",
+        "bytes": 111372,
+        "sha256": "63b508c62f6ed7b8943f53fe718339dae5f370728a239245645f56507cd330be",
+        "duration_s": 3.479,
+        "pitch": {
+          "60-420": {
+            "median_hz": 224.65,
+            "voiced_frames": 245
+          },
+          "90-600": {
+            "median_hz": 223.57,
+            "voiced_frames": 240
+          }
+        },
+        "lufs": -30.44,
+        "local_word_anchors_s": {
+          "好": 0.96,
+          "像": 1.08,
+          "都": 1.92,
+          "麻": 2.7,
+          "烦": 2.88
+        }
+      },
+      {
+        "path": "audio/0003_000358.wav",
+        "speaker": "0003",
+        "condition": "angry",
+        "bytes": 104012,
+        "sha256": "ba5efcb389fc84dee84bbf1e3bc4c5546d910459284b178f86d401610464c48c",
+        "duration_s": 3.249,
+        "pitch": {
+          "60-420": {
+            "median_hz": 281.95,
+            "voiced_frames": 203
+          },
+          "90-600": {
+            "median_hz": 274.82,
+            "voiced_frames": 199
+          }
+        },
+        "lufs": -21.94,
+        "local_word_anchors_s": {
+          "好": 0.96,
+          "像": 1.08,
+          "都": 1.92,
+          "麻": 2.58,
+          "烦": 2.7
+        }
+      },
+      {
+        "path": "audio/0003_000708.wav",
+        "speaker": "0003",
+        "condition": "happy",
+        "bytes": 98604,
+        "sha256": "ac67c012044381f6f1671585592d1f1ac68cc4bfc5447ad5e4e17bde6aa45bd8",
+        "duration_s": 3.08,
+        "pitch": {
+          "60-420": {
+            "median_hz": 274.18,
+            "voiced_frames": 211
+          },
+          "90-600": {
+            "median_hz": 273.24,
+            "voiced_frames": 208
+          }
+        },
+        "lufs": -19.73,
+        "local_word_anchors_s": {
+          "好": 0.9,
+          "像": 0.96,
+          "都": 1.74,
+          "麻": 2.34,
+          "烦": 2.52
+        }
+      },
+      {
+        "path": "audio/0003_001058.wav",
+        "speaker": "0003",
+        "condition": "sad",
+        "bytes": 168972,
+        "sha256": "51a44ad5a71ca4fe06a14c99315215d87a4c62cc297740074c2455c0b752d0e4",
+        "duration_s": 5.279,
+        "pitch": {
+          "60-420": {
+            "median_hz": 223.2,
+            "voiced_frames": 320
+          },
+          "90-600": {
+            "median_hz": 222.78,
+            "voiced_frames": 313
+          }
+        },
+        "lufs": -30.41,
+        "local_word_anchors_s": {
+          "好": 1.56,
+          "像": 1.74,
+          "都": 3.36,
+          "麻": 4.38,
+          "烦": 4.62
+        }
+      },
+      {
+        "path": "audio/0003_001408.wav",
+        "speaker": "0003",
+        "condition": "surprise",
+        "bytes": 105804,
+        "sha256": "0b78c8912e486bae0a36c507b0cf1addb45bd1a4f60864223988518303982296",
+        "duration_s": 3.305,
+        "pitch": {
+          "60-420": {
+            "median_hz": 257.58,
+            "voiced_frames": 221
+          },
+          "90-600": {
+            "median_hz": 257.95,
+            "voiced_frames": 220
+          }
+        },
+        "lufs": -20.29,
+        "local_word_anchors_s": {
+          "好": 1.02,
+          "像": 1.14,
+          "都": 1.98,
+          "麻": 2.58,
+          "烦": 2.76
+        }
+      },
+      {
+        "path": "audio/0006_000008.wav",
+        "speaker": "0006",
+        "condition": "neutral",
+        "bytes": 107948,
+        "sha256": "f212f9300608fcae63ad20666fd9d758995b6b7c399d55303e6c171af908ca7c",
+        "duration_s": 3.372,
+        "pitch": {
+          "60-420": {
+            "median_hz": 97.88,
+            "voiced_frames": 178
+          },
+          "90-600": {
+            "median_hz": 101.59,
+            "voiced_frames": 143
+          }
+        },
+        "lufs": -35.34,
+        "local_word_anchors_s": {
+          "好": 0.96,
+          "像": 1.08,
+          "都": 1.98,
+          "麻": 2.7,
+          "烦": 2.88
+        },
+        "asr_note": "自动识别首词与同稿其他样本不一致，待回听。"
+      },
+      {
+        "path": "audio/0006_000358.wav",
+        "speaker": "0006",
+        "condition": "angry",
+        "bytes": 96620,
+        "sha256": "d98bd7281025a090cca90fdb17237c3dd3977753e4faef1b657fb33e1098057a",
+        "duration_s": 3.018,
+        "pitch": {
+          "60-420": {
+            "median_hz": 174.9,
+            "voiced_frames": 139
+          },
+          "90-600": {
+            "median_hz": 179.34,
+            "voiced_frames": 144
+          }
+        },
+        "lufs": -23.79,
+        "local_word_anchors_s": {
+          "好": 0.9,
+          "像": 1.02,
+          "都": 1.8,
+          "麻": 2.4,
+          "烦": 2.58
+        }
+      },
+      {
+        "path": "audio/0006_000708.wav",
+        "speaker": "0006",
+        "condition": "happy",
+        "bytes": 100908,
+        "sha256": "2363c244aea03da304522a67375c7be607fe4727298da11265811a6bd308da9e",
+        "duration_s": 3.152,
+        "pitch": {
+          "60-420": {
+            "median_hz": 211.16,
+            "voiced_frames": 197
+          },
+          "90-600": {
+            "median_hz": 209.97,
+            "voiced_frames": 196
+          }
+        },
+        "lufs": -22.41,
+        "local_word_anchors_s": {
+          "好": 1.08,
+          "像": 1.2,
+          "都": 1.86,
+          "麻": 2.46,
+          "烦": 2.64
+        }
+      },
+      {
+        "path": "audio/0006_001058.wav",
+        "speaker": "0006",
+        "condition": "sad",
+        "bytes": 124620,
+        "sha256": "ed4b24be987ca3e5784ac067ca63e74d1c242d696f7e0365cd8d72e659d6cb0e",
+        "duration_s": 3.893,
+        "pitch": {
+          "60-420": {
+            "median_hz": 166.76,
+            "voiced_frames": 149
+          },
+          "90-600": {
+            "median_hz": 170.76,
+            "voiced_frames": 148
+          }
+        },
+        "lufs": -34.02,
+        "local_word_anchors_s": {
+          "好": 1.32,
+          "像": 1.5,
+          "都": 2.4,
+          "麻": 3.18,
+          "烦": 3.36
+        }
+      },
+      {
+        "path": "audio/0006_001408.wav",
+        "speaker": "0006",
+        "condition": "surprise",
+        "bytes": 111340,
+        "sha256": "ae806cfdc0f9c125c722ca9da7afa54f498ced4c512f6ff13fab7a5587ce3f63",
+        "duration_s": 3.478,
+        "pitch": {
+          "60-420": {
+            "median_hz": 151.93,
+            "voiced_frames": 182
+          },
+          "90-600": {
+            "median_hz": 147.24,
+            "voiced_frames": 190
+          }
+        },
+        "lufs": -20.49,
+        "local_word_anchors_s": {
+          "好": 1.2,
+          "像": 1.38,
+          "都": 2.22,
+          "麻": 2.82,
+          "烦": 2.94
+        }
+      },
+      {
+        "path": "audio/0010_000008.wav",
+        "speaker": "0010",
+        "condition": "neutral",
+        "bytes": 125836,
+        "sha256": "33aa48ee91be70662855a073f8fd973258879a68063533820678dfa6bf034337",
+        "duration_s": 3.931,
+        "pitch": {
+          "60-420": {
+            "median_hz": 98.51,
+            "voiced_frames": 181
+          },
+          "90-600": {
+            "median_hz": 112.44,
+            "voiced_frames": 143
+          }
+        },
+        "lufs": -26.4,
+        "local_word_anchors_s": {
+          "好": 1.26,
+          "像": 1.38,
+          "都": 2.4,
+          "麻": 3.18,
+          "烦": 3.36
+        }
+      },
+      {
+        "path": "audio/0010_000358.wav",
+        "speaker": "0010",
+        "condition": "angry",
+        "bytes": 98028,
+        "sha256": "527b22013822050f2eac7a2cd58dc4f889957b9e3c5c8acb5b486c43a60d1d55",
+        "duration_s": 3.062,
+        "pitch": {
+          "60-420": {
+            "median_hz": 213.12,
+            "voiced_frames": 159
+          },
+          "90-600": {
+            "median_hz": 213.35,
+            "voiced_frames": 165
+          }
+        },
+        "lufs": -18.91,
+        "local_word_anchors_s": {
+          "好": 0.9,
+          "像": 1.02,
+          "都": 1.74,
+          "麻": 2.34,
+          "烦": 2.52
+        }
+      },
+      {
+        "path": "audio/0010_000708.wav",
+        "speaker": "0010",
+        "condition": "happy",
+        "bytes": 97420,
+        "sha256": "ef093e5ac5f537db11b5d0ce65c85fcff95dc248ca69ef874d220f9cafcf2c24",
+        "duration_s": 3.043,
+        "pitch": {
+          "60-420": {
+            "median_hz": 196.78,
+            "voiced_frames": 183
+          },
+          "90-600": {
+            "median_hz": 194.01,
+            "voiced_frames": 186
+          }
+        },
+        "lufs": -26.87,
+        "local_word_anchors_s": {
+          "好": 0.9,
+          "像": 0.96,
+          "都": 1.68,
+          "麻": 2.4,
+          "烦": 2.52
+        }
+      },
+      {
+        "path": "audio/0010_001058.wav",
+        "speaker": "0010",
+        "condition": "sad",
+        "bytes": 119692,
+        "sha256": "644e07f58d3c8bd02bdc4625a62cd3692ae3fe0b8324987330a2ddf551e547e1",
+        "duration_s": 3.739,
+        "pitch": {
+          "60-420": {
+            "median_hz": 137.34,
+            "voiced_frames": 175
+          },
+          "90-600": {
+            "median_hz": 134.15,
+            "voiced_frames": 178
+          }
+        },
+        "lufs": -33.25,
+        "local_word_anchors_s": {
+          "好": 1.08,
+          "像": 1.2,
+          "都": 2.1,
+          "麻": 2.88,
+          "烦": 3.06
+        }
+      },
+      {
+        "path": "audio/0010_001408.wav",
+        "speaker": "0010",
+        "condition": "surprise",
+        "bytes": 102380,
+        "sha256": "0dc23c35986b74e6ff65f116ce28ff3b5059d1fc6198dae455ffeb4690885d25",
+        "duration_s": 3.198,
+        "pitch": {
+          "60-420": {
+            "median_hz": 269.73,
+            "voiced_frames": 215
+          },
+          "90-600": {
+            "median_hz": 268.2,
+            "voiced_frames": 215
+          }
+        },
+        "lufs": -25.79,
+        "local_word_anchors_s": {
+          "都": 1.74,
+          "麻": 2.4,
+          "烦": 2.52
+        },
+        "asr_note": "自动识别首词与同稿其他样本不一致，待回听。"
+      }
+    ]
   }
 }
