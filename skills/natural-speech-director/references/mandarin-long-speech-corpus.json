@@ -927,6 +927,134 @@
             "type of work": 13.32
           },
           "observation": "Introduces a claim and follows with catalog abbreviations and numbered compositions."
+        },
+        {
+          "seconds": [
+            53.5,
+            90.3
+          ],
+          "local_decode_windows_s": [
+            [
+              50.8,
+              64.4
+            ],
+            [
+              54.6,
+              61.8
+            ],
+            [
+              57.3,
+              62.1
+            ],
+            [
+              61.3,
+              74.9
+            ],
+            [
+              67.85,
+              75.55
+            ],
+            [
+              71.65,
+              85.8
+            ],
+            [
+              73.35,
+              78.95
+            ],
+            [
+              80.6,
+              90.5
+            ]
+          ],
+          "approximate_word_anchors_seconds": {
+            "attributes an opinion to online listeners": [
+              55.66,
+              55.68
+            ],
+            "begins speaking frankly": [
+              59.58,
+              59.62
+            ],
+            "states that the work did not move them": [
+              62.14,
+              62.14
+            ],
+            "asks how to describe it": [
+              70.9,
+              70.91
+            ],
+            "qualifies criticism by naming conducting skill": [
+              75.57,
+              75.61
+            ],
+            "returns to broad subject": [
+              88.7,
+              88.7
+            ]
+          },
+          "author_nonverbal_position": [
+            "sigh between the audience report and the frank response",
+            "filled pause before own stated reaction"
+          ],
+          "mix_low_energy_checks": [
+            {
+              "energy_gate_dbfs": -42,
+              "minimum_gap_s": 0.14,
+              "total_internal_gaps": 30,
+              "selected_ranges_s": [
+                [
+                  58.56,
+                  58.98
+                ],
+                [
+                  61.5,
+                  62.07
+                ],
+                [
+                  67.87,
+                  68.47
+                ],
+                [
+                  71.62,
+                  71.87
+                ],
+                [
+                  88.11,
+                  88.75
+                ]
+              ]
+            },
+            {
+              "energy_gate_dbfs": -46,
+              "minimum_gap_s": 0.14,
+              "total_internal_gaps": 21,
+              "selected_ranges_s": [
+                [
+                  58.58,
+                  58.98
+                ],
+                [
+                  61.5,
+                  62.07
+                ],
+                [
+                  68.09,
+                  68.46
+                ],
+                [
+                  71.63,
+                  71.87
+                ],
+                [
+                  88.18,
+                  88.74
+                ]
+              ]
+            }
+          ],
+          "observation": "One commentator shifts from an attributed opinion to their own response, hesitates in describing it, and names a concrete skill they still recognize. Later they return to the broader subject.",
+          "limits": "Exact word and event timing is local on the author preview. Do not infer that every silence is a breath or assign independent event boundaries from these thresholds."
         }
       ]
     },
