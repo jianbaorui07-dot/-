@@ -3045,6 +3045,83 @@
               "alignment_pearson": 0.999431
             }
           ]
+        },
+        {
+          "id": "yang_guifei_ep08_part001",
+          "title": "杨贵妃",
+          "language": "Cantonese",
+          "source_recording": "Original screen performance excerpt in publisher showcase",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/qa_structure/zh_full.mp3",
+            "sha256": "41a21a43d798685374ba1d96da945560c50bcc60016a63e68fdecf933eb79f95",
+            "bytes": 510447,
+            "duration_seconds": 63.71
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/qa_structure.json",
+          "label_sha256": "f91c50718a24c389f05b62d46de4bdb4a38b4dfacae14f292883981255a6e2e7",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/qa_structure/zh_ref_a.mp3",
+            "sha256": "744d8a729a9f26b885e1dd15f54c29e54d728630f7166672c49bb48ab15c53ed",
+            "author_speaker": "spk_14",
+            "author_seconds": [
+              13.05,
+              14.73
+            ],
+            "measured_start_seconds": 13.05,
+            "alignment_pearson": 0.998004
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                12.7,
+                23
+              ],
+              "observation": "The next character asks how to calm down. Two local ASR language settings both misread the key phrase according to the publisher transcription.",
+              "chosen_low_energy_seconds": [],
+              "measured_low_energy_interval_count": 0
+            }
+          ]
+        },
+        {
+          "id": "detective_zhugeli_part018",
+          "title": "神探朱古力",
+          "language": "Mandarin with Cantonese accent (publisher label)",
+          "source_recording": "Original screen performance excerpt in publisher showcase",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/accent/zh_full.mp3",
+            "sha256": "be8096d97dd4b48f97091acf528e651bfd9b1ea36c8c43584e2d5b2a88c02fa5",
+            "bytes": 482994,
+            "duration_seconds": 60.28
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/accent.json",
+          "label_sha256": "422f9d66278f7a855e1cb98e631ed128d20b43bdc56150bd7ed5cc3ec7b22be0",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/accent/zh_ref_a.mp3",
+            "sha256": "a195a9ae465096393ef5cd64920322f42550b8323c547ec6907b217a07a32db7",
+            "author_speaker": "spk_06",
+            "author_seconds": [
+              18.89,
+              22.61
+            ],
+            "measured_start_seconds": 18.89,
+            "alignment_pearson": 0.999221
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                18.5,
+                29
+              ],
+              "observation": "A speaker stops an irrelevant response, requests an ordinal placing, then coordinates when others should answer.",
+              "chosen_low_energy_seconds": [
+                [
+                  22.64,
+                  22.89
+                ]
+              ],
+              "measured_low_energy_interval_count": 8
+            }
+          ]
         }
       ],
       "catalogue_check": {
