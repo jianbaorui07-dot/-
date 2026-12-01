@@ -5058,6 +5058,109 @@
           ]
         }
       ]
+    },
+    {
+      "id": "glass_half_nonlexical_performance",
+      "name": "Glass Half",
+      "author_page": "https://studio.blender.org/projects/glass-half/",
+      "attribution": "(CC) Blender Foundation | studio.blender.org. Written and directed by Beorn Leonard. Voices of Max and Min by Ryan Millar and Trista Mrema, respectively.",
+      "author_credits": "https://studio.blender.org/projects/glass-half/pages/credits/",
+      "license": "https://studio.blender.org/projects/glass-half/pages/licensing/",
+      "director_interview": "https://filmnosis.com/interviews/beorn-leonard-on-the-making-of-glass-half/2/",
+      "revision": "e461de82740be03b17a5ea24ac46d88f5edf6d1f",
+      "master_playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Glass.Half.(2015)/Glass.Half.(2015).NoMercy.m3u8",
+      "master_playlist_sha256": "e3029bd7ad5f00c1b7a20c812a27aa9286c5674e8b6aa13fe1db883ce4d4dd98",
+      "use": "Review the published film encode and derive scene timing, original Mandarin rehearsal directions, and verification steps. Keep the film files at the publication source.",
+      "measurement_notes": "Frame sheets at two-second steps checked from each segment's seek position. Music and effects are mixed with speech. Speech intentionally uses invented sounds; automated recognition across 11 short probes returned unstable fragments. No literal source transcript is used.",
+      "samples": [
+        {
+          "id": "glass-half-hls-sdr",
+          "audio_kind": "Human nonlexical character performance",
+          "video_duration_seconds": 193.041667,
+          "decoded_16k_mono_duration_seconds": 193.2373125,
+          "decoded_16k_mono_f32le_sha256": "65094c2c667ab52668a8ca4409860ea0723d44258e2cd14528849fd14913fc10",
+          "tracks": [
+            {
+              "variant": "video_1920x1080_SDR",
+              "fragment_count": 19,
+              "ts_sha256": "acca5e536b6c4bd7f937eed52bff8544f484ad7646ae3117c6143b30deb7c88e",
+              "playlist_sha256": "b762b124e6e0d62d5d53fc42fe599abbfbf999e4338d5d6dc03a450885a9ea0c",
+              "streams": [
+                {
+                  "codec_type": "video",
+                  "width": 1920,
+                  "height": 1080,
+                  "start_time": "0.000000"
+                }
+              ],
+              "duration_seconds": 193.041667,
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Glass.Half.(2015)/video_1920x1080_SDR/video_1920x1080_SDR.m3u8"
+            },
+            {
+              "variant": "audio_eng_aac",
+              "fragment_count": 49,
+              "ts_sha256": "0e4f96ddf6042e67159ba3acc3d5392737adefac624887cdbae826bd28f400db",
+              "playlist_sha256": "65418a0597252101c596a2f5b3843613414a987485c1485b14a6c7af5aa76c7e",
+              "streams": [
+                {
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "start_time": "0.000000"
+                }
+              ],
+              "duration_seconds": 193.237333,
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Glass.Half.(2015)/audio_eng_aac/audio_eng_aac.m3u8"
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                8,
+                37.16
+              ],
+              "observation": "Min first looks towards the displayed artwork, Max enters the view, and their attention splits between each other and the piece. The colorful imagery during Min's view starts around 28 s. Learn to establish who is being addressed before the larger response.",
+              "mixed_track_local_measurement": {
+                "energy_gate_dbfs": -37.3,
+                "low_energy_group_count": 9
+              }
+            },
+            {
+              "review_seconds": [
+                43,
+                59
+              ],
+              "observation": "Max's darker imagery appears around 48 s. The disagreement brings both figures into a responsive pose around 56 s. Use gestures and whose idea fills the frame to rehearse the two points of view, then retell the scene with original words.",
+              "mixed_track_local_measurement": {
+                "energy_gate_dbfs": -34.8,
+                "low_energy_group_count": 6
+              }
+            },
+            {
+              "review_seconds": [
+                126,
+                141
+              ],
+              "observation": "Min moves back into a shared view with Max. From approximately 132 s they both respond, followed by an image combining different visual qualities around 134–140 s. Let a mutual focus change the timing of a reply.",
+              "mixed_track_local_measurement": {
+                "energy_gate_dbfs": -30.4,
+                "low_energy_group_count": 8
+              }
+            },
+            {
+              "review_seconds": [
+                141,
+                162
+              ],
+              "observation": "The third person is in view around 142 s. The main pair briefly address him, then return their gaze and gestures to each other. Preserve the timing of attention changes when adding intelligible dialogue.",
+              "mixed_track_local_measurement": {
+                "energy_gate_dbfs": -30.7,
+                "low_energy_group_count": 10
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
