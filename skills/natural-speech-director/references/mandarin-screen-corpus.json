@@ -1,0 +1,355 @@
+{
+  "sources": [
+    {
+      "id": "funcineforge_zh_examples",
+      "name": "Fun-CineForge 中文影视研究示例",
+      "revision": "f24dd46266b65fd191c37d8ca10eefc82115bda0",
+      "author_page": "https://funcineforge.github.io/",
+      "usage_notes": "https://github.com/QwenAudio/FunCineForge/blob/f24dd46266b65fd191c37d8ca10eefc82115bda0/README.md#disclaimer",
+      "use": "从项目公开研究示例观察演绎，保留回看坐标、链接和出处",
+      "label_url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/demo.jsonl",
+      "label_sha256": "d2d3eea0e9fc608acdb20cd41ab00a6739ec361d44fd2d78ccc5dcd0d7f17da4",
+      "labels_note": "Label times and speaker IDs come from demo.jsonl. Times are relative to each clip.",
+      "measurements_note": "WAV measurements use delivery-profile.py with --min-gap 0.14. Video cuts were verified by frame inspection.",
+      "samples": [
+        {
+          "id": "zh_dialogue_1",
+          "category": "对话",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference with associated video",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_dialogue_1.mp4",
+            "sha256": "974651ef70a015224f8168cdae4c0f5dac51da47ad75de908bc188942a524b59",
+            "bytes": 2305086,
+            "duration_seconds": 9.4,
+            "width": 704,
+            "height": 536
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_dialogue_1.wav",
+            "sha256": "99d23f05b65c2d960e31433398df9427365fbf6f581e1eaabc17c270d78e6cf5",
+            "bytes": 825596,
+            "duration_seconds": 9.36,
+            "sample_rate_hz": 44100,
+            "channels": 1
+          },
+          "review_seconds": [
+            2.7,
+            5.0
+          ],
+          "checked_frames_seconds": [
+            2.7,
+            3.35,
+            4.27,
+            4.9
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 3.22
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 4.51,
+              "end_seconds": 9.34
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              2.88,
+              4.78
+            ]
+          ],
+          "observed_video_cuts_seconds": []
+        },
+        {
+          "id": "zh_dialogue_2",
+          "category": "对话",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference with associated video",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_dialogue_2.mp4",
+            "sha256": "ab27e938ce580eade0b3cef7c391747a1e35c88fc9339ae41227d7d0fd2ead1c",
+            "bytes": 8029422,
+            "duration_seconds": 21.84,
+            "width": 1920,
+            "height": 1040
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_dialogue_2.wav",
+            "sha256": "ba19d41055f1260097e81995609f43d24faa5025f811643f08fdd2b6a96dfe35",
+            "bytes": 1923686,
+            "duration_seconds": 21.81,
+            "sample_rate_hz": 44100,
+            "channels": 1
+          },
+          "review_seconds": [
+            2.55,
+            9.7
+          ],
+          "checked_frames_seconds": [
+            2.55,
+            3.53,
+            4.75,
+            5.85,
+            6.4,
+            7.58,
+            9.65
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 3.28
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 6.12,
+              "end_seconds": 7.04
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 8.47,
+              "end_seconds": 11.59
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 12.08,
+              "end_seconds": 14.1
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 14.61,
+              "end_seconds": 15.64
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 15.92,
+              "end_seconds": 20.64
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              3.05,
+              5.08
+            ],
+            [
+              5.49,
+              6.38
+            ],
+            [
+              6.83,
+              8.74
+            ]
+          ],
+          "observed_video_cuts_seconds": []
+        },
+        {
+          "id": "zh_monologue_2",
+          "category": "独白",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference with associated video",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_2.mp4",
+            "sha256": "af0ddc833a21e31967015312f43855059c6019d876c26a2766ac8b1d3a63df67",
+            "bytes": 4655749,
+            "duration_seconds": 8.56,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_2.wav",
+            "sha256": "3caa5dbe31a6f0bbc918498baafaa28fbb80d1bbcde85abb8eadac94fc6d260c",
+            "bytes": 754152,
+            "duration_seconds": 8.549977,
+            "sample_rate_hz": 44100,
+            "channels": 1
+          },
+          "review_seconds": [
+            0.6,
+            7.2
+          ],
+          "checked_frames_seconds": [
+            0.6,
+            1.0,
+            2.55,
+            3.1,
+            5.5,
+            6.8,
+            7.2
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 5.48
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 5.81,
+              "end_seconds": 8.53
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [],
+          "observed_video_cuts_seconds": [
+            0.72,
+            2.8,
+            5.4,
+            7.04
+          ]
+        },
+        {
+          "id": "zh_monologue_3",
+          "category": "独白",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference with associated video",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_3.mp4",
+            "sha256": "13fa7238bb43097f2ef3a21589edb51fae40da19de562408281706412c2e9ee3",
+            "bytes": 6481370,
+            "duration_seconds": 8.2,
+            "width": 3840,
+            "height": 1608
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_3.wav",
+            "sha256": "f62e0909b8b75dba11c320e4db612b2b878c76094f29a30ecc59bb8eed2ab965",
+            "bytes": 723282,
+            "duration_seconds": 8.199977,
+            "sample_rate_hz": 44100,
+            "channels": 1
+          },
+          "review_seconds": [
+            4.5,
+            8.18
+          ],
+          "checked_frames_seconds": [
+            4.5,
+            5.74,
+            6.28,
+            7.69
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 5.61
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 6.03,
+              "end_seconds": 8.18
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              5.14,
+              6.32
+            ]
+          ],
+          "observed_video_cuts_seconds": [
+            7.36
+          ]
+        },
+        {
+          "id": "zh_monologue_5",
+          "category": "独白",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference with associated video",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_5.mp4",
+            "sha256": "44396fa6aead29ae0d82be3590fc296a5569101334763a9a5a4a53bc1ff9cdd8",
+            "bytes": 3790928,
+            "duration_seconds": 7.2,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_5.wav",
+            "sha256": "75d22e066babcdbe033b6feca10f666fe5053841cb6d480c15e3a596e1154b80",
+            "bytes": 634202,
+            "duration_seconds": 7.19,
+            "sample_rate_hz": 44100,
+            "channels": 1
+          },
+          "review_seconds": [
+            3.2,
+            7.17
+          ],
+          "checked_frames_seconds": [
+            3.2,
+            4.32,
+            4.85,
+            5.9
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 4.32
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 4.82,
+              "end_seconds": 7.17
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              4.06,
+              5.1
+            ]
+          ],
+          "observed_video_cuts_seconds": []
+        },
+        {
+          "id": "zh_narration_2",
+          "category": "旁白",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference with associated video",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_narration_2.mp4",
+            "sha256": "2ab379cd04cddfab9f3b8f40c89188f84aa56e61324da13f5ee6cc01715df935",
+            "bytes": 5141638,
+            "duration_seconds": 4.76,
+            "width": 3840,
+            "height": 1636
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_narration_2.wav",
+            "sha256": "61de2d7d730672a4b11a611c895025e7be3ce6d68f169bce5efe245b33ce671d",
+            "bytes": 416348,
+            "duration_seconds": 4.72,
+            "sample_rate_hz": 44100,
+            "channels": 1
+          },
+          "review_seconds": [
+            0.5,
+            4.7
+          ],
+          "checked_frames_seconds": [
+            0.5,
+            1.7,
+            3.15,
+            4.3
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 4.7
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              2.44,
+              2.95
+            ]
+          ],
+          "observed_video_cuts_seconds": []
+        }
+      ]
+    }
+  ]
+}
