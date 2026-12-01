@@ -810,5 +810,295 @@
         ]
       }
     ]
+  },
+  "facestar_video_call_examples": {
+    "publisher_repo": "https://github.com/facebookresearch/facestar/tree/f2df8d652cfbe79a7e1a7d738d546d9f6268d40a",
+    "revision": "f2df8d652cfbe79a7e1a7d738d546d9f6268d40a",
+    "study_pdf": "https://github.com/facebookresearch/facestar/releases/download/paper_materials/paper.pdf",
+    "study_pdf_sha256": "294771707db516db4a0939c505844ac47369c51f4d81631791702ca51c09fbef",
+    "license": "CC BY-NC 4.0",
+    "license_sha256": "7c6858d0e71dc8b858255270ad4b5004e80b5b058bf5bbc408a28430d6ddbf4b",
+    "recording": "Unconstrained English speech captured in a simulated video-conference setup. One participant is captured at a time. Recorded audio and silent video are shipped separately with matching names. The selected members do not include publisher transcripts.",
+    "clock_note": "Embedded video PTS and the separately decoded audio clock are both used for approximate review. They differ in natural end duration by about 27 ms in the paired first cuts.",
+    "results": {
+      "decoded_audio_count": 6,
+      "total_decoded_duration_s": 183.244063,
+      "checked_video_count": 2,
+      "checked_frames_count": 16,
+      "minimum_low_energy_span_s": 0.14
+    },
+    "sessions": {
+      "female_speaker_testset": {
+        "archive_url": "https://github.com/facebookresearch/facestar/releases/download/female_speaker_testset/session03.zip",
+        "archive_release_asset_id": 60619623,
+        "archive_bytes": 235036140,
+        "parts": [
+          {
+            "audio": {
+              "member": "session03_cut01.wav",
+              "bytes": 2132710,
+              "zip_crc32": "b3e99967",
+              "sha256": "a28d62316f537c17021774c6e8d0f9861f101a6c322bfad541738b45e287a594",
+              "channels": 1,
+              "sample_rate_hz": 16000,
+              "decoded_duration_s": 33.322688
+            },
+            "coarse_local_probe_count": 4,
+            "video": {
+              "member": "session03_cut01.mp4",
+              "bytes": 34383012,
+              "zip_crc32": "c17a6221",
+              "sha256": "c430d35a05da745643048f2bdc5050a06fa09ada1a469d3b7f2a443ef297daea",
+              "width": 1300,
+              "height": 1600,
+              "fps": 60,
+              "frame_count": 2001,
+              "duration_s": 33.35,
+              "preview_frames": [
+                {
+                  "asked_s": 17.5,
+                  "pts_s": 17.5,
+                  "frame_checksum": "F569B046"
+                },
+                {
+                  "asked_s": 19.7,
+                  "pts_s": 19.7,
+                  "frame_checksum": "D252441B"
+                },
+                {
+                  "asked_s": 20.3,
+                  "pts_s": 20.3,
+                  "frame_checksum": "A4B514AA"
+                },
+                {
+                  "asked_s": 22.5,
+                  "pts_s": 22.5,
+                  "frame_checksum": "2A72EA6E"
+                },
+                {
+                  "asked_s": 24.65,
+                  "pts_s": 24.65,
+                  "frame_checksum": "1A042F45"
+                },
+                {
+                  "asked_s": 28.8,
+                  "pts_s": 28.8,
+                  "frame_checksum": "CBBB4B2C"
+                },
+                {
+                  "asked_s": 31.2,
+                  "pts_s": 31.2,
+                  "frame_checksum": "26ECF6D9"
+                },
+                {
+                  "asked_s": 32.91,
+                  "pts_s": 32.916667,
+                  "frame_checksum": "B9392F3F"
+                }
+              ]
+            }
+          },
+          {
+            "audio": {
+              "member": "session03_cut02.wav",
+              "bytes": 1865786,
+              "zip_crc32": "3dca8f16",
+              "sha256": "3af664993c0302147698292c88772a64b0c999e545bfe7ccd641f3a69d94ed26",
+              "channels": 1,
+              "sample_rate_hz": 16000,
+              "decoded_duration_s": 29.152
+            },
+            "coarse_local_probe_count": 3
+          },
+          {
+            "audio": {
+              "member": "session03_cut03.wav",
+              "bytes": 1865530,
+              "zip_crc32": "9aa3265e",
+              "sha256": "4321f62e4ff7727c4d354eb9ba01b9cef8ddf3484ef6a6394b93817d7c9a293a",
+              "channels": 1,
+              "sample_rate_hz": 16000,
+              "decoded_duration_s": 29.148
+            },
+            "coarse_local_probe_count": 3
+          }
+        ]
+      },
+      "male_speaker_testset": {
+        "archive_url": "https://github.com/facebookresearch/facestar/releases/download/male_speaker_testset/session05.zip",
+        "archive_release_asset_id": 60621026,
+        "archive_bytes": 114923456,
+        "parts": [
+          {
+            "audio": {
+              "member": "session05_cut01.wav",
+              "bytes": 2132710,
+              "zip_crc32": "c03ea9ff",
+              "sha256": "f84278d12ad7c93d50d9112a21fa4c66510c90a889074f2a8e25bc51f69a12e8",
+              "channels": 1,
+              "sample_rate_hz": 16000,
+              "decoded_duration_s": 33.322688
+            },
+            "coarse_local_probe_count": 4,
+            "video": {
+              "member": "session05_cut01.mp4",
+              "bytes": 30911733,
+              "zip_crc32": "6d145aea",
+              "sha256": "de997f45e817733fc0c0d2fd0d987b27677dacf1e82581c1fcb1cdcd36d01c90",
+              "width": 1300,
+              "height": 1600,
+              "fps": 60,
+              "frame_count": 2001,
+              "duration_s": 33.35,
+              "preview_frames": [
+                {
+                  "asked_s": 12.5,
+                  "pts_s": 12.5,
+                  "frame_checksum": "53384C39"
+                },
+                {
+                  "asked_s": 15.3,
+                  "pts_s": 15.316667,
+                  "frame_checksum": "13E0DA64"
+                },
+                {
+                  "asked_s": 18.95,
+                  "pts_s": 18.95,
+                  "frame_checksum": "94E864F8"
+                },
+                {
+                  "asked_s": 20.8,
+                  "pts_s": 20.8,
+                  "frame_checksum": "BEEFC4C2"
+                },
+                {
+                  "asked_s": 23.2,
+                  "pts_s": 23.2,
+                  "frame_checksum": "38CB1670"
+                },
+                {
+                  "asked_s": 26.2,
+                  "pts_s": 26.2,
+                  "frame_checksum": "674D7A8C"
+                },
+                {
+                  "asked_s": 28.2,
+                  "pts_s": 28.2,
+                  "frame_checksum": "80341B12"
+                },
+                {
+                  "asked_s": 30.65,
+                  "pts_s": 30.65,
+                  "frame_checksum": "AA44FF9E"
+                }
+              ]
+            }
+          },
+          {
+            "audio": {
+              "member": "session05_cut02.wav",
+              "bytes": 1865786,
+              "zip_crc32": "1d930d63",
+              "sha256": "2bcceb78041dabf4a100283f314a2c1fda7cf2289b3dc0b2172fd0ee0712cfb7",
+              "channels": 1,
+              "sample_rate_hz": 16000,
+              "decoded_duration_s": 29.152
+            },
+            "coarse_local_probe_count": 3
+          },
+          {
+            "audio": {
+              "member": "session05_cut03.wav",
+              "bytes": 1865446,
+              "zip_crc32": "5d9d60fa",
+              "sha256": "159e637373639a66cc4e15e08a040ba415fe9a40eba95083d25af0d2f66d34c0",
+              "channels": 1,
+              "sample_rate_hz": 16000,
+              "decoded_duration_s": 29.146687
+            },
+            "coarse_local_probe_count": 3
+          }
+        ]
+      }
+    },
+    "review_windows": [
+      {
+        "file": "female_speaker_testset/session03_cut01.wav",
+        "seconds": [
+          20.1,
+          30.6
+        ],
+        "local_approximate_word_anchors_s": {
+          "travel_recollection": 20.22,
+          "reports_available_resource": 23.04,
+          "begins_next_action": 24.66
+        },
+        "fixed_gate_low_energy_windows_s": {
+          "-42": [
+            [
+              22.22,
+              22.4
+            ],
+            [
+              22.41,
+              22.61
+            ],
+            [
+              26.6,
+              26.77
+            ],
+            [
+              27.08,
+              27.27
+            ]
+          ],
+          "-46": []
+        }
+      },
+      {
+        "file": "male_speaker_testset/session05_cut01.wav",
+        "seconds": [
+          18.7,
+          31.8
+        ],
+        "local_approximate_word_anchors_s": {
+          "new_constraint": 18.76,
+          "insufficient_room": 20.98,
+          "solution_word": 26.32,
+          "replacement_object": 27.76
+        },
+        "fixed_gate_low_energy_windows_s": {
+          "-42": [
+            [
+              20.03,
+              20.24
+            ]
+          ],
+          "-46": []
+        }
+      },
+      {
+        "file": "male_speaker_testset/session05_cut03.wav",
+        "seconds": [
+          9.8,
+          23.6
+        ],
+        "local_approximate_word_anchors_s": {
+          "quoted_own_reply": 11.12,
+          "introduces_other_person_again": 19.52,
+          "other_person_question": 21.2,
+          "returns_to_own_reply": 23.06
+        },
+        "fixed_gate_low_energy_windows_s": {
+          "-42": [
+            [
+              10.0,
+              10.48
+            ]
+          ],
+          "-46": []
+        }
+      }
+    ]
   }
 }
