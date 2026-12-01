@@ -2468,6 +2468,248 @@
               ],
               "observation": "A question is followed by a long stretch of action, then a statement about what was heard and a separate denial.",
               "limits": "The pinned captions supply the possessive pronoun in the denial. Each local stream retains the negative but returns by instead of my. Channel checks use the same release."
+            },
+            {
+              "review_seconds": [
+                1.85,
+                301.25
+              ],
+              "selected_scenes_s": [
+                [
+                  1.85,
+                  13.5
+                ],
+                [
+                  293.1,
+                  301.25
+                ]
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 1,
+                  "start_s": 2.36,
+                  "end_s": 3.36
+                },
+                {
+                  "id": 2,
+                  "start_s": 4.76,
+                  "end_s": 6.38
+                },
+                {
+                  "id": 3,
+                  "start_s": 6.9,
+                  "end_s": 9.62
+                },
+                {
+                  "id": 4,
+                  "start_s": 10.6,
+                  "end_s": 11.6
+                },
+                {
+                  "id": 35,
+                  "start_s": 294.38,
+                  "end_s": 294.43
+                },
+                {
+                  "id": 36,
+                  "start_s": 294.43,
+                  "end_s": 295.43
+                },
+                {
+                  "id": 37,
+                  "start_s": 296.8,
+                  "end_s": 298.448
+                },
+                {
+                  "id": 38,
+                  "start_s": 299.3,
+                  "end_s": 300.52
+                }
+              ],
+              "frames": [
+                {
+                  "requested_s": 2.4,
+                  "actual_pts_s": 2.416767,
+                  "frame_checksum": "6703A6AF"
+                },
+                {
+                  "requested_s": 4.85,
+                  "actual_pts_s": 4.875203,
+                  "frame_checksum": "9E91AA83"
+                },
+                {
+                  "requested_s": 5.9,
+                  "actual_pts_s": 5.916913,
+                  "frame_checksum": "29FED419"
+                },
+                {
+                  "requested_s": 6.93,
+                  "actual_pts_s": 6.958623,
+                  "frame_checksum": "3A06D3FB"
+                },
+                {
+                  "requested_s": 7.55,
+                  "actual_pts_s": 7.583649,
+                  "frame_checksum": "7775D3FD"
+                },
+                {
+                  "requested_s": 8.35,
+                  "actual_pts_s": 8.375349,
+                  "frame_checksum": "1797CB2F"
+                },
+                {
+                  "requested_s": 9.08,
+                  "actual_pts_s": 9.083712,
+                  "frame_checksum": "BB11C59D"
+                },
+                {
+                  "requested_s": 9.66,
+                  "actual_pts_s": 9.667069,
+                  "frame_checksum": "5E22B45B"
+                },
+                {
+                  "requested_s": 10.65,
+                  "actual_pts_s": 10.667111,
+                  "frame_checksum": "DAA60F62"
+                },
+                {
+                  "requested_s": 11.15,
+                  "actual_pts_s": 11.167132,
+                  "frame_checksum": "36313D90"
+                },
+                {
+                  "requested_s": 13.5,
+                  "actual_pts_s": 13.500563,
+                  "frame_checksum": "81DA4887"
+                },
+                {
+                  "requested_s": 293.96,
+                  "actual_pts_s": 293.970582,
+                  "frame_checksum": "B2592B8C"
+                },
+                {
+                  "requested_s": 294.45,
+                  "actual_pts_s": 294.470603,
+                  "frame_checksum": "93114253"
+                },
+                {
+                  "requested_s": 295.5,
+                  "actual_pts_s": 295.512313,
+                  "frame_checksum": "D2A422B7"
+                },
+                {
+                  "requested_s": 296.85,
+                  "actual_pts_s": 296.88737,
+                  "frame_checksum": "090BBC59"
+                },
+                {
+                  "requested_s": 297.6,
+                  "actual_pts_s": 297.637402,
+                  "frame_checksum": "0F7DBB78"
+                },
+                {
+                  "requested_s": 299.32,
+                  "actual_pts_s": 299.345806,
+                  "frame_checksum": "E160D54D"
+                },
+                {
+                  "requested_s": 300.5,
+                  "actual_pts_s": 300.512521,
+                  "frame_checksum": "CF97D6C7"
+                }
+              ],
+              "approximate_word_anchors_s": {
+                "count_four": [
+                  6.88,
+                  6.95
+                ],
+                "count_three": [
+                  7.54,
+                  7.61
+                ],
+                "count_two": [
+                  8.38,
+                  8.39
+                ],
+                "count_one": [
+                  9.22,
+                  9.3
+                ],
+                "first_word_from_inner_scene": [
+                  299.21,
+                  299.21
+                ]
+              },
+              "local_decoded_windows_s": [
+                [
+                  1.85,
+                  11.76
+                ],
+                [
+                  6.52,
+                  9.9
+                ],
+                [
+                  8.46,
+                  10.1
+                ],
+                [
+                  9.9,
+                  11.83
+                ],
+                [
+                  293.1,
+                  301.25
+                ],
+                [
+                  293.8,
+                  296.6
+                ],
+                [
+                  295.8,
+                  298.7
+                ],
+                [
+                  298.55,
+                  302.15
+                ]
+              ],
+              "decoded_channels": [
+                "mono",
+                "mono bandpassed from 330 to 3350 Hz as an analysis copy"
+              ],
+              "mix_profiles": {
+                "open": [
+                  {
+                    "gate_dbfs": -42,
+                    "minimum_gap_s": 0.14,
+                    "duration_s": 5.4,
+                    "internal_gaps": 0
+                  },
+                  {
+                    "gate_dbfs": -46,
+                    "minimum_gap_s": 0.14,
+                    "duration_s": 5.4,
+                    "internal_gaps": 0
+                  }
+                ],
+                "reprise": [
+                  {
+                    "gate_dbfs": -42,
+                    "minimum_gap_s": 0.14,
+                    "duration_s": 8.2,
+                    "internal_gaps": 0
+                  },
+                  {
+                    "gate_dbfs": -46,
+                    "minimum_gap_s": 0.14,
+                    "duration_s": 8.2,
+                    "internal_gaps": 0
+                  }
+                ]
+              },
+              "observations": "The opening counts in a voice over the title and the next machinery shot. A later cue belongs to the layer staging the scene, while the spoken line after it belongs to the acted scene. The words now and action are established by the captions and nearby visual context; neither is cleanly recovered by the local decoder.",
+              "attribution_limits": "No independent speaker annotation for each word; annotate short cues separately from the spoken line of the inner scene."
             }
           ]
         }
