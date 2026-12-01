@@ -2836,8 +2836,224 @@
               "observation": "A topic closes, the speaker mentions a plan and then ends with a concerned reminder."
             }
           ]
+        },
+        {
+          "id": "teahouse_2010_s1e09_part005",
+          "title": "茶馆",
+          "language": "Chinese",
+          "source_recording": "Publisher excerpt of an original performance soundtrack.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/age/zh_full.mp3",
+            "sha256": "930778a9f92d4e4332a2c4478435af6ff584442d26113edacad1d8cb66aa096b",
+            "bytes": 840082,
+            "duration_seconds": 104.89
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/age.json",
+          "label_sha256": "9b6a68cc4a82dcd5e5ad689c1a7d351f06c67f5fe32950eb4a4ddae718e8cbc8",
+          "review_windows": [
+            {
+              "review_seconds": [
+                31.0,
+                57.0
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  36.61,
+                  36.96
+                ],
+                [
+                  43.2,
+                  43.94
+                ]
+              ],
+              "measured_low_energy_interval_count": 13,
+              "observation": "Several short acknowledgments turn into an explicit question. The reply explains why the object is with the speaker."
+            }
+          ],
+          "reference_clips": [
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/age/zh_ref_a.mp3",
+              "author_speaker": "spk_06",
+              "author_seconds": [
+                36.92,
+                43.12
+              ],
+              "sha256": "687ed2694ac998bff76ebc56ab9eb2e8bc79d0964c2a0ff27473ab55164a005f",
+              "measured_start_seconds": 36.92,
+              "alignment_pearson": 0.999567
+            }
+          ]
+        },
+        {
+          "id": "back_to_back_face_to_face_1994_part023",
+          "title": "背靠背，脸对脸",
+          "language": "Chinese",
+          "source_recording": "Publisher excerpt of an original performance soundtrack.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/background/zh_full.mp3",
+            "sha256": "743daa20049c71012bf68f714a7ef6ee226d64c01e3e144e4a333f57d9145b63",
+            "bytes": 580430,
+            "duration_seconds": 72.45
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/background.json",
+          "label_sha256": "b1ddffe662126010951db1acdb4a9439b1cba3484812a03a64f85d78ef849bd8",
+          "review_windows": [
+            {
+              "review_seconds": [
+                22,
+                36
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  27.08,
+                  27.9
+                ],
+                [
+                  32.77,
+                  33.24
+                ]
+              ],
+              "measured_low_energy_interval_count": 10,
+              "observation": "The person challenges the amount they received. The answer gives the accounting reason and another amount."
+            }
+          ]
+        },
+        {
+          "id": "beginning_of_great_revival_2011_part011",
+          "title": "建党伟业",
+          "language": "Chinese",
+          "source_recording": "Publisher excerpt of an original performance soundtrack.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/identity/zh_full.mp3",
+            "sha256": "3f512b956023f13acb20537076ba12de58b1f84f397bc4d025e0256ab660bcf9",
+            "bytes": 577244,
+            "duration_seconds": 72.07
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/identity.json",
+          "label_sha256": "8e95800deecad5ae0b4fe95cfc6b87ae166dbc6ffd29a680e0f22e4e0f854e83",
+          "review_windows": [
+            {
+              "review_seconds": [
+                49,
+                68
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  57.36,
+                  57.63
+                ],
+                [
+                  57.85,
+                  58.03
+                ]
+              ],
+              "measured_low_energy_interval_count": 12,
+              "observation": "The job is introduced as difficult. The candidate responds with willingness and specific availability."
+            }
+          ],
+          "reference_clips": [
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/identity/zh_ref_a.mp3",
+              "author_speaker": "spk_04",
+              "author_seconds": [
+                53.47,
+                57.47
+              ],
+              "sha256": "07f40c4e80fd2eaac70c657fe11334612de4f85f4ba3abcbeba5fcdcc495d216",
+              "measured_start_seconds": 53.47,
+              "alignment_pearson": 0.999387
+            }
+          ]
+        },
+        {
+          "id": "a_chinese_odyssey_1995_part015",
+          "title": "大话西游",
+          "language": "Chinese",
+          "source_recording": "Publisher excerpt of an original performance soundtrack.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/opinion/zh_full.mp3",
+            "sha256": "0af5631d508d2a6cbe4d57354fe80c3c1c91f76a1e083f230f2458de5eb25ed0",
+            "bytes": 535030,
+            "duration_seconds": 66.79
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/opinion.json",
+          "label_sha256": "2eb40ba02ccea8c38932b70817af59c86ea1301de23d112626ee55ead8d524db",
+          "review_windows": [
+            {
+              "review_seconds": [
+                20,
+                39
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  23.52,
+                  24.04
+                ]
+              ],
+              "measured_low_energy_interval_count": 9,
+              "observation": "A question checks an earlier apparent decision. The answer discloses what the speaker is really waiting for."
+            }
+          ],
+          "reference_clips": [
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/opinion/zh_ref_a.mp3",
+              "author_speaker": "spk_01",
+              "author_seconds": [
+                23.93,
+                26.81
+              ],
+              "sha256": "b894a87d6a99be341724f39d3bb2fd4d9a0497c283c31b3671b47aad021f5b43",
+              "measured_start_seconds": 23.93,
+              "alignment_pearson": 0.999636
+            }
+          ]
+        },
+        {
+          "id": "beyond_the_realm_of_conscience_2009_ep22_part006",
+          "title": "宫心计",
+          "language": "Chinese",
+          "source_recording": "Publisher excerpt of an original performance soundtrack.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/reverse_retrieval/zh_full.mp3",
+            "sha256": "d52c233fa1901e128f8b93f803104b352ca249c1659bbdb624aa7a8cfae0151c",
+            "bytes": 865042,
+            "duration_seconds": 108.03
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/reverse_retrieval.json",
+          "label_sha256": "394551f5f1d38b2c9b7118ddcb68051fc99cd1b0e4e43eade02b7ba9124de656",
+          "review_windows": [
+            {
+              "review_seconds": [
+                29,
+                47
+              ],
+              "chosen_low_energy_seconds": [],
+              "measured_low_energy_interval_count": 0,
+              "observation": "The speaker lists multiple hopes, then returns to the main goal. No low-energy intervals of 0.14 s or longer in this window."
+            }
+          ],
+          "reference_clips": [
+            {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/reverse_retrieval/zh_ref_a.mp3",
+              "author_speaker": "spk_01",
+              "author_seconds": [
+                30.91,
+                35.19
+              ],
+              "sha256": "c8a4298f27e9ec11889c2204376395b7002d92712e12f1a8a3c22bc7a5037f55",
+              "measured_start_seconds": 30.91,
+              "alignment_pearson": 0.999431
+            }
+          ]
         }
-      ]
+      ],
+      "catalogue_check": {
+        "full_mixes_decoded": 32,
+        "reference_clips_aligned": 32,
+        "minimum_pearson": 0.997386,
+        "analysis_sample_rate_hz": 8000,
+        "note": "Checked the author gallery. Each individual speaker excerpt was compared with the corresponding published mix."
+      }
     }
   ]
 }
