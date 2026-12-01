@@ -6684,7 +6684,7 @@
           "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/bench_generation_pipeline/3_samples/cn_%E5%A5%B9%E5%92%8C%E5%A5%B9%E7%9A%84%E5%A5%B9.S01E03.HD1080P.%E5%AE%98%E6%96%B9%E4%B8%AD%E5%AD%97.%E9%9C%B8%E7%8E%8B%E9%BE%99%E5%8E%8B%E5%88%B6%E7%BB%84T-Rex_part004/3_revised_label/json/part001.json",
           "label_sha256": "f7665d72b6a7175581828b315e627e17b67ed7ec22045970ed275ae763eadf6c",
           "label_turn_count": 64,
-          "analysis_slices_checked": 31,
+          "analysis_slices_checked": 39,
           "review_windows": [
             {
               "review_seconds": [
@@ -7016,6 +7016,134 @@
                 ]
               ],
               "observation": "A topic closes, the speaker mentions a plan and then ends with a concerned reminder."
+            },
+            {
+              "review_seconds": [
+                63,
+                99.18
+              ],
+              "chosen_author_intervals": [
+                {
+                  "id": "seg_012",
+                  "speaker": "spk_03",
+                  "seconds": [
+                    64.45,
+                    67.73
+                  ]
+                },
+                {
+                  "id": "seg_013",
+                  "speaker": "spk_01",
+                  "seconds": [
+                    68.13,
+                    68.45
+                  ]
+                },
+                {
+                  "id": "seg_014",
+                  "speaker": "spk_03",
+                  "seconds": [
+                    69.63,
+                    70.35
+                  ]
+                },
+                {
+                  "id": "seg_015",
+                  "speaker": "spk_04",
+                  "seconds": [
+                    91.72,
+                    99.04
+                  ]
+                }
+              ],
+              "following_speech_start_delay_s": 21.37,
+              "local_decode_windows_s": [
+                [
+                  63.0,
+                  70.6
+                ],
+                [
+                  67.4,
+                  70.8
+                ],
+                [
+                  68.95,
+                  71.5
+                ],
+                [
+                  70.5,
+                  80.8
+                ],
+                [
+                  80.3,
+                  90.8
+                ],
+                [
+                  90.8,
+                  96.2
+                ],
+                [
+                  91.15,
+                  95.2
+                ],
+                [
+                  91.85,
+                  99.18
+                ]
+              ],
+              "local_word_anchors_s": {
+                "closing_first_syllable": [
+                  69.86,
+                  69.91
+                ],
+                "first_date_numeric_piece": [
+                  91.81,
+                  91.91
+                ]
+              },
+              "mixed_track_segment_rms": [
+                {
+                  "seconds": [
+                    69.63,
+                    70.35
+                  ],
+                  "rms_dbfs": -30.605
+                },
+                {
+                  "seconds": [
+                    70.35,
+                    91.72
+                  ],
+                  "rms_dbfs": -40.032
+                },
+                {
+                  "seconds": [
+                    91.72,
+                    95.2
+                  ],
+                  "rms_dbfs": -24.479
+                }
+              ],
+              "fixed_gate_profiles": [
+                {
+                  "gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "longest_low_energy_interval": [
+                    85.57,
+                    89.22
+                  ]
+                },
+                {
+                  "gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "longest_low_energy_interval": [
+                    85.57,
+                    89.22
+                  ]
+                }
+              ],
+              "observation": "Two members finish the exchange, one acknowledging and again the other closing it. The next voice starts with a date and time after a long interval of audio. The short and long local windows support the transition without identifying visual context.",
+              "attribution_note": "Publisher annotations provide speaker ID. Source is a released mixed audio, not an isolated dialogue track or verified picture."
             }
           ]
         },
