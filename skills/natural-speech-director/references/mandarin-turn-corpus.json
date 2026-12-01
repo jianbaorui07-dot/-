@@ -1541,6 +1541,208 @@
         },
         "local_note": "后两声告别按原作者标注留作复听。局部自动识别没有分别稳定检出它们。"
       }
+    },
+    {
+      "id": "dailytalk_h4c_ground_truth_history",
+      "source": "DailyTalk recorded dialogue. Four GT (History) tracks on the H4C-TTS research demo.",
+      "data_repository": "https://github.com/keonlee9420/DailyTalk",
+      "data_paper": "https://arxiv.org/abs/2207.01063",
+      "data_license": "CC BY-SA 4.0",
+      "author_demo": "https://seongdonghyun.github.io/H4C-TTS-DEMO/",
+      "published_repo": "https://github.com/seongdonghyun/H4C-TTS-DEMO",
+      "revision": "dbca9547c2699545beb73efc025dd16a0c09bbbc",
+      "label_sha256": "891322af3ef3c49db3f95bde44fe6811c84c80aa965aa714034c84b0546b6961",
+      "recording_condition": "两位说话人按情景读英语对白。作者的 GT (History) 列发布历史轮次，页面另列用于合成的最终目标词和各模型版本。",
+      "scope": "只用 GT (History)，不复制媒体。页面标为 DailyTalk 的模型对照栏也属于合成。",
+      "evidence": "四条 WAV 共 72.470876 秒。直接读各文件原始 22.05 kHz 单声道 PCM 计数，大于 80 ms 的全零段 15 处，长度为 12288–12294 个样本。媒体作者未给原会话的绝对交换时钟。",
+      "recordings": [
+        {
+          "id": "is24_01",
+          "path": "samples/history/is24_01.wav",
+          "git_blob_sha1": "6db46726c1980a559b4a33c609515d4a8d132a74",
+          "sha256": "389f23985035d3af1429be786f96b00fd7e6965b11cdbb3cadfe5e5e4faf7ae1",
+          "bytes": 738146,
+          "decoded_duration_s": 16.73625,
+          "native_sample_rate_hz": 22050,
+          "exact_zero_windows_ge_80ms": [
+            {
+              "start_s": 4.555692,
+              "end_s": 5.113061,
+              "sample_count": 12290
+            },
+            {
+              "start_s": 8.044444,
+              "end_s": 8.601995,
+              "sample_count": 12294
+            },
+            {
+              "start_s": 10.914966,
+              "end_s": 11.472245,
+              "sample_count": 12288
+            },
+            {
+              "start_s": 13.731247,
+              "end_s": 14.288753,
+              "sample_count": 12293
+            }
+          ]
+        },
+        {
+          "id": "is24_02",
+          "path": "samples/history/is24_02.wav",
+          "git_blob_sha1": "7fb8b22f51d0cbcbff88b5d13dd848c0c2cc4f5b",
+          "sha256": "580d193c26680d1f3067db7e2eaffac2515b00af447ff4c6512569eccd660935",
+          "bytes": 482880,
+          "decoded_duration_s": 10.947938,
+          "native_sample_rate_hz": 22050,
+          "exact_zero_windows_ge_80ms": [
+            {
+              "start_s": 3.0,
+              "end_s": 3.557279,
+              "sample_count": 12288
+            },
+            {
+              "start_s": 5.390612,
+              "end_s": 5.947891,
+              "sample_count": 12288
+            }
+          ]
+        },
+        {
+          "id": "is24_03",
+          "path": "samples/history/is24_03.wav",
+          "git_blob_sha1": "5936e14dc93fcfade88ac5887d87217e00daf737",
+          "sha256": "7d6cc4128dafbab791fb21f2b9a49c718a67057285d0d8762df078c1b508cf48",
+          "bytes": 1031832,
+          "decoded_duration_s": 23.395813,
+          "native_sample_rate_hz": 22050,
+          "exact_zero_windows_ge_80ms": [
+            {
+              "start_s": 6.0,
+              "end_s": 6.557279,
+              "sample_count": 12288
+            },
+            {
+              "start_s": 8.390567,
+              "end_s": 8.947891,
+              "sample_count": 12289
+            },
+            {
+              "start_s": 13.947891,
+              "end_s": 14.50517,
+              "sample_count": 12288
+            },
+            {
+              "start_s": 16.838503,
+              "end_s": 17.395782,
+              "sample_count": 12288
+            }
+          ]
+        },
+        {
+          "id": "is24_04",
+          "path": "samples/history/is24_04.wav",
+          "git_blob_sha1": "acf7a6ed518b0fd505617e9fe30b1c872527261f",
+          "sha256": "6b39f8285fe58502455d615ccffcd881b14ee98a6f7cc1ccdeacf0a796f61576",
+          "bytes": 943414,
+          "decoded_duration_s": 21.390875,
+          "native_sample_rate_hz": 22050,
+          "exact_zero_windows_ge_80ms": [
+            {
+              "start_s": 2.134376,
+              "end_s": 2.691701,
+              "sample_count": 12289
+            },
+            {
+              "start_s": 3.945215,
+              "end_s": 4.50254,
+              "sample_count": 12289
+            },
+            {
+              "start_s": 9.059229,
+              "end_s": 9.616553,
+              "sample_count": 12289
+            },
+            {
+              "start_s": 13.421814,
+              "end_s": 13.979138,
+              "sample_count": 12289
+            },
+            {
+              "start_s": 16.979456,
+              "end_s": 17.536735,
+              "sample_count": 12288
+            }
+          ]
+        }
+      ],
+      "review_windows": [
+        {
+          "id": "is24_03",
+          "all_s": [
+            5.2,
+            23.396
+          ],
+          "local_review_windows_s": [
+            [
+              5.2,
+              9.55
+            ],
+            [
+              12.2,
+              17.1
+            ],
+            [
+              16,
+              23.396
+            ]
+          ],
+          "approximate_word_anchors_s": {
+            "acknowledges_prior_answer": 15.14,
+            "second_question_noun": 16.1
+          },
+          "observation": "答过设备问题以后，询问者先认可并继续问课程。"
+        },
+        {
+          "id": "is24_04",
+          "all_s": [
+            0,
+            21.39
+          ],
+          "local_review_windows_s": [
+            [
+              0,
+              4.7
+            ],
+            [
+              4.2,
+              9.5
+            ],
+            [
+              8.7,
+              13.0
+            ],
+            [
+              13,
+              17.25
+            ],
+            [
+              16,
+              21.39
+            ]
+          ],
+          "approximate_word_anchors_s": {
+            "ask_to_come_in": 1.62,
+            "reply_to_permission": 2.82,
+            "first_option": 7.98,
+            "second_option": 8.4,
+            "chooses_now": 12.66,
+            "thank_you": 17.8,
+            "new_request": 20.44
+          },
+          "observation": "先征求进入，得到应答才交代事情，再询问什么时候可以做。末段有新请求，作者完整文字的末轮在目标试听中。"
+        }
+      ]
     }
   ]
 }
