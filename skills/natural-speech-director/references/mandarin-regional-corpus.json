@@ -534,7 +534,66 @@
             "长啲": 12.84
           },
           "verified_observation": "保持不同时间段的有和无，以及之后提出的希望。作者转写写凌晨，本地自动识别写零晨。"
-        }
+        },
+          {
+            "id": "xg0011541_133580_136570",
+            "label_domain": "Commentary",
+            "publisher_speaker_id": "xg0011541_SPEAKER_02",
+            "audio": {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/xg0011541_133580_136570.wav",
+              "sha256": "389bbbd895688f4c0e71fcd7d46ac13afdcaa999dfe0c5be09958a0695f09875",
+              "bytes": 102478,
+              "duration_seconds": 3.2,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "review_seconds": [
+              0,
+              3.2
+            ],
+            "approximate_local_asr_word_anchors_s": {
+              "香港": 0.42,
+              "从此": 1.98,
+              "不一样": 2.4
+            },
+            "verified_observation": "短段先给听者行业话题，再清楚说出变化。",
+            "minimum_low_energy_window_s": 0.14,
+            "fixed_low_energy_windows_by_gate_dbfs": {
+              "-42": [],
+              "-46": []
+            }
+          },
+          {
+            "id": "xg0011541_258290_268600",
+            "label_domain": "Commentary",
+            "publisher_speaker_id": "xg0011541_SPEAKER_02",
+            "audio": {
+              "url": "https://raw.githubusercontent.com/ASLP-lab/WenetSpeech-Yue/769439b01659e4b7273d957b94842daaf4d43efd/raw/samples/xg0011541_258290_268600.wav",
+              "sha256": "c8e995d9b489ba349a373951469ffa21d7ce5552bd449d098bdb101fb81e2df4",
+              "bytes": 340046,
+              "duration_seconds": 10.624,
+              "sample_rate_hz": 16000,
+              "channels": 1
+            },
+            "review_seconds": [
+              0,
+              10.624
+            ],
+            "approximate_local_asr_word_anchors_s": {
+              "时间": 5.4,
+            "大家都静一静": 6.48,
+              "第一处静": 7.08,
+              "你": 8.22,
+              "见到": 8.7,
+              "香港": 9.12
+            },
+            "verified_observation": "长段邀请大家先静一静，随后从大家转向你，引导听者看见一个现象。作者独立样音停在讲解中间，不能从转写句点判断原节目收尾。",
+            "minimum_low_energy_window_s": 0.14,
+            "fixed_low_energy_windows_by_gate_dbfs": {
+              "-42": [],
+              "-46": []
+            }
+          }
       ]
     },
     {

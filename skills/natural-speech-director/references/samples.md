@@ -219,6 +219,8 @@ HKCanCor 的五条粤语短段有逐人转写，覆盖自然闲聊、电台和�
 
 CanTTS 作者的 14 条同人粤语读稿包含两种问法，可对照字词和末字音高怎样把话交给听者。 [粤语问句原声](regional-delivery.md#粤语用词和句尾怎样交代问意)
 
+WenetSpeech-Yue 的两条同人评论可复听从面向大家到请一位听者自己看清的变化。 [粤语评论与同稿](regional-delivery.md#对大家说完再请一个人一起看)
+
 WenetSpeech-Wu 的播报与访谈短段可复核先招呼谁，以及「对伐」之后同一个人怎样继续解释。 [两种吴语开口](regional-delivery.md#主持开场和一句对伐之后谁继续)
 
 MagicHub 的通话能回听「你说」怎样从一串短应里出来，再接回对方没讲完的话。 [电话里的话轮交回](mandarin-turn-taking.md#短应以后把话还给讲的人)
