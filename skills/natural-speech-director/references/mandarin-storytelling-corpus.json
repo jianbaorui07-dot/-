@@ -108,5 +108,165 @@
       "observation": "Narrator takes the audience back to the previous episode before the action. Local ASR gave homophones for the person and place names.",
       "energy_gate_dbfs": -41.9
     }
-  ]
+  ],
+  "cantonese_broadcast_examples": {
+    "source": "CanCLID public Zoeng Jyut Gaai Story-telling Speech Dataset audio previews",
+    "publisher_page": "https://canclid.github.io/zoengjyutgaai/",
+    "publisher_index_url": "https://raw.githubusercontent.com/canclid/zoengjyutgaai/7559cb41be6f4869ce68efac3334e211d911dcdf/index.html",
+    "publisher_index_sha256": "9fce193922a5ece197baade3625b3f385163c5e5fc7491d7374cb69f0ec03181",
+    "revision": "7559cb41be6f4869ce68efac3334e211d911dcdf",
+    "terms": "The data demo page states CC0. The project website code has an MIT LICENSE.",
+    "recording_condition": "Same narrator Zhang Yuekai in Cantonese radio storytelling originally recorded in the 1980s. Publisher states the audio has human transcription proofread against books.",
+    "measurement_note": "Approximate local SenseVoice anchors, including one homophone. Energy windows measured on the default mono mix at three indicated thresholds.",
+    "samples": [
+      {
+        "id": "saamgwokjinji_029_201",
+        "audio_url": "https://raw.githubusercontent.com/canclid/zoengjyutgaai/7559cb41be6f4869ce68efac3334e211d911dcdf/saamgwokjinji_029_201.wav",
+        "audio_sha256": "2ef7c275639f89c8c93d4e68d118d6afc15ff8a1169b89d730ccb78dbcd946e8",
+        "bytes": 1344740,
+        "duration_seconds": 7.623,
+        "native": {
+          "codec_name": "pcm_s16le",
+          "sample_rate": 44100,
+          "channels": 2
+        },
+        "local_asr_anchors_seconds": {
+          "setup": 0.24,
+          "identification_starts": 2.58,
+          "first_person_named": 3.18,
+          "second_conjunction_homophone": 5.52,
+          "final_particle": 6.6
+        },
+        "min_low_energy_gap_seconds": 0.14,
+        "low_energy_by_gate_dbfs": {
+          "-50": [
+            [
+              2.08,
+              2.7
+            ],
+            [
+              4.86,
+              5.22
+            ]
+          ],
+          "-46": [
+            [
+              2.05,
+              2.72
+            ],
+            [
+              4.83,
+              5.25
+            ]
+          ],
+          "-42": [
+            [
+              2.02,
+              2.72
+            ],
+            [
+              4.83,
+              5.27
+            ]
+          ]
+        },
+        "observation": "Both low-energy windows remained across the three tested gates. The local transcript gives a homophone for the second conjunction."
+      },
+      {
+        "id": "seoiwuzyun_030_266",
+        "audio_url": "https://raw.githubusercontent.com/canclid/zoengjyutgaai/7559cb41be6f4869ce68efac3334e211d911dcdf/seoiwuzyun_030_266.wav",
+        "audio_sha256": "88a17c64cc01f9c5a85d5045450f7c5f8bf1d54b7eaf53ff618146c547da9ce0",
+        "bytes": 1710414,
+        "duration_seconds": 8.908,
+        "native": {
+          "codec_name": "pcm_s16le",
+          "sample_rate": 48000,
+          "channels": 2
+        },
+        "local_asr_anchors_seconds": {
+          "scene_observation": 0.12,
+          "following_action": 2.76,
+          "next_clause": 6.24,
+          "sentence_particles": 8.46
+        },
+        "min_low_energy_gap_seconds": 0.14,
+        "low_energy_by_gate_dbfs": {
+          "-50": [
+            [
+              2.49,
+              2.83
+            ],
+            [
+              6.17,
+              6.31
+            ]
+          ],
+          "-46": [
+            [
+              2.45,
+              2.83
+            ],
+            [
+              5.89,
+              6.07
+            ],
+            [
+              6.11,
+              6.31
+            ]
+          ],
+          "-42": [
+            [
+              2.43,
+              2.84
+            ],
+            [
+              5.84,
+              6.31
+            ],
+            [
+              6.93,
+              7.07
+            ]
+          ]
+        },
+        "observation": "An initial scene observation leads into action. A later boundary joins or splits depending on the energy threshold."
+      },
+      {
+        "id": "mouzaakdung_004_053",
+        "audio_url": "https://raw.githubusercontent.com/canclid/zoengjyutgaai/7559cb41be6f4869ce68efac3334e211d911dcdf/mouzaakdung_004_053.wav",
+        "audio_sha256": "215f31cb992b17d11216e78d4ce049af80ee26d153a6a2cdaec7179e969ad9bc",
+        "bytes": 521646,
+        "duration_seconds": 5.433,
+        "native": {
+          "codec_name": "pcm_s16le",
+          "sample_rate": 48000,
+          "channels": 1
+        },
+        "local_asr_anchors_seconds": {
+          "quotation_intro": 0.0,
+          "second_person_clause_1": 2.22,
+          "second_person_clause_2": 3.18,
+          "second_person_clause_3": 4.26
+        },
+        "min_low_energy_gap_seconds": 0.14,
+        "low_energy_by_gate_dbfs": {
+          "-50": [],
+          "-46": [
+            [
+              1.11,
+              1.25
+            ]
+          ],
+          "-42": [
+            [
+              1.1,
+              1.48
+            ]
+          ]
+        },
+        "observation": "One narrator introduces the quotation. Three second-person clauses then continue without a 0.14 s low-energy window at -46 dBFS."
+      }
+    ]
+  }
 }
