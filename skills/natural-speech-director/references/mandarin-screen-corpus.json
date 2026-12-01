@@ -5577,6 +5577,106 @@
               ],
               "measured_low_energy_interval_count": 13,
               "observation": "Several short acknowledgments turn into an explicit question. The reply explains why the object is with the speaker."
+            },
+            {
+              "review_seconds": [
+                68.5,
+                87.7
+              ],
+              "local_decode_windows_seconds": [
+                [
+                  61.0,
+                  74.05
+                ],
+                [
+                  68.5,
+                  85.0
+                ],
+                [
+                  72.2,
+                  81.9
+                ],
+                [
+                  74.0,
+                  82.1
+                ],
+                [
+                  80.05,
+                  87.7
+                ],
+                [
+                  81.45,
+                  86.65
+                ]
+              ],
+              "local_word_anchors": [
+                {
+                  "event": "form of address 王掌柜",
+                  "seconds": [
+                    74.3,
+                    74.32
+                  ]
+                },
+                {
+                  "event": "明 of 明白 in the opening appeal",
+                  "seconds": [
+                    75.92,
+                    75.94
+                  ]
+                },
+                {
+                  "event": "明 of 明白 in the reply requesting clarification",
+                  "seconds": [
+                    82.15,
+                    82.18
+                  ]
+                },
+                {
+                  "event": "这 of 这么说吧 in the response",
+                  "seconds": [
+                    84.51,
+                    84.55
+                  ]
+                }
+              ],
+              "mix_low_energy_checks": [
+                {
+                  "energy_gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "gap_count": 11,
+                  "before_form_of_address_seconds": [
+                    73.81,
+                    74.3
+                  ],
+                  "inside_address_turn_seconds": [
+                    74.88,
+                    75.4
+                  ],
+                  "before_request_to_clarify_seconds": [
+                    80.48,
+                    81.42
+                  ]
+                },
+                {
+                  "energy_gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "gap_count": 9,
+                  "before_form_of_address_seconds": [
+                    73.86,
+                    74.29
+                  ],
+                  "inside_address_turn_seconds": [
+                    74.97,
+                    75.39
+                  ],
+                  "before_request_to_clarify_seconds": [
+                    80.49,
+                    81.42
+                  ]
+                }
+              ],
+              "observation": "The earlier answer finishes a conditional offer. Address and polite appeal precede the reply asking what was meant. The next response starts to make that meaning explicit.",
+              "attribution_limit": "Publisher excerpt and its earlier question reference are pinned. Later word ranges are local estimates on the original performance mix. No author speaker or word intervals apply to this later window."
             }
           ],
           "reference_clips": [
