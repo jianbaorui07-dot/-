@@ -1409,9 +1409,9 @@
     "label_sha256": "bdcc31e2be3e2fd36e6912970242aa138962cca5cc583b50889074f386e41207",
     "license_information": "https://github.com/HLTSingapore/Emotional-Speech-Data/blob/03e4b70860054ef37f2aa10d43cc2bd612e32450/README.md#license",
     "scope": "作者研究用途的 Database Sample 公开试听。只收录出处、测量和原创练习。完整语料需另完成作者许可。",
-    "recording_condition": "三位普通话说话人，五个指定情绪栏。同一句话的编号尾号相差 350。数据展示和合成转换演示页面分开。",
+    "recording_condition": "四位普通话说话人，五个指定情绪栏。同一句话的编号尾号相差 350。数据展示和合成转换演示页面分开。",
     "measurement": "FFmpeg 16 kHz 单声道估算整段时长及自动词起点。原文件测综合 LUFS。Praat/Parselmouth 用 10 ms 帧及两套音高搜索范围，分别记录有效帧中位数。",
-    "total_decoded_seconds": 52.278,
+    "total_decoded_seconds": 70.706,
     "recordings": [
       {
         "path": "audio/0003_000008.wav",
@@ -1802,6 +1802,136 @@
           "烦": 2.52
         },
         "asr_note": "自动识别首词与同稿其他样本不一致，待回听。"
+      },
+      {
+        "path": "audio/0007_000008.wav",
+        "speaker": "0007",
+        "condition": "neutral",
+        "bytes": 126636,
+        "sha256": "bc1e0635985e4f703993f8265bfe3732529985d0954e2660de3f5f40f11ca926",
+        "duration_s": 3.956,
+        "pitch": {
+          "60-420": {
+            "median_hz": 181.33,
+            "voiced_frames": 267
+          },
+          "90-600": {
+            "median_hz": 181.37,
+            "voiced_frames": 266
+          }
+        },
+        "lufs": -42.18,
+        "local_word_anchors_s": {
+          "好": 1.14,
+          "像": 1.26,
+          "都": 2.28,
+          "麻": 3.12,
+          "烦": 3.36
+        }
+      },
+      {
+        "path": "audio/0007_000358.wav",
+        "speaker": "0007",
+        "condition": "angry",
+        "bytes": 112396,
+        "sha256": "c1af29250671784b7f286a0fad33e30bb791fec77bdcf8c81f3f2dd67e8f1d03",
+        "duration_s": 3.511,
+        "pitch": {
+          "60-420": {
+            "median_hz": 218.1,
+            "voiced_frames": 236
+          },
+          "90-600": {
+            "median_hz": 217.78,
+            "voiced_frames": 236
+          }
+        },
+        "lufs": -29.21,
+        "local_word_anchors_s": {
+          "好": 0.96,
+          "像": 1.08,
+          "都": 2.1,
+          "麻": 2.76,
+          "烦": 2.94
+        }
+      },
+      {
+        "path": "audio/0007_000708.wav",
+        "speaker": "0007",
+        "condition": "happy",
+        "bytes": 108140,
+        "sha256": "dedd998cb11967d61c2b27d7957d67d4e551a3815fb4344a8ff492047d7f6dd3",
+        "duration_s": 3.378,
+        "pitch": {
+          "60-420": {
+            "median_hz": 299.61,
+            "voiced_frames": 202
+          },
+          "90-600": {
+            "median_hz": 297.64,
+            "voiced_frames": 200
+          }
+        },
+        "lufs": -28.92,
+        "local_word_anchors_s": {
+          "好": 0.96,
+          "像": 1.08,
+          "都": 1.92,
+          "麻": 2.58,
+          "烦": 2.76
+        }
+      },
+      {
+        "path": "audio/0007_001058.wav",
+        "speaker": "0007",
+        "condition": "sad",
+        "bytes": 122060,
+        "sha256": "7170d528c535196203a99be3b01ca449261e365a12fc1617b940e6b3cd730ac8",
+        "duration_s": 3.813,
+        "pitch": {
+          "60-420": {
+            "median_hz": 246.62,
+            "voiced_frames": 264
+          },
+          "90-600": {
+            "median_hz": 245.8,
+            "voiced_frames": 261
+          }
+        },
+        "lufs": -29.48,
+        "local_word_anchors_s": {
+          "好": 1.2,
+          "像": 1.32,
+          "都": 2.22,
+          "麻": 2.94,
+          "烦": 3.18
+        }
+      },
+      {
+        "path": "audio/0007_001408.wav",
+        "speaker": "0007",
+        "condition": "surprise",
+        "bytes": 120684,
+        "sha256": "ec4f888dcf308aff994a22db6d68025dde0eff5f538d2f20e3925dcb457fbd2c",
+        "duration_s": 3.77,
+        "pitch": {
+          "60-420": {
+            "median_hz": 267.56,
+            "voiced_frames": 233
+          },
+          "90-600": {
+            "median_hz": 268.78,
+            "voiced_frames": 237
+          }
+        },
+        "lufs": -27.34,
+        "local_word_anchors_s": {
+          "好": 1.2,
+          "像": 1.32,
+          "都": 2.28,
+          "麻": 2.88,
+          "烦": 3.12
+        }
       }
     ]
   },
