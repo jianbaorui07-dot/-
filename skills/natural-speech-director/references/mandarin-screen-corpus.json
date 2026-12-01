@@ -1234,6 +1234,57 @@
           "chosen_audio_low_energy_windows_seconds": []
         }
       ]
+    },
+    {
+      "id": "user_breeze_tts_2_reference",
+      "name": "用户提供的 Breeze TTS 2 演示",
+      "use": "核对同文字的演绎示范，写原创导演提示和锁稿回听点",
+      "access": "User-provided attachment in the original task. The media is not redistributed.",
+      "samples": [
+        {
+          "id": "user_uploaded_breeze_tts_2_demo",
+          "language": "Mandarin",
+          "source_recording": "Edited product demonstration with publicly documented model name and presented synthetic examples. No isolated output tracks available.",
+          "video": {
+            "sha256": "89a515e214f91c5d02fe0fad7025f02f5c0b4fa6c03bbfda9db8a81970d8559f",
+            "bytes": 16327392,
+            "duration_seconds": 160.055125,
+            "width": 960,
+            "height": 544
+          },
+          "review_windows": [
+            {
+              "seconds": [
+                31.0,
+                33.5
+              ],
+              "observation": "Breeze TTS 2 interface title is visible."
+            },
+            {
+              "seconds": [
+                81.8,
+                85.6
+              ],
+              "observation": "First take. Excited performance cue visible. Local ASR flags a possible extra interjection; verify against actual audio."
+            },
+            {
+              "seconds": [
+                86.8,
+                91.2
+              ],
+              "observation": "Second take. Disbelief and feeling wronged in the on-screen cue."
+            },
+            {
+              "seconds": [
+                92.0,
+                94.3
+              ],
+              "observation": "Third take. Lower the voice and tell a secret in the on-screen cue."
+            }
+          ],
+          "measurements_note": "Approximate coordinates from frames and local SenseVoice token timestamps. Original audio includes music and edits."
+        }
+      ]
     }
   ]
 }

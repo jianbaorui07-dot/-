@@ -43,3 +43,9 @@ python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py \
 ~~~
 
 笑和叹气沿用角色的当时处境。比如确认对方回来后松口气，可以把 `你回来了。[叹气]我刚想给你打电话。` 作为这个位置的附加练习。原台词和字幕仍用原稿，用锁稿工具检查标记以外的字，并单独比较这个声音有没有接住前后两句。 [发声标记与锁稿](mandarin-delivery.md#同稿试音里只加一个声音) · [Breeze 官方模式说明](https://github.com/breezeblue-ai/breeze-tts)
+
+## 同一句消息怎么当面说和悄悄说
+
+用户提供的视频在 32 秒画面上显示 Breeze TTS 2。约 81.8–94.3 秒，同一句画面台词先后配上兴奋、委屈、压低声说给一人听的三个方向。最后一种连着听，先看说话的人从哪儿收住音量、关键信息有没有听清、话在哪个字上收完。第一遍的自动转写在「说」后多报了一个「啊」，复查时用原声判断有没有额外说字。三次画面文字相同，锁稿仍要逐条验收。 [示范时间与复核记录](mandarin-screen-corpus.json) · [官方声音指导说明](https://github.com/breezeblue-ai/breeze-tts/blob/a43d19e718b322e1cb3b2aa66f6d37d7945f4b21/README.md#-voice-direction)
+
+练习「时间已经定了，周五下午两点。」。一条是在和旁边的人核对时间。另一条向同一个人靠近，旁边有人正在睡觉；从开口就只说给对方听，把日期和时刻完整交代。回听时保留两条的原始音量，另准备响度一致的片段，先请听者复述时间，再听句尾能不能让人感到他在顾及旁边的人。 [同稿练习](../assets/mandarin-quiet-news-audition.json) · [锁稿与回听](audition.md#锁稿校对)
