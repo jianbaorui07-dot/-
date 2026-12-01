@@ -1666,6 +1666,164 @@
               "minimum_low_energy_span_s": 0.14,
               "low_energy_windows_s": [],
               "observation": "The local caption clock and film are checked separately. Background sound remains across these breaks."
+            },
+            {
+              "review_seconds": [
+                23.9,
+                31.1
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 6,
+                  "start_seconds": 24.52,
+                  "end_seconds": 27.109
+                },
+                {
+                  "id": 7,
+                  "start_seconds": 27.38,
+                  "end_seconds": 30.7
+                }
+              ],
+              "scene": "First telling of Thom and Celia's separate plans",
+              "local_approximate_word_anchors_s": {
+                "address": 24.5,
+                "joint_statement": 25.4,
+                "listener_plan": 27.26,
+                "conjunction": 28.28,
+                "own_plan": 28.4
+              },
+              "first_word_differences_s": {
+                "address_to_joint_statement": 0.9,
+                "listener_plan_to_own_plan": 1.14
+              },
+              "checked_video_frames": [
+                {
+                  "requested_s": 24.8,
+                  "decoded_frame_s": 24.834376,
+                  "frame_checksum": "DABBCC4A"
+                },
+                {
+                  "requested_s": 26,
+                  "decoded_frame_s": 26.001083,
+                  "frame_checksum": "D841014A"
+                },
+                {
+                  "requested_s": 27.6,
+                  "decoded_frame_s": 27.626168,
+                  "frame_checksum": "651501D3"
+                },
+                {
+                  "requested_s": 29.1,
+                  "decoded_frame_s": 29.126209,
+                  "frame_checksum": "A6A54595"
+                },
+                {
+                  "requested_s": 30.5,
+                  "decoded_frame_s": 30.50125,
+                  "frame_checksum": "F1D8EC30"
+                }
+              ],
+              "mixed_audio_gates_dbfs": [
+                -46,
+                -42
+              ],
+              "minimum_low_energy_span_s": 0.14,
+              "low_energy_window_count_by_gate": [
+                0,
+                0
+              ]
+            },
+            {
+              "review_seconds": [
+                315.0,
+                328.3
+              ],
+              "subtitle_cues": [
+                {
+                  "id": 42,
+                  "start_seconds": 316.04,
+                  "end_seconds": 317.04
+                },
+                {
+                  "id": 43,
+                  "start_seconds": 318.42,
+                  "end_seconds": 320.244
+                },
+                {
+                  "id": 44,
+                  "start_seconds": 321.46,
+                  "end_seconds": 322.755
+                },
+                {
+                  "id": 45,
+                  "start_seconds": 325.18,
+                  "end_seconds": 327.72
+                }
+              ],
+              "scene": "Re-enactment with separate views of Thom and Celia",
+              "local_approximate_word_anchors_s": {
+                "address": 315.96,
+                "joint_statement": 318.28,
+                "listener_plan": 321.28,
+                "conjunction": 325.02,
+                "own_plan": 325.74
+              },
+              "first_word_differences_s": {
+                "address_to_joint_statement": 2.32,
+                "listener_plan_to_own_plan": 4.46
+              },
+              "checked_video_frames": [
+                {
+                  "requested_s": 316.1,
+                  "decoded_frame_s": 316.138168,
+                  "frame_checksum": "F2808A98"
+                },
+                {
+                  "requested_s": 317.4,
+                  "decoded_frame_s": 317.429876,
+                  "frame_checksum": "3FDA106B"
+                },
+                {
+                  "requested_s": 318.6,
+                  "decoded_frame_s": 318.638293,
+                  "frame_checksum": "24E6D1D7"
+                },
+                {
+                  "requested_s": 320,
+                  "decoded_frame_s": 320.013334,
+                  "frame_checksum": "DA94AF3F"
+                },
+                {
+                  "requested_s": 321.7,
+                  "decoded_frame_s": 321.721751,
+                  "frame_checksum": "12C91FA9"
+                },
+                {
+                  "requested_s": 324,
+                  "decoded_frame_s": 324.013501,
+                  "frame_checksum": "1A2A9332"
+                },
+                {
+                  "requested_s": 325.9,
+                  "decoded_frame_s": 325.930251,
+                  "frame_checksum": "BFD105D4"
+                },
+                {
+                  "requested_s": 327.8,
+                  "decoded_frame_s": 327.805334,
+                  "frame_checksum": "92E65B5C"
+                }
+              ],
+              "label_check": "The wider 315–328 s probe yielded 'you' at the joint statement. The focused 316–323.5 s probe and the subtitle yield 'we'.",
+              "mixed_audio_gates_dbfs": [
+                -46,
+                -42
+              ],
+              "minimum_low_energy_span_s": 0.14,
+              "low_energy_window_count_by_gate": [
+                0,
+                0
+              ]
             }
           ]
         }

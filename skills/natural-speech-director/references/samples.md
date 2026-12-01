@@ -104,6 +104,8 @@ MSU-Bench 的《好事成双》和《大腕》有上下句可回听，练对方�
 
 《Agent 327: Operation Barbershop》有完整原声和字幕版本，可复查画面里角色先看看对方、再把问句说完的时机。 [问句与画面](mandarin-screen-dialogue.md#别人看过来时把没说完的话接住)
 
+《Tears of Steel》同一段话在两处桥上场景重演，按称呼、两人的打算和反应镜头比较话语组的先后。 [两场同稿的词位与画面](mandarin-screen-dialogue.md#回来再说同一句时把时间留在哪里)
+
 《飞驰人生》和《春光灿烂猪八戒》的五条同角色样音可回听很短的话怎样承担挽留、核实、自报姓名和澄清。 [一句话的用途](mandarin-screen-line-reading.md#一样短的两句可以做不同的事)
 
 《Glass Half》的演员用自造音节表演两人看画时的不同反应。用已核对的四个原片窗口和导演对第二次录音的回顾，练看见对方的反应再说完整一句。 [画面、非词语声和同稿练习](mandarin-screen-line-reading.md#台词没有可抄的词时怎样学表演)
