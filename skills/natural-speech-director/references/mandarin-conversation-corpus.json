@@ -399,6 +399,183 @@
               30.29
             ]
           ]
+        },
+        {
+          "review_seconds": [
+            120.84,
+            171.066
+          ],
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 33,
+              "speaker": "spk_02",
+              "seconds": [
+                120.84,
+                123.04
+              ]
+            },
+            {
+              "timeline_index_zero_based": 34,
+              "speaker": "spk_02",
+              "seconds": [
+                124.05,
+                127.03
+              ]
+            },
+            {
+              "timeline_index_zero_based": 35,
+              "speaker": "spk_01",
+              "seconds": [
+                125.98,
+                127.72
+              ]
+            },
+            {
+              "timeline_index_zero_based": 36,
+              "speaker": "spk_02",
+              "seconds": [
+                127.746,
+                143.076
+              ]
+            },
+            {
+              "timeline_index_zero_based": 37,
+              "speaker": "spk_02",
+              "seconds": [
+                143.536,
+                157.986
+              ]
+            },
+            {
+              "timeline_index_zero_based": 38,
+              "speaker": "spk_01",
+              "seconds": [
+                143.616,
+                145.856
+              ]
+            },
+            {
+              "timeline_index_zero_based": 39,
+              "speaker": "spk_01",
+              "seconds": [
+                148.896,
+                150.246
+              ]
+            },
+            {
+              "timeline_index_zero_based": 40,
+              "speaker": "spk_02",
+              "seconds": [
+                158.016,
+                171.066
+              ]
+            }
+          ],
+          "overlap_seconds_by_timeline_index": {
+            "37 and 38": 2.24,
+            "37 and 39": 1.35
+          },
+          "local_decode_windows_seconds": [
+            [
+              123.5,
+              135.8
+            ],
+            [
+              125.5,
+              130.7
+            ],
+            [
+              140.5,
+              153.6
+            ],
+            [
+              143.1,
+              146.25
+            ],
+            [
+              148.5,
+              151.15
+            ],
+            [
+              155.5,
+              169.8
+            ]
+          ],
+          "observations": "A story resumes after an interjection and a correction, then continues through two reactions from the other person. The mono ASR loses both labeled reactions in their isolated windows.",
+          "author_vs_local": [
+            "Author marks the resumed turn as starting with a negative correction; narrow locally decoded starts differ.",
+            "Two reactions are contained in the same long story turn; the mixed audio did not yield matching standalone automatic transcripts."
+          ]
+        },
+        {
+          "review_seconds": [
+            248.2,
+            278.29
+          ],
+          "author_intervals": [
+            {
+              "timeline_index_zero_based": 62,
+              "speaker": "spk_01",
+              "seconds": [
+                249.08,
+                252.31
+              ]
+            },
+            {
+              "timeline_index_zero_based": 63,
+              "speaker": "spk_02",
+              "seconds": [
+                251.106,
+                261.966
+              ]
+            },
+            {
+              "timeline_index_zero_based": 64,
+              "speaker": "spk_01",
+              "seconds": [
+                262.32,
+                265.9
+              ]
+            },
+            {
+              "timeline_index_zero_based": 65,
+              "speaker": "spk_02",
+              "seconds": [
+                263.156,
+                270.376
+              ]
+            },
+            {
+              "timeline_index_zero_based": 66,
+              "speaker": "spk_01",
+              "seconds": [
+                271.85,
+                278.29
+              ]
+            },
+            {
+              "timeline_index_zero_based": 67,
+              "speaker": "spk_02",
+              "seconds": [
+                275.43,
+                277.27
+              ]
+            }
+          ],
+          "overlap_seconds_by_timeline_index": {
+            "64 and 65": 2.744
+          },
+          "local_decode_windows_seconds": [
+            [
+              248.2,
+              269.5
+            ],
+            [
+              261.5,
+              267.3
+            ]
+          ],
+          "observations": "Two people speak at once, and a follow-up question later shifts to another person. The mono narrow read yields a fused word sequence."
         }
       ],
       "upstream_use": {
