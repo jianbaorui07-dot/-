@@ -1,0 +1,240 @@
+{
+  "collected_on": "2026-12-01",
+  "source": {
+    "name": "SmoothConv",
+    "demo_page": "https://qualialabsai.github.io/SmoothConv-DuplexConv/",
+    "dataset_card": "https://huggingface.co/datasets/qualialabsAI/SmoothConv",
+    "license": "CC BY-NC 4.0",
+    "revision": "d8a62ea32bc545c7f6bf1745ff9613b83205cbe7",
+    "demo_index_url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/index.html",
+    "demo_index_sha256": "d9605ec69245782b5ff974114096a084dc214bec2ad021d4d7ec93966608cd0f"
+  },
+  "time_reference": {
+    "source": "Author video annotation bars and captions",
+    "clock": "Seconds from the start of each preview video",
+    "annotation_bar_x_at_zero": 102,
+    "pixels_per_second": 25.6,
+    "display_precision_seconds": 0.1
+  },
+  "samples": [
+    {
+      "id": "example_Social_Chat_01",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Smooth_examples/example_Social_Chat_01.mp4",
+      "sha256": "e6217876d0b4e4d9fa6e8a96c8299d680c6ba22b822ac0882aa8379a91864304",
+      "bytes": 1184839,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 2,
+      "audio_sample_rate_hz": 48000
+    },
+    {
+      "id": "example_Social_Chat_02",
+      "url": "https://raw.githubusercontent.com/qualialabsAI/SmoothConv-DuplexConv/d8a62ea32bc545c7f6bf1745ff9613b83205cbe7/figs/Smooth_examples/example_Social_Chat_02.mp4",
+      "sha256": "e24fec7066d741e0a214f16a84f3ec8fbd2efa917bfe4dba2cf35e260b02e061",
+      "bytes": 1260321,
+      "video_duration_seconds": 45.0,
+      "audio_channels": 2,
+      "audio_sample_rate_hz": 48000
+    }
+  ],
+  "windows": [
+    {
+      "id": "question_and_later_reply",
+      "sample_id": "example_Social_Chat_02",
+      "annotations": [
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            0.5,
+            4.2
+          ],
+          "annotation_bar_x_edges": [
+            116,
+            210
+          ],
+          "caption_check_seconds": 3.35
+        },
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            6.2,
+            8.7
+          ],
+          "annotation_bar_x_edges": [
+            262,
+            324
+          ],
+          "caption_check_seconds": 8.0
+        },
+        {
+          "channel": 1,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            10.2,
+            13.9
+          ],
+          "annotation_bar_x_edges": [
+            364,
+            458
+          ],
+          "caption_check_seconds": 10.7
+        }
+      ]
+    },
+    {
+      "id": "two_complete_turns_overlap",
+      "sample_id": "example_Social_Chat_02",
+      "annotations": [
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            19.2,
+            25.5
+          ],
+          "annotation_bar_x_edges": [
+            594,
+            754
+          ],
+          "caption_check_seconds": 21.1
+        },
+        {
+          "channel": 1,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            20.2,
+            22.1
+          ],
+          "annotation_bar_x_edges": [
+            618,
+            668
+          ],
+          "caption_check_seconds": 21.1
+        }
+      ]
+    },
+    {
+      "id": "short_response_before_taking_a_turn",
+      "sample_id": "example_Social_Chat_02",
+      "annotations": [
+        {
+          "channel": 1,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            25.2,
+            26.9
+          ],
+          "annotation_bar_x_edges": [
+            748,
+            790
+          ],
+          "caption_check_seconds": 26.1
+        },
+        {
+          "channel": 0,
+          "label": "backchannel",
+          "clip_time_seconds_approx": [
+            27.0,
+            27.6
+          ],
+          "annotation_bar_x_edges": [
+            792,
+            808
+          ],
+          "caption_check_seconds": 27.24
+        },
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            27.9,
+            33.7
+          ],
+          "annotation_bar_x_edges": [
+            816,
+            964
+          ],
+          "caption_check_seconds": 29.3
+        }
+      ]
+    },
+    {
+      "id": "short_agreement_during_the_other_turn",
+      "sample_id": "example_Social_Chat_02",
+      "annotations": [
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            36.5,
+            41.4
+          ],
+          "annotation_bar_x_edges": [
+            1036,
+            1162
+          ],
+          "caption_check_seconds": 37.35
+        },
+        {
+          "channel": 1,
+          "label": "backchannel",
+          "clip_time_seconds_approx": [
+            37.3,
+            37.5
+          ],
+          "annotation_bar_x_edges": [
+            1056,
+            1062
+          ],
+          "caption_check_seconds": 37.35
+        }
+      ]
+    },
+    {
+      "id": "two_backchannels_during_the_same_turn",
+      "sample_id": "example_Social_Chat_01",
+      "annotations": [
+        {
+          "channel": 0,
+          "label": "complete",
+          "clip_time_seconds_approx": [
+            27.3,
+            32.3
+          ],
+          "annotation_bar_x_edges": [
+            802,
+            930
+          ],
+          "caption_check_seconds": 27.62
+        },
+        {
+          "channel": 1,
+          "label": "backchannel",
+          "clip_time_seconds_approx": [
+            27.5,
+            27.8
+          ],
+          "annotation_bar_x_edges": [
+            806,
+            814
+          ],
+          "caption_check_seconds": 27.62
+        },
+        {
+          "channel": 1,
+          "label": "backchannel",
+          "clip_time_seconds_approx": [
+            30.9,
+            31.7
+          ],
+          "annotation_bar_x_edges": [
+            894,
+            914
+          ],
+          "caption_check_seconds": 31.12
+        }
+      ]
+    }
+  ]
+}
