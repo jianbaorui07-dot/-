@@ -3267,6 +3267,225 @@
               "observation": "The two people move from seated conversation to an acknowledgement at the doorway."
             }
           ]
+        },
+        {
+          "id": "to_live_1994_part009",
+          "title": "活着",
+          "language": "Mandarin in released soundtrack",
+          "source_recording": "Screen performance excerpt in the publisher showcase.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/profile/zh_full.mp3",
+            "sha256": "b5457bea5afca3c21c5636924242b03306fe2ac254c12dae41c7b4f62c8a168d",
+            "bytes": 773685,
+            "duration_seconds": 96.6100625
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/profile.json",
+          "label_sha256": "7c2a53fcccdb35ced428ea836f6ff9526d884ef1bfbaf90c10394da17fc5acf5",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/profile/zh_ref_a.mp3",
+            "sha256": "7955ae5a99d7bca95b009f682c4833e87eef7669af8b95608f5a9c22a8df4622",
+            "author_speaker": "spk_01",
+            "author_seconds": [
+              76.53,
+              80.37
+            ],
+            "measured_start_seconds": 76.53,
+            "alignment_pearson": 0.999572
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                68.5,
+                86.5
+              ],
+              "local_asr_anchors_seconds": {
+                "first_wood_reference": 73.2,
+                "self_correction": 76.68,
+                "updated_wording": 78.24,
+                "repeated_updated_noun": 82.5
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  73.84,
+                  76.64
+                ],
+                [
+                  77.98,
+                  78.33
+                ]
+              ],
+              "observation": "The first speaker refers to whose wood it was. The other answers with repeated correction and a changed description; the next turn adopts the changed noun phrase."
+            }
+          ]
+        },
+        {
+          "id": "border_town_1984_part014",
+          "title": "边城",
+          "language": "Mandarin in released soundtrack",
+          "source_recording": "Screen performance excerpt in the publisher showcase.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/retrieval/zh_full.mp3",
+            "sha256": "44b8421d09f9165a89063723a040e26c795d308724c252c09f1f22c9b5a6e3bf",
+            "bytes": 571811,
+            "duration_seconds": 71.38
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/retrieval.json",
+          "label_sha256": "1286d1be5da8bce390edb7c6ea2c7dbab85b7f525e33683646b31db5147e1a17",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/retrieval/zh_ref_a.mp3",
+            "sha256": "a153d01ee05a1fe062a8a61c74a1d5e972a8af6690349d0bbb2f4e16e25e4887",
+            "author_speaker": "spk_02",
+            "author_seconds": [
+              17.57,
+              22.13
+            ],
+            "measured_start_seconds": 17.57,
+            "alignment_pearson": 0.999654
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                8,
+                27
+              ],
+              "local_asr_anchors_seconds": {
+                "price": 19.42,
+                "address_to_father": 26.62
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  15.74,
+                  17.63
+                ],
+                [
+                  22.01,
+                  23.08
+                ]
+              ],
+              "observation": "Resumes an earlier unanswered decision; a new speaker supports one option with its cost."
+            },
+            {
+              "review_seconds": [
+                27,
+                52
+              ],
+              "local_asr_anchors_seconds": {
+                "for_you": 30.12,
+                "for_me": 40.72,
+                "think_about_it": 42.82
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  35.54,
+                  36.56
+                ],
+                [
+                  41.01,
+                  42.34
+                ]
+              ],
+              "observation": "The dialogue separates who benefits and then asks for time to consider the decision."
+            }
+          ]
+        },
+        {
+          "id": "great_hero_zheng_chenggong_ep03_part008",
+          "title": "Great Hero Zheng Chenggong ep03 (publisher label)",
+          "language": "Mandarin in released soundtrack",
+          "source_recording": "Screen performance excerpt in the publisher showcase.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/opinion_summary/zh_full.mp3",
+            "sha256": "72bbde95b0f8a95273413bb7ff9536f668bf2d607ae14ce0782c33d514155135",
+            "bytes": 730217,
+            "duration_seconds": 91.1700625
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/opinion_summary.json",
+          "label_sha256": "5a8f175618d7880f2d0df096c1c84a2387b7e60c20a9c08d8e2dfa0008fc8600",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/opinion_summary/zh_ref_a.mp3",
+            "sha256": "77c2e1b54e540ae2a174e0ee723cb7ed948ace53d106e3ea47f8d7574114b268",
+            "author_speaker": "spk_04",
+            "author_seconds": [
+              25.79,
+              31.19
+            ],
+            "measured_start_seconds": 25.79,
+            "alignment_pearson": 0.999371
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                24.5,
+                44
+              ],
+              "local_asr_anchors_seconds": {
+                "deliberate_misstatement": 29.88,
+                "other_speaker_correction": 35.3,
+                "first_speaker_adopts_correction": 40.78,
+                "repeated_acknowledgement": 41.86
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  31.18,
+                  31.33
+                ],
+                [
+                  42.16,
+                  42.4
+                ]
+              ],
+              "observation": "The publisher reference transcribes the original misstatement. A partner corrects it; the first speaker repeats the corrected expression and proceeds."
+            }
+          ]
+        },
+        {
+          "id": "detective_zhugeli_part014",
+          "title": "神探朱古力",
+          "language": "Mandarin in released soundtrack",
+          "source_recording": "Screen performance excerpt in the publisher showcase.",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/emotion_interaction/zh_full.mp3",
+            "sha256": "5bd242b2dfc9d28b33e2861bb7bf08be026938bf3252ea576cedd53a38c2e3ff",
+            "bytes": 553212,
+            "duration_seconds": 69.0500625
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/emotion_interaction.json",
+          "label_sha256": "dc38a90555a9b2b35927d4f2d746e356e862e0fe6341f3128d3a91f712a111db",
+          "reference_clip": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/docs/bench_examples/audio/emotion_interaction/zh_ref_a.mp3",
+            "sha256": "228d9f9a1944059f2a77d427048b351bf306c638c353fd22916b1f3beca9de2c",
+            "author_speaker": "spk_03",
+            "author_seconds": [
+              35.16,
+              35.72
+            ],
+            "measured_start_seconds": 35.16,
+            "alignment_pearson": 0.999838
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                15,
+                30
+              ],
+              "local_asr_anchors_seconds": {
+                "question_end": 20.56,
+                "repeated_question_end": 22.12,
+                "answer": 27.12
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  21.86,
+                  22.24
+                ],
+                [
+                  24.67,
+                  25.2
+                ]
+              ],
+              "observation": "The same question ending reappears before the answer is finished. Reference speaker position is in a following turn."
+            }
+          ]
         }
       ],
       "catalogue_check": {
