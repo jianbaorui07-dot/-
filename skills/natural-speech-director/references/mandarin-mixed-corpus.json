@@ -369,5 +369,221 @@
       ],
       "observation": "Short acknowledgment answers the previous turn. The following Mandarin statement opens a fuller confirmation after an interval on the film mix."
     }
-  ]
+  ],
+  "recorded_speech_followup": {
+    "source_revision": "ab774a8c0dad05e742680b93a63a3d03fbb4444e",
+    "use": "Recorded code-switch read-speech previews. The publisher script, augmentation list and media paths were checked before decoding.",
+    "decoding_note": "Five of six candidate IDs were retained. The initial ID 637 was in the publisher augmentation file list. The language tag describes the published example, and the recognizer setting is separate.",
+    "recognition_settings": [
+      "auto",
+      "zh",
+      "en"
+    ],
+    "minimum_low_energy_window_s": 0.14,
+    "decoded_duration_s": 25.626563,
+    "samples": [
+      {
+        "id": "VOICE_28",
+        "audio_url": "https://raw.githubusercontent.com/zifanwei/asr-code-switch/ab774a8c0dad05e742680b93a63a3d03fbb4444e/data/audio/1-100_ID02/VOICE_28.mp3",
+        "sha256": "7cda73b9dc02257908c1a2e783b68c049738b89807e8dc0a4838f7128bb07755",
+        "bytes": 95311,
+        "decoded_duration_s": 3.657125,
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "script_line": 29,
+        "script_text_sha256": "f4ff5b8f10c5debe1c55057046d72ac043bbd4f070bd4d9b0a05fcb3b2ed8ce3",
+        "publisher_scene": "工作",
+        "asset_speaker_group": "1-100_ID02",
+        "language_tag": "ZH",
+        "phrase_focus": "Jupyter notebook",
+        "local_approximate_word_anchors_s": {
+          "locating_English_tool": 1.08,
+          "Mandarin_resume": 2.22
+        },
+        "internal_low_energy_windows_s_by_gate": {
+          "-42": [
+            [
+              1.75,
+              1.91
+            ],
+            [
+              2.03,
+              2.18
+            ],
+            [
+              2.27,
+              2.41
+            ]
+          ],
+          "-46": [
+            [
+              2.04,
+              2.18
+            ]
+          ]
+        },
+        "local_recognition_variants": {
+          "auto": "你有使用 jupiter notebook 的经验吗",
+          "zh": "你有使用 jupiter notebook 的经验吗",
+          "en": "new xong jupiter notebook jing yan"
+        }
+      },
+      {
+        "id": "VOICE_97",
+        "audio_url": "https://raw.githubusercontent.com/zifanwei/asr-code-switch/ab774a8c0dad05e742680b93a63a3d03fbb4444e/data/audio/1-100_ID02/VOICE_97.mp3",
+        "sha256": "63657d9a94162639b810cdce65354e407b55ded9bd7f170ec8bab282d5cc02ed",
+        "bytes": 141009,
+        "decoded_duration_s": 5.564063,
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "script_line": 98,
+        "script_text_sha256": "a6a4961276b523ef5fabc0766a61c7dcc2ec04a2990ad0266accfe0f572e25ad",
+        "publisher_scene": "工作",
+        "asset_speaker_group": "1-100_ID02",
+        "language_tag": "ZH",
+        "phrase_focus": "online training",
+        "local_approximate_word_anchors_s": {
+          "English_term_starts": 1.62,
+          "Mandarin_impact_question": 2.52
+        },
+        "internal_low_energy_windows_s_by_gate": {
+          "-42": [
+            [
+              1.11,
+              1.26
+            ]
+          ],
+          "-46": []
+        }
+      },
+      {
+        "id": "VOICE_180",
+        "audio_url": "https://raw.githubusercontent.com/zifanwei/asr-code-switch/ab774a8c0dad05e742680b93a63a3d03fbb4444e/data/audio/100-200_ID01/180.m4a",
+        "sha256": "f916a5a230e50a22247b1285032b2791c4045429147d4c75fba3121ab4d237fc",
+        "bytes": 39050,
+        "decoded_duration_s": 4.288,
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "script_line": 181,
+        "script_text_sha256": "0161baa069105c701df2bbc3c7b391cec806b55eafc52577dd2ea020aaa320ba",
+        "publisher_scene": "工作",
+        "asset_speaker_group": "100-200_ID01",
+        "language_tag": "EN",
+        "phrase_focus": "物业管理",
+        "local_approximate_word_anchors_s": {
+          "Mandarin_role_start": 2.82,
+          "English_following_noun": 3.6
+        },
+        "internal_low_energy_windows_s_by_gate": {
+          "-42": [],
+          "-46": []
+        },
+        "local_recognition_variants": {
+          "auto": "do you know who is attending the next物管 meeting",
+          "zh": "do you know who is attending the next物业管理 meeting",
+          "en": "do you know who is attending the next year guan li meeting"
+        }
+      },
+      {
+        "id": "VOICE_544",
+        "audio_url": "https://raw.githubusercontent.com/zifanwei/asr-code-switch/ab774a8c0dad05e742680b93a63a3d03fbb4444e/data/audio/501-600-ID05/544.m4a",
+        "sha256": "b650e7c66057150645936cdc5a8138f212510de69f394c9c691d123a8b3a07d3",
+        "bytes": 55464,
+        "decoded_duration_s": 6.442687,
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "script_line": 545,
+        "script_text_sha256": "f46ebfc71283fcfb9813b4a6c37a6d4f2b7ee8c0a6dbbab7e0f599a3d495de3d",
+        "publisher_scene": "教育",
+        "asset_speaker_group": "501-600-ID05",
+        "language_tag": "EN",
+        "phrase_focus": "中国历史",
+        "local_approximate_word_anchors_s": {
+          "Mandarin_topic_candidate": 3.3,
+          "English_resume": 4.26
+        },
+        "internal_low_energy_windows_s_by_gate": {
+          "-42": [
+            [
+              2.86,
+              3.09
+            ],
+            [
+              3.85,
+              4.03
+            ],
+            [
+              4.67,
+              4.84
+            ],
+            [
+              4.93,
+              5.08
+            ],
+            [
+              5.34,
+              5.52
+            ]
+          ],
+          "-46": [
+            [
+              4.69,
+              4.83
+            ],
+            [
+              4.93,
+              5.08
+            ]
+          ]
+        },
+        "local_recognition_variants": {
+          "auto": "i'm reading a fascinating book on zhonggu li for my historical cause",
+          "zh": "i'm reading a fascinating book on zhong国 li for my historical cause",
+          "en": "i'm reading a fascinating book on zhonggu li for my historical cause"
+        }
+      },
+      {
+        "id": "VOICE_669",
+        "audio_url": "https://raw.githubusercontent.com/zifanwei/asr-code-switch/ab774a8c0dad05e742680b93a63a3d03fbb4444e/data/audio/601-700_ID04/669.m4a",
+        "sha256": "2e7c4a73b8e4dddda86f75d23f14385e16cfa1841ad44983781f66970fd4b8ab",
+        "bytes": 27106,
+        "decoded_duration_s": 5.674688,
+        "sample_rate_hz": 24000,
+        "channels": 1,
+        "script_line": 670,
+        "script_text_sha256": "601ec8b33dfbb100d2f25fbd137765d54b1c0b05a3f1737d82ec449df31e4895",
+        "publisher_scene": "工作",
+        "asset_speaker_group": "601-700_ID04",
+        "language_tag": "ZH",
+        "phrase_focus": "board meeting / action plan",
+        "local_approximate_word_anchors_s": {
+          "first_English_group": 2.94,
+          "Mandarin_link": 3.78,
+          "second_English_group": 4.86
+        },
+        "internal_low_energy_windows_s_by_gate": {
+          "-42": [
+            [
+              0.8,
+              1.03
+            ],
+            [
+              2.76,
+              2.96
+            ]
+          ],
+          "-46": [
+            [
+              0.81,
+              1.02
+            ],
+            [
+              2.77,
+              2.96
+            ]
+          ]
+        }
+      }
+    ]
+  }
 }
