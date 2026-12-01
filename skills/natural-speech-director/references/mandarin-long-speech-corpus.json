@@ -8,7 +8,14 @@
     "labels_sha256": "db1550e91f8bbb797628a5e82fdbb5999234cf057adf4bb45f92e45d74d88360",
     "use": "观察作者公开展示的真人参考，并保存版本及复听时间。",
     "label_provenance": "Full or speaker-attributed text on publisher demo page. Use ground truth and source tracks. Speech has been processed by the dataset pipeline.",
-    "timing_note": "Content windows localized with offline SenseVoice against publisher text. Acoustic intervals measured with delivery-profile.py on each recorded probe window using a minimum gap of 0.14 s."
+    "timing_note": "Content windows localized with offline SenseVoice against publisher text. Acoustic intervals measured with delivery-profile.py on each recorded probe window using a minimum gap of 0.14 s.",
+    "preview_page": "https://charlesnii.github.io/Emilia2-demo/#preview",
+    "preview_scan": {
+      "decoded_recordings": 31,
+      "encoded_duration_seconds_total": 2853.567,
+      "local_alignment_window_seconds": 12,
+      "analysis_hop_seconds": 9
+    }
   },
   "samples": [
     {
@@ -203,6 +210,253 @@
               42.19
             ]
           ]
+        }
+      ]
+    },
+    {
+      "id": "1ed3448d4764381f_D0000",
+      "language": "Mandarin",
+      "recording_condition": "Two-host spoken programme",
+      "author_preview_table": "Training data",
+      "timing_note": "Speaker order comes from publisher transcript. Review windows are approximate local ASR and waveform coordinates and may cover parts of turns.",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/1ed3448d4764381f_D0000.m4a",
+        "sha256": "8fa18f11acde8820ddbc4923041ee684e678aace9152733de42e6e536f4bc3fa",
+        "bytes": 11308942,
+        "duration_seconds": 702.7,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            0,
+            12
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "author_speaker_order": [
+            "S1",
+            "S2",
+            "S1",
+            "S2"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              3.39,
+              3.79
+            ]
+          ],
+          "observation": "Both hosts introduce themselves, then set the topic and ask an opening audience question."
+        },
+        {
+          "seconds": [
+            49,
+            64
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            3,
+            4,
+            5
+          ],
+          "author_speaker_order": [
+            "S2",
+            "S1",
+            "S2"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              56.83,
+              57.63
+            ]
+          ],
+          "observation": "A named handoff asks about a standard, and the answer repeats the question keyword."
+        }
+      ]
+    },
+    {
+      "id": "34b425ab0a01e171_D0000",
+      "language": "Mandarin",
+      "recording_condition": "Story dialogue, family greeting and concern",
+      "author_preview_table": "Style instructions",
+      "timing_note": "Speaker order comes from publisher transcript. Review windows are approximate local ASR and waveform coordinates and may cover parts of turns.",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/34b425ab0a01e171_D0000.m4a",
+        "sha256": "e0cbe978051a4b89da7492e8519db3eb97c81128710f6a7122c6899199b7497c",
+        "bytes": 798366,
+        "duration_seconds": 76.462993,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            0,
+            23
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            0,
+            1
+          ],
+          "author_speaker_order": [
+            "S1",
+            "S2"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              4.36,
+              4.82
+            ],
+            [
+              6.84,
+              7.46
+            ],
+            [
+              13.37,
+              13.96
+            ]
+          ],
+          "observation": "One person asks successive questions out of concern. The other responds that they came to ask the first person to rest."
+        }
+      ]
+    },
+    {
+      "id": "bad520321d0a4280_D0000",
+      "language": "Mandarin",
+      "recording_condition": "Documentary-style narration with on-location speech",
+      "author_preview_table": "Style instructions",
+      "timing_note": "Speaker order comes from publisher transcript. Review windows are approximate local ASR and waveform coordinates and may cover parts of turns.",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/bad520321d0a4280_D0000.m4a",
+        "sha256": "2e19ff1138549c4e99ed6051d907aeb5cef88a5b3fe6b8cdfec66a81d48babb9",
+        "bytes": 1829143,
+        "duration_seconds": 182.926803,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            18,
+            30
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            0,
+            1,
+            2
+          ],
+          "author_speaker_order": [
+            "S1",
+            "S2",
+            "S1"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              25.67,
+              26.43
+            ]
+          ],
+          "observation": "A brief contribution from the shopkeeper falls between two narrator passages."
+        },
+        {
+          "seconds": [
+            49,
+            67.5
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "author_speaker_order": [
+            "S2",
+            "S3",
+            "S2",
+            "S1"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              60.54,
+              60.91
+            ],
+            [
+              61.37,
+              61.71
+            ]
+          ],
+          "observation": "The third person supplies a short outcome; the other repeats it and describes the reaction before the narrator returns."
+        }
+      ]
+    },
+    {
+      "id": "c2ef73c2d9248cd9_D0001",
+      "language": "Mandarin",
+      "recording_condition": "Contemporary introduction and reassurance",
+      "author_preview_table": "Style instructions",
+      "timing_note": "Speaker order comes from publisher transcript. Review windows are approximate local ASR and waveform coordinates and may cover parts of turns.",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/c2ef73c2d9248cd9_D0001.m4a",
+        "sha256": "e549ec593306c5503a5ba12c52e6bd4ed449681427e6d07ec5911dd068f3c786",
+        "bytes": 757340,
+        "duration_seconds": 74.396009,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            0,
+            18
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "author_speaker_order": [
+            "S1",
+            "S2",
+            "S1",
+            "S2"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              14.06,
+              14.46
+            ],
+            [
+              15.58,
+              15.72
+            ]
+          ],
+          "observation": "Repeated apology, question about the person, and initial reassurance."
+        },
+        {
+          "seconds": [
+            22,
+            42
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            4,
+            5
+          ],
+          "author_speaker_order": [
+            "S1",
+            "S2"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              30.1,
+              30.51
+            ]
+          ],
+          "observation": "Concern about occupation and standing is followed by a response about the same job."
         }
       ]
     }
