@@ -1192,6 +1192,254 @@
           "-46": []
         }
       }
-    ]
+    ],
+    "session04_cross_cut_examples": {
+      "audio_count": 6,
+      "audio_total_decoded_seconds": 183.237376,
+      "video_count": 2,
+      "clock_note": "开头视频与同组 WAV 同号，均从零起出字幕位置。视频文件没有声音。两组第一个剪段总长度相同，录音内容各自独立。语义可沿同组相邻例找回，不把剪段编号当作共同源时钟。",
+      "archive_members": {
+        "female_speaker_testset": {
+          "archive_url": "https://github.com/facebookresearch/facestar/releases/download/female_speaker_testset/session04.zip",
+          "archive_name": "session04.zip",
+          "archive_asset_id": 60619638,
+          "archive_bytes": 246459577,
+          "files": [
+            {
+              "member": "session04_cut01.wav",
+              "bytes": 2132710,
+              "zip_crc32": "b881a9a5",
+              "sha256": "c0f4a9a12bc7df9a3e0cd5ed379e95617e427149f8ba196686ac3bf45229bc63",
+              "decoded_mono_16000_duration_s": 33.322688
+            },
+            {
+              "member": "session04_cut02.wav",
+              "bytes": 1865786,
+              "zip_crc32": "f0c9041d",
+              "sha256": "54ce65d8a6c2f9a1945fbcd7bca46083bd0ed958594731a33d90358fbcab6fbb",
+              "decoded_mono_16000_duration_s": 29.152
+            },
+            {
+              "member": "session04_cut03.wav",
+              "bytes": 1865530,
+              "zip_crc32": "d4a2fcda",
+              "sha256": "d65e5a5b1240c962435acf1a42b98a7227f80f8059b4e0f0906511adb10fa8d7",
+              "decoded_mono_16000_duration_s": 29.148
+            },
+            {
+              "member": "session04_cut01.mp4",
+              "bytes": 33057769,
+              "zip_crc32": "5ffa1297",
+              "sha256": "357406b99fd8aec70e364710044e9e411f1aa2d42f66fd6bdcbe0db673066ddb"
+            }
+          ],
+          "video_is_silent": true,
+          "first_cut_video_seconds": 33.35,
+          "first_cut_frame_rate_hz": 60,
+          "first_cut_verified_frames": [
+            {
+              "asked_s": 2.2,
+              "pts_s": 2.2,
+              "frame_checksum": "0636609A"
+            },
+            {
+              "asked_s": 8.4,
+              "pts_s": 8.4,
+              "frame_checksum": "12D955F5"
+            },
+            {
+              "asked_s": 12.3,
+              "pts_s": 12.3,
+              "frame_checksum": "90C5334B"
+            },
+            {
+              "asked_s": 18.9,
+              "pts_s": 18.9,
+              "frame_checksum": "471BC014"
+            },
+            {
+              "asked_s": 23.7,
+              "pts_s": 23.7,
+              "frame_checksum": "8493AF92"
+            },
+            {
+              "asked_s": 26.1,
+              "pts_s": 26.116667,
+              "frame_checksum": "D70CA6C0"
+            },
+            {
+              "asked_s": 30.2,
+              "pts_s": 30.2,
+              "frame_checksum": "DAF8A96F"
+            },
+            {
+              "asked_s": 33.2,
+              "pts_s": 33.2,
+              "frame_checksum": "DD214879"
+            }
+          ]
+        },
+        "male_speaker_testset": {
+          "archive_url": "https://github.com/facebookresearch/facestar/releases/download/male_speaker_testset/session04.zip",
+          "archive_name": "session04.zip",
+          "archive_asset_id": 60620977,
+          "archive_bytes": 239828883,
+          "files": [
+            {
+              "member": "session04_cut01.wav",
+              "bytes": 2132710,
+              "zip_crc32": "44497006",
+              "sha256": "1d59834aa6857ad29b7272cd913d5f3c190d55739f02b9ecd00a1bfaf045c22a",
+              "decoded_mono_16000_duration_s": 33.322688
+            },
+            {
+              "member": "session04_cut02.wav",
+              "bytes": 1865530,
+              "zip_crc32": "04926c70",
+              "sha256": "d3860428965471d3909f037c2f93441197a52022dd87c40223c4688efdd6cff0",
+              "decoded_mono_16000_duration_s": 29.148
+            },
+            {
+              "member": "session04_cut03.wav",
+              "bytes": 1865274,
+              "zip_crc32": "e868ca8e",
+              "sha256": "95931d37c63bbb16666232c25f88cc4daa94b7d54ac4c48de8d91d6b58a446d2",
+              "decoded_mono_16000_duration_s": 29.144
+            },
+            {
+              "member": "session04_cut01.mp4",
+              "bytes": 25770944,
+              "zip_crc32": "0640b047",
+              "sha256": "abd9e7a81ba9d0c8ed235dc7f03f9e2a44e0917913f1efd5f54cd7074ede89d0"
+            }
+          ],
+          "video_is_silent": true,
+          "first_cut_video_seconds": 33.35,
+          "first_cut_frame_rate_hz": 60,
+          "first_cut_verified_frames": [
+            {
+              "asked_s": 3.0,
+              "pts_s": 3.0,
+              "frame_checksum": "114F566E"
+            },
+            {
+              "asked_s": 6.6,
+              "pts_s": 6.6,
+              "frame_checksum": "D679113F"
+            },
+            {
+              "asked_s": 9.3,
+              "pts_s": 9.3,
+              "frame_checksum": "0C31335C"
+            },
+            {
+              "asked_s": 12.8,
+              "pts_s": 12.8,
+              "frame_checksum": "A6B51C23"
+            },
+            {
+              "asked_s": 17.3,
+              "pts_s": 17.3,
+              "frame_checksum": "3621A8BC"
+            },
+            {
+              "asked_s": 22.25,
+              "pts_s": 22.25,
+              "frame_checksum": "73449017"
+            },
+            {
+              "asked_s": 29.1,
+              "pts_s": 29.116667,
+              "frame_checksum": "E8A3508C"
+            },
+            {
+              "asked_s": 33.2,
+              "pts_s": 33.2,
+              "frame_checksum": "EFBD7375"
+            }
+          ]
+        }
+      },
+      "review_windows": [
+        {
+          "file": "female_speaker_testset/session04_cut01.wav",
+          "seconds": [
+            24,
+            33.322
+          ],
+          "local_anchor_s": {
+            "our_program": 24.96,
+            "preceding_year": [
+              31.96,
+              31.98
+            ],
+            "our_team": [
+              33.04,
+              33.06
+            ]
+          }
+        },
+        {
+          "file": "female_speaker_testset/session04_cut02.wav",
+          "seconds": [
+            0,
+            7
+          ],
+          "local_anchor_s": {
+            "was": 1.2,
+            "record": 2.16,
+            "won": 4.2
+          }
+        },
+        {
+          "file": "female_speaker_testset/session04_cut02.wav",
+          "seconds": [
+            23.4,
+            29.15
+          ],
+          "local_anchor_s": {
+            "second_win": 27.96,
+            "that_year": 28.92
+          }
+        },
+        {
+          "file": "female_speaker_testset/session04_cut03.wav",
+          "seconds": [
+            0,
+            9.4
+          ],
+          "local_anchor_s": {
+            "winning": 0.66,
+            "next_year": 1.2,
+            "frozen_four": 3.78
+          },
+          "note": "运动赛阶段名称由本地长窗转写定位。短窗转写成类似字母的形式，待回原音。"
+        },
+        {
+          "file": "male_speaker_testset/session04_cut01.wav",
+          "seconds": [
+            5.8,
+            17.1
+          ],
+          "local_anchor_s": {
+            "dog": 7.6,
+            "but": 10,
+            "backyard": 11.32,
+            "disaster": 13.36
+          }
+        },
+        {
+          "file": "male_speaker_testset/session04_cut01.wav",
+          "seconds": [
+            24,
+            33.322
+          ],
+          "local_anchor_s": {
+            "starts_description": 25.98,
+            "restarts_description": 30.6
+          }
+        }
+      ]
+    }
   }
 }
