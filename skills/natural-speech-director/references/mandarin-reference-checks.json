@@ -1,0 +1,138 @@
+{
+  "source": {
+    "id": "zipvoice_dialog_mandarin_prompt_refs",
+    "revision": "e182c8bf3dbc449c6603e360f25921d3792c803b",
+    "author_page": "https://zipvoice-dialog.github.io/",
+    "paper": "https://arxiv.org/abs/2507.09318",
+    "label_url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/index.html",
+    "label_sha256": "14cbd188c8d58d6e75a449b028d3d79e3353a00595b1f0387998c590eaf2c5ef",
+    "use": "对照作者发布的中文参考音，核对角色和样本。",
+    "measurement": "Decode the first audio stream as 16000 Hz mono signed 16-bit little-endian PCM with FFmpeg and hash the resulting bytes. Primary file hashes are measured on the original WAVs."
+  },
+  "page_check": {
+    "reference_slot_count": 8,
+    "unique_reference_audio_count": 7,
+    "duplicate_slot_ids": [
+      "Prompt [S1]",
+      "Prompt [S2]"
+    ],
+    "duplicate_url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-15-27-020-A.wav"
+  },
+  "samples": [
+    {
+      "id": "CTS-CN-F2F-2019-11-11-423-014-A",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-11-423-014-A.wav",
+        "sha256": "7bd5540ef36abcc6ac4c7b7bf886377d71bf0d60c7e14b850a01abb8214b1973",
+        "bytes": 127258,
+        "duration_seconds": 1.325,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "fe63969656700f998829d8c64c6dba1b9fe716169296e7ca3bf5e8350a082ea5",
+      "page_slot_count": 1
+    },
+    {
+      "id": "CTS-CN-F2F-2019-11-11-423-014-B",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-11-423-014-B.wav",
+        "sha256": "82a90948101f23d5d276006e24ced4dd0c933bfb895d923ad1150479ed41a1af",
+        "bytes": 342586,
+        "duration_seconds": 3.568,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "3e4abe941509d8daf938bee910170f4451b35d0f164c82205fab7ce1e2f496e9",
+      "page_slot_count": 1
+    },
+    {
+      "id": "CTS-CN-F2F-2019-11-15-138-002-A",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-15-138-002-A.wav",
+        "sha256": "2a96fba83d5b721852ba13c9e4d236dda530b93e826e6f5ea98e71f35743ebbf",
+        "bytes": 188122,
+        "duration_seconds": 1.959,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "212da23d385f4702a55d177703f52c89abf62a5c7940803b94b447ea74cd5a48",
+      "page_slot_count": 1,
+      "review_seconds": [
+        0,
+        1.959
+      ],
+      "observation": "Asks which school the other person would like to attend."
+    },
+    {
+      "id": "CTS-CN-F2F-2019-11-15-138-002-B",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-15-138-002-B.wav",
+        "sha256": "ab28bb5cc404f8d461f3c11628f59bb743348fcfc46781652b40e50c2b094c2a",
+        "bytes": 565114,
+        "duration_seconds": 5.886,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "30e9be2723a36055b37b5384749300dc62fdeb85e427de37cc1740e610fa64f0",
+      "page_slot_count": 1,
+      "review_seconds": [
+        0,
+        5.886
+      ],
+      "observation": "Starts from uncertainty, then gives a concrete preference."
+    },
+    {
+      "id": "CTS-CN-F2F-2019-11-15-17-080-A",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-15-17-080-A.wav",
+        "sha256": "d9cf2f40177e9bab0d8b87bcee2441dea39d8353e9ce96e7a77436d0bc3e5d2e",
+        "bytes": 196666,
+        "duration_seconds": 2.048,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "e0b29f64fc8e10adcec7fde860d6f48fdddffa637aeb670768567a149363b396",
+      "page_slot_count": 1
+    },
+    {
+      "id": "CTS-CN-F2F-2019-11-15-17-080-B",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-15-17-080-B.wav",
+        "sha256": "8884128855403e46010b97cae77cd727efc4dc8a0d15ec6d7079267c264f161a",
+        "bytes": 406618,
+        "duration_seconds": 4.235,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "51101bcc735fba709c7dd2e9fb15b1be761de5b8ca3bb2bac77b7247053e5b37",
+      "page_slot_count": 1
+    },
+    {
+      "id": "CTS-CN-F2F-2019-11-15-27-020-A",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-15-27-020-A.wav",
+        "sha256": "78888a5a4c3f6ab1622df9423807bcf39b9bdea06da220c97259d4812ec6b055",
+        "bytes": 362170,
+        "duration_seconds": 3.772,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "1bdd8f7ef0662b8dbd390fe17ff312d1faeb4383ad1d06be1559c99886deb6ae",
+      "page_slot_count": 2
+    },
+    {
+      "id": "CTS-CN-F2F-2019-11-15-27-020-B",
+      "file": {
+        "url": "https://raw.githubusercontent.com/zipvoice-dialog/zipvoice-dialog.github.io/e182c8bf3dbc449c6603e360f25921d3792c803b/audios/prompt/CTS-CN-F2F-2019-11-15-27-020-B.wav",
+        "sha256": "52ff960d9be2acd513529cb74278400f2b6161147ae56c7f17f3072980569ec6",
+        "bytes": 507610,
+        "duration_seconds": 5.287,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "pcm_16khz_mono_s16le_sha256": "d3bafeedda234ea5a8128a730e7f1c927942031de29c47659749225c3a5f0b9b",
+      "page_slot_count": 0,
+      "observation": "Alternate B file in the same publisher release, with distinct PCM from the track linked in both page slots."
+    }
+  ]
+}
