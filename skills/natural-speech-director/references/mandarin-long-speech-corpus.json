@@ -1076,6 +1076,136 @@
           "observation": "Author transcript uses 毫安时, local recognition gives 毫安是. Review the intended unit beside the application it supports. The audio contains the spoken descriptions of actions."
         }
       ]
+    },
+    {
+      "id": "380f0dfdbafeaca4_234_000",
+      "recording_condition": "Gaming explanation, revising the order out loud",
+      "language": "Mandarin",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/380f0dfdbafeaca4_234_000.m4a",
+        "sha256": "7d28a48fb3113a2c2ea968df5b6e55abde9b07a5e089b3682f9b01279b4ee03c",
+        "bytes": 164094,
+        "duration_seconds": 10.007812,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            4.44,
+            10.0078125
+          ],
+          "profile_energy_gate_dbfs": -46.0,
+          "low_energy_windows_seconds": [
+            [
+              6.94,
+              7.74
+            ],
+            [
+              8.44,
+              8.9
+            ],
+            [
+              9.75,
+              9.94
+            ]
+          ],
+          "approximate_word_anchors_seconds": {
+            "first_time": 4.44,
+            "initial_second_time": 7.68,
+            "retracts_second_time": 9.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "f0b581d4e2b109af_274_000",
+      "recording_condition": "Gaming explanation, revising degree and giving a reason",
+      "language": "Mandarin",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/f0b581d4e2b109af_274_000.m4a",
+        "sha256": "a06fe41e47079b6f12b6a99c23a4b0d5c116736321052cf6b12bf0495393d423",
+        "bytes": 222206,
+        "duration_seconds": 13.421125,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            1.74,
+            10.02
+          ],
+          "profile_energy_gate_dbfs": -46.0,
+          "low_energy_windows_seconds": [
+            [
+              3.56,
+              4.02
+            ],
+            [
+              5.15,
+              5.37
+            ],
+            [
+              5.59,
+              5.75
+            ],
+            [
+              6.83,
+              7.08
+            ],
+            [
+              7.09,
+              7.24
+            ],
+            [
+              9.68,
+              10.01
+            ]
+          ],
+          "approximate_word_anchors_seconds": {
+            "restarts_evaluation": 1.98,
+            "second_attempt": 2.34,
+            "qualification_begins": 3.84,
+            "cause": 5.94,
+            "then_result": 9.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "3247326fa266cd13_572_000",
+      "recording_condition": "Gaming explanation, giving numeric thresholds before reacting to a new event",
+      "language": "Mandarin",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/3247326fa266cd13_572_000.m4a",
+        "sha256": "b9c5865a7b9120e1824b2594156cc7936016eb4b192b42a251e0c925f6945227",
+        "bytes": 56713,
+        "duration_seconds": 5.387062,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            0,
+            4.8
+          ],
+          "profile_energy_gate_dbfs": -46.0,
+          "low_energy_windows_seconds": [
+            [
+              3.35,
+              3.97
+            ]
+          ],
+          "approximate_word_anchors_seconds": {
+            "initial_amount": 0.06,
+            "lower_range": 0.78,
+            "target_threshold": 2.28,
+            "reaction_starts": 2.82
+          }
+        }
+      ]
     }
   ]
 }
