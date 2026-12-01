@@ -1007,6 +1007,75 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3d8f32c5ed4f07c3_L0000",
+      "recording_condition": "Single person explaining travel equipment and verbalizing the next action",
+      "language": "Mandarin with English abbreviation and acknowledgment",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/3d8f32c5ed4f07c3_L0000.m4a",
+        "sha256": "9a74d985af647ca9ac810d44d5af0e9dc3476157864433be37da7a4256da359d",
+        "bytes": 1343927,
+        "duration_seconds": 130.914125,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            29,
+            60
+          ],
+          "profile_energy_gate_dbfs": -46.0,
+          "low_energy_windows_seconds": [
+            [
+              30.9,
+              31.9
+            ],
+            [
+              33.41,
+              33.73
+            ],
+            [
+              36.14,
+              36.39
+            ],
+            [
+              51.41,
+              51.65
+            ],
+            [
+              54.93,
+              55.51
+            ],
+            [
+              55.55,
+              56.36
+            ],
+            [
+              56.69,
+              57.31
+            ],
+            [
+              57.34,
+              57.55
+            ]
+          ],
+          "approximate_word_anchors_seconds": {
+            "first_compartment": 32.18,
+            "object": 35.54,
+            "phone": 38.0,
+            "occasional_use": 38.9,
+            "technical_abbreviation_PD": 42.32,
+            "watt_number": 43.28,
+            "capacity_number": 45.5,
+            "sets_aside": 50.5,
+            "opens_zip": 52.42,
+            "next_cue_OK": 56.26
+          },
+          "observation": "Author transcript uses 毫安时, local recognition gives 毫安是. Review the intended unit beside the application it supports. The audio contains the spoken descriptions of actions."
+        }
+      ]
     }
   ]
 }
