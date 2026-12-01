@@ -321,6 +321,29 @@
             ]
           ],
           "observation": "One person asks successive questions out of concern. The other responds that they came to ask the first person to rest."
+        },
+        {
+          "seconds": [
+            50,
+            76.4
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            5,
+            6,
+            7
+          ],
+          "author_speaker_order": [
+            "S2",
+            "S1",
+            "S3"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              58.99,
+              59.54
+            ]
+          ],
+          "observation": "From characters in the situation to a present-day spoken commentary for an audience."
         }
       ]
     },
@@ -457,6 +480,119 @@
             ]
           ],
           "observation": "Concern about occupation and standing is followed by a response about the same job."
+        }
+      ]
+    },
+    {
+      "id": "2b25db238dc6afe2_D0000",
+      "language": "Mandarin with embedded English",
+      "recording_condition": "Edited Mandarin explainer with embedded English scene examples",
+      "author_preview_table": "Nonverbal tags",
+      "timing_note": "Approximate coordinates from local recognition and profiling. Turn role from publisher transcript.",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/2b25db238dc6afe2_D0000.m4a",
+        "sha256": "de1e49fd23cf89ae2781f8ba2b52f6d161443f3d70291b25c9f390c46d84eace",
+        "bytes": 2175000,
+        "duration_seconds": 215.921995,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            29.0,
+            41.0
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "author_speaker_order": [
+            "S1",
+            "S2",
+            "S3",
+            "S2",
+            "S3",
+            "S1"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              34.05,
+              37.39
+            ]
+          ],
+          "observation": "Mandarin presenter, English lines in an inserted segment, then return to the original topic. Forced local English recognition detected lines inside the low-energy region."
+        },
+        {
+          "seconds": [
+            54.0,
+            82.0
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            5,
+            6,
+            7
+          ],
+          "author_speaker_order": [
+            "S1",
+            "S4",
+            "S1"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              59.6,
+              59.93
+            ],
+            [
+              78.63,
+              79.06
+            ]
+          ],
+          "observation": "Presenter introduces an example, an English scene plays, and the Mandarin presenter resumes."
+        }
+      ]
+    },
+    {
+      "id": "e170f7be39eebd61_D0000",
+      "language": "Mandarin",
+      "recording_condition": "Two-speaker Mandarin conversation: one speaker quotes a prior exchange",
+      "author_preview_table": "Training data",
+      "timing_note": "Approximate coordinates from local recognition and profiling. Turn role from publisher transcript.",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/e170f7be39eebd61_D0000.m4a",
+        "sha256": "06ecd329eec7dab3113795c14ce85ce262b94152ae96ba1a443860ffa755f7ae",
+        "bytes": 4618017,
+        "duration_seconds": 284.32,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            0,
+            13
+          ],
+          "author_transcript_turn_indices_zero_based": [
+            0
+          ],
+          "author_speaker_order": [
+            "S1"
+          ],
+          "chosen_low_energy_seconds": [
+            [
+              3.23,
+              3.92
+            ],
+            [
+              7.26,
+              7.96
+            ]
+          ],
+          "observation": "Opening speaker recounts a question, their counterquestion, and the other person’s reason within a single labeled turn."
         }
       ]
     }
