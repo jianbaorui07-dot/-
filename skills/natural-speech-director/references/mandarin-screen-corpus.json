@@ -1959,6 +1959,358 @@
               "observation": "Recognition is followed by an initial rejection of the claimed identity. The next turn appeals to the relationship."
             }
           ]
+        },
+        {
+          "id": "msu_bench_her_and_her_pipeline_sample",
+          "title": "她和她的她",
+          "episode": "S01E03",
+          "language": "Mandarin",
+          "source_recording": "Original soundtrack excerpt in the publisher’s revised-label pipeline examples",
+          "audio": {
+            "url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/bench_generation_pipeline/3_samples/cn_%E5%A5%B9%E5%92%8C%E5%A5%B9%E7%9A%84%E5%A5%B9.S01E03.HD1080P.%E5%AE%98%E6%96%B9%E4%B8%AD%E5%AD%97.%E9%9C%B8%E7%8E%8B%E9%BE%99%E5%8E%8B%E5%88%B6%E7%BB%84T-Rex_part004/3_revised_label/wav/part001.wav",
+            "sha256": "146254cc9d7266c3ddd380f0e046259fc060443684b383b523b90a87422bbfae",
+            "bytes": 11832272,
+            "duration_seconds": 369.755,
+            "sample_rate_hz": 16000,
+            "channels": 1
+          },
+          "label_url": "https://raw.githubusercontent.com/ASLP-lab/MSU-Bench/5e57df2106f8256318078fb2cb98226cce668b8d/bench_generation_pipeline/3_samples/cn_%E5%A5%B9%E5%92%8C%E5%A5%B9%E7%9A%84%E5%A5%B9.S01E03.HD1080P.%E5%AE%98%E6%96%B9%E4%B8%AD%E5%AD%97.%E9%9C%B8%E7%8E%8B%E9%BE%99%E5%8E%8B%E5%88%B6%E7%BB%84T-Rex_part004/3_revised_label/json/part001.json",
+          "label_sha256": "f7665d72b6a7175581828b315e627e17b67ed7ec22045970ed275ae763eadf6c",
+          "label_turn_count": 64,
+          "analysis_slices_checked": 31,
+          "review_windows": [
+            {
+              "review_seconds": [
+                102.5,
+                137.6
+              ],
+              "author_turns": [
+                {
+                  "id": "seg_016",
+                  "speaker": "男旁白_中年",
+                  "seconds": [
+                    102.97,
+                    104.05
+                  ]
+                },
+                {
+                  "id": "seg_017",
+                  "speaker": "警察C_青年",
+                  "seconds": [
+                    105.7,
+                    106.46
+                  ]
+                },
+                {
+                  "id": "seg_018",
+                  "speaker": "男旁白_中年",
+                  "seconds": [
+                    107.78,
+                    108.94
+                  ]
+                },
+                {
+                  "id": "seg_019",
+                  "speaker": "男旁白_中年",
+                  "seconds": [
+                    111.09,
+                    115.17
+                  ]
+                },
+                {
+                  "id": "seg_020",
+                  "speaker": "林晨曦_青年",
+                  "seconds": [
+                    115.61,
+                    116.53
+                  ]
+                },
+                {
+                  "id": "seg_021",
+                  "speaker": "男旁白_中年",
+                  "seconds": [
+                    116.85,
+                    120.93
+                  ]
+                },
+                {
+                  "id": "seg_022",
+                  "speaker": "男旁白_中年",
+                  "seconds": [
+                    121.62,
+                    126.3
+                  ]
+                },
+                {
+                  "id": "seg_023",
+                  "speaker": "林晨曦_青年",
+                  "seconds": [
+                    126.94,
+                    128.14
+                  ]
+                },
+                {
+                  "id": "seg_024",
+                  "speaker": "男旁白_中年",
+                  "seconds": [
+                    128.78,
+                    131.86
+                  ]
+                },
+                {
+                  "id": "seg_025",
+                  "speaker": "林晨曦_青年",
+                  "seconds": [
+                    131.98,
+                    133.62
+                  ]
+                },
+                {
+                  "id": "seg_026",
+                  "speaker": "林晨曦_青年",
+                  "seconds": [
+                    134.47,
+                    137.35
+                  ]
+                }
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  117.82,
+                  117.96
+                ]
+              ],
+              "observation": "Voiceover text alternates with very short lines delivered within the scene."
+            },
+            {
+              "review_seconds": [
+                195.4,
+                212.2
+              ],
+              "author_turns": [
+                {
+                  "id": "seg_035",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    195.57,
+                    196.65
+                  ]
+                },
+                {
+                  "id": "seg_036",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    196.89,
+                    197.85
+                  ]
+                },
+                {
+                  "id": "seg_037",
+                  "speaker": "林晨曦_青年",
+                  "seconds": [
+                    198.33,
+                    199.93
+                  ]
+                },
+                {
+                  "id": "seg_038",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    200.61,
+                    200.73
+                  ]
+                },
+                {
+                  "id": "seg_039",
+                  "speaker": "林晨曦_青年",
+                  "seconds": [
+                    203.26,
+                    204.9
+                  ]
+                },
+                {
+                  "id": "seg_040",
+                  "speaker": "母亲_中年",
+                  "seconds": [
+                    208.95,
+                    210.83
+                  ]
+                },
+                {
+                  "id": "seg_041",
+                  "speaker": "母亲_中年",
+                  "seconds": [
+                    210.95,
+                    211.83
+                  ],
+                  "author_events": [
+                    "laugh",
+                    "sigh"
+                  ]
+                }
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  198.11,
+                  198.47
+                ],
+                [
+                  207.37,
+                  209.03
+                ]
+              ],
+              "observation": "Two questions, one answer and a short acknowledgment. The second topic leads to a rhetorical response with a labeled laugh and sigh."
+            },
+            {
+              "review_seconds": [
+                238.0,
+                258.0
+              ],
+              "author_turns": [
+                {
+                  "id": "seg_046",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    238.54,
+                    242.54
+                  ]
+                },
+                {
+                  "id": "seg_047",
+                  "speaker": "林晨曦_青年",
+                  "seconds": [
+                    243.62,
+                    244.66
+                  ]
+                },
+                {
+                  "id": "seg_048",
+                  "speaker": "母亲_中年",
+                  "seconds": [
+                    247.66,
+                    257.42
+                  ]
+                }
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  242.43,
+                  243.71
+                ],
+                [
+                  246.21,
+                  247.74
+                ]
+              ],
+              "observation": "A family member casually mentions a place; another asks about it and gets a fuller explanation."
+            },
+            {
+              "review_seconds": [
+                263.9,
+                286.0
+              ],
+              "author_turns": [
+                {
+                  "id": "seg_049",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    264.18,
+                    265.66
+                  ]
+                },
+                {
+                  "id": "seg_050",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    266.02,
+                    268.3
+                  ]
+                },
+                {
+                  "id": "seg_051",
+                  "speaker": "母亲_中年",
+                  "seconds": [
+                    272.55,
+                    275.47
+                  ]
+                },
+                {
+                  "id": "seg_052",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    276.87,
+                    279.43
+                  ]
+                },
+                {
+                  "id": "seg_053",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    280.65,
+                    285.29
+                  ]
+                }
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  265.77,
+                  266.1
+                ],
+                [
+                  275.41,
+                  276.91
+                ]
+              ],
+              "observation": "One speaker moves from a rhetorical response into a factual detail and later reassurance."
+            },
+            {
+              "review_seconds": [
+                317.6,
+                335.1
+              ],
+              "author_turns": [
+                {
+                  "id": "seg_061",
+                  "speaker": "母亲_中年",
+                  "seconds": [
+                    317.84,
+                    320.0
+                  ]
+                },
+                {
+                  "id": "seg_062",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    322.08,
+                    325.36
+                  ]
+                },
+                {
+                  "id": "seg_063",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    326.83,
+                    329.59
+                  ]
+                },
+                {
+                  "id": "seg_064",
+                  "speaker": "父亲_中年",
+                  "seconds": [
+                    330.51,
+                    334.99
+                  ]
+                }
+              ],
+              "chosen_low_energy_seconds": [
+                [
+                  327.62,
+                  328.28
+                ]
+              ],
+              "observation": "A topic closes, the speaker mentions a plan and then ends with a concerned reminder."
+            }
+          ]
         }
       ]
     }
