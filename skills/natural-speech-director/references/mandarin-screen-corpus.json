@@ -3276,6 +3276,165 @@
         "analysis_sample_rate_hz": 8000,
         "note": "Checked the author gallery. Each individual speaker excerpt was compared with the corresponding published mix."
       }
+    },
+    {
+      "id": "hy_simulmt_public_replay",
+      "name": "Hy-SimulMT author demonstration replays",
+      "revision": "7efcb18c521a7025b37d4bc2230a1df8ade83950",
+      "author_page": "https://github.com/Tencent-Hunyuan/Hy-SimulMT/blob/7efcb18c521a7025b37d4bc2230a1df8ade83950/README.md#beyond-text-preserving-the-speakers-voice",
+      "author_readme_sha256": "3062add8679d2613da43dfe4289d1641e8e753e653b24bc1ac2890bf8d1d8d1c",
+      "use": "回看作者公开展示的问答原声，参考英语说话者怎样确认和回答多个问题。",
+      "measurement_notes": "Decode individual audio tracks and compare local word anchors to the image. Seconds are from the released offline replay, including earlier picture and track edits.",
+      "audio_track_checks": [
+        {
+          "id": "en_zh_simultaneous_translation",
+          "checked_tracks": [
+            {
+              "ordinal": 0,
+              "stream_index": 1,
+              "metadata_language": "und",
+              "duration_seconds": 98.9226875,
+              "decoded_mono_16khz_f32le_sha256": "43651a5ed4837c01e9a362e7f93043500ad8ffc98f2c2e2da592fb9a281d4127",
+              "role": "Default playback includes original greeting then generated Chinese interpretation."
+            },
+            {
+              "ordinal": 1,
+              "stream_index": 2,
+              "metadata_language": "und",
+              "duration_seconds": 98.9226875,
+              "decoded_mono_16khz_f32le_sha256": "c785f5865611f1da20c6982f796e6c9cc5c26f00a5348f529126d614cc9018a7",
+              "role": "Chinese interpretation."
+            },
+            {
+              "ordinal": 2,
+              "stream_index": 3,
+              "metadata_language": "und",
+              "duration_seconds": 98.9226875,
+              "decoded_mono_16khz_f32le_sha256": "5abec66f88aeb676b80557fecb2b3e5dc6ffd85e912055c5da1ad841968fa133",
+              "role": "Independent original English panel questions and answers."
+            }
+          ]
+        },
+        {
+          "id": "zh_en_simultaneous_translation",
+          "video": {
+            "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-SimulMT/7efcb18c521a7025b37d4bc2230a1df8ade83950/assets/videos/en/zh_en_simultaneous_translation.mp4",
+            "sha256": "215a8dee8bab3fad5b2c3b4fc7144b08cdac285cf8048cbb9cc811817b515827",
+            "bytes": 2977917,
+            "duration_seconds": 35.0,
+            "width": 1920,
+            "height": 1080
+          },
+          "checked_tracks": [
+            {
+              "ordinal": 0,
+              "stream_index": 1,
+              "metadata_language": "und",
+              "duration_seconds": 35.008,
+              "decoded_mono_16khz_f32le_sha256": "f566de5fa0342df92718c8d4ff13191e02fb58c155a3ec4a385dce430dd9afb3",
+              "role": "Default switches from Chinese speech to English interpretation around 2.40 seconds."
+            },
+            {
+              "ordinal": 1,
+              "stream_index": 2,
+              "metadata_language": "eng",
+              "duration_seconds": 35.008,
+              "decoded_mono_16khz_f32le_sha256": "0fae666759aba36cdb173bcf0b188b25f2ba611fcb1a3f19497ad4bf62185843",
+              "role": "English interpretation."
+            }
+          ],
+          "default_audio_left_right_pearson": 0.999762,
+          "observation": "Both channels of default track contain the edited switch to English and do not isolate a continuous Chinese original."
+        }
+      ],
+      "samples": [
+        {
+          "id": "en_zh_simultaneous_translation",
+          "title": "Company Recruitment Q&A",
+          "language": "English",
+          "source_recording": "Live panel conversation, published in an offline replay.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy-SimulMT/7efcb18c521a7025b37d4bc2230a1df8ade83950/assets/videos/en/en_zh_simultaneous_translation.mp4",
+            "sha256": "4905c2cc069af3c6bc7d4991d4db7ecd2b46a37b26dd96a6eebfcbbaee80894e",
+            "bytes": 14700639,
+            "duration_seconds": 98.92,
+            "width": 1920,
+            "height": 1080
+          },
+          "original_audio_map": "0:a:2",
+          "review_windows": [
+            {
+              "review_seconds": [
+                7.2,
+                21.1
+              ],
+              "checked_frames_seconds": [
+                10.0,
+                12.0,
+                14.2,
+                17.8
+              ],
+              "local_asr_anchors_seconds": {
+                "repeated_second_question": 12.12,
+                "answer_acknowledgement": 16.14,
+                "answer_context": 18.48
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  11.2,
+                  11.76
+                ],
+                [
+                  14.4,
+                  15.67
+                ]
+              ],
+              "observation": "The question has two parts. The respondent acknowledges it before beginning with past circumstances."
+            },
+            {
+              "review_seconds": [
+                29.5,
+                47.95
+              ],
+              "checked_frames_seconds": [
+                39.1
+              ],
+              "local_asr_anchors_seconds": {
+                "turn_to_present": 38.1
+              },
+              "observation": "The answer switches from how projects used to assemble teams to the current organization."
+            },
+            {
+              "review_seconds": [
+                71.5,
+                92.0
+              ],
+              "checked_frames_seconds": [
+                74.2,
+                76.4,
+                87.7,
+                91.6
+              ],
+              "local_asr_anchors_seconds": {
+                "acknowledgement": 76.92,
+                "first_example": 80.64,
+                "second_example": 82.32
+              },
+              "chosen_low_energy_seconds": [
+                [
+                  74.8,
+                  75.63
+                ],
+                [
+                  79.53,
+                  79.92
+                ]
+              ],
+              "observation": "The description is followed by acknowledgement and a concrete example about one person covering multiple departments."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
