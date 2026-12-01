@@ -6203,6 +6203,276 @@
                 ]
               ],
               "observation": "Same speaker has two different author emotion labels; two quick interjections precede the second character’s reply."
+            },
+            {
+              "review_seconds": [
+                86.55,
+                101.2
+              ],
+              "author_intervals": [
+                {
+                  "id": "seg_020",
+                  "speaker": "spk_1",
+                  "seconds": [
+                    86.6,
+                    87.7
+                  ],
+                  "author_emotion": "Neutral"
+                },
+                {
+                  "id": "seg_021",
+                  "speaker": "spk_1",
+                  "seconds": [
+                    90.9,
+                    92.6
+                  ],
+                  "author_emotion": "Neutral"
+                },
+                {
+                  "id": "seg_022",
+                  "speaker": "spk_2",
+                  "seconds": [
+                    93.7,
+                    94.6
+                  ],
+                  "author_emotion": "Neutral"
+                },
+                {
+                  "id": "seg_023",
+                  "speaker": "spk_2",
+                  "seconds": [
+                    94.9,
+                    96.7
+                  ],
+                  "author_emotion": "Neutral"
+                },
+                {
+                  "id": "seg_024",
+                  "speaker": "spk_2",
+                  "seconds": [
+                    97.4,
+                    101.1
+                  ],
+                  "author_emotion": "Anger"
+                }
+              ],
+              "local_decoded_windows_s": [
+                [
+                  86.6,
+                  92.85
+                ],
+                [
+                  90.55,
+                  93.4
+                ],
+                [
+                  92.75,
+                  97.35
+                ],
+                [
+                  94.25,
+                  97.35
+                ],
+                [
+                  96.65,
+                  101.18
+                ],
+                [
+                  97.15,
+                  101.2
+                ],
+                [
+                  90.6,
+                  101.2
+                ]
+              ],
+              "local_anchors_s": {
+                "opens_challenge_word": [
+                  91.62,
+                  91.64
+                ],
+                "reply_formal_address": [
+                  93.84,
+                  93.89
+                ],
+                "negation_in_reply": [
+                  95.28,
+                  95.33
+                ],
+                "begins_explaining_why": [
+                  97.08,
+                  97.21
+                ],
+                "answer_word": [
+                  98.69,
+                  98.71
+                ]
+              },
+              "frames": [
+                {
+                  "requested_s": 86.55,
+                  "actual_pts_s": 86.6,
+                  "frame_checksum": "BB5088AA"
+                },
+                {
+                  "requested_s": 87.55,
+                  "actual_pts_s": 87.6,
+                  "frame_checksum": "7623DFF8"
+                },
+                {
+                  "requested_s": 88.4,
+                  "actual_pts_s": 88.4,
+                  "frame_checksum": "15DD344F"
+                },
+                {
+                  "requested_s": 90.6,
+                  "actual_pts_s": 90.6,
+                  "frame_checksum": "4F6E09E5"
+                },
+                {
+                  "requested_s": 91.05,
+                  "actual_pts_s": 91.066667,
+                  "frame_checksum": "1489E012"
+                },
+                {
+                  "requested_s": 91.7,
+                  "actual_pts_s": 91.733333,
+                  "frame_checksum": "213340AA"
+                },
+                {
+                  "requested_s": 92.6,
+                  "actual_pts_s": 92.6,
+                  "frame_checksum": "F77121B8"
+                },
+                {
+                  "requested_s": 93.2,
+                  "actual_pts_s": 93.2,
+                  "frame_checksum": "6F37D251"
+                },
+                {
+                  "requested_s": 93.8,
+                  "actual_pts_s": 93.8,
+                  "frame_checksum": "AD2F551D"
+                },
+                {
+                  "requested_s": 94.45,
+                  "actual_pts_s": 94.466667,
+                  "frame_checksum": "21E11104"
+                },
+                {
+                  "requested_s": 95.3,
+                  "actual_pts_s": 95.333333,
+                  "frame_checksum": "F1ACD8B1"
+                },
+                {
+                  "requested_s": 96.35,
+                  "actual_pts_s": 96.4,
+                  "frame_checksum": "A250EF68"
+                },
+                {
+                  "requested_s": 97.18,
+                  "actual_pts_s": 97.2,
+                  "frame_checksum": "45609B10"
+                },
+                {
+                  "requested_s": 97.7,
+                  "actual_pts_s": 97.733333,
+                  "frame_checksum": "61866EC7"
+                },
+                {
+                  "requested_s": 98.9,
+                  "actual_pts_s": 98.933333,
+                  "frame_checksum": "0CFBE0A4"
+                },
+                {
+                  "requested_s": 100.5,
+                  "actual_pts_s": 100.533333,
+                  "frame_checksum": "7AE37D67"
+                },
+                {
+                  "requested_s": 101.1,
+                  "actual_pts_s": 101.133333,
+                  "frame_checksum": "B0109D65"
+                }
+              ],
+              "frame_observations": [
+                {
+                  "seconds": [
+                    93.8,
+                    94.466667
+                  ],
+                  "observation": "The first person remains in the frame while the second speaker is already formally addressing him."
+                },
+                {
+                  "seconds": [
+                    95.333333,
+                    98.933333
+                  ],
+                  "observation": "The picture now shows the responding speaker through the denial and into his explanation."
+                },
+                {
+                  "seconds": [
+                    100.533333,
+                    101.133333
+                  ],
+                  "observation": "A third face is visible while the responding speaker finishes his line."
+                }
+              ],
+              "mix_profiles": [
+                {
+                  "gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "selected_intervals_s": [
+                    [
+                      92.3,
+                      93.74
+                    ],
+                    [
+                      94.34,
+                      94.93
+                    ],
+                    [
+                      96.41,
+                      97.23
+                    ],
+                    [
+                      97.72,
+                      98.23
+                    ],
+                    [
+                      99.49,
+                      99.81
+                    ]
+                  ]
+                },
+                {
+                  "gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "selected_intervals_s": [
+                    [
+                      92.37,
+                      93.73
+                    ],
+                    [
+                      94.35,
+                      94.92
+                    ],
+                    [
+                      96.42,
+                      97.23
+                    ],
+                    [
+                      97.72,
+                      98.23
+                    ],
+                    [
+                      99.49,
+                      99.81
+                    ]
+                  ]
+                }
+              ],
+              "observation": "Keep the formal address and following two parts with the labelled respondent despite the shot changes. The final label describes a stronger affect in the author annotation."
             }
           ]
         },
