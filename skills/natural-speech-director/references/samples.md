@@ -113,6 +113,8 @@ MSU-Bench 的《好事成双》和《大腕》有上下句可回听，练对方�
 
 《Elephants Dream》约 399–455 秒区分连续短拒、重新发问与另一位的否定短答。 [重复否定与换人](mandarin-screen-dialogue.md#连续拒绝以后怎样把问话交给对方)
 
+《Elephants Dream》两处给人指看左右的场面可以对照一句话怎样从引导变成回敬，也能练拆开一个字幕块内的两位说话人。 [原句式被另一人借用](mandarin-screen-dialogue.md#借对方的句式让他自己看)
+
 《Tears of Steel》控制室的进度报告与随后朝一个人说的提醒，用原声和画面确定换人，也保留混音里需要复听的位置。 [提醒说给谁](mandarin-screen-dialogue.md#紧急提醒先说给谁听)
 
 《Cosmos Laundromat》约 341–352 秒能复查角色用两声喊话叫住同一个同伴、犹豫着猜称呼。 [两个名字和要听的人](mandarin-screen-dialogue.md#一口气有两个名字时在叫谁)
