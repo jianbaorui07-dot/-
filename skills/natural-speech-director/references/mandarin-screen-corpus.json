@@ -10,7 +10,7 @@
       "label_url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/demo.jsonl",
       "label_sha256": "d2d3eea0e9fc608acdb20cd41ab00a6739ec361d44fd2d78ccc5dcd0d7f17da4",
       "labels_note": "Label times and speaker IDs come from demo.jsonl. Times are relative to each clip.",
-      "measurements_note": "WAV measurements use delivery-profile.py with --min-gap 0.14. Video cuts were verified by frame inspection. For clips with waveform_alignment, decoded mono WAV and video audio were cross-correlated at 8000 Hz within +/-100 ms.",
+      "measurements_note": "WAV measurements use delivery-profile.py with --min-gap 0.14. Cuts and visual anchors come from sampled frames. Waveform comparisons decode mono WAV and video audio. The earlier comparisons use 8 kHz and +/-100 ms; the comparisons with a sample-rate field use 16 kHz and +/-250 ms.",
       "samples": [
         {
           "id": "zh_dialogue_1",
@@ -893,8 +893,413 @@
             "pearson_correlation": 0.94473,
             "wav_offset_from_video_ms": 0.0
           }
+        },
+        {
+          "id": "en_monologue_1",
+          "category": "独白",
+          "language": "English",
+          "source_recording": "Publisher-provided screen performance reference with video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_1.mp4",
+            "sha256": "d59563c68c6a314422d4e87616b247e7f143c03ddd3e368bf06d5659bbccb6a0",
+            "bytes": 550898,
+            "duration_seconds": 5.796497,
+            "width": 1280,
+            "height": 720
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_1.wav",
+            "sha256": "f4f1e050e12062d6324af74dcdf45fbe1ebbc00733e82760d1c4ffd502bcfd01",
+            "bytes": 1016138,
+            "duration_seconds": 5.76,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            5.76
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 5.74
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "quantity": 3.84,
+            "speed": 5.04,
+            "cost": 5.46
+          },
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              2.02,
+              2.38
+            ],
+            [
+              3.35,
+              3.68
+            ]
+          ],
+          "energy_gate_dbfs": -46.0,
+          "waveform_alignment": {
+            "compared_decoded_mono_sample_rate_hz": 16000,
+            "pearson": 0.99946,
+            "best_offset_seconds": 0.0,
+            "video_minus_wav_decoded_duration_seconds": 0.02175
+          },
+          "observation": "The speaker grounds a material request in its use and closes with two criteria.",
+          "checked_frames_seconds": [
+            0.15,
+            2.9,
+            5.6
+          ]
+        },
+        {
+          "id": "en_monologue_2",
+          "category": "独白",
+          "language": "English",
+          "source_recording": "Publisher-provided screen performance reference with video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_2.mp4",
+            "sha256": "c3d295c762875d8a9a0ffbf255110e9aaf7436b5684bcc9878de7f0cd86a35d2",
+            "bytes": 1571438,
+            "duration_seconds": 4.086739,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_2.wav",
+            "sha256": "15d30f6d24835da6c48f272c87dcac9b3f61845bf0d0e4556242a94bee5778e9",
+            "bytes": 719790,
+            "duration_seconds": 4.08,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            4.08
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 4.06
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "exclamation": 0.42,
+            "shared_memory_question": 1.38
+          },
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              0.62,
+              1.08
+            ]
+          ],
+          "energy_gate_dbfs": -46.0,
+          "waveform_alignment": {
+            "compared_decoded_mono_sample_rate_hz": 16000,
+            "pearson": 0.982205,
+            "best_offset_seconds": 0.0,
+            "video_minus_wav_decoded_duration_seconds": 0.00675
+          },
+          "observation": "In a car, an immediate exclamation is followed by a question about a memory shared with the listener.",
+          "checked_frames_seconds": [
+            0.15,
+            2.04,
+            3.89
+          ]
+        },
+        {
+          "id": "en_monologue_3",
+          "category": "独白",
+          "language": "English",
+          "source_recording": "Publisher-provided screen performance reference with video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_3.mp4",
+            "sha256": "526a147f4afc5ef585dd04cbcd6acd8d5194664e704e103e58d9b97a846eb6ee",
+            "bytes": 1490019,
+            "duration_seconds": 4.962469,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_3.wav",
+            "sha256": "6e5a83036720661b71c392b238ba3531112d504722fd32bd021fb2af8e875f5c",
+            "bytes": 875018,
+            "duration_seconds": 4.96,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            4.96
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 4.94
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "difficulty": 3.24,
+            "offer_to_help": 4.02
+          },
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              3.8,
+              3.94
+            ]
+          ],
+          "energy_gate_dbfs": -46.0,
+          "waveform_alignment": {
+            "compared_decoded_mono_sample_rate_hz": 16000,
+            "pearson": 0.999334,
+            "best_offset_seconds": 0.0,
+            "video_minus_wav_decoded_duration_seconds": 0.0090625
+          },
+          "observation": "The speaker connects a conditional description of difficulty with an offer of help.",
+          "checked_frames_seconds": [
+            0.15,
+            2.48,
+            4.76
+          ]
+        },
+        {
+          "id": "en_monologue_4",
+          "category": "独白",
+          "language": "English",
+          "source_recording": "Publisher-provided screen performance reference with video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_4.mp4",
+            "sha256": "3a7cf8690dc0fd7b7dfddf86f16dd7bf78820dd39cee0c240108df0b4888cd30",
+            "bytes": 515999,
+            "duration_seconds": 6.56,
+            "width": 1024,
+            "height": 576
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_4.wav",
+            "sha256": "64378e0d8200254965bcfaa43e1e8e612cc85ad39b89130361c8bfde6feabd54",
+            "bytes": 1157258,
+            "duration_seconds": 6.56,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            6.56
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 6.54
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "first_role_word": 0.54,
+            "repeated_role_word": 2.58
+          },
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              1.7,
+              1.88
+            ]
+          ],
+          "energy_gate_dbfs": -46.0,
+          "waveform_alignment": {
+            "compared_decoded_mono_sample_rate_hz": 16000,
+            "pearson": 0.990757,
+            "best_offset_seconds": 0.0,
+            "video_minus_wav_decoded_duration_seconds": 0.01125
+          },
+          "observation": "The camera shows the listener during a single audible explanation of their responsibility and permission. The same role is mentioned again.",
+          "checked_frames_seconds": [
+            0.15,
+            3.28,
+            6.36
+          ]
+        },
+        {
+          "id": "en_monologue_5",
+          "category": "独白",
+          "language": "English",
+          "source_recording": "Publisher-provided screen performance reference with video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_5.mp4",
+            "sha256": "daf26ddd264149dba3b58c5e1e4861e5e86e931364dffdd57a468ff08a1ad98f",
+            "bytes": 914241,
+            "duration_seconds": 5.8799,
+            "width": 1024,
+            "height": 576
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_monologue_5.wav",
+            "sha256": "aca8596f513f95bf34b87a475ab21c33833017b98de61c1c7918a168afe5f7e3",
+            "bytes": 1030254,
+            "duration_seconds": 5.84,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            5.84
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 3.57
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 4.18,
+              "end_seconds": 5.82
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "call": 3.12,
+            "follow_up_question": 5.4
+          },
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              3.23,
+              4.47
+            ]
+          ],
+          "energy_gate_dbfs": -46.0,
+          "waveform_alignment": {
+            "compared_decoded_mono_sample_rate_hz": 16000,
+            "pearson": 0.980344,
+            "best_offset_seconds": 0.0,
+            "video_minus_wav_decoded_duration_seconds": 0.0114375
+          },
+          "observation": "A call is mentioned in the first segment. The same speaker then asks a question and raises a newspaper into view.",
+          "checked_frames_seconds": [
+            0.15,
+            2.94,
+            5.68
+          ]
+        },
+        {
+          "id": "en_narration_1",
+          "category": "旁白",
+          "language": "English",
+          "source_recording": "Publisher-provided screen performance reference with video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_narration_1.mp4",
+            "sha256": "c186339ca499206e788f65b34e3b669b7c312f69d31aaa4eed5fab5eb02a0778",
+            "bytes": 1567532,
+            "duration_seconds": 5.129274,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_narration_1.wav",
+            "sha256": "857b4af8655c09d5ab31c64cfb93351055102c4dd48f5ebec5ed360e3f4b6037",
+            "bytes": 903242,
+            "duration_seconds": 5.12,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            5.12
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 5.1
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "rejected_claim": 0.48,
+            "start_of_explanation": 1.38
+          },
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              0.6,
+              1.31
+            ]
+          ],
+          "energy_gate_dbfs": -46.0,
+          "waveform_alignment": {
+            "compared_decoded_mono_sample_rate_hz": 16000,
+            "pearson": 0.803763,
+            "best_offset_seconds": 0.0,
+            "video_minus_wav_decoded_duration_seconds": 0.011625
+          },
+          "observation": "The two released tracks of this excerpt yield identical words in local ASR. The waveform correlation is below the scored monologue matches."
+        },
+        {
+          "id": "en_narration_2",
+          "category": "旁白",
+          "language": "English",
+          "source_recording": "Publisher-provided screen performance reference with video.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_narration_2.mp4",
+            "sha256": "7d863a9fe64574a3763b8daf7b39f4f867be8b5ecb0773931de4941b64899ca2",
+            "bytes": 2160989,
+            "duration_seconds": 6.672227,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_narration_2.wav",
+            "sha256": "c9d1c2f520903abce3ef6a8a4090827c3c49794e26bbe27559e425ff25ba67ff",
+            "bytes": 1171374,
+            "duration_seconds": 6.64,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "review_seconds": [
+            0,
+            6.64
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 3.45
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 3.73,
+              "end_seconds": 6.62
+            }
+          ],
+          "local_asr_anchors_seconds": {
+            "first_clause_end": 2.82
+          },
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              3.06,
+              4.0
+            ]
+          ],
+          "energy_gate_dbfs": -46.0,
+          "waveform_alignment": {
+            "compared_decoded_mono_sample_rate_hz": 16000,
+            "pearson": 0.723546,
+            "best_offset_seconds": 0.0,
+            "video_minus_wav_decoded_duration_seconds": 0.0009375
+          },
+          "observation": "The separate track and the film track cover the same narrative sentence. Their local ASR differs in whether an unstressed word appears."
         }
-      ]
+      ],
+      "catalogue_check": {
+        "video_clips_with_separate_wav_decoded": 23,
+        "unique_published_audio_files": 23,
+        "by_language": {
+          "en": 14,
+          "zh": 9
+        },
+        "new_alignment_checks": 8
+      }
     },
     {
       "id": "tears_of_steel",
