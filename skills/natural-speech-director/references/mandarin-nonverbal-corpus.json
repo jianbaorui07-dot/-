@@ -203,6 +203,80 @@
           ]
         ],
         "observation": "作者参考把问句后的发声标为 Sigh。本地写成唉，词定位落在 6.55–7.13 秒的低能量窗附近。"
+      },
+      "before_or_after_question_check": {
+        "author_event_position": "after the question, before describing the new result",
+        "narrow_local_recognition": [
+          {
+            "seconds": [
+              5.18,
+              6.58
+            ],
+            "result": "question recovered"
+          },
+          {
+            "seconds": [
+              6.52,
+              7.44
+            ],
+            "result": "unrelated short sounds during event-only window"
+          },
+          {
+            "seconds": [
+              6.45,
+              8.47
+            ],
+            "result": "short exclamation followed by approximate restart"
+          },
+          {
+            "seconds": [
+              7.58,
+              10.46
+            ],
+            "result": "result and retry recovered"
+          }
+        ],
+        "word_anchors_s": {
+          "first_question_syllable": 5.4,
+          "last_question_syllable": 6.36,
+          "start_of_new_result": 7.8
+        },
+        "fixed_gate_checks": [
+          {
+            "energy_gate_dbfs": -42,
+            "start_s": 5.18,
+            "minimum_gap_s": 0.14,
+            "internal_low_energy_seconds": [
+              [
+                6.55,
+                7.13
+              ],
+              [
+                7.36,
+                7.95
+              ],
+              [
+                8.84,
+                8.98
+              ]
+            ]
+          },
+          {
+            "energy_gate_dbfs": -46,
+            "start_s": 5.18,
+            "minimum_gap_s": 0.14,
+            "internal_low_energy_seconds": [
+              [
+                6.55,
+                7.13
+              ],
+              [
+                7.37,
+                7.95
+              ]
+            ]
+          }
+        ]
       }
     },
     {
@@ -458,7 +532,77 @@
       "duration_s": 8.896,
       "author_event_tags": [
         "[Sigh]"
-      ]
+      ],
+      "before_or_after_question_check": {
+        "author_event_position": "before the first spoken word",
+        "narrow_local_recognition": [
+          {
+            "seconds": [
+              0,
+              1.18
+            ],
+            "result": "punctuation only"
+          },
+          {
+            "seconds": [
+              0,
+              1.65
+            ],
+            "result": "recovers the first word"
+          },
+          {
+            "seconds": [
+              0.9,
+              3.36
+            ],
+            "result": "recovers first hesitation group"
+          },
+          {
+            "seconds": [
+              1.15,
+              4.46
+            ],
+            "result": "recovers several short hesitations"
+          }
+        ],
+        "word_anchors_s": {
+          "first_word": 1.26,
+          "hedge": 1.86,
+          "first_dont_know": 2.58
+        },
+        "fixed_gate_checks": [
+          {
+            "energy_gate_dbfs": -42,
+            "start_s": 0.0,
+            "minimum_gap_s": 0.14,
+            "internal_low_energy_seconds": [
+              [
+                0.37,
+                0.81
+              ],
+              [
+                2.0,
+                2.44
+              ]
+            ]
+          },
+          {
+            "energy_gate_dbfs": -46,
+            "start_s": 0.0,
+            "minimum_gap_s": 0.14,
+            "internal_low_energy_seconds": [
+              [
+                0.42,
+                0.81
+              ],
+              [
+                2.07,
+                2.43
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
       "source_path": "asr_en/05.wav",

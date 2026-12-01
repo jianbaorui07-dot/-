@@ -4092,6 +4092,35 @@
                 94.3
               ],
               "observation": "Third take. Lower the voice and tell a secret in the on-screen cue."
+            },
+            {
+              "seconds": [
+                97.4,
+                106.1
+              ],
+              "observation": "The screen explicitly shows the Chinese vocal event tags [笑] and [叹气] in its edited demonstration. These UI frames establish the shown text, with mixed audio rather than individual event stems.",
+              "frames": [
+                {
+                  "requested_s": 97.4,
+                  "actual_pts_s": 97.4,
+                  "frame_checksum": "AE264EF5"
+                },
+                {
+                  "requested_s": 100.4,
+                  "actual_pts_s": 100.4,
+                  "frame_checksum": "05E16AB1"
+                },
+                {
+                  "requested_s": 103.0,
+                  "actual_pts_s": 103.0,
+                  "frame_checksum": "F6495D2A"
+                },
+                {
+                  "requested_s": 106.1,
+                  "actual_pts_s": 106.1,
+                  "frame_checksum": "F26E470F"
+                }
+              ]
             }
           ],
           "measurements_note": "Approximate coordinates from frames and local SenseVoice token timestamps. Original audio includes music and edits."
