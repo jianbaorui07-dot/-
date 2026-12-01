@@ -1028,5 +1028,439 @@
         }
       ]
     }
-  ]
+  ],
+  "cantts_public_reading_examples": {
+    "source": "CanTTS author-published samples from one Cantonese reader",
+    "revision": "e766aae27b5c01757d3a5aaa2febfb3c9d775b85",
+    "publisher": "https://github.com/MaxMax2016/CanTTS/tree/e766aae27b5c01757d3a5aaa2febfb3c9d775b85",
+    "readme": {
+      "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/README.md",
+      "sha256": "41bcffa54a05950265eadef9c1767cd0bb35f25edbaf033bc926d072ad1bde5a"
+    },
+    "transcripts": {
+      "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/transcripts.txt",
+      "sha256": "c7d9dfbd87232d3bc0625e0a125386a01c4b8f61819508c7899ab387f6db06c2"
+    },
+    "recording_condition": "Single native Cantonese speaker, text read from scripts in a controlled corpus. FN mostly statements, FQ questions marked in wording, FU declarative-shaped intonation questions.",
+    "use": "Publisher preview audio and text used for listening reference; full data requires contacting publisher.",
+    "pitch_method": "Praat via Parselmouth 0.4.7 autocorrelation pitch, 0.01 s step, 110–650 Hz, voiced minimum autocorrelation 0.5. From at least 0.03 s after local last-syllable token estimate, compare the median at the first and last third of voiced frames, at most 12 frames per group. Omit comparison if fewer than 4 frames per group. Repeat on the same time windows at 80–550 and 95–500 Hz. Samples use different texts and lexical tones.",
+    "samples": [
+      {
+        "id": "CANTTS_FN_00001",
+        "subset": "FN",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FN_00001.wav",
+          "sha256": "c962b5039ede663b2b02d7b18f674b3bb2a2099a076eea3b6841be7c89849545",
+          "bytes": 327404,
+          "decoded_duration_s": 6.82,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        }
+      },
+      {
+        "id": "CANTTS_FN_02001",
+        "subset": "FN",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FN_02001.wav",
+          "sha256": "c580a56aed1ac632c76bf52cf10e6422fa11407b397f2b34a1966be2a253e64d",
+          "bytes": 335084,
+          "decoded_duration_s": 6.98,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        }
+      },
+      {
+        "id": "CANTTS_FN_04001",
+        "subset": "FN",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FN_04001.wav",
+          "sha256": "bbd15869c8c3f5b98621ea3ad8bcb951aeae249f4096bfca1ec54feeb9967ff8",
+          "bytes": 361964,
+          "decoded_duration_s": 7.54,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        }
+      },
+      {
+        "id": "CANTTS_FN_06001",
+        "subset": "FN",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FN_06001.wav",
+          "sha256": "7e1cd3ef0f6110887cada2f130370ae2a6c2aff576aadad6c9da1cc75ac255cb",
+          "bytes": 390764,
+          "decoded_duration_s": 8.14,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        }
+      },
+      {
+        "id": "CANTTS_FN_08001",
+        "subset": "FN",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FN_08001.wav",
+          "sha256": "401eab7ea22c9a5503cf1c9c0063446eebef58cc6bfd0eac425a108ac91fd9f6",
+          "bytes": 313964,
+          "decoded_duration_s": 6.54,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        }
+      },
+      {
+        "id": "CANTTS_FN_10001",
+        "subset": "FN",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FN_10001.wav",
+          "sha256": "08d436c9c483b58a1c70cd7b651010b8549844eff030ffd6a5e150de6db7954e",
+          "bytes": 247724,
+          "decoded_duration_s": 5.16,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        }
+      },
+      {
+        "id": "CANTTS_FQ_00001",
+        "subset": "FQ",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FQ_00001.wav",
+          "sha256": "09775130b93672d2f4613600425c123c913d0497bf76700c863e0b98114c9386",
+          "bytes": 188204,
+          "decoded_duration_s": 3.92,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "咩",
+        "estimated_final_syllable_pitch_comparison": {
+          "approx_final_word_onset_s": 3.12,
+          "candidate_voiced_frame_count": 19,
+          "frames_per_median": 6,
+          "earlier_group_s": [
+            3.155,
+            3.205
+          ],
+          "later_group_s": [
+            3.285,
+            3.335
+          ],
+          "earlier_median_hz": 159.12,
+          "later_median_hz": 161.39,
+          "delta_semitones": 0.25,
+          "alternate_pitch_settings": [
+            {
+              "pitch_floor_hz": 80,
+              "pitch_ceiling_hz": 550,
+              "delta_semitones": 0.23
+            },
+            {
+              "pitch_floor_hz": 95,
+              "pitch_ceiling_hz": 500,
+              "delta_semitones": 0.23
+            }
+          ]
+        }
+      },
+      {
+        "id": "CANTTS_FQ_00301",
+        "subset": "FQ",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FQ_00301.wav",
+          "sha256": "94a0209dcb2a6468ed63354b302500a64eabe52750e7f98a3732a84b01d5218f",
+          "bytes": 205484,
+          "decoded_duration_s": 4.28,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "去",
+        "estimated_final_syllable_pitch_comparison": {
+          "approx_final_word_onset_s": 3.48,
+          "candidate_voiced_frame_count": 24,
+          "frames_per_median": 8,
+          "earlier_group_s": [
+            3.515,
+            3.585
+          ],
+          "later_group_s": [
+            3.675,
+            3.745
+          ],
+          "earlier_median_hz": 156.17,
+          "later_median_hz": 131.3,
+          "delta_semitones": -3.0,
+          "alternate_pitch_settings": [
+            {
+              "pitch_floor_hz": 80,
+              "pitch_ceiling_hz": 550,
+              "delta_semitones": -3.01
+            },
+            {
+              "pitch_floor_hz": 95,
+              "pitch_ceiling_hz": 500,
+              "delta_semitones": -3.03
+            }
+          ]
+        }
+      },
+      {
+        "id": "CANTTS_FQ_00601",
+        "subset": "FQ",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FQ_00601.wav",
+          "sha256": "ab5db5bed00fa2fbcd2e32aad9f35dcf2858c4f30b10e577a76a18135938c02a",
+          "bytes": 141164,
+          "decoded_duration_s": 2.94,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "出",
+        "estimated_final_syllable_pitch_comparison": null,
+        "comparison_note": "Too few stable voiced frames in the approximate final-character window for two matched medians."
+      },
+      {
+        "id": "CANTTS_FQ_00901",
+        "subset": "FQ",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FQ_00901.wav",
+          "sha256": "5f72d654b63599b1a6196ddcd4cb9b5199974b27f85488730f52b4fad8d9ad98",
+          "bytes": 133484,
+          "decoded_duration_s": 2.78,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "呀",
+        "estimated_final_syllable_pitch_comparison": {
+          "approx_final_word_onset_s": 1.74,
+          "candidate_voiced_frame_count": 27,
+          "frames_per_median": 9,
+          "earlier_group_s": [
+            1.775,
+            1.855
+          ],
+          "later_group_s": [
+            1.955,
+            2.035
+          ],
+          "earlier_median_hz": 160.16,
+          "later_median_hz": 157.92,
+          "delta_semitones": -0.24,
+          "alternate_pitch_settings": [
+            {
+              "pitch_floor_hz": 80,
+              "pitch_ceiling_hz": 550,
+              "delta_semitones": -0.2
+            },
+            {
+              "pitch_floor_hz": 95,
+              "pitch_ceiling_hz": 500,
+              "delta_semitones": -0.19
+            }
+          ]
+        }
+      },
+      {
+        "id": "CANTTS_FU_00001",
+        "subset": "FU",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FU_00001.wav",
+          "sha256": "061c7d22e83e53c152870295553c1b2eae9aeaffd5a7e56fa1fa6bd787de95d0",
+          "bytes": 151724,
+          "decoded_duration_s": 3.16,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "睇",
+        "estimated_final_syllable_pitch_comparison": {
+          "approx_final_word_onset_s": 1.86,
+          "candidate_voiced_frame_count": 34,
+          "frames_per_median": 11,
+          "earlier_group_s": [
+            1.925,
+            2.025
+          ],
+          "later_group_s": [
+            2.155,
+            2.255
+          ],
+          "earlier_median_hz": 179.75,
+          "later_median_hz": 386.51,
+          "delta_semitones": 13.25,
+          "alternate_pitch_settings": [
+            {
+              "pitch_floor_hz": 80,
+              "pitch_ceiling_hz": 550,
+              "delta_semitones": 13.22
+            },
+            {
+              "pitch_floor_hz": 95,
+              "pitch_ceiling_hz": 500,
+              "delta_semitones": 13.23
+            }
+          ]
+        }
+      },
+      {
+        "id": "CANTTS_FU_00301",
+        "subset": "FU",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FU_00301.wav",
+          "sha256": "26ab81e50ee0afbd1363c151901b8d99b8c4cb04ff792a878b3ad4763f79a044",
+          "bytes": 152684,
+          "decoded_duration_s": 3.18,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "搭",
+        "estimated_final_syllable_pitch_comparison": {
+          "approx_final_word_onset_s": 2.16,
+          "candidate_voiced_frame_count": 22,
+          "frames_per_median": 7,
+          "earlier_group_s": [
+            2.195,
+            2.255
+          ],
+          "later_group_s": [
+            2.345,
+            2.405
+          ],
+          "earlier_median_hz": 277.93,
+          "later_median_hz": 447.11,
+          "delta_semitones": 8.23,
+          "alternate_pitch_settings": [
+            {
+              "pitch_floor_hz": 80,
+              "pitch_ceiling_hz": 550,
+              "delta_semitones": 8.25
+            },
+            {
+              "pitch_floor_hz": 95,
+              "pitch_ceiling_hz": 500,
+              "delta_semitones": 8.26
+            }
+          ]
+        }
+      },
+      {
+        "id": "CANTTS_FU_00601",
+        "subset": "FU",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FU_00601.wav",
+          "sha256": "127e256ca162bd5a35464cf621f63708cb93b03e720520a0777d7687ec6625b2",
+          "bytes": 129644,
+          "decoded_duration_s": 2.7,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "圖",
+        "estimated_final_syllable_pitch_comparison": {
+          "approx_final_word_onset_s": 1.74,
+          "candidate_voiced_frame_count": 31,
+          "frames_per_median": 10,
+          "earlier_group_s": [
+            1.775,
+            1.865
+          ],
+          "later_group_s": [
+            1.985,
+            2.075
+          ],
+          "earlier_median_hz": 176.32,
+          "later_median_hz": 350.82,
+          "delta_semitones": 11.91,
+          "alternate_pitch_settings": [
+            {
+              "pitch_floor_hz": 80,
+              "pitch_ceiling_hz": 550,
+              "delta_semitones": 11.88
+            },
+            {
+              "pitch_floor_hz": 95,
+              "pitch_ceiling_hz": 500,
+              "delta_semitones": 11.88
+            }
+          ]
+        }
+      },
+      {
+        "id": "CANTTS_FU_00901",
+        "subset": "FU",
+        "original": {
+          "url": "https://raw.githubusercontent.com/MaxMax2016/CanTTS/e766aae27b5c01757d3a5aaa2febfb3c9d775b85/examples/CANTTS_FU_00901.wav",
+          "sha256": "df3357f0af6efcbaf510e1b9e4b4e0c75a1680a8ee9ce5fc9c15601b00925244",
+          "bytes": 154604,
+          "decoded_duration_s": 3.22,
+          "native": {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        },
+        "final_character_from_published_transcript": "包",
+        "estimated_final_syllable_pitch_comparison": {
+          "approx_final_word_onset_s": 2.34,
+          "candidate_voiced_frame_count": 28,
+          "frames_per_median": 9,
+          "earlier_group_s": [
+            2.375,
+            2.455
+          ],
+          "later_group_s": [
+            2.565,
+            2.645
+          ],
+          "earlier_median_hz": 309.87,
+          "later_median_hz": 427.8,
+          "delta_semitones": 5.58,
+          "alternate_pitch_settings": [
+            {
+              "pitch_floor_hz": 80,
+              "pitch_ceiling_hz": 550,
+              "delta_semitones": 5.63
+            },
+            {
+              "pitch_floor_hz": 95,
+              "pitch_ceiling_hz": 500,
+              "delta_semitones": 5.63
+            }
+          ]
+        }
+      }
+    ]
+  }
 }
