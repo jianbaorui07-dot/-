@@ -1,0 +1,213 @@
+{
+  "source": {
+    "name": "EARS (Expressive Anechoic Recordings of Speech)",
+    "paper": "https://arxiv.org/abs/2406.06185",
+    "license": "https://github.com/facebookresearch/ears_dataset/blob/613935413a2eac115d191fffc5c74b34ca7cc884/LICENSE",
+    "publisher_repository": "https://github.com/facebookresearch/ears_dataset/tree/613935413a2eac115d191fffc5c74b34ca7cc884",
+    "author_demo_page": "https://sp-uhh.github.io/ears_dataset/",
+    "author_demo_revision": "5b863ddff07d36bd01eb1a424aac89280090be62",
+    "author_demo_sha256": "4f9efa9e81b75820301c1eb96b80b6feb67398018e3fabc325370153cb6a647a",
+    "release": "dataset",
+    "language": "English",
+    "conditions": "Controlled anechoic reading of set passages in several instructed styles. Samples selected by release archive member, with the same narrator and passage for each group.",
+    "use": "CC BY-NC 4.0 research listening of selected archive members. Files remain at the publisher release."
+  },
+  "measurement": {
+    "original_level": "FFmpeg input integrated loudness per source clip",
+    "normalization_target_lufs": -24,
+    "common_energy_gate_dbfs": -42,
+    "minimum_gap_seconds": 0.14,
+    "measurement_notes": "Energy checked after applying only a fixed gain to the local 16 kHz mono signal. Individual raw media and archive CRCs stay in the index. Recognizer locators indicate approximate phrase positions."
+  },
+  "matched_groups": [
+    {
+      "speaker": "p012",
+      "author_passage_id": "rainbow_05",
+      "release_archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p012.zip",
+      "release_archive_bytes": 689825384,
+      "modes": {
+        "fast": {
+          "member": "p012/rainbow_05_fast.wav",
+          "bytes": 2458254,
+          "zip_crc32": "2a657e45",
+          "sha256": "94d1347c058a595a16940118a4519289db0454c1632d1c9565fed7c40030cc0d",
+          "duration_seconds": 12.803125,
+          "decoded_mono_16k_f32le_sha256": "fa198b89cb8d84976770d7f97cd0be7b1c96453330d1fe396c918e5df2b526ab",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -35.65,
+          "fixed_gain_db_for_target": 11.649999999999999,
+          "internal_low_energy_window_count": 0,
+          "source_level_pitch_frames": 270
+        },
+        "regular": {
+          "member": "p012/rainbow_05_regular.wav",
+          "bytes": 3471530,
+          "zip_crc32": "3d56ad62",
+          "sha256": "0c9e06f0ef46bbecb49570975558a3abed4f74a2094921399ea08f362eaa6945",
+          "duration_seconds": 18.0805625,
+          "decoded_mono_16k_f32le_sha256": "76383f8d5955431015c132879511a1de599e73ba6c0e718b62235cea87f48b29",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -35.82,
+          "fixed_gain_db_for_target": 11.82,
+          "internal_low_energy_window_count": 1,
+          "source_level_pitch_frames": 345
+        },
+        "slow": {
+          "member": "p012/rainbow_05_slow.wav",
+          "bytes": 4108274,
+          "zip_crc32": "41193884",
+          "sha256": "5ec727d3debbc0b09ff80fc5a75cddba85581833edc49baab3d0874b67abab0f",
+          "duration_seconds": 21.3969375,
+          "decoded_mono_16k_f32le_sha256": "b479df15503e5b538884a07924474f8e0f83408c3d6de265d5763ff64a33ff3d",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -39.36,
+          "fixed_gain_db_for_target": 15.36,
+          "internal_low_energy_window_count": 0,
+          "source_level_pitch_frames": 194
+        },
+        "whisper": {
+          "member": "p012/rainbow_05_whisper.wav",
+          "bytes": 3714450,
+          "zip_crc32": "88c18d98",
+          "sha256": "50f1b6d22b1ba6565b0f8fce96ca6ea31cc6fd5dffcab5fa9aab117b19268101",
+          "duration_seconds": 19.3458125,
+          "decoded_mono_16k_f32le_sha256": "d30d2564cafad8ca52289652f0e35111b258824276d4f77cb958ba7527f3ecea",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -48.4,
+          "fixed_gain_db_for_target": 24.4,
+          "internal_low_energy_window_count": 0,
+          "source_level_pitch_frames": 0
+        }
+      },
+      "observation": "Four readings share the same account of different explanations for rainbows. Match English phrase locations within this speaker only."
+    },
+    {
+      "speaker": "p014",
+      "author_passage_id": "rainbow_04",
+      "release_archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p014.zip",
+      "release_archive_bytes": 697474276,
+      "modes": {
+        "whisper": {
+          "member": "p014/rainbow_04_whisper.wav",
+          "bytes": 3182070,
+          "zip_crc32": "f739ed2b",
+          "sha256": "09f1856f3d19f816568079126b3937739177cc362c314ab6e2705d84bb226abb",
+          "duration_seconds": 16.573,
+          "decoded_mono_16k_f32le_sha256": "b514fd7b9a1f84c415ef5f7818682c5956c1824729ce8954b17a46887db05cc2",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -55.02,
+          "fixed_gain_db_for_target": 31.020000000000003,
+          "internal_low_energy_window_count": 0,
+          "source_level_pitch_frames": 11
+        },
+        "loud": {
+          "member": "p014/rainbow_04_loud.wav",
+          "bytes": 3164990,
+          "zip_crc32": "f565deaf",
+          "sha256": "c2a08ddb0e81146f7f0d129d2e088bacd4e3fb7ac81bf344b370d05971097429",
+          "duration_seconds": 16.484,
+          "decoded_mono_16k_f32le_sha256": "993d4b2abd1bc869f52efd64acfc35f50a8e361bd1f281c70e61c7234b18b18f",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -22.57,
+          "fixed_gain_db_for_target": -1.4299999999999997,
+          "internal_low_energy_window_count": 7,
+          "source_level_pitch_frames": 373
+        },
+        "regular": {
+          "member": "p014/rainbow_04_regular.wav",
+          "bytes": 2831114,
+          "zip_crc32": "17c08b43",
+          "sha256": "9425ed7de99fdd3f70f287fe0efa1106731ce2a17a7883df61e6f61946880503",
+          "duration_seconds": 14.7450625,
+          "decoded_mono_16k_f32le_sha256": "db929dda8c9ff64a7a76dba2b06fd277c3d9ee0d308680ecbf1e5ffd982ddfa7",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -32.81,
+          "fixed_gain_db_for_target": 8.810000000000002,
+          "internal_low_energy_window_count": 1,
+          "source_level_pitch_frames": 288
+        }
+      },
+      "observation": "Three readings share the same narrative of cultural interpretations. The loud rendition takes longer than this speaker's regular rendition. Check energy and pace separately."
+    },
+    {
+      "speaker": "p017",
+      "author_passage_id": "rainbow_08",
+      "release_archive_url": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p017.zip",
+      "release_archive_bytes": 693634632,
+      "modes": {
+        "fast": {
+          "member": "p017/rainbow_08_fast.wav",
+          "bytes": 2652002,
+          "zip_crc32": "02469f20",
+          "sha256": "faea9207875bdd10874b9cdafcdeefea4011ba2be18b88f67c1bd32e978be7fd",
+          "duration_seconds": 13.8121875,
+          "decoded_mono_16k_f32le_sha256": "ceedbffbeae30988a728acd10aeebf84bb957aced680acd95eb3681dae2cc8d8",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -25.27,
+          "fixed_gain_db_for_target": 1.2699999999999996,
+          "internal_low_energy_window_count": 2,
+          "source_level_pitch_frames": 519,
+          "local_asr_anchors_seconds": {
+            "result": 3.66,
+            "since": 6.48
+          }
+        },
+        "regular": {
+          "member": "p017/rainbow_08_regular.wav",
+          "bytes": 4264426,
+          "zip_crc32": "ff4cffef",
+          "sha256": "4724f3e0d9c3e76b63c7f258f96fa269b184cd98af0b755c868e4705d514ab9b",
+          "duration_seconds": 22.21025,
+          "decoded_mono_16k_f32le_sha256": "45ae376d69be25f468f553f1677d796481018baafb9e0b5c2cb5cbb5c07c79a9",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -32.5,
+          "fixed_gain_db_for_target": 8.5,
+          "internal_low_energy_window_count": 6,
+          "source_level_pitch_frames": 559,
+          "local_asr_anchors_seconds": {
+            "result": 5.58,
+            "since": 10.56
+          }
+        },
+        "slow": {
+          "member": "p017/rainbow_08_slow.wav",
+          "bytes": 13668526,
+          "zip_crc32": "5e375d77",
+          "sha256": "7547a7d0501dffe08b1758b75bcb97f66cc285669c6d853d71c1e1235bca3eba",
+          "duration_seconds": 71.1899375,
+          "decoded_mono_16k_f32le_sha256": "a94dc8785c2d2958efaca09754a44496f3b6b8a5f6d164e3e97e2b95c47e4f95",
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "codec": "pcm_f32le",
+          "original_lufs": -32.53,
+          "fixed_gain_db_for_target": 8.530000000000001,
+          "internal_low_energy_window_count": 60,
+          "source_level_pitch_frames": 979,
+          "local_asr_anchors_seconds": {
+            "result": 20.54,
+            "since": 35.64
+          }
+        }
+      },
+      "observation": "Three readings explain a condition involving colors and then the result. The slow mode elongates the paragraph substantially and leaves many more low-energy frames. Compare the location of the result and the next reason, not just total time."
+    }
+  ]
+}
