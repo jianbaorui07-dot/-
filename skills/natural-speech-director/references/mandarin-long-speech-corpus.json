@@ -1388,6 +1388,135 @@
           }
         }
       ]
+    },
+    {
+      "id": "8739092381ea24e3_L0002",
+      "language": "Mandarin",
+      "recording_condition": "Single-speaker original online commentary preview. The author displays one transcript and no new actor at the quoted objection.",
+      "author_preview_table": "INSTRUCT_PREVIEW",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/charlesnii/Emilia2-demo/84def8c2c65e59a50ed4a7c55b0cddcc3571751b/assets/preview/8739092381ea24e3_L0002.m4a",
+        "blob_sha1": "e9ed396cb322e6a625dd415e9de1958e574afc91",
+        "sha256": "088ed5a7af821b9a9aca20f08cfc4d659441b6beef30b363854ad8443ad924b0",
+        "bytes": 1320673,
+        "duration_seconds": 128.22,
+        "sample_rate_hz": 44100,
+        "channels": 1
+      },
+      "review_windows": [
+        {
+          "seconds": [
+            84,
+            97
+          ],
+          "local_word_anchors_s": {
+            "audience": [
+              87.84
+            ],
+            "quoted_objection": [
+              90.0,
+              90.08
+            ],
+            "response": [
+              90.92,
+              90.96
+            ],
+            "how_different": [
+              92.12,
+              92.16
+            ],
+            "next_explanation": [
+              92.88
+            ]
+          },
+          "low_energy_windows_by_gate_dbfs": {
+            "-42": [
+              [
+                87.18,
+                87.32
+              ],
+              [
+                89.86,
+                90.02
+              ],
+              [
+                90.74,
+                90.97
+              ],
+              [
+                96.61,
+                96.82
+              ]
+            ],
+            "-46": [
+              [
+                90.76,
+                90.96
+              ],
+              [
+                96.62,
+                96.81
+              ]
+            ]
+          },
+          "pitch_median_by_search_hz": {
+            "60-420": {
+              "setup": {
+                "seconds": [
+                  88.7,
+                  89.86
+                ],
+                "candidate_voiced_frames": 86,
+                "median_hz": 181.4
+              },
+              "imagined_quote": {
+                "seconds": [
+                  90.06,
+                  90.73
+                ],
+                "candidate_voiced_frames": 48,
+                "median_hz": 248.73
+              },
+              "reply": {
+                "seconds": [
+                  90.98,
+                  92.04
+                ],
+                "candidate_voiced_frames": 80,
+                "median_hz": 165.18
+              }
+            },
+            "90-600": {
+              "setup": {
+                "seconds": [
+                  88.7,
+                  89.86
+                ],
+                "candidate_voiced_frames": 83,
+                "median_hz": 184.41
+              },
+              "imagined_quote": {
+                "seconds": [
+                  90.06,
+                  90.73
+                ],
+                "candidate_voiced_frames": 42,
+                "median_hz": 254.83
+              },
+              "reply": {
+                "seconds": [
+                  90.98,
+                  92.04
+                ],
+                "candidate_voiced_frames": 83,
+                "median_hz": 161.58
+              }
+            }
+          },
+          "minimum_energy_window_s": 0.14,
+          "observation": "The same commentary flow frames an imagined objection, speaks it, and then replies to it. Phrase-specific pitch estimates compare different words and lexical tones. Source preview is edited and has no separate audience channel."
+        }
+      ]
     }
   ]
 }
