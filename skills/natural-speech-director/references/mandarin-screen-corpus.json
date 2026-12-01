@@ -7842,6 +7842,97 @@
                 ]
               ],
               "observation": "The same question ending reappears before the answer is finished. Reference speaker position is in a following turn."
+            },
+            {
+              "review_seconds": [
+                43.3,
+                55.4
+              ],
+              "local_decode_windows_s": [
+                [
+                  43.3,
+                  53.5
+                ],
+                [
+                  46.3,
+                  50.1
+                ],
+                [
+                  49.1,
+                  53.2
+                ],
+                [
+                  49.9,
+                  53.05
+                ],
+                [
+                  51.9,
+                  55.4
+                ]
+              ],
+              "local_decoder_languages": [
+                "zh",
+                "auto",
+                "yue"
+              ],
+              "local_word_anchors_s": {
+                "question_quantity_word": [
+                  47.68,
+                  47.74
+                ],
+                "reply_repeats_asked_quantity": [
+                  49.18,
+                  49.22
+                ],
+                "condition_large": [
+                  51.7,
+                  51.74
+                ],
+                "condition_small": [
+                  52.18,
+                  52.26
+                ]
+              },
+              "fixed_gate_mixed_track": [
+                {
+                  "energy_gate_dbfs": -42,
+                  "minimum_gap_s": 0.14,
+                  "internal_low_energy_s": [
+                    [
+                      44.33,
+                      44.47
+                    ],
+                    [
+                      45.24,
+                      46.45
+                    ],
+                    [
+                      50.48,
+                      50.69
+                    ],
+                    [
+                      52.67,
+                      52.87
+                    ]
+                  ]
+                },
+                {
+                  "energy_gate_dbfs": -46,
+                  "minimum_gap_s": 0.14,
+                  "internal_low_energy_s": [
+                    [
+                      45.59,
+                      45.82
+                    ],
+                    [
+                      45.83,
+                      46.09
+                    ]
+                  ]
+                }
+              ],
+              "observation": "An acted comedy exchange answers a count question by repeating its key word and then giving the missing condition, large versus small.",
+              "limits": "Speaker assignments and dialect not inferred from decoding language settings. The publisher reference speaker excerpt is earlier than this window."
             }
           ]
         },
