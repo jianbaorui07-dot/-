@@ -5161,6 +5161,337 @@
           ]
         }
       ]
+    },
+    {
+      "id": "msu_bench_english_dialogue_purpose",
+      "source": "MSU-Bench author showcase, catalogued English soundtrack excerpts",
+      "author_page": "https://aslp-lab.github.io/msu-bench.github.io/",
+      "release_revision": "5e57df2106f8256318078fb2cb98226cce668b8d",
+      "scope": "作者公开预览做影视语流分析，仓库收录定位、校验值和原创导演练习。",
+      "note": "本地转写定位取词发生的大致时钟。独立参考校验同版音轨的位置，不沿用单条参考的说话人编号标注整段其余人物。",
+      "decodes": {
+        "soundtracks": 10,
+        "reference_excerpts": 11,
+        "soundtrack_duration_s": 857.650812
+      },
+      "samples": [
+        {
+          "category": "age",
+          "source_recording_id": "Mission.Impossible.Rogue.Nation.2015.PROPER.2160p.BluRay.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-HDHIVE_part005",
+          "published_path": {
+            "src": "bench_examples/audio/age/en_full.mp3"
+          },
+          "sha256": "ab82d00263cd5c0f611c9498e0879a539b286b7170022141ca917071b5882ab5",
+          "duration_s": 94.810063,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/age/en_ref_a.mp3",
+              "sha256": "df19dc5153ecdc458924ab3e128a2d18b628840cd82cb2bfac2ab8841dcba95b",
+              "published_start_s": 14.73,
+              "candidate_start_s": 14.73,
+              "correlation": 0.999057,
+              "published_speaker": "spk_07"
+            }
+          ],
+          "review": {
+            "movie": "Mission: Impossible – Rogue Nation (2015)",
+            "window_s": [
+              54.9,
+              67.3
+            ],
+            "new_conflict_s": 59.18,
+            "previous_question_s": 62.12,
+            "short_response_s": 64.16,
+            "gate_dbfs": -46.0,
+            "low_energy_windows": [
+              {
+                "start_s": 55.45,
+                "end_s": 55.63,
+                "duration_s": 0.18
+              },
+              {
+                "start_s": 56.22,
+                "end_s": 56.38,
+                "duration_s": 0.16
+              },
+              {
+                "start_s": 56.8,
+                "end_s": 57.03,
+                "duration_s": 0.23
+              },
+              {
+                "start_s": 59.03,
+                "end_s": 59.34,
+                "duration_s": 0.31
+              },
+              {
+                "start_s": 60.17,
+                "end_s": 60.36,
+                "duration_s": 0.19
+              },
+              {
+                "start_s": 62.79,
+                "end_s": 63.01,
+                "duration_s": 0.22
+              },
+              {
+                "start_s": 63.11,
+                "end_s": 63.26,
+                "duration_s": 0.15
+              },
+              {
+                "start_s": 63.99,
+                "end_s": 64.23,
+                "duration_s": 0.24
+              },
+              {
+                "start_s": 64.98,
+                "end_s": 65.23,
+                "duration_s": 0.25
+              },
+              {
+                "start_s": 65.41,
+                "end_s": 65.78,
+                "duration_s": 0.37
+              }
+            ]
+          }
+        },
+        {
+          "category": "dialogue_act",
+          "source_recording_id": "the_forbidden_kingdom_2008_part013",
+          "published_path": {
+            "src": "bench_examples/audio/dialogue_act/en_full.mp3"
+          },
+          "sha256": "9a76168960b9d83de2652489f58768e6c29e694f2b69eb7d642ee325fb66ffde",
+          "duration_s": 86.170063,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/dialogue_act/en_ref_a.mp3",
+              "sha256": "74ec82adf7065e78697ff73c916e3452c48c3895e10fa320ca14c99d67fcf860",
+              "published_start_s": 60.38,
+              "candidate_start_s": 60.38,
+              "correlation": 0.997386,
+              "published_speaker": "spk_02"
+            }
+          ]
+        },
+        {
+          "category": "emotion",
+          "source_recording_id": "dune_2021_part005",
+          "published_path": {
+            "src": "bench_examples/audio/emotion/en_full.mp3"
+          },
+          "sha256": "90782ac7b8f46cf3994ffecd13b151dd67505f06f9a5a9c96dc96395f96ce70c",
+          "duration_s": 96.1,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/emotion/en_ref_a.mp3",
+              "sha256": "c5de19263e31e1ecd288578f7142a90f442d7a711e5c8bfed0157a826c5d7dd7",
+              "published_start_s": 11.43,
+              "candidate_start_s": 11.43,
+              "correlation": 0.999532,
+              "published_speaker": "spk_01"
+            }
+          ]
+        },
+        {
+          "category": "gender",
+          "source_recording_id": "robin_hood_origins_part012",
+          "published_path": {
+            "src": "bench_examples/audio/gender/en_full.mp3"
+          },
+          "sha256": "964fd75da0b5a2648a3aaa8fddd96c10106185a63dfe8491384dc9f822aa0f95",
+          "duration_s": 66.52,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/gender/en_ref_a.mp3",
+              "sha256": "7d53460e7c0a15cf430e4d3037dbacef2a6c68c8c904dfb6ae4e70ca8a1c286d",
+              "published_start_s": 12.95,
+              "candidate_start_s": 12.95,
+              "correlation": 0.999798,
+              "published_speaker": "spk_05"
+            }
+          ],
+          "review": {
+            "movie": "Robin Hood (2018)",
+            "window_s": [
+              46.5,
+              59.3
+            ],
+            "first_apology_s": 48.12,
+            "short_replies_s": [
+              52.84,
+              53.2,
+              53.98,
+              54.52,
+              54.88,
+              57.52
+            ],
+            "gate_dbfs": -46.0,
+            "low_energy_windows": []
+          }
+        },
+        {
+          "category": "identity",
+          "source_recording_id": "Green_Book_2018_1080p_BluRay_x264_AC3_•_CHAOSPACE_part005",
+          "published_path": {
+            "src": "bench_examples/audio/identity/en_full.mp3"
+          },
+          "sha256": "addbdd9db173247111acf243d0f4f0817cbdf70e099d673c5cb41a4b0f650566",
+          "duration_s": 76.44,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/identity/en_ref_a.mp3",
+              "sha256": "32c410394e7a2fb14d74fa06a64afa246a76c0bb8780e24beaaa5aedb51dae6c",
+              "published_start_s": 26.31,
+              "candidate_start_s": 26.31,
+              "correlation": 0.998264,
+              "published_speaker": "spk_06"
+            }
+          ],
+          "review": {
+            "movie": "Green Book (2018)",
+            "window_s": [
+              30.6,
+              42.9
+            ],
+            "repeated_answer_s": [
+              33.92,
+              36.64
+            ],
+            "new_reason_s": 38.5,
+            "gate_dbfs": -46.0,
+            "low_energy_windows": []
+          }
+        },
+        {
+          "category": "opinion",
+          "source_recording_id": "dolittle_2020_part004",
+          "published_path": {
+            "src": "bench_examples/audio/opinion/en_full.mp3"
+          },
+          "sha256": "6949436f64bab134072d548d53af490d11c3adadffaa536a4f3d0b1e2de37b52",
+          "duration_s": 97.050062,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/opinion/en_ref_a.mp3",
+              "sha256": "a2f5405ee00a88c2aabd90268fb3ade455be1225c361da60be8419c598683f71",
+              "published_start_s": 56.83,
+              "candidate_start_s": 56.83,
+              "correlation": 0.999444,
+              "published_speaker": "spk_15"
+            }
+          ],
+          "review": {
+            "movie": "Dolittle (2020)",
+            "window_s": [
+              56.3,
+              67.0
+            ],
+            "demand_s": 59.18,
+            "address_s": 61.58,
+            "apology_s": 62.48,
+            "gate_dbfs": -46.0,
+            "low_energy_windows": [
+              {
+                "start_s": 60.92,
+                "end_s": 61.14,
+                "duration_s": 0.22
+              },
+              {
+                "start_s": 61.35,
+                "end_s": 61.59,
+                "duration_s": 0.24
+              }
+            ]
+          }
+        },
+        {
+          "category": "profile",
+          "source_recording_id": "Green_Book_2018_1080p_BluRay_x264_AC3_•_CHAOSPACE_part010",
+          "published_path": {
+            "src": "bench_examples/audio/profile/en_full.mp3"
+          },
+          "sha256": "c65ac0a196489f4667cb6cec1d2d309d782d6f36fd33fa094f4df68df3aab387",
+          "duration_s": 76.630062,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/profile/en_ref_a.mp3",
+              "sha256": "28e2e61775732f2f00aa45677b5e119335c52f2f0386b2d7c9e0a2ec4876857d",
+              "published_start_s": 1.92,
+              "candidate_start_s": 1.92,
+              "correlation": 0.999394,
+              "published_speaker": "spk_01"
+            }
+          ]
+        },
+        {
+          "category": "qa_structure",
+          "source_recording_id": "robin_hood_origins_part003",
+          "published_path": {
+            "src": "bench_examples/audio/qa_structure/en_full.mp3"
+          },
+          "sha256": "35ef0911d17b37710f74c90308b48acb489759a28eaaeb4f5d8b58e3dcb9b570",
+          "duration_s": 114.0005,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/qa_structure/en_ref_a.mp3",
+              "sha256": "91a4baa6a94621033216eddd8eadb1c6c72b95bb978ca27835070da7ad4102d9",
+              "published_start_s": 28.98,
+              "candidate_start_s": 28.98,
+              "correlation": 0.999532,
+              "published_speaker": "spk_04"
+            }
+          ]
+        },
+        {
+          "category": "reverse_retrieval",
+          "source_recording_id": "dou_shi_part003",
+          "published_path": {
+            "src": "bench_examples/audio/reverse_retrieval/en_full.mp3"
+          },
+          "sha256": "6ff112217dac0732e2b5bc749d3d423aa347c262dbbc1327e83a04e877c5851d",
+          "duration_s": 77.9,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/reverse_retrieval/en_ref_a.mp3",
+              "sha256": "5b1b4a0fcd8d73dbc1ac489cc1ca922b78f5701afb05385f6d16f6e948601346",
+              "published_start_s": 15.8,
+              "candidate_start_s": 15.8,
+              "correlation": 0.999276,
+              "published_speaker": "spk_03"
+            }
+          ]
+        },
+        {
+          "category": "verification",
+          "source_recording_id": "Seventh.Son.2014.BluRay_part008",
+          "published_path": {
+            "src": "bench_examples/audio/verification/en_full.mp3"
+          },
+          "sha256": "53628004e21e2007273025aeb4bbfaddc7210978ddb86245e67172360ea1e9a5",
+          "duration_s": 72.030062,
+          "reference_waves": [
+            {
+              "source_path": "bench_examples/audio/verification/en_ref_a.mp3",
+              "sha256": "8bfdf2edb20fdbf9c666d8c9dddca9fe053fa30180106fd37afd95af412f074f",
+              "published_start_s": 22.16,
+              "candidate_start_s": 22.16,
+              "correlation": 0.999705,
+              "published_speaker": "spk_03"
+            },
+            {
+              "source_path": "bench_examples/audio/verification/en_ref_b.mp3",
+              "sha256": "cc2dcba3a5e79f5241b31c7d9b9786cc7ea21d540838d67c30de122cd5f92711",
+              "published_start_s": 29.73,
+              "candidate_start_s": 29.73,
+              "correlation": 0.998858,
+              "published_speaker": "spk_05"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
