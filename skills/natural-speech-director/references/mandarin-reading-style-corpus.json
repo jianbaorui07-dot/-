@@ -297,5 +297,253 @@
         "review_windows": []
       }
     ]
+  },
+  "same_text_age_bands": {
+    "recording": "Same passage read in instructed fast, regular and slow modes by two speakers in each of two author-reported age bands.",
+    "speaker_metadata_url": "https://raw.githubusercontent.com/facebookresearch/ears_dataset/613935413a2eac115d191fffc5c74b34ca7cc884/speaker_statistics.json",
+    "speaker_metadata_sha256": "3157ecdfa46e5faf1b2774180038ecb0514a4dee341d272765d0c2c117b292c4",
+    "transcripts_url": "https://raw.githubusercontent.com/facebookresearch/ears_dataset/613935413a2eac115d191fffc5c74b34ca7cc884/transcripts.json",
+    "transcripts_sha256": "c8be56989f2cef88b004d92f5c706a56648c56de5f9bfddfb295ddc7fbfd9fd8",
+    "shared_transcript_sha256": "adb3e494ebc11a673de748ab693e0ad873836b1092ec42148e38bc0a88181eae",
+    "total_original_duration_s": 250.056,
+    "measurement": "Subtract the first word onset from blue onset. Local SenseVoice anchors, used as review locations. Common gain target -24 LUFS; fixed gate -42 dBFS and minimum duration 0.16 s used for gap counts.",
+    "speakers": [
+      {
+        "speaker": "p011",
+        "source_age_band": "18-25",
+        "reported_first_language": "american english",
+        "source_archive": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p011.zip",
+        "examples": [
+          {
+            "member": "p011/rainbow_08_fast.wav",
+            "sha256": "a8968641fde604acd8af27d722ee917b2ac6e74ea4d04a0224610a789e75a698",
+            "zip_crc32": "03902034",
+            "bytes": 2515870,
+            "duration_s": 13.1031875,
+            "input_lufs": -35.12,
+            "gain_db": 11.12,
+            "phrase_anchors_s": {
+              "start": 0.48,
+              "result": 3.42,
+              "common": 9.0,
+              "blue": 12.56
+            },
+            "first_to_blue_onset_s": 12.08,
+            "gap_count": 0
+          },
+          {
+            "member": "p011/rainbow_08_regular.wav",
+            "sha256": "79e35bf2fdb4fcf38b81918d0b3c21861f0f7faea47393c7afb6dedf32875000",
+            "zip_crc32": "d31bdc55",
+            "bytes": 4011698,
+            "duration_s": 20.8939375,
+            "input_lufs": -38.36,
+            "gain_db": 14.36,
+            "phrase_anchors_s": {
+              "start": 1.8,
+              "result": 5.88,
+              "common": 14.36,
+              "blue": 20.36
+            },
+            "first_to_blue_onset_s": 18.56,
+            "gap_count": 1
+          },
+          {
+            "member": "p011/rainbow_08_slow.wav",
+            "sha256": "363b66134cc3a81c80e783ccff72f634a0d6185383dba5d40ccc0634d221e4a4",
+            "zip_crc32": "28212b8b",
+            "bytes": 6719578,
+            "duration_s": 34.9975,
+            "input_lufs": -38.57,
+            "gain_db": 14.57,
+            "phrase_anchors_s": {
+              "start": 0.54,
+              "result": 9.0,
+              "common": 23.68,
+              "blue": 34.38
+            },
+            "first_to_blue_onset_s": 33.84,
+            "gap_count": 1
+          }
+        ]
+      },
+      {
+        "speaker": "p028",
+        "source_age_band": "18-25",
+        "reported_first_language": "american english",
+        "source_archive": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p028.zip",
+        "examples": [
+          {
+            "member": "p028/rainbow_08_fast.wav",
+            "sha256": "599b2eee7bca739a88341aa6a535175a2033e8cac8765e47ecf159ee9527c286",
+            "zip_crc32": "c7e3d64c",
+            "bytes": 2286778,
+            "duration_s": 11.91,
+            "input_lufs": -41.23,
+            "gain_db": 17.23,
+            "phrase_anchors_s": {
+              "start": 0.54,
+              "result": 3.06,
+              "common": 7.86,
+              "blue": 11.46
+            },
+            "first_to_blue_onset_s": 10.92,
+            "gap_count": 0
+          },
+          {
+            "member": "p028/rainbow_08_regular.wav",
+            "sha256": "c685745e7ab6eda65497f92b2d8573045dee9cd6ea5994eea35f612c235de1a8",
+            "zip_crc32": "3f7f6f04",
+            "bytes": 3342258,
+            "duration_s": 17.4073125,
+            "input_lufs": -41.68,
+            "gain_db": 17.68,
+            "phrase_anchors_s": {
+              "start": 0.48,
+              "result": 4.08,
+              "common": 11.34,
+              "blue": 16.7
+            },
+            "first_to_blue_onset_s": 16.22,
+            "gap_count": 0
+          },
+          {
+            "member": "p028/rainbow_08_slow.wav",
+            "sha256": "537e952604524be78e1a0276bdb31d387cd092a61af33d8c1c5cb3fd273e12d9",
+            "zip_crc32": "69685313",
+            "bytes": 3838510,
+            "duration_s": 19.9919375,
+            "input_lufs": -45.73,
+            "gain_db": 21.73,
+            "phrase_anchors_s": {
+              "start": 0.54,
+              "result": 6.18,
+              "common": 14.3,
+              "blue": 19.16
+            },
+            "first_to_blue_onset_s": 18.62,
+            "gap_count": 0
+          }
+        ]
+      },
+      {
+        "speaker": "p021",
+        "source_age_band": "66-75",
+        "reported_first_language": "american english",
+        "source_archive": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p021.zip",
+        "examples": [
+          {
+            "member": "p021/rainbow_08_fast.wav",
+            "sha256": "d549c935d24bce513e7301b2272d5fd03ae0c34438291b57117efdcf489c6657",
+            "zip_crc32": "5aaaa021",
+            "bytes": 2867898,
+            "duration_s": 14.9366875,
+            "input_lufs": -37.51,
+            "gain_db": 13.51,
+            "phrase_anchors_s": {
+              "start": 0.36,
+              "result": 3.84,
+              "common": 10.8,
+              "blue": 14.36
+            },
+            "first_to_blue_onset_s": 14.0,
+            "gap_count": 0
+          },
+          {
+            "member": "p021/rainbow_08_regular.wav",
+            "sha256": "1b8fdf9464c6afa39188e0ce354d224e7afd951dae7dbe39a5038a0a10a27356",
+            "zip_crc32": "f928d8cc",
+            "bytes": 4343034,
+            "duration_s": 22.6196875,
+            "input_lufs": -38.4,
+            "gain_db": 14.4,
+            "phrase_anchors_s": {
+              "start": 0.96,
+              "result": 6.24,
+              "common": 15.5,
+              "blue": 22.04
+            },
+            "first_to_blue_onset_s": 21.08,
+            "gap_count": 0
+          },
+          {
+            "member": "p021/rainbow_08_slow.wav",
+            "sha256": "eb645117709160d51b08caee638e18657d9a0ced84e8727d5f21a189da028eb6",
+            "zip_crc32": "c39f8c82",
+            "bytes": 7473822,
+            "duration_s": 38.925875,
+            "input_lufs": -38.24,
+            "gain_db": 14.24,
+            "phrase_anchors_s": {
+              "start": 0.6,
+              "result": 9.84,
+              "common": 28.24,
+              "blue": 38.22
+            },
+            "first_to_blue_onset_s": 37.62,
+            "gap_count": 1
+          }
+        ]
+      },
+      {
+        "speaker": "p084",
+        "source_age_band": "66-75",
+        "reported_first_language": "american english",
+        "source_archive": "https://github.com/facebookresearch/ears_dataset/releases/download/dataset/p084.zip",
+        "examples": [
+          {
+            "member": "p084/rainbow_08_fast.wav",
+            "sha256": "e0601b7eb161fb9581ef5650ec095ccfb78e0f9c3f12fa95a1f5258b42e44e2a",
+            "zip_crc32": "1b1c1e3e",
+            "bytes": 2429058,
+            "duration_s": 12.6510625,
+            "input_lufs": -35.9,
+            "gain_db": 11.9,
+            "phrase_anchors_s": {
+              "start": 0.48,
+              "result": 3.12,
+              "common": 8.34,
+              "blue": 11.82
+            },
+            "first_to_blue_onset_s": 11.34,
+            "gap_count": 0
+          },
+          {
+            "member": "p084/rainbow_08_regular.wav",
+            "sha256": "889c20e73bbb30959bbbe37aa1c4ff685445f389ac32a1f93280374e1e1feb4e",
+            "zip_crc32": "aa54323a",
+            "bytes": 3694038,
+            "duration_s": 19.2395,
+            "input_lufs": -37.94,
+            "gain_db": 13.94,
+            "phrase_anchors_s": {
+              "start": 0.6,
+              "result": 5.1,
+              "common": 12.8,
+              "blue": 18.5
+            },
+            "first_to_blue_onset_s": 17.9,
+            "gap_count": 0
+          },
+          {
+            "member": "p084/rainbow_08_slow.wav",
+            "sha256": "208e15e7fa4e5b998fbb6d5d0e67748bb7ddbd1c1eb640c7c4edbc4e9118a7c4",
+            "zip_crc32": "660ec984",
+            "bytes": 4488882,
+            "duration_s": 23.3793125,
+            "input_lufs": -39.18,
+            "gain_db": 15.18,
+            "phrase_anchors_s": {
+              "start": 0.42,
+              "result": 6.0,
+              "common": 16.28,
+              "blue": 22.76
+            },
+            "first_to_blue_onset_s": 22.34,
+            "gap_count": 1
+          }
+        ]
+      }
+    ]
   }
 }
