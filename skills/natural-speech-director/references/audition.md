@@ -88,6 +88,14 @@ python <Skill目录>/scripts/locate-reference.py <片子.mp4> <参考短段.wav>
 
 给节选配过字幕后要换用正片时，在开头、中间和末尾各定位一个原声短段，用「正片起点减节选起点」比较三处偏移。多处吻合后再按对应区间换算字幕，最后在正片逐句核对句首、句尾和说话人。《Sintel》复核了八处音频和六对画面。 [两版实际时间](mandarin-screen-dialogue.md#先核对原声和标注是不是同一剪辑)
 
+两个人用不同麦克风时，可以用 `--source-channel` 和 `--reference-channel` 各自选第一音轨的一个声道。声道编号从 0 起。短段已经是单声道时，可以省略 `--reference-channel`。选声道需要 FFprobe 查询该轨的声道数。
+
+```text
+python <Skill目录>/scripts/locate-reference.py <原视频.mp4> <双声道参考.wav> --start 35 --duration 8 --source-channel 0 --reference-channel 0
+```
+
+EmoDialogCN 公开实录里的 37.37 秒短段，左右各自与同侧比，定位到 37.36975 秒，相关度约 1.000。用左声道短段去匹配右声道，仍会找到附近，但约晚 8.25 毫秒，相关度约 0.629。先按录音来源选择声道，再在该声道的时间上复查整句话和前后说话人。 [原音和命令结果](mandarin-turn-corpus.json)
+
 ### 原录音修复以后重找停连
 
 音轨经过修复时，先按同一句里的词位比较前后，再在每条音轨上找低能量窗。LibriTTS-R 作者页的 Ground-truth 栏有同一次朗读的原录音和修复版，另有单独的合成栏。五对音频都能解码，修复版短 0.02–0.04 秒，按 ±0.2 秒内的最高单声道波形相关换算时间容易误定位。本地转写在第 5 对把转折词定位到约 1.98 和 2.04 秒，两版进入最后一句都在约 3.00 秒。 [作者的原录音对照](https://google.github.io/df-conformer/librittsr/#intermediate) · [版本、词位与校验值](mandarin-edit-corpus.json)

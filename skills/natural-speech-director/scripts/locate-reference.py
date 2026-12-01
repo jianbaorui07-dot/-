@@ -14,14 +14,28 @@ SAMPLE_RATE = 8000
 SAMPLE_BYTES = 4
 
 
-def decode_command(source, start=0.0, duration=None):
+def decode_command(source, start=0.0, duration=None, channel=None):
     command = ["ffmpeg", "-v", "error", "-nostdin"]
     if start:
         command.extend(["-ss", str(start)])
     command.extend(["-i", str(source)])
     if duration is not None:
         command.extend(["-t", str(duration)])
-    return command + ["-map", "0:a:0", "-ac", "1", "-ar", str(SAMPLE_RATE), "-f", "f32le", "pipe:1"]
+    command.extend(["-map", "0:a:0"])
+    if channel is not None:
+        probe = subprocess.run([
+            "ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",
+            "stream=channels", "-of", "csv=p=0", "-i", str(source),
+        ], capture_output=True, text=True, check=False)
+        if probe.returncode:
+            raise ValueError(probe.stderr.strip())
+        count = probe.stdout.strip()
+        if not count.isdecimal():
+            raise ValueError(f"{source.name} has no readable channel count on the first audio stream")
+        if not 0 <= channel < int(count):
+            raise ValueError(f"{source.name}: channel must be between 0 and {int(count) - 1}")
+        command.extend(["-af", f"pan=mono|c0=c{channel}"])
+    return command + ["-ac", "1", "-ar", str(SAMPLE_RATE), "-f", "f32le", "pipe:1"]
 
 
 def best_match(stream, reference):
@@ -67,6 +81,8 @@ def main():
     parser.add_argument("reference", type=Path, help="existing comparison excerpt")
     parser.add_argument("--start", type=float, default=0.0, help="search start in seconds")
     parser.add_argument("--duration", type=float, help="how many seconds to search")
+    parser.add_argument("--source-channel", type=int, help="channel of the first source audio stream, starting at 0")
+    parser.add_argument("--reference-channel", type=int, help="channel of the first reference audio stream, starting at 0")
     args = parser.parse_args()
     if not math.isfinite(args.start) or args.start < 0:
         parser.error("start must be nonnegative and finite")
@@ -74,7 +90,9 @@ def main():
         parser.error("duration must be positive and finite")
 
     try:
-        result = subprocess.run(decode_command(args.reference), capture_output=True, check=False)
+        result = subprocess.run(
+            decode_command(args.reference, channel=args.reference_channel), capture_output=True, check=False,
+        )
         if result.returncode:
             parser.error(result.stderr.decode("utf-8", errors="replace").strip())
         reference = np.frombuffer(result.stdout, dtype="<f4").astype(np.float64)
@@ -83,7 +101,7 @@ def main():
         if np.ptp(reference) == 0:
             parser.error("reference has no waveform variation")
         with tempfile.TemporaryFile() as errors, subprocess.Popen(
-            decode_command(args.source, args.start, args.duration),
+            decode_command(args.source, args.start, args.duration, args.source_channel),
             stdout=subprocess.PIPE, stderr=errors,
         ) as process:
             scan_error = None
@@ -103,6 +121,8 @@ def main():
     print(json.dumps({
         "source": args.source.name,
         "reference": args.reference.name,
+        **({"source_channel_index": args.source_channel} if args.source_channel is not None else {}),
+        **({"reference_channel_index": args.reference_channel} if args.reference_channel is not None else {}),
         "search_start_s": args.start,
         "searched_duration_s": round(scanned / SAMPLE_RATE, 6),
         "reference_duration_s": round(len(reference) / SAMPLE_RATE, 6),

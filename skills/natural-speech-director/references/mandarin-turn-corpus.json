@@ -1322,7 +1322,64 @@
           "actual_pts_s": 59.348,
           "frame_checksum": "DCE744E6"
         }
-      ]
+      ],
+      "channel_cli_alignment": {
+        "sample_source_window_s": [
+          37.37,
+          38.92
+        ],
+        "source_search_window_s": [
+          35.0,
+          43.0
+        ],
+        "sample_stereo_sha256": "7e5db06d7354f25cb1335aaf6f930164caa0828ec32b4a97ee9ec9d51ef90d10",
+        "sample_left_sha256": "43a219331bbedab2c98bb3ff823506755080c5658157f66e90bf3127fd2190ab",
+        "channel_note": "先用 FFmpeg 正常解码并裁出 1.55 秒立体声 PCM 浮点副本，以同一音轨的 0、1 声道单独做波形匹配。源与短段各选 0 或 1。编号从 0 起。左右交叉结果记录拾音时间差和波形变化。",
+        "results": {
+          "source_left": {
+            "source_channel_index": 0,
+            "search_start_s": 35.0,
+            "searched_duration_s": 8.000125,
+            "reference_duration_s": 1.55,
+            "candidate_start_s": 37.36975,
+            "waveform_correlation": 0.999997
+          },
+          "left": {
+            "source_channel_index": 0,
+            "reference_channel_index": 0,
+            "search_start_s": 35.0,
+            "searched_duration_s": 8.000125,
+            "reference_duration_s": 1.55,
+            "candidate_start_s": 37.36975,
+            "waveform_correlation": 0.999997
+          },
+          "left_vs_right": {
+            "source_channel_index": 1,
+            "reference_channel_index": 0,
+            "search_start_s": 35.0,
+            "searched_duration_s": 8.000125,
+            "reference_duration_s": 1.55,
+            "candidate_start_s": 37.378,
+            "waveform_correlation": 0.629323
+          },
+          "right": {
+            "source_channel_index": 1,
+            "reference_channel_index": 1,
+            "search_start_s": 35.0,
+            "searched_duration_s": 8.000125,
+            "reference_duration_s": 1.55,
+            "candidate_start_s": 37.36975,
+            "waveform_correlation": 0.999996
+          },
+          "default": {
+            "search_start_s": 35.0,
+            "searched_duration_s": 8.000125,
+            "reference_duration_s": 1.55,
+            "candidate_start_s": 37.36975,
+            "waveform_correlation": 0.988461
+          }
+        }
+      }
     },
     {
       "id": "afrispeech_dialog_public_malaria_example",
