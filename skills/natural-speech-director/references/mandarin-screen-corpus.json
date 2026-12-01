@@ -2223,7 +2223,194 @@
         }
       ],
       "accessibility_caption_url": "https://raw.githubusercontent.com/chrisdavidmills/html5-captions-and-subtitles-content-kit/400f234c4dcafb7505f67ee7262f748662d667bf/demo/step4/vtt/sintel-captions-en.vtt",
-      "accessibility_caption_sha256": "34441b619a7ae7285b32b35234485abf5ad933c0defc933d3966cc60585c2992"
+      "accessibility_caption_sha256": "34441b619a7ae7285b32b35234485abf5ad933c0defc933d3966cc60585c2992",
+      "edition_alignment": {
+        "edition_1": "sintel_mdn_excerpt",
+        "edition_1_sha256": "358447f332663e6f3794816e32b8072526fcba8bf8744dc7fb3387afb5b2fceb",
+        "edition_2": "sintel_full_durian_mirror",
+        "edition_2_sha256": "8a9c1c0ca9c64659e4c05c0d3386ed2b05eca5737873eb3c0b4fe2dc22df8197",
+        "audio_shift_excerpt_to_full_s": 88.537875,
+        "analysis": "Eight non-overlapping windows through the MDN excerpt decode and are located in the longer re-encode by normalized mono waveform match. Six paired video frames show the same shots. Matching clocks are specific to these two media versions.",
+        "searched_full_video_audio_seconds": [
+          55,
+          240
+        ],
+        "audio_windows": [
+          {
+            "short_start_s": 4.0,
+            "reference_duration_s": 6.5,
+            "candidate_start_s": 92.537875,
+            "waveform_correlation": 0.99175
+          },
+          {
+            "short_start_s": 17.6,
+            "reference_duration_s": 5.8,
+            "candidate_start_s": 106.137875,
+            "waveform_correlation": 0.971446
+          },
+          {
+            "short_start_s": 28.8,
+            "reference_duration_s": 7.0,
+            "candidate_start_s": 117.337875,
+            "waveform_correlation": 0.992295
+          },
+          {
+            "short_start_s": 39.8,
+            "reference_duration_s": 5.5,
+            "candidate_start_s": 128.337875,
+            "waveform_correlation": 0.990039
+          },
+          {
+            "short_start_s": 48.7,
+            "reference_duration_s": 6.5,
+            "candidate_start_s": 137.237875,
+            "waveform_correlation": 0.984575
+          },
+          {
+            "short_start_s": 68.9,
+            "reference_duration_s": 6.2,
+            "candidate_start_s": 157.437875,
+            "waveform_correlation": 0.984635
+          },
+          {
+            "short_start_s": 93.5,
+            "reference_duration_s": 6.1,
+            "candidate_start_s": 182.037875,
+            "waveform_correlation": 0.961479
+          },
+          {
+            "short_start_s": 115.1,
+            "reference_duration_s": 4.8,
+            "candidate_start_s": 203.637875,
+            "waveform_correlation": 0.961086
+          }
+        ],
+        "frames": [
+          {
+            "edition": "excerpt",
+            "id": 0,
+            "target_s": 49.5,
+            "actual_pts_s": 49.5,
+            "frame_checksum": "03432E4B"
+          },
+          {
+            "edition": "full",
+            "id": 0,
+            "target_s": 138.037875,
+            "actual_pts_s": 138.047419,
+            "frame_checksum": "31D4CC4C"
+          },
+          {
+            "edition": "excerpt",
+            "id": 1,
+            "target_s": 52.8,
+            "actual_pts_s": 52.833333,
+            "frame_checksum": "B31EEE21"
+          },
+          {
+            "edition": "full",
+            "id": 1,
+            "target_s": 141.337875,
+            "actual_pts_s": 141.339222,
+            "frame_checksum": "FE0789F1"
+          },
+          {
+            "edition": "excerpt",
+            "id": 2,
+            "target_s": 55.1,
+            "actual_pts_s": 55.125,
+            "frame_checksum": "D9CAF18B"
+          },
+          {
+            "edition": "full",
+            "id": 2,
+            "target_s": 143.637875,
+            "actual_pts_s": 143.672653,
+            "frame_checksum": "85AC3EF3"
+          },
+          {
+            "edition": "excerpt",
+            "id": 3,
+            "target_s": 59.8,
+            "actual_pts_s": 59.833333,
+            "frame_checksum": "0FC22080"
+          },
+          {
+            "edition": "full",
+            "id": 3,
+            "target_s": 148.337875,
+            "actual_pts_s": 148.339514,
+            "frame_checksum": "4FEC9BB7"
+          },
+          {
+            "edition": "excerpt",
+            "id": 4,
+            "target_s": 117.25,
+            "actual_pts_s": 117.25,
+            "frame_checksum": "74F2D330"
+          },
+          {
+            "edition": "full",
+            "id": 4,
+            "target_s": 205.787875,
+            "actual_pts_s": 205.800242,
+            "frame_checksum": "FF855862"
+          },
+          {
+            "edition": "excerpt",
+            "id": 5,
+            "target_s": 118.75,
+            "actual_pts_s": 118.75,
+            "frame_checksum": "945C67B8"
+          },
+          {
+            "edition": "full",
+            "id": 5,
+            "target_s": 207.287875,
+            "actual_pts_s": 207.300304,
+            "frame_checksum": "F9487687"
+          }
+        ],
+        "matched_local_approximate_word_starts_s": [
+          {
+            "word_anchor": "starts search statement",
+            "excerpt": 46.3,
+            "full": 134.8379
+          },
+          {
+            "word_anchor": "dragon in the short answer",
+            "excerpt": 55.02,
+            "full": 143.5579
+          },
+          {
+            "word_anchor": "voice at animal scene",
+            "excerpt": 117.92,
+            "full": 206.4579
+          }
+        ],
+        "mapped_review_seconds": [
+          {
+            "excerpt": [
+              46,
+              61.75
+            ],
+            "full": [
+              134.537875,
+              150.287875
+            ]
+          },
+          {
+            "excerpt": [
+              115.8,
+              119.8
+            ],
+            "full": [
+              204.337875,
+              208.337875
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "tmcspeech_actor_demos",
