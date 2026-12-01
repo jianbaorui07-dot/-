@@ -2490,6 +2490,458 @@
           "bytes": 82260
         }
       }
-    ]
+    ],
+    "same_sentence_reminder": {
+      "criterion": "FileName has sentence DFA and intended emotion ANG. Count only a unique leading category as a single-category selection. Categories joined with a colon count separately as ties.",
+      "summary_file_sample_count": 91,
+      "all_instructed_angry_single_or_tied_votes": {
+        "audio": {
+          "A": 72,
+          "N": 11,
+          "A:N": 3,
+          "D": 5
+        },
+        "face": {
+          "A": 69,
+          "N": 9,
+          "D": 5,
+          "A:N": 3,
+          "A:D": 1,
+          "D:F:N": 1,
+          "F": 2,
+          "H": 1
+        },
+        "audiovisual": {
+          "A": 76,
+          "A:N": 3,
+          "N": 3,
+          "D": 7,
+          "A:D": 2
+        }
+      },
+      "switched_to_unique_angry_with_picture": 7,
+      "switched_to_other_unique_label_with_picture": 3,
+      "selection": "Three actors, each read the same sentence in neutral and angry conditions. Six decoded WAV files and three FLV original performances checked by both official media pointers and 12 extracted frames. Author votes and local acoustic measurements are separate.",
+      "local_measurement": "16 kHz mono decoded duration and ASR anchors. Raw WAV measured with FFmpeg integrated LUFS. Pitch candidate median at 10 ms with two search ranges.",
+      "samples": [
+        {
+          "id": "1017_DFA_ANG_XX",
+          "source_lufs": -30.12,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 110.34,
+            "90-600": 111.09
+          },
+          "wav": {
+            "path": "AudioWAV/1017_DFA_ANG_XX.wav",
+            "sha256": "b94941f8f3bf9ddb5994e701b4ef9ced913d3fd4a3aa0f6032bcc5e5f2005dc2",
+            "bytes": 51296
+          },
+          "decoded_s": 1.601625,
+          "approximate_word_anchors_s": {
+            "forget": 0.48,
+            "jacket": 0.96
+          },
+          "author_ratings": {
+            "audio": {
+              "total": 9,
+              "votes": {
+                "A": 1,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 7,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "face": {
+              "total": 9,
+              "votes": {
+                "A": 4,
+                "D": 0,
+                "F": 0,
+                "H": 0,
+                "N": 5,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "audiovisual": {
+              "total": 10,
+              "votes": {
+                "A": 8,
+                "D": 2,
+                "F": 0,
+                "H": 0,
+                "N": 0,
+                "S": 0
+              },
+              "author_vote": "A"
+            }
+          },
+          "video": {
+            "path": "VideoFlash/1017_DFA_ANG_XX.flv",
+            "sha256": "1c1543644c3285035ee8fce6742a8d81188a58183b9aa1755f403bf00a013a24",
+            "bytes": 211766
+          },
+          "actual_frames": [
+            {
+              "requested_s": 0.32,
+              "actual_pts_s": 0.327,
+              "frame_checksum": "855F7E13"
+            },
+            {
+              "requested_s": 0.57,
+              "actual_pts_s": 0.593,
+              "frame_checksum": "5898F786"
+            },
+            {
+              "requested_s": 0.9,
+              "actual_pts_s": 0.927,
+              "frame_checksum": "3A3647F0"
+            },
+            {
+              "requested_s": 1.22,
+              "actual_pts_s": 1.228,
+              "frame_checksum": "C0DF40EA"
+            }
+          ]
+        },
+        {
+          "id": "1017_DFA_NEU_XX",
+          "source_lufs": -32.34,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 108.5,
+            "90-600": 111.08
+          },
+          "wav": {
+            "path": "AudioWAV/1017_DFA_NEU_XX.wav",
+            "sha256": "16d3a0c03aa8de22c7a7de35222f57dfacfab807095c40666997b589bf294a36",
+            "bytes": 55566
+          },
+          "decoded_s": 1.735062,
+          "approximate_word_anchors_s": {
+            "forget": 0.42,
+            "jacket": 1.14
+          },
+          "author_ratings": {
+            "audio": {
+              "total": 8,
+              "votes": {
+                "A": 0,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 7,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "face": {
+              "total": 10,
+              "votes": {
+                "A": 0,
+                "D": 0,
+                "F": 2,
+                "H": 0,
+                "N": 8,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "audiovisual": {
+              "total": 10,
+              "votes": {
+                "A": 1,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 8,
+                "S": 0
+              },
+              "author_vote": "N"
+            }
+          }
+        },
+        {
+          "id": "1042_DFA_ANG_XX",
+          "source_lufs": -28.24,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 165.04,
+            "90-600": 162.69
+          },
+          "wav": {
+            "path": "AudioWAV/1042_DFA_ANG_XX.wav",
+            "sha256": "6116a9a9db7dea62773f52c68065f506a738e1154f3203e91771907b9d6aa7e8",
+            "bytes": 61972
+          },
+          "decoded_s": 1.93525,
+          "approximate_word_anchors_s": {
+            "forget": 0.6,
+            "jacket": 1.2
+          },
+          "author_ratings": {
+            "audio": {
+              "total": 10,
+              "votes": {
+                "A": 5,
+                "D": 4,
+                "F": 0,
+                "H": 0,
+                "N": 0,
+                "S": 1
+              },
+              "author_vote": "A"
+            },
+            "face": {
+              "total": 9,
+              "votes": {
+                "A": 2,
+                "D": 6,
+                "F": 0,
+                "H": 0,
+                "N": 1,
+                "S": 0
+              },
+              "author_vote": "D"
+            },
+            "audiovisual": {
+              "total": 11,
+              "votes": {
+                "A": 4,
+                "D": 5,
+                "F": 0,
+                "H": 0,
+                "N": 2,
+                "S": 0
+              },
+              "author_vote": "D"
+            }
+          },
+          "video": {
+            "path": "VideoFlash/1042_DFA_ANG_XX.flv",
+            "sha256": "0322c1e564e76cb12c2f00417a3147811aaee55bc318ae7ab8afa938ce96a710",
+            "bytes": 260169
+          },
+          "actual_frames": [
+            {
+              "requested_s": 0.32,
+              "actual_pts_s": 0.327,
+              "frame_checksum": "39CF0587"
+            },
+            {
+              "requested_s": 0.57,
+              "actual_pts_s": 0.593,
+              "frame_checksum": "3E348DF0"
+            },
+            {
+              "requested_s": 0.9,
+              "actual_pts_s": 0.927,
+              "frame_checksum": "F0255CF8"
+            },
+            {
+              "requested_s": 1.22,
+              "actual_pts_s": 1.228,
+              "frame_checksum": "9027D41C"
+            }
+          ]
+        },
+        {
+          "id": "1042_DFA_NEU_XX",
+          "source_lufs": -31.78,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 147.64,
+            "90-600": 147.08
+          },
+          "wav": {
+            "path": "AudioWAV/1042_DFA_NEU_XX.wav",
+            "sha256": "9b61a38eef2b4bfaea8b10c3f04701c119dc7f3b898021318afa992f8e22bae0",
+            "bytes": 75854
+          },
+          "decoded_s": 2.369063,
+          "approximate_word_anchors_s": {
+            "forget": 0.66,
+            "jacket": 1.32
+          },
+          "author_ratings": {
+            "audio": {
+              "total": 9,
+              "votes": {
+                "A": 1,
+                "D": 0,
+                "F": 1,
+                "H": 0,
+                "N": 7,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "face": {
+              "total": 11,
+              "votes": {
+                "A": 0,
+                "D": 0,
+                "F": 1,
+                "H": 0,
+                "N": 8,
+                "S": 2
+              },
+              "author_vote": "N"
+            },
+            "audiovisual": {
+              "total": 10,
+              "votes": {
+                "A": 2,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 7,
+                "S": 0
+              },
+              "author_vote": "N"
+            }
+          }
+        },
+        {
+          "id": "1045_DFA_ANG_XX",
+          "source_lufs": -24.1,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 164.91,
+            "90-600": 164.13
+          },
+          "wav": {
+            "path": "AudioWAV/1045_DFA_ANG_XX.wav",
+            "sha256": "76a8753334f2b13f0d101ed4a65f154de3d44b0e5ef06f3a1d931f6b4267f3e4",
+            "bytes": 81192
+          },
+          "decoded_s": 2.535875,
+          "approximate_word_anchors_s": {
+            "forget": 0.78,
+            "jacket": 1.26
+          },
+          "author_ratings": {
+            "audio": {
+              "total": 7,
+              "votes": {
+                "A": 2,
+                "D": 0,
+                "F": 0,
+                "H": 0,
+                "N": 5,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "face": {
+              "total": 11,
+              "votes": {
+                "A": 3,
+                "D": 4,
+                "F": 1,
+                "H": 0,
+                "N": 3,
+                "S": 0
+              },
+              "author_vote": "D"
+            },
+            "audiovisual": {
+              "total": 10,
+              "votes": {
+                "A": 3,
+                "D": 5,
+                "F": 0,
+                "H": 0,
+                "N": 2,
+                "S": 0
+              },
+              "author_vote": "D"
+            }
+          },
+          "video": {
+            "path": "VideoFlash/1045_DFA_ANG_XX.flv",
+            "sha256": "d39f07c70c748d05ab8dffb433c2d7f5323b48431eb8da41f5d801c89babcb01",
+            "bytes": 335088
+          },
+          "actual_frames": [
+            {
+              "requested_s": 0.32,
+              "actual_pts_s": 0.327,
+              "frame_checksum": "3573D907"
+            },
+            {
+              "requested_s": 0.57,
+              "actual_pts_s": 0.593,
+              "frame_checksum": "DB8FEAD9"
+            },
+            {
+              "requested_s": 0.9,
+              "actual_pts_s": 0.927,
+              "frame_checksum": "351D57A3"
+            },
+            {
+              "requested_s": 1.22,
+              "actual_pts_s": 1.228,
+              "frame_checksum": "95322226"
+            }
+          ]
+        },
+        {
+          "id": "1045_DFA_NEU_XX",
+          "source_lufs": -32.7,
+          "pitch_median_hz_by_search_range": {
+            "60-420": 114.51,
+            "90-600": 112.8
+          },
+          "wav": {
+            "path": "AudioWAV/1045_DFA_NEU_XX.wav",
+            "sha256": "06462a79ae8e963447a5c025327b73a18dc5f5ad54a0745f11aed5e5bcba2e2f",
+            "bytes": 73090
+          },
+          "decoded_s": 2.282688,
+          "approximate_word_anchors_s": {
+            "forget": 0.66,
+            "jacket": 1.26
+          },
+          "author_ratings": {
+            "audio": {
+              "total": 8,
+              "votes": {
+                "A": 0,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 7,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "face": {
+              "total": 9,
+              "votes": {
+                "A": 0,
+                "D": 1,
+                "F": 0,
+                "H": 1,
+                "N": 7,
+                "S": 0
+              },
+              "author_vote": "N"
+            },
+            "audiovisual": {
+              "total": 10,
+              "votes": {
+                "A": 3,
+                "D": 1,
+                "F": 0,
+                "H": 0,
+                "N": 6,
+                "S": 0
+              },
+              "author_vote": "N"
+            }
+          }
+        }
+      ]
+    }
   }
 }
