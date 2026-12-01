@@ -5088,6 +5088,109 @@
                 ]
               ],
               "observation": "Recognition is followed by an initial rejection of the claimed identity. The next turn appeals to the relationship."
+            },
+            {
+              "review_seconds": [
+                61,
+                80.3
+              ],
+              "narrow_asr_windows_s": [
+                [
+                  61,
+                  80.3
+                ],
+                [
+                  62,
+                  69.6
+                ],
+                [
+                  68.3,
+                  77.7
+                ],
+                [
+                  73.8,
+                  80.3
+                ]
+              ],
+              "local_approximate_word_anchors_s": {
+                "word_walk_away": [
+                  67.52,
+                  67.54
+                ],
+                "quote_say": [
+                  70.34,
+                  70.36
+                ],
+                "brings_up_what_happened": [
+                  72.26,
+                  72.28
+                ],
+                "asks_to_leave_it": [
+                  75.48,
+                  75.52
+                ],
+                "final_returns_to_past": [
+                  79.08,
+                  79.12
+                ]
+              },
+              "measurement_scope_seconds": [
+                62.0,
+                80.0
+              ],
+              "low_energy_windows_s_by_fixed_gate": {
+                "-42": [
+                  [
+                    66.57,
+                    66.88
+                  ],
+                  [
+                    67.95,
+                    69.82
+                  ],
+                  [
+                    70.67,
+                    72.14
+                  ],
+                  [
+                    73.33,
+                    74.67
+                  ],
+                  [
+                    75.23,
+                    75.5
+                  ],
+                  [
+                    75.69,
+                    79.17
+                  ]
+                ],
+                "-46": [
+                  [
+                    66.62,
+                    66.86
+                  ],
+                  [
+                    68.03,
+                    69.82
+                  ],
+                  [
+                    70.75,
+                    72.13
+                  ],
+                  [
+                    73.41,
+                    74.67
+                  ],
+                  [
+                    75.69,
+                    79.16
+                  ]
+                ]
+              },
+              "minimum_low_energy_window_s": 0.14,
+              "observation": "After the question about walking away, the next line cites what was said earlier before addressing the subject. The final phrase returns to leaving it in the past.",
+              "time_note": "Use the author's released film mix clock. Local speech timing is approximate. Speaker labels were not re-derived from the mix."
             }
           ]
         },
@@ -5991,6 +6094,102 @@
                 ]
               ],
               "observation": "The dialogue separates who benefits and then asks for time to consider the decision."
+            },
+            {
+              "review_seconds": [
+                36,
+                70.3
+              ],
+              "narrow_asr_windows_s": [
+                [
+                  36,
+                  50.5
+                ],
+                [
+                  38,
+                  48
+                ],
+                [
+                  41.8,
+                  50
+                ],
+                [
+                  52,
+                  64.4
+                ],
+                [
+                  59,
+                  70.3
+                ]
+              ],
+              "local_approximate_word_anchors_s": {
+                "asks_to_think": [
+                  42.78,
+                  42.82
+                ],
+                "asks_for_later": [
+                  44.16,
+                  44.2
+                ],
+                "followup_unsure": [
+                  46.18,
+                  46.22
+                ],
+                "states_disinclination": [
+                  58.84,
+                  60.86,
+                  60.88
+                ],
+                "later_deferral": [
+                  63.88,
+                  63.92
+                ]
+              },
+              "measurement_scope_seconds": [
+                38.0,
+                48.0
+              ],
+              "low_energy_windows_s_by_fixed_gate": {
+                "-42": [
+                  [
+                    40.96,
+                    42.34
+                  ],
+                  [
+                    43.16,
+                    44.28
+                  ],
+                  [
+                    44.97,
+                    45.99
+                  ],
+                  [
+                    46.52,
+                    47.3
+                  ]
+                ],
+                "-46": [
+                  [
+                    41.01,
+                    42.34
+                  ],
+                  [
+                    43.22,
+                    44.26
+                  ],
+                  [
+                    44.99,
+                    45.99
+                  ],
+                  [
+                    46.53,
+                    47.3
+                  ]
+                ]
+              },
+              "minimum_low_energy_window_s": 0.14,
+              "observation": "The conversation pauses to think, defers a decision and later says explicitly what the speaker does not want. A repeated later deferral is separately located.",
+              "time_note": "Use the author's released film mix clock. Local speech timing is approximate. Speaker labels were not re-derived from the mix."
             }
           ]
         },
