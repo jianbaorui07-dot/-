@@ -50,3 +50,9 @@ python -X utf8 skills/natural-speech-director/scripts/breeze-audition.py skills/
 用 Kokoro 中文 v1.1 INT8 在 CPU 上生成 7.9 秒基线，内置声线为 `zf_001` 和 `zm_009`。同稿对照的问答交接低能量窗口都在 1.81–2.14 秒。「我先说两句」之后，基线测得 3.49–3.76 秒的低能量窗口，对照版为 3.49–4.21 秒。两版的 SenseVoice 整段自动转写通过锁稿校对，真人听者的偏好待记录。 [合成 MP3](../assets/mandarin-meeting-demo.mp3)
 
 导出的 MP3 为单声道 24 kHz，SHA-256 为 `8b45ee159f066009bc9a2611510517be9131e4d433a710e8eeb4643c6438d656`。复现时先设 `export MANDARIN_DEMO_PLAN=mandarin-meeting-demo.json` 再执行双人合成指南。 [生成与拼接命令](mandarin-dialogue-demo.md#重新生成)
+
+## 先核对发布版的固定留白
+
+DRAMA-Eval 作者页的新闻连线 `0396` 和单人评论 `0536` 各有 10 条说话段，两条录音的相邻标注都相隔 400 毫秒。读取 WAV 后，18 处间隔各取中间 396 毫秒，采样值全为零。可用 `0396` 的 7.84–8.24 秒定位主持人交给记者的位置，继而听记者怎样报时间和地点。用本片原始混音或项目画面另定接话间隔。 [作者试听](https://aslp-lab.github.io/DRAMA-Eval-Demo/) · [时间和采样核验](mandarin-drama-corpus.json)
+
+遇到每句都留同样时长的参考录音，先核对标注和波形，看间隔是否保留同一个环境底音。给主持人排结束语时让他把下一位和话题交代清楚，下一位从听众需要的第一条信息说起。留白跟着这场交接和实际画面，在整段里复听一次。

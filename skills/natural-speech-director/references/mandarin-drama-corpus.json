@@ -1,0 +1,303 @@
+{
+  "source": {
+    "name": "DRAMA-Eval author-published Chinese ground-truth demos",
+    "revision": "6ca112691cafb63b43568560fccd092d07552b63",
+    "demo": "https://aslp-lab.github.io/DRAMA-Eval-Demo/",
+    "paper": "https://arxiv.org/abs/2610.31796",
+    "label_url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/case_data_zh.json",
+    "label_sha256": "3b8e3e607671c94d15b0d6334d75519d67c572f250de87d99cf1d290a799be0a",
+    "use": "观察作者公开发布的研究示例，保留复听位置。",
+    "validation": "Decode every reference and locate author turns with local SenseVoice. Stage directions are publisher annotations. Gap measurements use the decoded original PCM and author boundaries."
+  },
+  "samples": [
+    {
+      "id": "0014",
+      "language": "Mandarin",
+      "recording_condition": "Dramatic scene, relationship argument",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/zh_14.wav",
+        "sha256": "66161e0bcb6bcda4b8a12bc7e8bd3aac0514d203e8d1b0dfc3e5fc78da929073",
+        "bytes": 879724,
+        "duration_seconds": 27.49,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "author_turn_count": 11,
+      "review_windows": [
+        {
+          "review_seconds": [
+            8.56,
+            22.17
+          ],
+          "turns": [
+            {
+              "author_turn": 4,
+              "speaker": "女主_青年",
+              "seconds": [
+                8.56,
+                10.08
+              ]
+            },
+            {
+              "author_turn": 5,
+              "speaker": "男主_青年",
+              "seconds": [
+                10.96,
+                12.16
+              ]
+            },
+            {
+              "author_turn": 6,
+              "speaker": "男主_青年",
+              "seconds": [
+                13.28,
+                14.64
+              ]
+            },
+            {
+              "author_turn": 7,
+              "speaker": "男主_青年",
+              "seconds": [
+                14.84,
+                18.24
+              ]
+            },
+            {
+              "author_turn": 8,
+              "speaker": "男主_青年",
+              "seconds": [
+                18.89,
+                22.17
+              ]
+            }
+          ],
+          "observation": "The same issue moves from clarification to repeated questions and a repeated statement of effort."
+        }
+      ]
+    },
+    {
+      "id": "0178",
+      "language": "Mandarin",
+      "recording_condition": "Dramatic scene, negotiation",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/zh_178.wav",
+        "sha256": "71c17e66c73d6ab2307c08acb96f190c4cbf35ee6b9a17367c016a81271bca11",
+        "bytes": 2030444,
+        "duration_seconds": 63.45,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "author_turn_count": 13,
+      "review_windows": [
+        {
+          "review_seconds": [
+            2.34,
+            21.48
+          ],
+          "turns": [
+            {
+              "author_turn": 2,
+              "speaker": "神秘男_老年",
+              "seconds": [
+                2.34,
+                9.98
+              ]
+            },
+            {
+              "author_turn": 3,
+              "speaker": "神秘男_老年",
+              "seconds": [
+                11.36,
+                16.8
+              ]
+            },
+            {
+              "author_turn": 4,
+              "speaker": "阿森_青年",
+              "seconds": [
+                20.24,
+                21.48
+              ]
+            }
+          ],
+          "observation": "An offer with conditions is followed by a concern about the consequence."
+        }
+      ]
+    },
+    {
+      "id": "0396",
+      "language": "Mandarin",
+      "recording_condition": "Broadcast handoff into a field report",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/zh_396.wav",
+        "sha256": "8b8954359e4568497d333876575a34513fb5b7d27ca53a2ed094b54caaa7bbb2",
+        "bytes": 1754860,
+        "duration_seconds": 54.838,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "author_turn_count": 10,
+      "review_windows": [
+        {
+          "review_seconds": [
+            0.4,
+            18.38
+          ],
+          "turns": [
+            {
+              "author_turn": 1,
+              "speaker": "男嘉宾1_青年",
+              "seconds": [
+                0.4,
+                2.74
+              ]
+            },
+            {
+              "author_turn": 2,
+              "speaker": "男嘉宾1_青年",
+              "seconds": [
+                3.14,
+                7.84
+              ]
+            },
+            {
+              "author_turn": 3,
+              "speaker": "男嘉宾2_青年",
+              "seconds": [
+                8.24,
+                18.38
+              ]
+            }
+          ],
+          "observation": "Studio introduction and reporter giving time and place. The space between turns is standardized in the released waveform."
+        }
+      ],
+      "gap_check": {
+        "adjacent_pair_count": 9,
+        "author_gap_duration_ms": 400,
+        "edge_trim_each_ms": 2,
+        "all_zero_pcm_center_count": 9
+      }
+    },
+    {
+      "id": "0536",
+      "language": "Mandarin",
+      "recording_condition": "Television commentary by one speaker",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/zh_536.wav",
+        "sha256": "1486497615d3594385ebf6d32ff18e0b5bb9f01e28c42981738fc7f34071a00e",
+        "bytes": 2023340,
+        "duration_seconds": 63.228,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "author_turn_count": 10,
+      "review_windows": [
+        {
+          "review_seconds": [
+            0.4,
+            23.715
+          ],
+          "turns": [
+            {
+              "author_turn": 1,
+              "speaker": "男评论员_中年",
+              "seconds": [
+                0.4,
+                4.643
+              ]
+            },
+            {
+              "author_turn": 2,
+              "speaker": "男评论员_中年",
+              "seconds": [
+                5.043,
+                10.357
+              ]
+            },
+            {
+              "author_turn": 3,
+              "speaker": "男评论员_中年",
+              "seconds": [
+                10.757,
+                23.715
+              ]
+            }
+          ],
+          "observation": "Single presenter moves between points, with standardized spacing in the released waveform."
+        }
+      ],
+      "gap_check": {
+        "adjacent_pair_count": 9,
+        "author_gap_duration_ms": 400,
+        "edge_trim_each_ms": 2,
+        "all_zero_pcm_center_count": 9
+      }
+    },
+    {
+      "id": "0149",
+      "language": "Mandarin",
+      "recording_condition": "Dramatic scene, listening and advice",
+      "audio": {
+        "url": "https://raw.githubusercontent.com/ASLP-lab/DRAMA-Eval-Demo/6ca112691cafb63b43568560fccd092d07552b63/data/gt_audio/zh_149.wav",
+        "sha256": "935968a83d94632df481bbb217b212c85dd814d0dbb877267c0a9d6a90613ab2",
+        "bytes": 2261484,
+        "duration_seconds": 70.67,
+        "sample_rate_hz": 16000,
+        "channels": 1
+      },
+      "author_turn_count": 15,
+      "review_windows": [
+        {
+          "review_seconds": [
+            11.99,
+            37.65
+          ],
+          "turns": [
+            {
+              "author_turn": 4,
+              "speaker": "明华_青年",
+              "seconds": [
+                11.99,
+                13.43
+              ]
+            },
+            {
+              "author_turn": 5,
+              "speaker": "陈叔叔_老年",
+              "seconds": [
+                14.07,
+                17.39
+              ]
+            },
+            {
+              "author_turn": 6,
+              "speaker": "陈叔叔_老年",
+              "seconds": [
+                17.71,
+                22.71
+              ]
+            },
+            {
+              "author_turn": 7,
+              "speaker": "明华_青年",
+              "seconds": [
+                23.31,
+                33.29
+              ]
+            },
+            {
+              "author_turn": 8,
+              "speaker": "明华_青年",
+              "seconds": [
+                33.77,
+                37.65
+              ]
+            }
+          ],
+          "observation": "Suggestion, an objection, then a reason why the suggestion might help."
+        }
+      ]
+    }
+  ]
+}
