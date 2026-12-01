@@ -4723,6 +4723,341 @@
           "observation": "The character moves the viewpoint and reports still not being able to see, then asks the other person to move. A lean is visible around 1.33 s with a change of side near 2.67–3.33 s. The local speech locator puts the request near 3.00 s."
         }
       ]
+    },
+    {
+      "id": "cosmos_laundromat_first_cycle",
+      "name": "Cosmos Laundromat: First Cycle",
+      "attribution": "(CC) Blender Foundation / Blender Institute, Gooseberry Open Movie Project, directed by Mathieu Auvray.",
+      "author_page": "https://gooseberry.blender.org/about/",
+      "license": "https://gooseberry.blender.org/license/",
+      "revision": "e461de82740be03b17a5ea24ac46d88f5edf6d1f",
+      "master_playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Cosmos.Laundromat.(2015)/Cosmos.Laundromat.(2015).NoMercy.m3u8",
+      "master_playlist_sha256": "9dd17be146aa0a378a94c8c88b3043e8d5b26df6d2fc4ee6f0dbd8d8c718b7ad",
+      "redistributor_attribution_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/ATTRIBUTION.md",
+      "redistributor_attribution_sha256": "137b25cd1d4b20d6ae3f51cd1322c787ac83bb4ee0faec370a20e5024a85920e",
+      "caption_url": "https://commons.wikimedia.org/wiki/TimedText:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm.en.srt",
+      "caption_note": "Wikimedia transcript is linked to a separate encode and consulted for wording and speaker cues. The local timed anchors below use the audio aac_0 clock, and pictures were checked by seeks within the linked SDR HLS video rendition.",
+      "measurement_notes": "Separate source renditions downloaded in the order of each pinned HLS VOD playlist. The assembled media hash is taken over the initialization segment followed by media fragments in playlist order. Compared tracks over seven matched windows by FFT cross-correlation after 16 kHz mono decoding. Use the published default audio track index 0 for timing and approximately spaced frame references for visual verification.",
+      "samples": [
+        {
+          "id": "first-cycle-hls-sdr-426",
+          "language": "English",
+          "video_duration_seconds": 724.974975,
+          "tracks": [
+            {
+              "variant": "video_426x178_SDR",
+              "files": 122,
+              "sha256": "dbc07221a0cf927ca0ba89bd9b247f441bdf99503e794c91732a8c4e295a5fd9",
+              "manifest_sha256": "94eccab63d6491fa5e21324bdfb3c77f402fc184b12b0318b5b15eff3e6fbdc2",
+              "duration": "724.974975",
+              "streams": [
+                {
+                  "codec_type": "video",
+                  "width": 426,
+                  "height": 178,
+                  "start_time": "0.125042",
+                  "duration": "724.974975"
+                }
+              ],
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Cosmos.Laundromat.(2015)/video_426x178_SDR/video_426x178_SDR.m3u8"
+            },
+            {
+              "variant": "audio_eng_aac_0",
+              "files": 122,
+              "sha256": "56041c4b5ba152415c78bd3be78543998498c26aed73daeb219162fd95cf8422",
+              "manifest_sha256": "284379de32ca9faa6e103f560d6e5aea6f7e1b5836788a70c06cb1d1b67da307",
+              "duration": "724.754833",
+              "streams": [
+                {
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "channel_layout": "stereo",
+                  "start_time": "0.000000",
+                  "duration": "724.754833"
+                }
+              ],
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Cosmos.Laundromat.(2015)/audio_eng_aac_0/audio_eng_aac_0.m3u8",
+              "decoded_16k_mono_seconds": 724.7573125,
+              "decoded_16k_mono_f32le_sha256": "01b7a5acecfc8d916bfdc024ba874e35ffa9e05958419a668bbc5f3a668455bf"
+            },
+            {
+              "variant": "audio_eng_aac_1",
+              "files": 122,
+              "sha256": "7f0d677e7c858efb61b13b6f360a6224541dd3e4ef69dbef0adb005d0a23f746",
+              "manifest_sha256": "411d180f74c4fdd465c136e7597859b8c3728ecf886c037b8fef214ea5f143b6",
+              "duration": "724.624583",
+              "streams": [
+                {
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "channel_layout": "stereo",
+                  "start_time": "0.036000",
+                  "duration": "724.624583"
+                }
+              ],
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Cosmos.Laundromat.(2015)/audio_eng_aac_1/audio_eng_aac_1.m3u8",
+              "decoded_16k_mono_seconds": 724.6293125,
+              "decoded_16k_mono_f32le_sha256": "7d60a3e9cacead1af3e58bbaf016d125e9a47731ba1230f6e244599b37a3d7a7"
+            },
+            {
+              "variant": "audio_eng_aac_2",
+              "files": 122,
+              "sha256": "1c1dbce20d750f4d59a5f675060b2a7e7687ac742198a481128843e6f7212c29",
+              "manifest_sha256": "eea88782a03d9ef929b1dc8476cc9b78e6224149475f2eb01b1a7b0c02a7995c",
+              "duration": "724.649500",
+              "streams": [
+                {
+                  "codec_type": "audio",
+                  "sample_rate": "48000",
+                  "channels": 2,
+                  "channel_layout": "stereo",
+                  "start_time": "0.015000",
+                  "duration": "724.649500"
+                }
+              ],
+              "playlist_url": "https://raw.githubusercontent.com/NoMercy-Entertainment/nomercy-media/e461de82740be03b17a5ea24ac46d88f5edf6d1f/Films/Cosmos.Laundromat.(2015)/audio_eng_aac_2/audio_eng_aac_2.m3u8",
+              "decoded_16k_mono_seconds": 724.6506875,
+              "decoded_16k_mono_f32le_sha256": "39157fd559b32d743f6281c77ad45ebb513eab4b6698516699f273672b5d7077"
+            }
+          ],
+          "track_comparison": [
+            {
+              "review_seconds_main": [
+                146,
+                166
+              ],
+              "compared_track": 1,
+              "other_minus_main_lag_s": -0.078687,
+              "pearson_r": 0.978747
+            },
+            {
+              "review_seconds_main": [
+                146,
+                166
+              ],
+              "compared_track": 2,
+              "other_minus_main_lag_s": -0.057313,
+              "pearson_r": 0.976732
+            },
+            {
+              "review_seconds_main": [
+                193,
+                209
+              ],
+              "compared_track": 1,
+              "other_minus_main_lag_s": -0.078687,
+              "pearson_r": 0.977465
+            },
+            {
+              "review_seconds_main": [
+                193,
+                209
+              ],
+              "compared_track": 2,
+              "other_minus_main_lag_s": -0.057313,
+              "pearson_r": 0.976291
+            },
+            {
+              "review_seconds_main": [
+                253,
+                281
+              ],
+              "compared_track": 1,
+              "other_minus_main_lag_s": -0.078687,
+              "pearson_r": 0.984443
+            },
+            {
+              "review_seconds_main": [
+                253,
+                281
+              ],
+              "compared_track": 2,
+              "other_minus_main_lag_s": -0.057313,
+              "pearson_r": 0.982259
+            },
+            {
+              "review_seconds_main": [
+                316,
+                339
+              ],
+              "compared_track": 1,
+              "other_minus_main_lag_s": -0.078687,
+              "pearson_r": 0.979558
+            },
+            {
+              "review_seconds_main": [
+                316,
+                339
+              ],
+              "compared_track": 2,
+              "other_minus_main_lag_s": -0.057313,
+              "pearson_r": 0.977195
+            },
+            {
+              "review_seconds_main": [
+                341,
+                372
+              ],
+              "compared_track": 1,
+              "other_minus_main_lag_s": -0.078687,
+              "pearson_r": 0.972615
+            },
+            {
+              "review_seconds_main": [
+                341,
+                372
+              ],
+              "compared_track": 2,
+              "other_minus_main_lag_s": -0.057313,
+              "pearson_r": 0.971669
+            },
+            {
+              "review_seconds_main": [
+                401,
+                425
+              ],
+              "compared_track": 1,
+              "other_minus_main_lag_s": -0.078687,
+              "pearson_r": 0.999578
+            },
+            {
+              "review_seconds_main": [
+                401,
+                425
+              ],
+              "compared_track": 2,
+              "other_minus_main_lag_s": -0.057313,
+              "pearson_r": 0.99898
+            },
+            {
+              "review_seconds_main": [
+                478,
+                519
+              ],
+              "compared_track": 1,
+              "other_minus_main_lag_s": -0.078687,
+              "pearson_r": 0.995067
+            },
+            {
+              "review_seconds_main": [
+                478,
+                519
+              ],
+              "compared_track": 2,
+              "other_minus_main_lag_s": -0.057313,
+              "pearson_r": 0.994674
+            }
+          ],
+          "review_windows": [
+            {
+              "review_seconds": [
+                146,
+                166
+              ],
+              "local_asr_anchors_seconds": {
+                "polite_question": 150.68,
+                "declining_now": 152.54,
+                "their_reason": 157.12
+              },
+              "low_energy_windows_seconds": [
+                [
+                  149.89,
+                  150.44
+                ],
+                [
+                  156.83,
+                  157.21
+                ]
+              ],
+              "energy_gate_dbfs": -45.0,
+              "observation": "A polite query asks for the listener's attention before he has turned. The listener says he is occupied. The visitor turns back to why he came and addresses him personally. Frame samples show both in the same shot near 150–156 s and a change of viewpoint near 158 s."
+            },
+            {
+              "review_seconds": [
+                193,
+                209
+              ],
+              "local_asr_anchors_seconds": {
+                "question_intro": 198.88,
+                "own_answer": 203.28,
+                "own_follow_up": 205.38
+              },
+              "low_energy_windows_seconds": [
+                [
+                  202.06,
+                  203.34
+                ],
+                [
+                  204.38,
+                  205.54
+                ]
+              ],
+              "energy_gate_dbfs": -43.0,
+              "observation": "A speaker poses a question, the picture cuts to the listener around 201 s, and the original speaker supplies and extends his own answer. Separate looking from taking the turn."
+            },
+            {
+              "review_seconds": [
+                253,
+                281
+              ],
+              "local_asr_anchors_seconds": {
+                "first_reaction": 265.74,
+                "repeated_reaction_anchor": 269.04,
+                "promise_open": 270.98
+              },
+              "low_energy_windows_seconds": [
+                [
+                  266.73,
+                  266.94
+                ],
+                [
+                  268.62,
+                  268.86
+                ]
+              ],
+              "energy_gate_dbfs": -46.0,
+              "observation": "After a reaction is repeated, the speech turns into assurances. The view widens toward both characters around 270 s. The next full sentence describes benefit rather than repeating the celebration."
+            },
+            {
+              "review_seconds": [
+                316,
+                339
+              ],
+              "local_asr_anchors_seconds": {
+                "first_function_question": 317.2,
+                "reframed_function_question": 319.72,
+                "short_answer": 321.46,
+                "answer_action": 322.84,
+                "when": 326.52,
+                "where": 329.34,
+                "specific_instruction": 332.6
+              },
+              "low_energy_windows_seconds": [
+                [
+                  322.05,
+                  323
+                ],
+                [
+                  324.25,
+                  326.45
+                ],
+                [
+                  328.2,
+                  329.32
+                ],
+                [
+                  332.27,
+                  332.66
+                ]
+              ],
+              "energy_gate_dbfs": -42.2,
+              "observation": "The speaker changes how-it-works into what-I-should-do. The reply first answers that it has already been activated and later shifts from reassuring the listener to specifying where to stay. Around 330–334 s, the directive follows a visible hand gesture."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
