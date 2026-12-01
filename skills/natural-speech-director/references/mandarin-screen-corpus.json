@@ -2,7 +2,7 @@
   "sources": [
     {
       "id": "funcineforge_zh_examples",
-      "name": "Fun-CineForge 中文影视研究示例",
+      "name": "Fun-CineForge 影视研究示例",
       "revision": "f24dd46266b65fd191c37d8ca10eefc82115bda0",
       "author_page": "https://funcineforge.github.io/",
       "usage_notes": "https://github.com/QwenAudio/FunCineForge/blob/f24dd46266b65fd191c37d8ca10eefc82115bda0/README.md#disclaimer",
@@ -10,7 +10,7 @@
       "label_url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/demo.jsonl",
       "label_sha256": "d2d3eea0e9fc608acdb20cd41ab00a6739ec361d44fd2d78ccc5dcd0d7f17da4",
       "labels_note": "Label times and speaker IDs come from demo.jsonl. Times are relative to each clip.",
-      "measurements_note": "WAV measurements use delivery-profile.py with --min-gap 0.14. Video cuts were verified by frame inspection.",
+      "measurements_note": "WAV measurements use delivery-profile.py with --min-gap 0.14. Video cuts were verified by frame inspection. For the three added clips with waveform_alignment, decoded mono WAV and video audio were cross-correlated at 8000 Hz within +/-100 ms.",
       "samples": [
         {
           "id": "zh_dialogue_1",
@@ -399,6 +399,202 @@
             ]
           ],
           "observed_video_cuts_seconds": []
+        },
+        {
+          "id": "zh_monologue_4",
+          "category": "独白",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference. Period scene with a concession and an explicit promise in one turn.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_4.mp4",
+            "sha256": "47c8797bc159cb0190da7ef252601f432d1783832bbd0917e676044b08e58732",
+            "bytes": 3478293,
+            "duration_seconds": 6.266667,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_monologue_4.wav",
+            "sha256": "7970fcc27fb3cd4f7bf65ba1be5b0cd466e6a9746819b469737160e466fb470e",
+            "bytes": 550412,
+            "duration_seconds": 6.24,
+            "channels": 1,
+            "sample_rate_hz": 44100
+          },
+          "review_seconds": [
+            0,
+            6.22
+          ],
+          "checked_frames_seconds": [
+            0.4,
+            1.4,
+            2.66,
+            3.55,
+            4.75,
+            5.54
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 6.22
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              4.73,
+              4.87
+            ],
+            [
+              5.83,
+              6.16
+            ]
+          ],
+          "observed_video_cuts_seconds": [
+            3.4
+          ],
+          "waveform_alignment": {
+            "pearson_correlation": 0.97334,
+            "wav_offset_from_video_ms": -0.25
+          }
+        },
+        {
+          "id": "zh_narration_1",
+          "category": "旁白",
+          "language": "Mandarin",
+          "source_recording": "Publisher-provided acted reference. Off-screen narration introducing a scene and describing paired actions.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_narration_1.mp4",
+            "sha256": "5e81d20c768c6b66b39cf1b9935e940f08f70aec4a08b7f4af7df7ca1d44e4d8",
+            "bytes": 4929433,
+            "duration_seconds": 19.88,
+            "width": 704,
+            "height": 538
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/zh_narration_1.wav",
+            "sha256": "df187d1cb9d0597766d3315070893acf88db64e90cc8e1a17d9a97476f660472",
+            "bytes": 1751696,
+            "duration_seconds": 19.86,
+            "channels": 1,
+            "sample_rate_hz": 44100
+          },
+          "review_seconds": [
+            0,
+            19.84
+          ],
+          "checked_frames_seconds": [
+            0.8,
+            2.7,
+            3.6,
+            5.8,
+            9.0,
+            10.3,
+            11.1,
+            14.6,
+            15.37,
+            17.05,
+            19.16
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 2.86
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 3.3,
+              "end_seconds": 10.29
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 10.81,
+              "end_seconds": 15.29
+            },
+            {
+              "speaker": "1",
+              "start_seconds": 15.57,
+              "end_seconds": 19.84
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              2.64,
+              3.58
+            ],
+            [
+              10.0,
+              11.09
+            ],
+            [
+              15.04,
+              15.74
+            ]
+          ],
+          "observed_video_cuts_seconds": [],
+          "waveform_alignment": {
+            "pearson_correlation": 0.99191,
+            "wav_offset_from_video_ms": 0
+          }
+        },
+        {
+          "id": "en_dialogue_3",
+          "category": "对话",
+          "language": "English",
+          "source_recording": "Publisher-provided acted reference. Two actors give an observation and its resulting research objective.",
+          "video": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_dialogue_3.mp4",
+            "sha256": "0bc52d67777c3abd5273d0ad5ae53694d85b44df24ff0745ed59ad5b667d20e2",
+            "bytes": 1126946,
+            "duration_seconds": 4.666667,
+            "width": 1920,
+            "height": 1080
+          },
+          "audio": {
+            "url": "https://raw.githubusercontent.com/QwenAudio/FunCineForge/f24dd46266b65fd191c37d8ca10eefc82115bda0/exps/data/clipped/en_dialogue_3.wav",
+            "sha256": "bddd8f548f1ea25290b01e2c7d0fddca70dbcc20405498a7e95ef09fcdf540ca",
+            "bytes": 818570,
+            "duration_seconds": 4.639977,
+            "channels": 2,
+            "sample_rate_hz": 44100
+          },
+          "review_seconds": [
+            0,
+            4.62
+          ],
+          "checked_frames_seconds": [
+            0.55,
+            2.3,
+            3.18,
+            3.47,
+            4.1
+          ],
+          "author_dialogue_segments": [
+            {
+              "speaker": "1",
+              "start_seconds": 0.0,
+              "end_seconds": 3.375
+            },
+            {
+              "speaker": "2",
+              "start_seconds": 3.375,
+              "end_seconds": 4.62
+            }
+          ],
+          "chosen_audio_low_energy_windows_seconds": [
+            [
+              3.12,
+              3.41
+            ]
+          ],
+          "observed_video_cuts_seconds": [
+            3.375
+          ],
+          "waveform_alignment": {
+            "pearson_correlation": 0.99682,
+            "wav_offset_from_video_ms": 0
+          }
         }
       ]
     },
