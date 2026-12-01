@@ -1,0 +1,349 @@
+{
+  "source": "Emilia-NV, NVASR demonstration inputs",
+  "author_page": "https://nvspeech170k.github.io/",
+  "paper": "https://arxiv.org/abs/2508.04195",
+  "publisher_repository": "https://github.com/nvspeech170k/nvspeech170k.github.io",
+  "revision": "98e75527bf5bdbe78eeb38f25306e487af1e8744",
+  "html_sha256": "c836346c8ea2140fb6b05c319f15f96bfdc9158b342ea50d847c7dd9df4b293e",
+  "usage": "作者公开识别演示的声源及原标注供语流研究和复听。此索引仅列识别输入，保存出处与原创练习。",
+  "verification": {
+    "manual_or_author_ground_truth": "Authors’ rendered Ground-Truth column. Acoustic/lexical locators below are local estimates.",
+    "decoded_original_count": 23,
+    "decoded_duration_s": 202.790125,
+    "gate_dbfs": -46,
+    "minimum_low_energy_span_s": 0.14,
+    "encoding_for_scan": "mono float32 16 kHz"
+  },
+  "original_audio": [
+    {
+      "source_path": "asraudio/012464.wav",
+      "language": "zh",
+      "sha256": "95773a4bdd96c4475ff9bdb611db0124f15b6cb04b5c5965cca47e3d518ab700",
+      "duration_s": 13.26,
+      "author_event_tags": [
+        "[Surprise-oh]"
+      ],
+      "review": {
+        "window_s": [
+          5,
+          10.2
+        ],
+        "token_locators_s": {
+          "repeated_wait": 5.16,
+          "surprise": 8.28,
+          "discovery": 8.76
+        },
+        "low_energy_windows_s": [
+          [
+            7.39,
+            8.25
+          ],
+          [
+            9.51,
+            9.66
+          ]
+        ],
+        "observation": "问完还有一处留白，意外声接到明确的位置。正式词位供回听。"
+      }
+    },
+    {
+      "source_path": "asraudio/022185.wav",
+      "language": "zh",
+      "sha256": "538a7d8b0301a268eccbe7bb9ae07f7ced69157feb76aee6ac8779e16e8c0614",
+      "duration_s": 6.095,
+      "author_event_tags": [
+        "[Question-en]"
+      ],
+      "review": {
+        "window_s": [
+          3,
+          6.095
+        ],
+        "token_locators_s": {
+          "question_end_particle": 4.26,
+          "new_questioning_sound": 4.98,
+          "outcome_question": 5.46
+        },
+        "low_energy_windows_s": [
+          [
+            4.48,
+            5.15
+          ],
+          [
+            5.35,
+            5.5
+          ]
+        ],
+        "observation": "问句后作者标 [Question-en]。本地把该声写成嗯，并把后面的写出来了转写成解出来了。"
+      }
+    },
+    {
+      "source_path": "asraudio/037429.wav",
+      "language": "zh",
+      "sha256": "00aaa2e5dd33ae1f1341dd53b9f49d06a29fa9e1a95c5d207e86a11a71755160",
+      "duration_s": 14.075,
+      "author_event_tags": [
+        "[Breathing]"
+      ]
+    },
+    {
+      "source_path": "asraudio/091525.wav",
+      "language": "zh",
+      "sha256": "978ec6d3825f37868b4bb0c438df258e0bd3d16056419c4e36d5847f97140213",
+      "duration_s": 6.842,
+      "author_event_tags": [
+        "[Shh]"
+      ]
+    },
+    {
+      "source_path": "asraudio/106226.wav",
+      "language": "zh",
+      "sha256": "387506f6f8e6968ede42cd09ca1e9507a43a531bbf1f846c252e96a24fc60e3f",
+      "duration_s": 7.436,
+      "author_event_tags": [
+        "[Uhm]"
+      ]
+    },
+    {
+      "source_path": "asraudio/114966.wav",
+      "language": "zh",
+      "sha256": "8291a5d2b429770220526cd4cb9439c8e99c492a11c79a929dae908ff75c30d7",
+      "duration_s": 8.489,
+      "author_event_tags": [
+        "[Question-yi]"
+      ],
+      "review": {
+        "window_s": [
+          0,
+          8.48
+        ],
+        "token_locators_s": {
+          "short_questioning_sound": 1.2,
+          "request_for_answer": 1.8,
+          "revised_understanding": 7.62
+        },
+        "low_energy_windows_s": [
+          [
+            0.44,
+            1.32
+          ],
+          [
+            1.65,
+            1.87
+          ],
+          [
+            2.88,
+            4.56
+          ],
+          [
+            4.98,
+            5.56
+          ],
+          [
+            6.85,
+            7.74
+          ]
+        ],
+        "observation": "作者标 [Question-yi]。本地记为诶。前一句否定与后面的发现分别定位。"
+      }
+    },
+    {
+      "source_path": "asraudio/134361.wav",
+      "language": "zh",
+      "sha256": "2badb4d6859fe38efc27f8c47985eb208459f8ada6f1c576e36357b6df1c3c7d",
+      "duration_s": 5.45,
+      "author_event_tags": [
+        "[Cough]"
+      ]
+    },
+    {
+      "source_path": "asraudio/161327.wav",
+      "language": "zh",
+      "sha256": "a574baba8157f4eb0575cc766e16afe5cd9491116eaed2dea3064a45f513bb57",
+      "duration_s": 3.582,
+      "author_event_tags": [
+        "[Surprise-wa]"
+      ]
+    },
+    {
+      "source_path": "asraudio/164287.wav",
+      "language": "zh",
+      "sha256": "d2ee6cdcb96bf55b2778f4ad9bf9b8e1ca34f8aff000ed44657cbcb3052c298c",
+      "duration_s": 5.348,
+      "author_event_tags": [
+        "[Crying]"
+      ]
+    },
+    {
+      "source_path": "asraudio/175867.wav",
+      "language": "zh",
+      "sha256": "578cd9bc2cd67fd1204867a5850116dfbdbebd62777c5b26d9a7de1c4f31fe6e",
+      "duration_s": 12.156,
+      "author_event_tags": [
+        "[Sigh]"
+      ],
+      "review": {
+        "window_s": [
+          5.2,
+          9.7
+        ],
+        "token_locators_s": {
+          "question": 5.4,
+          "sigh_as_lexical_token": 7.02,
+          "continues": 7.8
+        },
+        "low_energy_windows_s": [
+          [
+            6.55,
+            7.13
+          ],
+          [
+            7.37,
+            7.95
+          ]
+        ],
+        "observation": "作者参考把问句后的发声标为 Sigh。本地写成唉，词定位落在 6.55–7.13 秒的低能量窗附近。"
+      }
+    },
+    {
+      "source_path": "asraudio/178932.wav",
+      "language": "zh",
+      "sha256": "4ee37893f449ddee3c39d69709c608ac0a5d01477f610d9902cb9cd35a4036ef",
+      "duration_s": 17.997,
+      "author_event_tags": [
+        "[Question-oh]"
+      ]
+    },
+    {
+      "source_path": "asraudio/190721.wav",
+      "language": "zh",
+      "sha256": "fcd4f36485e41d178470461f5e84fe98a370a598acacf88b515d44d35c65e037",
+      "duration_s": 8.948,
+      "author_event_tags": [
+        "[Surprise-ah]"
+      ]
+    },
+    {
+      "source_path": "asraudio/198519.wav",
+      "language": "zh",
+      "sha256": "8e41bab076404d4dcde8cef94ad2487ba63a8dc408060895ec35f535992485ae",
+      "duration_s": 7.64,
+      "author_event_tags": [
+        "[Laughter]",
+        "[Question-ah]"
+      ]
+    },
+    {
+      "source_path": "asraudio/203928.wav",
+      "language": "zh",
+      "sha256": "98d70b0de7def2585cb14f3b7468cfea122778b4fbd1a3ece484da6603efbf10",
+      "duration_s": 7.1655,
+      "author_event_tags": [
+        "[Dissatisfaction-hnn]"
+      ]
+    },
+    {
+      "source_path": "asraudio/260001.wav",
+      "language": "zh",
+      "sha256": "b3ea6fb192d9af01941c0f4b52cc1f58f06a1ae59745f29d76a811dc704cb2f8",
+      "duration_s": 7.81,
+      "author_event_tags": [
+        "[Confirmation-en]"
+      ]
+    },
+    {
+      "source_path": "asraudio/260002.wav",
+      "language": "zh",
+      "sha256": "13d83481e7064c0f7393a3281f849d420d69bce38c39092e65ee3ea5933bfb4e",
+      "duration_s": 12.411,
+      "author_event_tags": [
+        "[Question-ei]",
+        "[Laughter]"
+      ]
+    },
+    {
+      "source_path": "asraudio/260004.wav",
+      "language": "zh",
+      "sha256": "630be6b2d10fde54f546cdc852caa8d5aee3d7c797cb1a7c916e47e43cc10454",
+      "duration_s": 4.9695,
+      "author_event_tags": [
+        "[Surprise-yo]"
+      ]
+    },
+    {
+      "source_path": "asraudio/260010.wav",
+      "language": "zh",
+      "sha256": "f8025e6a490e549e0ee2388c08173c85a8c6d8b14c764c0ddcdeabe260de725b",
+      "duration_s": 9.474,
+      "author_event_tags": [
+        "[Surprise-oh]"
+      ],
+      "review": {
+        "window_s": [
+          0,
+          3.6
+        ],
+        "token_locators_s": {
+          "reacts": 0.06,
+          "restarted_phrase": [
+            0.66,
+            1.26
+          ],
+          "object_noun": 1.68
+        },
+        "low_energy_windows_s": [
+          [
+            0.44,
+            0.73
+          ]
+        ],
+        "observation": "作者标意外声，自动转写写成哦。接下来的两个我这个是可定位的重复。"
+      }
+    },
+    {
+      "source_path": "asr_en/01.wav",
+      "language": "en",
+      "sha256": "8a044096cd7d4ba12c0d55728af8ef9343894724728d1010af1d29c050feb306",
+      "duration_s": 3.968,
+      "author_event_tags": [
+        "[Laughter]"
+      ]
+    },
+    {
+      "source_path": "asr_en/02.wav",
+      "language": "en",
+      "sha256": "b7c2467f6bced620a8390d5560465aafc4870aa357891725a2e8a26ff9376cf7",
+      "duration_s": 17.152,
+      "author_event_tags": [
+        "[Breathing]"
+      ]
+    },
+    {
+      "source_path": "asr_en/03.wav",
+      "language": "en",
+      "sha256": "7dbcd7465364034e9465dc4ae2865736d7309a4595c37beaa7bba89a088048b6",
+      "duration_s": 5.056,
+      "author_event_tags": [
+        "[Cough]"
+      ]
+    },
+    {
+      "source_path": "asr_en/04.wav",
+      "language": "en",
+      "sha256": "54afcf0cac4609281c7dc124c32bbb434c3933a8ec1d7edf7445c30a36d73d2e",
+      "duration_s": 8.896,
+      "author_event_tags": [
+        "[Sigh]"
+      ]
+    },
+    {
+      "source_path": "asr_en/05.wav",
+      "language": "en",
+      "sha256": "8dbb942fa85f6e440d00c4d9bde58c9935e9eb2b480f57441bd826600ef7f396",
+      "duration_s": 8.570125,
+      "author_event_tags": [
+        "[Uhm]"
+      ]
+    }
+  ]
+}
