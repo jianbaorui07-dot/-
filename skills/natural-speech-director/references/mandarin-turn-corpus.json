@@ -931,7 +931,175 @@
             ]
           },
           "speaker_note": "Source preview contains both speakers in one channel. No diarization annotation was inferred from word time alone."
-        }
+        },
+          {
+            "label": "两句为什么不去用来举同一类例子",
+            "windows_s": [
+              [
+                696,
+                721.2
+              ],
+              [
+                700.9,
+                710.18
+              ],
+              [
+                707.1,
+                714.85
+              ],
+              [
+                712.3,
+                719.8
+              ]
+            ],
+            "local_asr_anchors_s": {
+              "first_why": [
+                709.56,
+                709.62
+              ],
+              "first_question_particle": [
+                710.7
+              ],
+              "second_why": [
+                711.72
+              ],
+              "second_question_particle": [
+                713.16,
+                713.22
+              ],
+              "first_agreement": [
+                714.22,
+                714.3
+              ],
+              "mentions_going_to_see": [
+                716.92,
+                716.94
+              ]
+            },
+            "minimum_low_energy_window_s": 0.14,
+            "low_energy_windows_by_gate_dbfs": {
+              "-42": [
+                [
+                  710.76,
+                  710.97
+                ],
+                [
+                  712.19,
+                  712.42
+                ],
+                [
+                  713.23,
+                  714.24
+                ],
+                [
+                  714.47,
+                  714.69
+                ],
+                [
+                  715.22,
+                  715.37
+                ],
+                [
+                  715.42,
+                  715.65
+                ]
+              ],
+              "-46": [
+                [
+                  710.8,
+                  710.97
+                ],
+                [
+                  712.2,
+                  712.42
+                ],
+                [
+                  713.24,
+                  714.23
+                ],
+                [
+                  714.54,
+                  714.68
+                ],
+                [
+                  715.44,
+                  715.65
+                ]
+              ]
+            },
+            "observation": "前句在说一个地方的代表性，两句为什么不去举地名，后续是连续认同和一起说这种地方值得看。发布音轨为单声道，本地词位供回听。"
+          },
+          {
+            "label": "问推荐之后由对方说自己的建议",
+            "windows_s": [
+              [
+                755.7,
+                771
+              ],
+              [
+                759.5,
+                766.8
+              ],
+              [
+                763.1,
+                769.78
+              ],
+              [
+                769.5,
+                781.9
+              ]
+            ],
+            "local_asr_anchors_s": {
+              "recommendation_word": [
+                763.02,
+                763.04
+              ],
+              "question_particle": [
+                763.68,
+                763.7
+              ],
+              "first_acknowledgment": [
+                764.96,
+                765.02
+              ],
+              "recommendation_begins": [
+                766.52,
+                766.56
+              ]
+            },
+            "minimum_low_energy_window_s": 0.14,
+            "low_energy_windows_by_gate_dbfs": {
+              "-42": [
+                [
+                  762.49,
+                  762.8
+                ],
+                [
+                  763.6,
+                  765.19
+                ],
+                [
+                  765.97,
+                  766.42
+                ]
+              ],
+              "-46": [
+                [
+                  762.52,
+                  762.8
+                ],
+                [
+                  763.64,
+                  765.19
+                ],
+                [
+                  765.97,
+                  766.42
+                ]
+              ]
+            },
+            "observation": "索取推荐、短应、开始给建议。自动时间可能在同一低能量窗内，按原声核查词边界。"
+          }
       ]
     }
   ],
