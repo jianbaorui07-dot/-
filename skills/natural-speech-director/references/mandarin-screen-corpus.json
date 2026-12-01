@@ -1156,6 +1156,41 @@
               "measured_low_energy_window_count": 0,
               "chosen_audio_low_energy_windows_seconds": [],
               "observation": "An apology in the replayed scene is followed by an off-scene evaluation after a cut."
+            },
+            {
+              "review_seconds": [
+                221,
+                251.5
+              ],
+              "checked_frames_seconds": [
+                221.5,
+                224.5,
+                230.7,
+                232.5,
+                236,
+                239.5,
+                243,
+                245.5,
+                250
+              ],
+              "local_asr_anchors_seconds": {
+                "first_observation": 232.08,
+                "first_tender_direction": 239.66,
+                "honesty_direction": 241.46,
+                "repeated_tender_direction": 243.68,
+                "next_direction": 245.6
+              },
+              "energy_gate_dbfs": -42.9,
+              "measured_low_energy_interval_count": 0,
+              "chosen_low_energy_seconds": [],
+              "observation": "The director-like character speaks from the control room. The view cuts to the street and back while spoken coaching continues.",
+              "caption_cue_ids": [
+                "30",
+                "31",
+                "32",
+                "33",
+                "34"
+              ]
             }
           ]
         }
@@ -1512,6 +1547,42 @@
               ],
               "measured_low_energy_window_count": 0,
               "observation": "Two detected calls accompany a look back at the companion she is trying to recognize. Compare the adjacent reaction shots."
+            },
+            {
+              "review_seconds": [
+                438,
+                466
+              ],
+              "checked_frames_seconds": [
+                441.7,
+                444.4,
+                449.7,
+                451.2,
+                453.5,
+                456.8,
+                460.6,
+                462.5,
+                465.6
+              ],
+              "local_asr_anchors_seconds": {
+                "self_judgement_failed": 446.16,
+                "reframing_failed": 453.2,
+                "place_confirmation": 458.02,
+                "progress_suggestion": 460.72
+              },
+              "energy_gate_dbfs": -46.0,
+              "measured_low_energy_interval_count": 15,
+              "chosen_low_energy_seconds": [
+                [
+                  448.79,
+                  451.35
+                ],
+                [
+                  454.46,
+                  456.34
+                ]
+              ],
+              "observation": "The older character responds to the younger speaker’s judgement, then explains what can be inferred from their location."
             }
           ]
         }
@@ -2242,6 +2313,48 @@
                 ]
               ],
               "observation": "Two different objects of attention prompt a reminder to listen which continues while machinery is visible."
+            },
+            {
+              "review_seconds": [
+                348,
+                379.1
+              ],
+              "checked_frames_seconds": [
+                352,
+                360.5,
+                364.3,
+                367.9,
+                371.5,
+                374.9,
+                377.9
+              ],
+              "local_asr_anchors_seconds": {
+                "left_side_question": 360.62,
+                "initial_answer": 364.34,
+                "right_side_question": 370.78,
+                "second_answer": 373.62
+              },
+              "energy_gate_dbfs": -46.0,
+              "measured_low_energy_interval_count": 7,
+              "chosen_low_energy_seconds": [
+                [
+                  362.26,
+                  363.84
+                ],
+                [
+                  372.78,
+                  372.99
+                ]
+              ],
+              "observation": "The same guide asks what can be seen on two sides. The second answer retains the first observation and the scene returns to a two-shot.",
+              "caption_cue_ids": [
+                "38",
+                "39",
+                "42",
+                "43",
+                "44",
+                "45"
+              ]
             }
           ]
         }
