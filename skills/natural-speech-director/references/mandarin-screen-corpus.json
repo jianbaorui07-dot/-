@@ -350,6 +350,120 @@
           "observed_video_cuts_seconds": []
         }
       ]
+    },
+    {
+      "id": "tears_of_steel",
+      "name": "Tears of Steel",
+      "attribution": "(CC) Blender Foundation | mango.blender.org",
+      "author_page": "https://mango.blender.org/about/",
+      "license": "CC BY 3.0",
+      "original_release_url": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+      "revision": "bf5d196e085a245328c0e272acb936a4aa9dea35",
+      "label_url": "https://raw.githubusercontent.com/lonthq/overtone-captions/b0a79a806a8428da09ebc36f37c71b7e838daa59/examples/output/tears-of-steel/tears-of-steel.horizontal.srt",
+      "label_sha256": "3330146b48769764614c9636e6ba199d9cfb6e16d0d369b7cc47068c77733d76",
+      "labels_note": "Overtone machine-generated English captions based on the original release. Use approximate cue times to navigate this re-encode.",
+      "samples": [
+        {
+          "id": "tears_of_steel_mirror",
+          "language": "English",
+          "source_recording": "Live-action film with dialogue, effects and score",
+          "video": {
+            "url": "https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/bf5d196e085a245328c0e272acb936a4aa9dea35/tears_of_steel.mp4",
+            "sha256": "90090f8e3c2b7a210b1e21c6480a9eab0f7b78cda4509a38259a89e907260a12",
+            "bytes": 104202981,
+            "duration_seconds": 734.122086,
+            "width": 512,
+            "height": 292
+          },
+          "review_windows": [
+            {
+              "review_seconds": [
+                30.3,
+                40.2
+              ],
+              "subtitle_cue_ids": [
+                8,
+                9,
+                10
+              ],
+              "checked_frames_seconds": [
+                31.5,
+                34.45,
+                35.0,
+                36.8,
+                37.5
+              ],
+              "analysis_span_seconds": [
+                23.0,
+                46.0
+              ],
+              "measured_low_energy_window_count": 4,
+              "subtitle_cues": [
+                {
+                  "id": 8,
+                  "start_seconds": 30.7,
+                  "end_seconds": 34.583
+                },
+                {
+                  "id": 9,
+                  "start_seconds": 34.8,
+                  "end_seconds": 36.33
+                },
+                {
+                  "id": 10,
+                  "start_seconds": 36.67,
+                  "end_seconds": 40.2
+                }
+              ]
+            },
+            {
+              "review_seconds": [
+                346.5,
+                363.3
+              ],
+              "subtitle_cue_ids": [
+                49,
+                50,
+                51
+              ],
+              "checked_frames_seconds": [
+                347.8,
+                350.6,
+                352.8,
+                355.8,
+                357.4,
+                361.0
+              ],
+              "observed_video_cuts_seconds": [
+                350.265,
+                356.39
+              ],
+              "analysis_span_seconds": [
+                346.0,
+                365.0
+              ],
+              "measured_low_energy_window_count": 0,
+              "subtitle_cues": [
+                {
+                  "id": 49,
+                  "start_seconds": 347.06,
+                  "end_seconds": 350.943
+                },
+                {
+                  "id": 50,
+                  "start_seconds": 356.92,
+                  "end_seconds": 358.82
+                },
+                {
+                  "id": 51,
+                  "start_seconds": 360.04,
+                  "end_seconds": 363.217
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
