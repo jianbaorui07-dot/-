@@ -1,4 +1,21 @@
-# 审美与设计资料库
+# 审美与设计资料库 | Design & Aesthetic Corpus
+
+**设计参考 · 人类审美偏好 · 结构化训练资料**
+
+> **PRIVATE · 数据与研究资产**  
+> 已验收资料、云端暂存资料、蒸馏样本及待授权来源采用独立统计口径。本页的进度来自已记录的 2026 年 10 月快照，不代表实时采集状态或已完成模型训练。
+
+## 快速导航
+
+| 目标 | 入口 |
+| --- | --- |
+| 浏览设计与预览 | [图片预览](previews/) · [统计与分类](catalog/summary.json) |
+| 查找蒸馏成果 | [偏好与设计知识](catalog/distilled/README.md) · [PAMELA](catalog/distilled/pamela/README.md) |
+| 查找素材与归档 | [资料分支](https://github.com/jianbaorui07-dot/-/tree/corpus-data) · [Release](https://github.com/jianbaorui07-dot/-/releases/tag/design-corpus-v1) |
+| 核验数据 | [校验报告](catalog/verification.json) · [来源清单](intake/sources.json) |
+| 恢复采集工作 | [待上传清单](catalog/pending/README.md) · [恢复与阻塞](catalog/continuation.json) |
+
+## 数据成果与进度快照
 
 **配音 Skill** · [中文真人感配音导演](skills/natural-speech-director/SKILL.md)，包含中文情绪演绎、同稿盲听和语料索引。 [云端交接与试音入口](skills/natural-speech-director/references/cloud-handoff.md)。
 
